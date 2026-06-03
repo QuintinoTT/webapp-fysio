@@ -1,269 +1,254 @@
-<!DOCTYPE html>
-<html lang="nl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Performance Fysio Twente | Sport & Revalidatie</title>
+<style>
+      /* --- Color Variables & Typography --- */
+      :root {
+          --brand-orange: #f97316;
+          --brand-orange-hover: #ea580c;
+          --brand-dark: #0f172a;
+          --brand-slate: #334155;
+          --brand-light: #f8fafc;
+      }
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,700;0,900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+      body {
+          font-family: 'Roboto', sans-serif;
+          color: var(--brand-slate);
+          background-color: var(--brand-light);
+      }
 
-    <style>
-        /* --- Color Variables & Typography --- */
-        :root {
-            --brand-orange: #f97316;
-            --brand-orange-hover: #ea580c;
-            --brand-dark: #0f172a;
-            --brand-slate: #334155;
-            --brand-light: #f8fafc;
-        }
+      h1, h2, h3, h4, h5, h6, .navbar-brand {
+          font-family: 'Montserrat', sans-serif;
+          font-weight: 700;
+          color: var(--brand-dark);
+          text-transform: uppercase;
+      }
 
-        body {
-            font-family: 'Roboto', sans-serif;
-            color: var(--brand-slate);
-            background-color: var(--brand-light);
-        }
+      /* --- Utility Classes --- */
+      .text-orange { color: var(--brand-orange) !important; }
+      .bg-orange { background-color: var(--brand-orange) !important; }
+      .bg-dark-slate { background-color: var(--brand-dark) !important; }
 
-        h1, h2, h3, h4, h5, h6, .navbar-brand {
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 700;
-            color: var(--brand-dark);
-            text-transform: uppercase;
-        }
+      .btn-brand {
+          background-color: var(--brand-orange);
+          color: white;
+          font-family: 'Montserrat', sans-serif;
+          font-weight: 700;
+          text-transform: uppercase;
+          letter-spacing: 1px;
+          padding: 0.8rem 2rem;
+          border-radius: 0; /* Square edges for a rugged, sporty look */
+          border: 2px solid var(--brand-orange);
+          transition: all 0.3s ease;
+      }
 
-        /* --- Utility Classes --- */
-        .text-orange { color: var(--brand-orange) !important; }
-        .bg-orange { background-color: var(--brand-orange) !important; }
-        .bg-dark-slate { background-color: var(--brand-dark) !important; }
+      .btn-brand:hover {
+          background-color: transparent;
+          color: var(--brand-orange);
+      }
 
-        .btn-brand {
-            background-color: var(--brand-orange);
-            color: white;
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            padding: 0.8rem 2rem;
-            border-radius: 0; /* Square edges for a rugged, sporty look */
-            border: 2px solid var(--brand-orange);
-            transition: all 0.3s ease;
-        }
+      .btn-outline-brand {
+          background-color: transparent;
+          color: var(--brand-orange);
+          font-family: 'Montserrat', sans-serif;
+          font-weight: 700;
+          text-transform: uppercase;
+          letter-spacing: 1px;
+          padding: 0.8rem 2rem;
+          border-radius: 0;
+          border: 2px solid var(--brand-orange);
+          transition: all 0.3s ease;
+      }
 
-        .btn-brand:hover {
-            background-color: transparent;
-            color: var(--brand-orange);
-        }
+      .btn-outline-brand:hover {
+          background-color: var(--brand-orange);
+          color: white;
+      }
 
-        .btn-outline-brand {
-            background-color: transparent;
-            color: var(--brand-orange);
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            padding: 0.8rem 2rem;
-            border-radius: 0;
-            border: 2px solid var(--brand-orange);
-            transition: all 0.3s ease;
-        }
+      /* --- Top Info Bar --- */
+      .top-bar {
+          background-color: var(--brand-dark);
+          color: #cbd5e1;
+          font-size: 0.85rem;
+          padding: 0.5rem 0;
+      }
+      .top-bar a {
+          color: #cbd5e1;
+          text-decoration: none;
+          transition: color 0.2s;
+      }
+      .top-bar a:hover { color: var(--brand-orange); }
 
-        .btn-outline-brand:hover {
-            background-color: var(--brand-orange);
-            color: white;
-        }
+      /* --- Navbar --- */
+      .navbar {
+          background-color: white;
+          box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+          padding: 1rem 0;
+      }
+      .navbar-brand {
+          font-size: 1.5rem;
+          letter-spacing: -0.5px;
+      }
+      .navbar-brand span { color: var(--brand-orange); }
+      .nav-link {
+          font-family: 'Montserrat', sans-serif;
+          font-weight: 500;
+          color: var(--brand-dark) !important;
+          font-size: 0.9rem;
+          margin: 0 0.5rem;
+          position: relative;
+      }
+      .nav-link::after {
+          content: '';
+          position: absolute;
+          width: 0; height: 2px;
+          bottom: 0; left: 0;
+          background-color: var(--brand-orange);
+          transition: width 0.3s ease;
+      }
+      .nav-link:hover::after { width: 100%; }
 
-        /* --- Top Info Bar --- */
-        .top-bar {
-            background-color: var(--brand-dark);
-            color: #cbd5e1;
-            font-size: 0.85rem;
-            padding: 0.5rem 0;
-        }
-        .top-bar a {
-            color: #cbd5e1;
-            text-decoration: none;
-            transition: color 0.2s;
-        }
-        .top-bar a:hover { color: var(--brand-orange); }
+      /* --- Hero Section --- */
+      .hero-section {
+          background: linear-gradient(135deg, rgba(15,23,42,0.95) 0%, rgba(15,23,42,0.8) 100%),
+          url('https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+          min-height: 85vh;
+          display: flex;
+          align-items: center;
+          position: relative;
+          overflow: hidden;
+      }
 
-        /* --- Navbar --- */
-        .navbar {
-            background-color: white;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-            padding: 1rem 0;
-        }
-        .navbar-brand {
-            font-size: 1.5rem;
-            letter-spacing: -0.5px;
-        }
-        .navbar-brand span { color: var(--brand-orange); }
-        .nav-link {
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 500;
-            color: var(--brand-dark) !important;
-            font-size: 0.9rem;
-            margin: 0 0.5rem;
-            position: relative;
-        }
-        .nav-link::after {
-            content: '';
-            position: absolute;
-            width: 0; height: 2px;
-            bottom: 0; left: 0;
-            background-color: var(--brand-orange);
-            transition: width 0.3s ease;
-        }
-        .nav-link:hover::after { width: 100%; }
+      /* Diagonal graphic element */
+      .hero-section::before {
+          content: '';
+          position: absolute;
+          right: 0;
+          bottom: 0;
+          width: 50%;
+          height: 100%;
+          background-color: var(--brand-orange);
+          clip-path: polygon(100% 0, 100% 100%, 20% 100%);
+          opacity: 0.85;
+          z-index: 1;
+      }
 
-        /* --- Hero Section --- */
-        .hero-section {
-            background: linear-gradient(135deg, rgba(15,23,42,0.95) 0%, rgba(15,23,42,0.8) 100%),
-            url('https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
-            min-height: 85vh;
-            display: flex;
-            align-items: center;
-            position: relative;
-            overflow: hidden;
-        }
+      .hero-content {
+          position: relative;
+          z-index: 2;
+      }
 
-        /* Diagonal graphic element */
-        .hero-section::before {
-            content: '';
-            position: absolute;
-            right: 0;
-            bottom: 0;
-            width: 50%;
-            height: 100%;
-            background-color: var(--brand-orange);
-            clip-path: polygon(100% 0, 100% 100%, 20% 100%);
-            opacity: 0.85;
-            z-index: 1;
-        }
+      .hero-section h1 {
+          color: white;
+          font-size: clamp(3rem, 6vw, 5rem);
+          font-weight: 900;
+          line-height: 1.1;
+          margin-bottom: 1.5rem;
+      }
+      .hero-section p {
+          color: #e2e8f0;
+          font-size: 1.1rem;
+          max-width: 500px;
+          margin-bottom: 2rem;
+          font-weight: 300;
+      }
 
-        .hero-content {
-            position: relative;
-            z-index: 2;
-        }
+      /* --- Services Section --- */
+      .section-title {
+          font-size: 2.5rem;
+          margin-bottom: 1rem;
+      }
+      .section-title span { color: var(--brand-orange); }
+      .section-subtitle {
+          font-size: 1.1rem;
+          color: var(--brand-slate);
+          margin-bottom: 3rem;
+          font-weight: 300;
+      }
 
-        .hero-section h1 {
-            color: white;
-            font-size: clamp(3rem, 6vw, 5rem);
-            font-weight: 900;
-            line-height: 1.1;
-            margin-bottom: 1.5rem;
-        }
-        .hero-section p {
-            color: #e2e8f0;
-            font-size: 1.1rem;
-            max-width: 500px;
-            margin-bottom: 2rem;
-            font-weight: 300;
-        }
+      .service-card {
+          background: white;
+          padding: 2rem;
+          border: 1px solid #e2e8f0;
+          border-radius: 0;
+          height: 100%;
+          transition: transform 0.3s, box-shadow 0.3s;
+          position: relative;
+          overflow: hidden;
+      }
+      .service-card::before {
+          content: '';
+          position: absolute;
+          top: 0; left: 0;
+          width: 4px; height: 100%;
+          background-color: var(--brand-orange);
+          transform: scaleY(0);
+          transform-origin: bottom;
+          transition: transform 0.3s ease;
+      }
+      .service-card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+      }
+      .service-card:hover::before { transform: scaleY(1); }
 
-        /* --- Services Section --- */
-        .section-title {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-        }
-        .section-title span { color: var(--brand-orange); }
-        .section-subtitle {
-            font-size: 1.1rem;
-            color: var(--brand-slate);
-            margin-bottom: 3rem;
-            font-weight: 300;
-        }
+      .service-icon {
+          font-size: 2.5rem;
+          color: var(--brand-orange);
+          margin-bottom: 1.5rem;
+      }
 
-        .service-card {
-            background: white;
-            padding: 2rem;
-            border: 1px solid #e2e8f0;
-            border-radius: 0;
-            height: 100%;
-            transition: transform 0.3s, box-shadow 0.3s;
-            position: relative;
-            overflow: hidden;
-        }
-        .service-card::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0;
-            width: 4px; height: 100%;
-            background-color: var(--brand-orange);
-            transform: scaleY(0);
-            transform-origin: bottom;
-            transition: transform 0.3s ease;
-        }
-        .service-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
-        }
-        .service-card:hover::before { transform: scaleY(1); }
+      /* --- Dark Info Section --- */
+      .dark-info-section {
+          background-color: var(--brand-dark);
+          color: white;
+          padding: 5rem 0;
+      }
+      .dark-info-section h2 { color: white; }
+      .check-item {
+          display: flex;
+          align-items: center;
+          margin-bottom: 1rem;
+          font-size: 1.1rem;
+      }
+      .check-item i {
+          color: var(--brand-orange);
+          font-size: 1.5rem;
+          margin-right: 1rem;
+      }
 
-        .service-icon {
-            font-size: 2.5rem;
-            color: var(--brand-orange);
-            margin-bottom: 1.5rem;
-        }
+      /* --- Footer --- */
+      footer {
+          background-color: #020617;
+          color: #94a3b8;
+          padding: 4rem 0 2rem;
+      }
+      footer h5 {
+          color: white;
+          font-size: 1.2rem;
+          margin-bottom: 1.5rem;
+      }
+      .footer-link {
+          color: #94a3b8;
+          text-decoration: none;
+          display: block;
+          margin-bottom: 0.5rem;
+          transition: color 0.2s;
+      }
+      .footer-link:hover { color: var(--brand-orange); }
+      .social-icon {
+          color: white;
+          background-color: var(--brand-slate);
+          width: 40px; height: 40px;
+          display: inline-flex;
+          align-items: center; justify-content: center;
+          text-decoration: none;
+          transition: background 0.3s;
+      }
+      .social-icon:hover { background-color: var(--brand-orange); }
 
-        /* --- Dark Info Section --- */
-        .dark-info-section {
-            background-color: var(--brand-dark);
-            color: white;
-            padding: 5rem 0;
-        }
-        .dark-info-section h2 { color: white; }
-        .check-item {
-            display: flex;
-            align-items: center;
-            margin-bottom: 1rem;
-            font-size: 1.1rem;
-        }
-        .check-item i {
-            color: var(--brand-orange);
-            font-size: 1.5rem;
-            margin-right: 1rem;
-        }
-
-        /* --- Footer --- */
-        footer {
-            background-color: #020617;
-            color: #94a3b8;
-            padding: 4rem 0 2rem;
-        }
-        footer h5 {
-            color: white;
-            font-size: 1.2rem;
-            margin-bottom: 1.5rem;
-        }
-        .footer-link {
-            color: #94a3b8;
-            text-decoration: none;
-            display: block;
-            margin-bottom: 0.5rem;
-            transition: color 0.2s;
-        }
-        .footer-link:hover { color: var(--brand-orange); }
-        .social-icon {
-            color: white;
-            background-color: var(--brand-slate);
-            width: 40px; height: 40px;
-            display: inline-flex;
-            align-items: center; justify-content: center;
-            text-decoration: none;
-            transition: background 0.3s;
-        }
-        .social-icon:hover { background-color: var(--brand-orange); }
-
-        @media (max-width: 992px) {
-            .hero-section::before { display: none; } /* Hide diagonal on smaller screens for readability */
-        }
-    </style>
-</head>
-<body>
-
+      @media (max-width: 992px) {
+          .hero-section::before { display: none; } /* Hide diagonal on smaller screens for readability */
+      }
+  </style>
+<template>
 <div class="top-bar d-none d-lg-block">
     <div class="container d-flex justify-content-between align-items-center">
         <div>
@@ -288,7 +273,7 @@
         <div class="collapse navbar-collapse" id="mainNav">
             <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
                 <li class="nav-item">
-                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link" href="../../index.html">Home</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="behandelingen.html">Behandelingen</a>
@@ -453,7 +438,7 @@
 
             <div class="col-lg-2 col-md-6">
                 <h5>Snel naar</h5>
-                <a href="index.html" class="footer-link">Home</a>
+                <a href="../../index.html" class="footer-link">Home</a>
                 <a href="ons-team.html" class="footer-link">Ons Team</a>
                 <a href="tarieven.html" class="footer-link">Tarieven & Vergoeding</a>
                 <a href="reviews.html" class="footer-link">Patiënt Ervaringen</a>
@@ -495,7 +480,4 @@
         </div>
     </div>
 </footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+</template>
