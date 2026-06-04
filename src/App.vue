@@ -11,13 +11,13 @@
       <div class="collapse navbar-collapse" id="navbarContent">
         <ul class="navbar-nav mx-auto">
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/design-2">Design 1</RouterLink>
+            <RouterLink class="nav-link" to="/2">Design 1</RouterLink>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/design-2">Design 2</RouterLink>
+            <RouterLink class="nav-link" to="/3">Design 2</RouterLink>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/design-2">Design 3</RouterLink>
+            <RouterLink class="nav-link" to="/5">Design 3</RouterLink>
           </li>
         </ul>
       </div>
