@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance Fysio Twente | Effectief Herstel & Kracht</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #2B3A42; /* Diep antraciet */
+            --accent-color: #39B54A;  /* Sportief groen */
+            --light-bg: #F8F9FA;
+            --text-dark: #212529;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-dark);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+        }
+
+        /* Topbar & Navbar */
+        .topbar {
+            background-color: var(--primary-color);
+            color: white;
+            font-size: 0.85rem;
+        }
+        .navbar-brand {
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+        .navbar-brand span {
+            color: var(--accent-color);
+        }
+        .nav-link {
+            font-weight: 600;
+            color: var(--primary-color) !important;
+        }
+        .nav-link:hover {
+            color: var(--accent-color) !important;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(43, 58, 66, 0.85), rgba(43, 58, 66, 0.85)), url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            color: white;
+            padding: 120px 0;
+        }
+        .btn-accent {
+            background-color: var(--accent-color);
+            color: white;
+            font-weight: 600;
+            border: none;
+            transition: all 0.3s ease;
+        }
+        .btn-accent:hover {
+            background-color: #2e943c;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Usps / Kenmerken */
+        .usp-box {
+            border-top: 4px solid var(--accent-color);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin-top: -50px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        /* Behandelingen Filter */
+        .filter-btn {
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+            background: transparent;
+            font-weight: 600;
+            padding: 8px 20px;
+            margin: 5px;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+        .filter-btn.active, .filter-btn:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        .treatment-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .treatment-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        /* Reviews & Footer */
+        .bg-primary-custom {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        footer a {
+            color: #adb5bd;
+            text-decoration: none;
+        }
+        footer a:hover {
+            color: var(--accent-color);
+        }
+    </style>
+</head>
+<body>
+
+<div class="topbar py-2 d-none d-md-block">
+    <div class="container d-flex justify-content-between align-items-center">
+        <div>
+            <span class="me-3"><i class="bi bi-geo-alt-fill text-success me-1"></i> Drienerlolaan 5, Enschede</span>
+            <span><i class="bi bi-telephone-fill text-success me-1"></i> 053 - 123 45 67</span>
+        </div>
+        <div>
+            <span class="badge bg-success">Geen verwijzing nodig</span>
+        </div>
+    </div>
+</div>
+
+<header class="sticky-top bg-white shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-light py-3">
+        <div class="container">
+            <a class="navbar-brand text-uppercase" href="#">
+                Performance<span>Fysio</span>Twente
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link px-3" href="#over-ons">Over Ons</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#behandelingen">Behandelingen</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#team">Het Team</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <button class="btn btn-accent px-4 py-2" data-bs-toggle="modal" data-bs-target="#afspraakModal">
+                            <i class="bi bi-calendar-check me-2"></i>Afspraak Maken
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="hero d-flex align-items-center text-center text-lg-start">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <span class="text-uppercase fw-bold text-success tracking-wider d-block mb-2">Fysiotherapie & Performance</span>
+                    <h1 class="display-4 fw-extrabold mb-3 text-white">Verleg je grenzen, herstel je lichaam.</h1>
+                    <p class="lead mb-4 text-light">Bij Performance Fysio Twente kijken we verder dan alleen de klacht. Of je nu topsporter bent of pijnvrij wilt wandelen: wij bouwen samen aan jouw fysieke doelen.</p>
+                    <div class="d-sm-flex justify-content-center justify-content-lg-start gap-3">
+                        <button class="btn btn-accent btn-lg px-4 mb-2 mb-sm-0" data-bs-toggle="modal" data-bs-target="#afspraakModal">Direct een afspraak</button>
+                        <a href="#behandelingen" class="btn btn-outline-light btn-lg px-4">Onze werkwijze</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container position-relative z-3">
+        <div class="row text-center g-4 p-4 usp-box">
+            <div class="col-md-4">
+                <div class="d-flex flex-column align-items-center">
+                    <i class="bi bi-lightning-charge-fill text-success fs-2 mb-2"></i>
+                    <h3 class="h5 mb-1">Binnen 24 uur plek</h3>
+                    <p class="text-muted small mb-0">Snel geholpen bij acute klachten.</p>
+                </div>
+            </div>
+            <div class="col-md-4 border-start border-end border-md-none">
+                <div class="d-flex flex-column align-items-center">
+                    <i class="bi bi-person-check-fill text-success fs-2 mb-2"></i>
+                    <h3 class="h5 mb-1">1-op-1 begeleiding</h3>
+                    <p class="text-muted small mb-0">Altijd persoonlijke en gerichte aandacht.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="d-flex flex-column align-items-center">
+                    <i class="bi bi-trophy-fill text-success fs-2 mb-2"></i>
+                    <h3 class="h5 mb-1">Modernste Gym</h3>
+                    <p class="text-muted small mb-0">Revalideren met premium apparatuur.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="over-ons" class="py-5 my-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1597452420061-696a4b4ef74f?auto=format&fit=crop&w=800&q=80" alt="Fysiotherapie praktijk" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="mb-3 text-uppercase">Wie zijn wij?</h2>
+                    <p class="lead text-muted">Gelegen in het hart van Twente combineren wij fysiotherapie met geavanceerde trainingsleer.</p>
+                    <p>Geïnspireerd door actieve en doelgerichte revalidatie, helpen onze specialisten je bij het overwinnen van blessures en het optimaliseren van je dagelijks bewegen. Geen passieve behandelingen die tijdelijk werken, maar een structurele blauwdruk voor een pijnvrij en sterk lichaam.</p>
+                    <div class="mt-4">
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="bi bi-check-circle-fill text-success me-2"></i> <span>Gespecialiseerd in Sport- & Manuele therapie</span>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-check-circle-fill text-success me-2"></i> <span>Aangesloten bij alle zorgverzekeraars</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="behandelingen" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="text-uppercase">Onze Specialisaties</h2>
+                <p class="text-muted">Filter ons aanbod om te zien hoe we jou gericht kunnen helpen.</p>
+
+                <div class="mt-4">
+                    <button class="filter-btn active" onclick="filterTreatments('all')">Alles tonen</button>
+                    <button class="filter-btn" onclick="filterTreatments('sport')">Sportfysio</button>
+                    <button class="filter-btn" onclick="filterTreatments('revalidatie')">Revalidatie</button>
+                    <button class="filter-btn" onclick="filterTreatments('pijn')">Pijnklachten</button>
+                </div>
+            </div>
+
+            <div class="row g-4" id="treatment-grid">
+                <div class="col-md-4 treatment-item" data-category="sport">
+                    <div class="card h-100 treatment-card">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-activity text-success fs-3 me-3"></i>
+                                <h4 class="h5 card-title mb-0">Sportfysiotherapie</h4>
+                            </div>
+                            <p class="card-text text-muted">Voor de fanatieke sporter die sneller en sterker wil terugkeren op het veld of in de gym na een blessure.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 treatment-item" data-category="revalidatie">
+                    <div class="card h-100 treatment-card">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-heart-pulse text-success fs-3 me-3"></i>
+                                <h4 class="h5 card-title mb-0">Orthopedische Revalidatie</h4>
+                            </div>
+                            <p class="card-text text-muted">Gerichte begeleiding en training na een knie-, heup- of schouderoperatie volgens de nieuwste medische inzichten.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 treatment-item" data-category="pijn">
+                    <div class="card h-100 treatment-card">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-body-text text-success fs-3 me-3"></i>
+                                <h4 class="h5 card-title mb-0">Dry Needling</h4>
+                            </div>
+                            <p class="card-text text-muted">Snel en effectief ontspannen van hardnekkige spierknopen (triggerpoints) bij chronische of acute pijn.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 treatment-item" data-category="pijn">
+                    <div class="card h-100 treatment-card">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-person-arms-up text-success fs-3 me-3"></i>
+                                <h4 class="h5 card-title mb-0">Manuele Therapie</h4>
+                            </div>
+                            <p class="card-text text-muted">Optimaliseren van de gewrichtsbewegingen, met een specifieke focus op wervelkolom- en nekklachten.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 treatment-item" data-category="sport">
+                    <div class="card h-100 treatment-card">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-speedometer text-success fs-3 me-3"></i>
+                                <h4 class="h5 card-title mb-0">Performance Screening</h4>
+                            </div>
+                            <p class="card-text text-muted">Breng zwakke schakels in kaart voordat ze blessures worden. Ideaal voor prestatieverbetering.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <h2 class="text-uppercase mb-4">Contact & Openingstijden</h2>
+                    <p class="text-muted">Heb je een specifieke vraag of wil je overleggen? Bel ons gerust of loop even binnen.</p>
+
+                    <div class="mb-4">
+                        <h5>Locatie</h5>
+                        <p class="mb-1"><i class="bi bi-geo-alt me-2 text-success"></i> Drienerlolaan 5, 7522 NB Enschede</p>
+                        <p class="mb-1"><i class="bi bi-telephone me-2 text-success"></i> 053 - 123 45 67</p>
+                        <p><i class="bi bi-envelope me-2 text-success"></i> info@performancefysiotwente.nl</p>
+                    </div>
+
+                    <div>
+                        <h5>Openingstijden</h5>
+                        <table class="table table-sm table-borderless">
+                            <tr><td width="150">Maandag - Vrijdag</td><td>07:30 - 21:00</td></tr>
+                            <tr><td>Zaterdag</td><td>08:30 - 13:00</td></tr>
+                            <tr><td>Zondag</td><td>Gesloten</td></tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="p-4 bg-light rounded shadow-sm">
+                        <h4 class="mb-3">Stuur ons een bericht</h4>
+                        <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label small fw-bold">Naam</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label small fw-bold">Telefoonnummer</label>
+                                    <input type="tel" class="form-control" id="phone" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="email" class="form-label small fw-bold">E-mailadres</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label small fw-bold">Bericht of Toelichting</label>
+                                    <textarea class="form-control" id="message" rows="4" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-accent px-4">Verzend bericht</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="bg-primary-custom py-5 mt-5">
+    <div class="container">
+        <div class="row g-4 border-bottom border-secondary pb-4 mb-4">
+            <div class="col-md-4">
+                <h5 class="text-uppercase text-white mb-3">Performance Fysio Twente</h5>
+                <p class="text-secondary small">De fysiotherapeut voor actief herstel en fysieke progressie in Enschede en omstreken.</p>
+            </div>
+            <div class="col-md-4">
+                <h5 class="text-white mb-3">Snelle Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#over-ons">Over Ons</a></li>
+                    <li><a href="#behandelingen">Onze Behandelingen</a></li>
+                    <li><a href="#contact">Tarieven & Vergoedingen</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <h5 class="text-white mb-3">Kwaliteit</h5>
+                <p class="text-secondary small">BIG-Geregistreerd • KNGF Lidmaatschap • Centraal Kwaliteitsregister Fysiotherapie (CKR).</p>
+            </div>
+        </div>
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center text-secondary small">
+            <p class="mb-0">&copy; 2026 Performance Fysio Twente. Alle rechten voorbehouden.</p>
+            <div class="d-flex gap-3 mt-3 mt-md-0">
+                <a href="#"><i class="bi bi-facebook fs-5"></i></a>
+                <a href="#"><i class="bi bi-instagram fs-5"></i></a>
+                <a href="#"><i class="bi bi-linkedin fs-5"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="modal fade" id="afspraakModal" tabindex="-1" aria-labelledby="afspraakModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header bg-primary-custom">
+                <h5 class="modal-title text-white" id="afspraakModalLabel">Plan je intake/afspraak</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-shadow="none" data-bs-custom-class="custom-tooltip" data-bs-style="color:white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <p class="small text-muted mb-4">Laat je gegevens achter, dan nemen we binnen een paar uur contact met je op om de exacte tijd te bevestigen.</p>
+                <form id="appointmentForm" onsubmit="handleAppointmentSubmit(event)">
+                    <div class="mb-3">
+                        <label for="app-name" class="form-label small fw-bold">Je naam *</label>
+                        <input type="text" class="form-control" id="app-name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="app-phone" class="form-label small fw-bold">Telefoonnummer *</label>
+                        <input type="tel" class="form-control" id="app-phone" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="app-type" class="form-label small fw-bold">Type Klacht / Specialisme</label>
+                        <select class="form-select" id="app-type">
+                            <option>Sportblessure</option>
+                            <option>Rug- of Nekklachten</option>
+                            <option>Revalidatie na operatie</option>
+                            <option>Algemene fysiotherapie / Weet ik niet</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-accent w-100 py-2 mt-2">Verzoek indienen</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // 1. Behandelingen Filter Logica
+    function filterTreatments(category) {
+        // Update active state op knoppen
+        const buttons = document.querySelectorAll('.filter-btn');
+        buttons.forEach(btn => btn.classList.remove('active'));
+        event.target.classList.add('active');
+
+        // Filter de items
+        const items = document.querySelectorAll('.treatment-item');
+        items.forEach(item => {
+            if (category === 'all' || item.getAttribute('data-category') === category) {
+                item.style.display = 'block';
+            } else {
+                item.style.display = 'none';
+            }
+        });
+    }
+
+    // 2. Mock Contact Formulier Submit
+    function handleContactSubmit(e) {
+        e.preventDefault();
+        const name = document.getElementById('name').value;
+        alert(`Bedankt ${name}! We hebben je bericht ontvangen en nemen zo snel mogelijk contact met je op.`);
+        document.getElementById('contactForm').reset();
+    }
+
+    // 3. Mock Afspraak Modal Submit
+    function handleAppointmentSubmit(e) {
+        e.preventDefault();
+        const name = document.getElementById('app-name').value;
+
+        // Sluit het modal netjes via Bootstrap API
+        const modalEl = document.getElementById('afspraakModal');
+        const modal = bootstrap.Modal.getInstance(modalEl);
+        modal.hide();
+
+        alert(`Beste ${name}, je aanvraag is verwerkt. We bellen je vandaag nog op voor het inplannen van de intake!`);
+        document.getElementById('appointmentForm').reset();
+    }
+</script>
+</body>
+</html>
