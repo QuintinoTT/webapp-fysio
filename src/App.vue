@@ -10,12 +10,12 @@
 import { defineComponent } from "vue";
 import Behandelingen from "@/components/Behandelingen.vue";
 import NavBar from "@/components/NavBar.vue";
-import Home from "@/components/Home.vue";
+import Hero from "@/components/Hero.vue";
 import Info from "@/components/Info.vue";
 import Afspraak from "@/components/Afspraak.vue";
 import Footer from "@/components/Footer.vue";
 
 export default defineComponent({
-  components: { Afspraak, Info, Home, NavBar, Behandelingen, Footer }
+  components: { Afspraak, Info, Home: Hero, NavBar, Behandelingen, Footer }
 })
 </script>

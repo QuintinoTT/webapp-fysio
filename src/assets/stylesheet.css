@@ -1,6 +1,5 @@
 :root {
     --main: rgb(187, 150, 153);
-    --main-hover: #ea580c;
     --brand-dark: rgba(0, 0, 0, 0.9);
     --brand-slate: #000000;
     --brand-light: #f8fafc;
@@ -19,7 +18,6 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     text-transform: uppercase;
 }
 
-/* --- Utility Classes --- */
 .text-orange {
     color: var(--main) !important;
 }
@@ -114,7 +112,7 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
 /* --- Hero Section --- */
 .hero-section {
     background: linear-gradient(135deg, rgba(15,23,42,0.95) 0%, rgba(15,23,42,0.8) 100%),
-    url('https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+    url('@/assets/logoPFT.png') center/cover no-repeat;
     min-height: 85vh;
     display: flex;
     align-items: center;
@@ -122,7 +120,7 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     overflow: hidden;
 }
 
-/* Diagonal graphic element */
+
 .hero-section::before {
     content: '';
     position: absolute;
@@ -156,7 +154,7 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     font-weight: 300;
 }
 
-/* --- Services Section --- */
+/* --- Behandelingen --- */
 .section-title {
     font-size: 2.5rem;
     margin-bottom: 1rem;
@@ -205,7 +203,7 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     margin-bottom: 1.5rem;
 }
 
-/* --- Dark Info Section --- */
+/* --- Info --- */
 .dark-info-section {
     background-color: var(--brand-dark);
     color: white;
@@ -242,7 +240,10 @@ footer h5 {
     margin-bottom: 0.5rem;
     transition: color 0.2s;
 }
-.footer-link:hover { color: var(--main); }
+.footer-link:hover {
+    color: var(--main);
+}
+
 .social-icon {
     color: white;
     background-color: var(--brand-slate);
@@ -255,5 +256,5 @@ footer h5 {
 .social-icon:hover { background-color: var(--main); }
 
 @media (max-width: 992px) {
-    .hero-section::before { display: none; } /* Hide diagonal on smaller screens for readability */
+    .hero-section::before { display: none; }
 }
