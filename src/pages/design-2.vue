@@ -1,4 +1,4 @@
-<script>
+m <script>
 export default {
   name: 'Design2',
   mounted() {
