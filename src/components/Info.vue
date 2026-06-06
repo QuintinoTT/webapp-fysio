@@ -28,14 +28,9 @@
         </div>
 
         <div class="col-lg-5 offset-lg-1">
-          <div class="position-relative">
-            <div style="background: url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=80') center/cover; height: 500px; width: 100%;"></div>
-            <div class="bg-orange" style="position: absolute; bottom: -20px; left: -20px; width: 150px; height: 150px; z-index: -1;"></div>
-          </div>
+          <img class="position-relative" src="@/assets/logoPFT.png" alt="foto van fysiotherapeut">
         </div>
       </div>
     </div>
   </article>
 </template>
-<script setup lang="ts">
-</script>

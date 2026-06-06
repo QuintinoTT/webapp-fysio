@@ -1,11 +1,3 @@
-<template>
-  <NavBar></NavBar>
-  <Home></Home>
-  <behandelingen></behandelingen>
-  <Info></Info>
-  <Afspraak></Afspraak>
-  <Footer></Footer>
-</template>
 <script>
 import { defineComponent } from "vue";
 import Behandelingen from "@/components/Behandelingen.vue";
@@ -19,3 +11,11 @@ export default defineComponent({
   components: { Afspraak, Info, Home: Hero, NavBar, Behandelingen, Footer }
 })
 </script>
+<template>
+  <NavBar></NavBar>
+  <Home></Home>
+  <behandelingen></behandelingen>
+  <Info></Info>
+  <Afspraak></Afspraak>
+  <Footer></Footer>
+</template>
