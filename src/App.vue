@@ -1,45 +1,21 @@
 <template>
-  <div class="position-fixed top-0 start-0 w-100" id="navTrigger"></div>
-
-  <nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark position-fixed top-0 start-0 w-100">
-    <div class="container-fluid">
-
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
-        <span class="navbar-toggler-icon">button</span>
-      </button>
-
-      <div class="collapse navbar-collapse" id="navbarContent">
-        <ul class="navbar-nav mx-auto">
-          <li class="nav-item">
-            <RouterLink class="nav-link" to="/2">Design 1</RouterLink>
-          </li>
-          <li class="nav-item">
-            <RouterLink class="nav-link" to="/3">Design 2</RouterLink>
-          </li>
-          <li class="nav-item">
-            <RouterLink class="nav-link" to="/5">Design 3</RouterLink>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-  <RouterView/>
+  <NavBar></NavBar>
+  <Home></Home>
+  <behandelingen></behandelingen>
+  <Info></Info>
+  <Afspraak></Afspraak>
+  <Footer></Footer>
 </template>
-<style>
-  #navbar {
-    transform: translateY(-100%);
-    transition: transform .3s ease;
-    z-index: 1051;
-  }
+<script>
+import { defineComponent } from "vue";
+import Behandelingen from "@/components/Behandelingen.vue";
+import NavBar from "@/components/NavBar.vue";
+import Home from "@/components/Home.vue";
+import Info from "@/components/Info.vue";
+import Afspraak from "@/components/Afspraak.vue";
+import Footer from "@/components/Footer.vue";
 
-  #navTrigger:hover + #navbar, #navbar:hover {
-    transform: translateY(0);
-  }
-
-  #navTrigger {
-    height: 20px;
-    z-index: 1050;
-  }
-</style>
-<script setup lang="ts">
+export default defineComponent({
+  components: { Afspraak, Info, Home, NavBar, Behandelingen, Footer }
+})
 </script>

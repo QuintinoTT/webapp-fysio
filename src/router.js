@@ -1,16 +1,13 @@
-import { createRouter, createWebHashHistory } from 'vue-router'
-
-import Design2 from "./pages/design-2.vue"
-import Design3 from "./pages/design-3.vue"
-import Design5 from "./pages/design-5.vue"
+import Contact from "@/pages/Contact.vue"
+import Tarieven from "@/pages/Tarieven.vue";
+import Home from "@/components/Home.vue";
 
 const routes = [
-    { path: '/2', component: Design2 },
-    { path: '/3', component: Design3 },
-    { path: '/5', component: Design5 }
+    { path: '/', component: Home },
+    { path: '/contact', component: Contact },
+    { path: '/tarieven', component: Tarieven }
 ]
 
-export default createRouter({
-    history: createWebHashHistory(),
+export default {
     routes
-})
+}
