@@ -34,3 +34,62 @@
     </div>
   </article>
 </template>
+<style scoped>
+.dark-info-section {
+  background-color: var(--brand-dark);
+  color: white;
+  padding: 5rem 0;
+}
+.dark-info-section h2 {
+  color: white;
+}
+
+.check-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+.check-item i {
+  color: var(--main);
+  font-size: 1.5rem;
+  margin-right: 1rem;
+}
+
+.info-row {
+  display: flex;
+  gap: .9rem;
+  margin-bottom: 1.1rem;
+  align-items: flex-start;
+}
+
+.info-icon {
+  font-size: 1.1rem;
+  color: var(--main);
+  flex-shrink: 0;
+  margin-top: .1rem;
+
+}
+.info-lbl {
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--mid);
+}
+
+.info-val {
+  font-size: .9rem;
+  font-weight: 700;
+  color: var(--background);
+}
+
+.info-val a {
+  color: var(--background);
+  text-decoration: none;
+}
+
+.info-val a:hover {
+  color: var(--main);
+}
+</style>

@@ -57,5 +57,40 @@
     </div>
   </footer>
 </template>
-<script setup lang="ts">
-</script>
+<style>
+footer {
+  background-color: #020617;
+  color: #94a3b8;
+  padding: 4rem 0 2rem;
+}
+footer h5 {
+  color: white;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+.footer-link {
+  color: #94a3b8;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 0.5rem;
+  transition: color 0.2s;
+}
+.footer-link:hover {
+  color: var(--main);
+}
+
+.social-icon {
+  color: white;
+  background-color: var(--brand-dark);
+  width: 40px; height: 40px;
+  display: inline-flex;
+  align-items: center; justify-content: center;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.social-icon:hover { background-color: var(--main); }
+
+@media (max-width: 992px) {
+  .hero-section::before { display: none; }
+}
+</style>

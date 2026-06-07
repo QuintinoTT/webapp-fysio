@@ -61,3 +61,52 @@
   </div>
 </section>
 </template>
+<style>
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.section-title span {
+  color: var(--main);
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: var(--brand-dark);
+  margin-bottom: 3rem;
+  font-weight: 300;
+}
+
+.service-card {
+  background: white;
+  padding: 2rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0;
+  height: 100%;
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 4px; height: 100%;
+  background-color: var(--main);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.3s ease;
+}
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+.service-card:hover::before { transform: scaleY(1); }
+
+.service-icon {
+  font-size: 2.5rem;
+  color: var(--main);
+  margin-bottom: 1.5rem;
+}
+</style>
