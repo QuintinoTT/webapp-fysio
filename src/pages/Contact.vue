@@ -77,6 +77,61 @@
   margin-bottom: .3rem; display: block;
 }
 
+.btn-submit-blk {
+  background: var(--main);
+  color: white;
+  font-family: 'Barlow', sans-serif;
+  font-weight: 900;
+  font-size: .85rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  border: none;
+  padding: .95rem 2rem;
+  width: 100%;
+  clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+  transition: background .15s;
+}
+.btn-submit-blk:hover {
+  background: var(--brand-dark);
+}
+
+.info-row {
+  display: flex;
+  gap: .9rem;
+  margin-bottom: 1.1rem;
+  align-items: flex-start;
+}
+
+.info-icon {
+  font-size: 1.1rem;
+  color: var(--main);
+  flex-shrink: 0;
+  margin-top: .1rem;
+
+}
+.info-lbl {
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--mid);
+}
+
+.info-val {
+  font-size: .9rem;
+  font-weight: 700;
+  color: var(--background);
+}
+
+.info-val a {
+  color: var(--background);
+  text-decoration: none;
+}
+
+.info-val a:hover {
+  color: var(--main);
+}
+
 .hours-line {
   display: flex;
   justify-content: space-between;
@@ -96,49 +151,5 @@
 
 .hl-time {
   color: var(--mid);
-}
-
-#contact {
-  padding: 5rem 0;
-  background: var(--brand-light);
-}
-
-.contact-input {
-  background: white;
-  border: 1.5px solid var(--light-line);
-  border-radius: 0;
-  padding: .75rem .9rem;
-  font-size: .9rem;
-  font-family: 'Barlow', sans-serif;
-  width: 100%;
-  color: var(--background);
-  transition: border-color .2s;
-}
-.contact-input:focus {
-  outline: none; border-color: var(--main);
-}
-.contact-label {
-  font-size: .72rem;
-  font-weight: 700; letter-spacing: .1em;
-  text-transform: uppercase; color: var(--main);
-  margin-bottom: .3rem; display: block;
-}
-
-.btn-submit-blk {
-  background: var(--main);
-  color: white;
-  font-family: 'Barlow', sans-serif;
-  font-weight: 900;
-  font-size: .85rem;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-  border: none;
-  padding: .95rem 2rem;
-  width: 100%;
-  clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
-  transition: background .15s;
-}
-.btn-submit-blk:hover {
-  background: var(--brand-dark);
 }
 </style>
