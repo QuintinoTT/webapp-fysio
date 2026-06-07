@@ -3,7 +3,7 @@
     <div class="container">
       <div class="row align-items-center">
         <div class="col-lg-6 mb-5 mb-lg-0">
-          <h2 class="section-title mb-4">GEEN PLEISTERS PLAKKEN, <br><span class="text-orange">MAAR OORZAKEN AANPAKKEN.</span></h2>
+          <h2 class="section-title mb-4">GEEN PLEISTERS PLAKKEN, <br><span class="text-main">MAAR OORZAKEN AANPAKKEN.</span></h2>
           <p class="mb-4" style="color: #cbd5e1; font-size: 1.1rem; line-height: 1.7;">
             Bij Performance Fysio Twente geloven we niet in eindeloze massages zonder resultaat. We analyseren de oorzaak van je klacht, maken een strak plan en werken actief aan je herstel. Zodat jij je doelen kunt behalen.
           </p>

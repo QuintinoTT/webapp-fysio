@@ -3,8 +3,7 @@
     <div class="container-xl">
       <div class="row mb-5" data-r>
         <div class="col-lg-6">
-          <div class="section-eyebrow">Contact</div>
-          <h2 class="section-h">PLAN UW<br>AFSPRAAK</h2>
+          <h2 class="section-h">PLAN UW<br><span style="color: var(--main)">AFSPRAAK</span></h2>
         </div>
       </div>
       <div class="row g-4">

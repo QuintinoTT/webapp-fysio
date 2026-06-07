@@ -4,7 +4,7 @@ import Home from "@/pages/Home.vue";
 import { createRouter, createWebHashHistory } from "vue-router";
 
 const routes = [
-    { path: '/home', component: Home },
+    { path: '/', component: Home },
     { path: '/contact', component: Contact },
     { path: '/tarieven', component: Tarieven }
 ]

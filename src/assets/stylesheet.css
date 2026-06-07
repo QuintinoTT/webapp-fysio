@@ -1,13 +1,12 @@
 :root {
     --main: rgb(187, 150, 153);
     --brand-dark: rgba(0, 0, 0, 0.9);
-    --brand-slate: #000000;
     --brand-light: #f8fafc;
 }
 
 body {
     font-family: 'Roboto', sans-serif;
-    color: var(--brand-slate);
+    color: var(--brand-dark);
     background-color: var(--brand-light);
 }
 
@@ -18,14 +17,11 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     text-transform: uppercase;
 }
 
-.text-orange {
+.text-main {
     color: var(--main) !important;
 }
-.bg-orange {
+.bg-main {
     background-color: var(--main) !important;
-}
-.bg-dark-slate {
-    background-color: var(--brand-dark) !important;
 }
 
 .btn-brand {
@@ -166,7 +162,7 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
 
 .section-subtitle {
     font-size: 1.1rem;
-    color: var(--brand-slate);
+    color: var(--brand-dark);
     margin-bottom: 3rem;
     font-weight: 300;
 }
@@ -253,7 +249,7 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
 }
 
 .btn-submit-blk {
-    background: var(--background);
+    background: var(--main);
     color: white;
     font-family: 'Barlow', sans-serif;
     font-weight: 900;
@@ -267,7 +263,7 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     transition: background .15s;
 }
 .btn-submit-blk:hover {
-    background: var(--main);
+    background: var(--brand-dark);
 }
 
 .info-row {
@@ -352,7 +348,7 @@ footer h5 {
 
 .social-icon {
     color: white;
-    background-color: var(--brand-slate);
+    background-color: var(--brand-dark);
     width: 40px; height: 40px;
     display: inline-flex;
     align-items: center; justify-content: center;

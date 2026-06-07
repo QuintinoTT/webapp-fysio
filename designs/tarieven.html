@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarieven – Fysiotherapie</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts: Playfair Display + DM Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --main: rgb(187, 150, 153);
+      --main-light: rgba(187, 150, 153, 0.15);
+      --main-mid: rgba(187, 150, 153, 0.35);
+      --brand-dark: rgba(0, 0, 0, 0.9);
+      --brand-light: #f8fafc;
+    }
+
+    /* ── Section wrapper ── */
+    .tarieven-section {
+      background: var(--brand-light);
+      padding: 4rem 0 5rem;
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    /* ── Heading ── */
+    .tarieven-section .section-label {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      font-size: .75rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--main);
+      margin-bottom: .4rem;
+    }
+
+    .tarieven-section .section-title {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: clamp(1.75rem, 4vw, 2.6rem);
+      color: var(--brand-dark);
+      line-height: 1.15;
+      margin-bottom: .6rem;
+    }
+
+    .tarieven-section .section-subtitle {
+      font-size: .95rem;
+      font-weight: 300;
+      color: #666;
+      max-width: 520px;
+    }
+
+    /* ── Decorative rule ── */
+    .title-rule {
+      width: 52px;
+      height: 3px;
+      background: var(--main);
+      border: none;
+      border-radius: 2px;
+      margin: 1.2rem 0 2.2rem;
+    }
+
+    /* ── Table card ── */
+    .tarieven-card {
+      border: none;
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 8px 40px rgba(187, 150, 153, 0.18), 0 2px 8px rgba(0,0,0,.06);
+    }
+
+    /* ── Table itself ── */
+    .tarieven-table {
+      margin-bottom: 0;
+      font-size: .93rem;
+    }
+
+    .tarieven-table thead tr {
+      background: var(--main);
+    }
+
+    .tarieven-table thead th {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      font-size: .75rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: #fff;
+      padding: 1rem 1.4rem;
+      border: none;
+    }
+
+    .tarieven-table tbody tr {
+      transition: background .18s ease;
+      border-bottom: 1px solid rgba(187, 150, 153, 0.14);
+    }
+
+    .tarieven-table tbody tr:last-child {
+      border-bottom: none;
+    }
+
+    .tarieven-table tbody tr:hover {
+      background: var(--main-light);
+    }
+
+    .tarieven-table tbody tr.group-row {
+      background: rgba(187, 150, 153, 0.08);
+    }
+
+    .tarieven-table tbody tr.group-row:hover {
+      background: var(--main-mid);
+    }
+
+    .tarieven-table tbody td {
+      padding: .9rem 1.4rem;
+      color: var(--brand-dark);
+      vertical-align: middle;
+      border: none;
+    }
+
+    .tarieven-table td.tarief-col {
+      font-weight: 500;
+      color: var(--main);
+      white-space: nowrap;
+      text-align: right;
+    }
+
+    /* Tag badge for group treatments */
+    .group-badge {
+      display: inline-block;
+      font-size: .68rem;
+      font-weight: 500;
+      letter-spacing: .06em;
+      background: var(--main-mid);
+      color: #7a4e52;
+      border-radius: 20px;
+      padding: .15em .65em;
+      margin-left: .5rem;
+      vertical-align: middle;
+      text-transform: uppercase;
+    }
+
+    /* ── Footer note ── */
+    .tarieven-note {
+      font-size: .8rem;
+      color: #888;
+      margin-top: 1.2rem;
+    }
+
+    .tarieven-note span {
+      color: var(--main);
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════
+     TARIEVEN SECTIE  –  Vue-component
+════════════════════════════════════════ -->
+<section class="tarieven-section" id="app">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-xl-7">
+
+        <!-- Heading -->
+        <p class="section-label">Transparante prijzen</p>
+        <h2 class="section-title">Onze tarieven</h2>
+        <hr class="title-rule" />
+        <p class="section-subtitle">
+          Hieronder vindt u een overzicht van onze actuele behandeltarieven.
+          Alle bedragen zijn inclusief btw.
+        </p>
+
+        <!-- Tabel -->
+        <div class="tarieven-card mt-4">
+          <table class="table tarieven-table">
+            <thead>
+              <tr>
+                <th>Behandeling</th>
+                <th class="text-end">Tarief</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr
+                v-for="item in tarieven"
+                :key="item.id"
+                :class="{ 'group-row': item.groep }"
+              >
+                <td>
+                  {{ item.omschrijving }}
+                  <span v-if="item.groep" class="group-badge">groep</span>
+                </td>
+                <td class="tarief-col">{{ formatTarief(item.tarief) }}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Note -->
+        <p class="tarieven-note">
+          * Tarieven zijn vastgesteld conform de
+          <span>KNGF-richtlijnen 2024</span>.
+          Neem contact op voor vergoedingsinformatie via uw zorgverzekering.
+        </p>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Bootstrap JS (optional, included for completeness) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Vue 3 CDN -->
+<script src="https://cdn.jsdelivr.net/npm/vue@3.4.21/dist/vue.global.prod.js"></script>
+
+<script>
+  const { createApp } = Vue;
+
+  createApp({
+    data() {
+      return {
+        // ─────────────────────────────────────────────
+        // Pas hier de tarieven aan.
+        // Velden:
+        //   id          – unieke identifier (intern)
+        //   omschrijving – weergegeven naam
+        //   tarief      – bedrag in euros (getal)
+        //   groep       – true → badge "groep" tonen + afwijkende rijkleur
+        // ─────────────────────────────────────────────
+        tarieven: [
+          {
+            id: 1,
+            omschrijving: 'Zitting fysiotherapie in de praktijk',
+            tarief: 47.80,
+            groep: false,
+          },
+          {
+            id: 2,
+            omschrijving: 'Zitting manuele therapie in de praktijk',
+            tarief: 58.80,
+            groep: false,
+          },
+          {
+            id: 3,
+            omschrijving: 'Groepszitting specifieke behandeling – 2 personen',
+            tarief: 42.50,
+            groep: true,
+          },
+          {
+            id: 4,
+            omschrijving: 'Groepszitting specifieke behandeling – 3 personen',
+            tarief: 32.00,
+            groep: true,
+          },
+          {
+            id: 5,
+            omschrijving: 'Groepszitting specifieke behandeling – 4 personen',
+            tarief: 25.00,
+            groep: true,
+          },
+          {
+            id: 6,
+            omschrijving: 'Screening en intake en onderzoek',
+            tarief: 58.80,
+            groep: false,
+          },
+          {
+            id: 7,
+            omschrijving: 'Intake en onderzoek na verwijzing',
+            tarief: 58.80,
+            groep: false,
+          },
+          {
+            id: 8,
+            omschrijving: 'Toeslag voor behandeling aan huis',
+            tarief: 18.40,
+            groep: false,
+          },
+        ],
+      };
+    },
+
+    methods: {
+      /**
+       * Formatteert een getal als Nederlands eurobedrag.
+       * Bijv. 47.8  →  "€ 47,80"
+       */
+      formatTarief(bedrag) {
+        return new Intl.NumberFormat('nl-NL', {
+          style: 'currency',
+          currency: 'EUR',
+        }).format(bedrag);
+      },
+    },
+  }).mount('#app');
+</script>
+
+</body>
+</html>
