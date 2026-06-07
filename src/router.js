@@ -1,13 +1,15 @@
 import Contact from "@/pages/Contact.vue"
 import Tarieven from "@/pages/Tarieven.vue";
-import Hero from "@/components/Hero.vue";
+import Home from "@/pages/Home.vue";
+import { createRouter, createWebHashHistory } from "vue-router";
 
 const routes = [
-    { path: '/', component: Hero },
+    { path: '/home', component: Home },
     { path: '/contact', component: Contact },
     { path: '/tarieven', component: Tarieven }
 ]
 
-export default {
+export default createRouter({
+    history: createWebHashHistory(),
     routes
-}
+})
