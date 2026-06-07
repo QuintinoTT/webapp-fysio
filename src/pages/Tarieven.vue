@@ -42,6 +42,7 @@ export default {
 }
 </script>
 <template>
+  <p style="background-image: url(@/assets/logoPFT-trimmed.png)"  alt=""></p>
   <section class="tarieven-section">
       <div class="row justify-content-center">
         <div class="col-lg-8 col-xl-6">
@@ -70,6 +71,19 @@ export default {
 <style>
 .tarieven-section {
   padding: 4rem 0 5rem;
+
+}
+
+.tarieven-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('@/assets/logoPFT-trimmed.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  opacity: 0.20;
+  pointer-events: none;
 }
 
 .title-rule {
@@ -94,6 +108,7 @@ export default {
 }
 
 .tarieven-table thead th {
+  background: var(--main);
   letter-spacing: .12em;
   text-transform: uppercase;
   padding: 1rem 1.4rem;
@@ -118,5 +133,9 @@ export default {
   color: var(--main);
   white-space: nowrap;
   text-align: right;
+}
+.tarieven-table tbody tr:nth-child(even) td {
+  background: var(--main);
+  opacity: 80%;
 }
 </style>

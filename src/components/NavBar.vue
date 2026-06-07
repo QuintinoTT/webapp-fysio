@@ -5,8 +5,8 @@
         <i class="bi bi-geo-alt-fill me-2 text-main"></i> Rigtersbleek-Aalten 35, 7521 RA Enschede
       </div>
       <div class="d-flex gap-4">
-        <a href="tel:0531234567"><i class="bi bi-telephone-fill me-2 text-main"></i> 06 616156827</a>
-        <a href="mailto:info@performancefysiotwente.nl"><i class="bi bi-envelope-fill me-2 text-main"></i>woutersmoors1010@gmail.com</a>
+        <a href="tel:0531234567"><i class="bi bi-telephone-fill me-2 text-main"></i> 06 400 0000</a>
+        <a href="mailto:info@performancefysiotwente.nl"><i class="bi bi-envelope-fill me-2 text-main"></i>info@performancefysiotwente.nl</a>
       </div>
     </div>
   </div>
@@ -33,7 +33,6 @@
   </nav>
 </template>
 <style>
-/* --- Topbar ---*/
 .top-bar {
   background-color: var(--brand-dark);
   color: #cbd5e1;
@@ -49,7 +48,6 @@
   color: var(--main);
 }
 
-/* --- Navbar --- */
 .navbar-brand {
   font-family: 'Montserrat', sans-serif;
   font-weight: 700;
@@ -86,3 +84,5 @@
   width: 100%;
 }
 </style>
+<script setup lang="ts">
+</script>

@@ -1,14 +1,11 @@
 <template>
   <section id="contact">
     <div class="container-xl">
-      <div class="row mb-5" data-r>
-        <div class="col-lg-6">
-          <h2 class="section-h">PLAN UW<br><span style="color: var(--main)">AFSPRAAK</span></h2>
-        </div>
-      </div>
+      <h2 class="section-h">PLAN UW <span style="color: var(--main)">AFSPRAAK</span></h2>
+      <hr class="title-rule" />
       <div class="row g-4">
         <div class="col-lg-4" data-r>
-          <div class="info-row"><i class="bi bi-geo-alt-fill info-icon"></i><div><div class="info-lbl">Adres</div><div class="info-val">Gronausestraat 123<br>7533 EG Enschede</div></div></div>
+          <div class="info-row"><i class="bi bi-geo-alt-fill info-icon"></i><div><div class="info-lbl">Adres</div><div class="info-val">Rigtersbleek-Aalten 35<br>7521 RA Enschede </div></div></div>
           <div class="info-row"><i class="bi bi-telephone-fill info-icon"></i><div><div class="info-lbl">Telefoon</div><div class="info-val"><a href="tel:0534000000">053 400 0000</a></div></div></div>
           <div class="info-row"><i class="bi bi-envelope-fill info-icon"></i><div><div class="info-lbl">Email</div><div class="info-val"><a href="mailto:info@performancefysiotwente.nl">info@performancefysiotwente.nl</a></div></div></div>
           <hr style="border-color:var(--light-line)"/>
@@ -26,7 +23,7 @@
             <div class="col-md-6"><label class="contact-label">Voornaam</label><input type="text" class="contact-input" placeholder="Voornaam"/></div>
             <div class="col-md-6"><label class="contact-label">Achternaam</label><input type="text" class="contact-input" placeholder="Achternaam"/></div>
             <div class="col-md-6"><label class="contact-label">Telefoon</label><input type="text" class="contact-input" placeholder="06 12345678"/></div>
-            <div class="col-md-6"><label class="contact-label">E-mail</label><input type="email" class="contact-input" placeholder="jan@mail.nl"/></div>
+            <div class="col-md-6"><label class="contact-label">E-mail</label><input type="email" class="contact-input" placeholder="naam@email.nl"/></div>
             <div class="col-12">
               <label class="contact-label">Behandeling</label>
               <select class="contact-input">
@@ -91,6 +88,7 @@
   clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
   transition: background .15s;
 }
+
 .btn-submit-blk:hover {
   background: var(--brand-dark);
 }
@@ -153,3 +151,5 @@
   color: var(--mid);
 }
 </style>
+<script setup lang="ts">
+</script>

@@ -71,13 +71,6 @@
   color: var(--main);
 }
 
-.section-subtitle {
-  font-size: 1.1rem;
-  color: var(--brand-dark);
-  margin-bottom: 3rem;
-  font-weight: 300;
-}
-
 .service-card {
   background: white;
   padding: 2rem;
