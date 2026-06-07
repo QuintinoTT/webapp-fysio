@@ -33,13 +33,7 @@
   </nav>
 </template>
 <style>
-.navbar-brand {
-  font-family: 'Montserrat', sans-serif;
-  font-weight: 700;
-  color: var(--brand-dark);
-  text-transform: uppercase;
-}
-
+/* --- Topbar ---*/
 .top-bar {
   background-color: var(--brand-dark);
   color: #cbd5e1;
@@ -51,9 +45,17 @@
   text-decoration: none;
   transition: color 0.2s;
 }
-.top-bar a:hover { color: var(--main); }
+.top-bar a:hover {
+  color: var(--main);
+}
 
 /* --- Navbar --- */
+.navbar-brand {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: var(--brand-dark);
+  text-transform: uppercase;
+}
 .navbar {
   background-color: white;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);

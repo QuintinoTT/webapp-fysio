@@ -16,7 +16,7 @@ export default {
           tarief: 42.50
         },
         {
-          omschrijving: 'Screening en intake en onderzoek',
+          omschrijving: 'Screening, intake en onderzoek',
           tarief: 58.80,
         },
         {
@@ -42,31 +42,29 @@ export default {
 }
 </script>
 <template>
-  <section class="container">
-    <section class="tarieven-section">
-        <div class="row justify-content-center">
-          <div class="col-lg-8 col-xl-7">
-            <h2 class="section-title">Onze tarieven</h2>
-            <hr class="title-rule" />
-            <div class="tarieven-card mt-4">
-              <table class="table tarieven-table">
-                <thead>
-                <tr>
-                  <th><h6>Behandeling</h6></th>
-                  <th class="text-end"><h6>Tarief</h6></th>
-                </tr>
-                </thead>
-                <tbody>
-                <tr v-for="item in tarieven">
-                  <td>{{ item.omschrijving }}</td>
-                  <td class="tarief-col">{{ formatTarief(item.tarief) }}</td>
-                </tr>
-                </tbody>
-              </table>
-            </div>
+  <section class="tarieven-section">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-xl-6">
+          <h2 class="section-title">Onze tarieven</h2>
+          <hr class="title-rule" />
+          <div class="tarieven-card mt-4">
+            <table class="table tarieven-table">
+              <thead>
+              <tr>
+                <th><h6>Behandeling</h6></th>
+                <th class="text-end"><h6>Tarief</h6></th>
+              </tr>
+              </thead>
+              <tbody>
+              <tr v-for="item in tarieven">
+                <td>{{ item.omschrijving }}</td>
+                <td class="tarief-col">{{ formatTarief(item.tarief) }}</td>
+              </tr>
+              </tbody>
+            </table>
           </div>
         </div>
-    </section>
+      </div>
   </section>
 </template>
 <style>
@@ -120,9 +118,5 @@ export default {
   color: var(--main);
   white-space: nowrap;
   text-align: right;
-}
-
-.tarieven-table tbody tr.even-row {
-  background: var(--main-light);
 }
 </style>
