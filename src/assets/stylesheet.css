@@ -1,7 +1,7 @@
 :root {
     --main: rgb(187, 150, 153);
     --brand-dark: rgba(0, 0, 0, 0.9);
-    --brand-light: #f8fafc;
+    --brand-light: white;
 }
 
 body {

@@ -136,6 +136,7 @@ export default {
 }
 .tarieven-table tbody tr:nth-child(even) td {
   background: var(--main);
+  color: var(--brand-light);
   opacity: 80%;
 }
 </style>
