@@ -45,7 +45,6 @@ export default {
   <section id="tarieven" class="tarieven-section">
     <div class="container">
         <h2 class="section-title">Onze<span style="color: var(--main)">tarieven</span></h2>
-        <hr class="title-rule" />
         <div class="tarieven-card mt-4">
           <table class="table tarieven-table">
             <thead>
@@ -79,15 +78,6 @@ export default {
   background-size: contain;
   opacity: 0.20;
   pointer-events: none;
-}
-
-.title-rule {
-  width: 52px;
-  height: 3px;
-  background: var(--main);
-  border: none;
-  border-radius: 2px;
-  margin: 1.2rem 0 2.2rem;
 }
 
 .tarieven-card {
