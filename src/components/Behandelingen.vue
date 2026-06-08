@@ -3,6 +3,7 @@ import { behandelingen } from "@/data/behandelingen";
 export default {
   data() {
     return {
+      name: "Behandelingen",
       behandelingen
     };
   }

@@ -1,11 +1,13 @@
 <script>
-import behandelingen from "@/components/Behandelingen.vue";
+import { behandelingen } from "@/data/behandelingen";
 export default {
-  components: {
-    Behandelingen,
+  data() {
+    return {
+      name: "Behandelingen",
+      behandelingen
+    };
   }
-}
-
+};
 </script>
 <template>
   <footer>
@@ -35,11 +37,6 @@ export default {
           <div v-for="item in behandelingen">
             <a href="#" class="footer-link">{{item.behandeling}}</a>
           </div>
-          <a href="#" class="footer-link">Sportfysiotherapie</a>
-          <a href="#" class="footer-link">Manuele Therapie</a>
-          <a href="#" class="footer-link">Dry Needling</a>
-          <a href="#" class="footer-link">Echografie</a>
-          <a href="#" class="footer-link">Medical Taping</a>
         </div>
 
         <div class="col-lg-3">

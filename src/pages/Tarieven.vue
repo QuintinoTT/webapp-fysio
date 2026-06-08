@@ -42,7 +42,7 @@ export default {
 }
 </script>
 <template>
-  <p style="background-image: url(@/assets/logoPFT-trimmed.png)"  alt=""></p>
+  <p style="background-image: url(@/assets/logoPFT-trimmed.png)"></p>
   <section class="tarieven-section">
       <div class="row justify-content-center">
         <div class="col-lg-8 col-xl-6">
