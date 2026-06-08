@@ -10,8 +10,8 @@ export default {
 };
 </script>
 <template>
-  <section id="contact">
-    <div class="container-xl">
+  <section id="contact" class="min-vh-100">
+    <div class="container-xl py-5">
       <h2 class="section-h">PLAN UW <span style="color: var(--main)">AFSPRAAK</span></h2>
       <hr class="title-rule" />
       <div class="row g-4">
@@ -54,9 +54,6 @@ export default {
   </section>
 </template>
 <style scoped>
-section {
-  padding-top: 3rem;
-}
 
 .contact-input {
   background: white;

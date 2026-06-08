@@ -16,5 +16,4 @@ export default defineComponent({
   <behandelingen></behandelingen>
   <Info></Info>
   <Tarieven></Tarieven>
-  <Footer></Footer>
 </template>
