@@ -1,15 +1,22 @@
 import Contact from "@/pages/Contact.vue"
-import Tarieven from "@/pages/Tarieven.vue";
 import Home from "@/pages/Home.vue";
 import { createRouter, createWebHashHistory } from "vue-router";
 
 const routes = [
-    { path: '/', component: Home },
-    { path: '/contact', component: Contact },
-    { path: '/tarieven', component: Tarieven }
+    { path: '/home', component: Home },
+    { path: '/contact', component: Contact }
 ]
 
 export default createRouter({
     history: createWebHashHistory(),
-    routes
+    routes,
+    scrollBehavior(to) {
+        if (to.hash) {
+            return {
+                el: to.hash,
+                behavior: "smooth",
+            }
+        }
+        return { top: 0 }
+    }
 })

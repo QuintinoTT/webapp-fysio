@@ -10,7 +10,7 @@ export default {
 };
 </script>
 <template>
-  <section class="py-5 my-4">
+  <section id="behandelingen" class="py-5 my-4">
   <div class="container">
     <div class="row mb-5">
       <div class="col-lg-8">
@@ -25,9 +25,8 @@ export default {
           <i :class="item.icon + ' service-icon'"></i>
           <h5>{{item.behandeling}}</h5>
           <p>{{item.omschrijving}}</p>
-          <small class="text-dark fw-bold text-decoration-none mt-3 d-inline-block text-uppercase">Lees meer <i class="bi bi-arrow-right text-main"></i></small>
-          </div>
         </div>
+      </div>
     </div>
   </div>
 </section>

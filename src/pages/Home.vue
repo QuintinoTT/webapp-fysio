@@ -4,17 +4,17 @@ import Behandelingen from "@/components/Behandelingen.vue";
 import NavBar from "@/components/NavBar.vue";
 import Hero from "@/components/Hero.vue";
 import Info from "@/components/Info.vue";
-import Afspraak from "@/components/Afspraak.vue";
+import Tarieven from "@/components/Tarieven.vue";
 import Footer from "@/components/Footer.vue";
 
 export default defineComponent({
-  components: { Afspraak, Info, Hero, NavBar, Behandelingen, Footer }
+  components: { Info, Hero, NavBar, Behandelingen, Footer, Tarieven }
 })
 </script>
 <template>
   <Hero></Hero>
   <behandelingen></behandelingen>
   <Info></Info>
-  <Afspraak></Afspraak>
+  <Tarieven></Tarieven>
   <Footer></Footer>
 </template>

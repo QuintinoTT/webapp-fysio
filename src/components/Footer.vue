@@ -10,7 +10,7 @@ export default {
 };
 </script>
 <template>
-  <footer>
+  <footer id="footer">
     <div class="container">
       <div class="row gy-4">
         <div class="col-lg-4">
@@ -23,23 +23,14 @@ export default {
           </div>
         </div>
 
-        <div class="col-lg-2 col-md-6">
-          <h5>Snel naar</h5>
-          <a href="index.html" class="footer-link">Home</a>
-          <a href="ons-team.html" class="footer-link">Ons Team</a>
-          <a href="tarieven.html" class="footer-link">Tarieven & Vergoeding</a>
-          <a href="reviews.html" class="footer-link">Patiënt Ervaringen</a>
-          <a href="contact.html" class="footer-link">Contact</a>
-        </div>
-
-        <div class="col-lg-3 col-md-6">
+        <div class="col-lg-3 col-md-6 ms-auto">
           <h5>Behandelingen</h5>
           <div v-for="item in behandelingen">
             <a href="#" class="footer-link">{{item.behandeling}}</a>
           </div>
         </div>
 
-        <div class="col-lg-3">
+        <div class="col-lg-3 justify-content-end">
           <h5>Contactgegevens</h5>
           <p class="mb-2"><i class="bi bi-geo-alt-fill text-main me-2"></i> Rigtersbleek-Aalten 35<br><span class="ms-4">7521 RA Enschede </span></p>
           <p class="mb-2"><i class="bi bi-telephone-fill text-main me-2"></i> 06 400 0000</p>

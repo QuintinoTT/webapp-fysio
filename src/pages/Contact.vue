@@ -1,3 +1,14 @@
+<script>
+import { behandelingen } from "@/data/behandelingen";
+export default {
+  data() {
+    return {
+      name: "Behandelingen",
+      behandelingen
+    };
+  }
+};
+</script>
 <template>
   <section id="contact">
     <div class="container-xl">
@@ -27,13 +38,8 @@
             <div class="col-12">
               <label class="contact-label">Behandeling</label>
               <select class="contact-input">
-                <option>Kies een behandeling…</option>
-                <option>Sportfysiotherapie</option>
-                <option>Manuele therapie</option>
-                <option>Dry Needling</option>
-                <option>Revalidatie</option>
-                <option>Geriatriefysiotherapie</option>
-                <option>Shockwave therapie</option>
+                <option>Kies een behandeling...</option>
+                <option v-for="item in behandelingen">{{item.behandeling}}</option>
               </select>
             </div>
             <div class="col-12"><label class="contact-label">Klacht</label><textarea class="contact-input" rows="4" placeholder="Beschrijf uw klacht…"></textarea></div>
@@ -47,15 +53,14 @@
     </div>
   </section>
 </template>
-<style>
-#contact {
-  padding: 5rem 0;
-  background: var(--brand-light);
+<style scoped>
+section {
+  padding-top: 3rem;
 }
 
 .contact-input {
   background: white;
-  border: 1.5px solid var(--light-line);
+  border: 1px solid var(--brand-dark);
   border-radius: 0;
   padding: .75rem .9rem;
   font-size: .9rem;

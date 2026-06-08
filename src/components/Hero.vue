@@ -1,5 +1,5 @@
 <template>
-  <header class="hero-section">
+  <header class="hero-section" id="hero">
     <div class="container hero-content">
       <div class="row">
         <div class="col-lg-7 col-xl-6">
@@ -10,7 +10,7 @@
           <p>Geen standaard behandelingen. Wij bieden resultaatgerichte fysiotherapie en sportrevalidatie voor de actieve mens. Kom sterker terug dan ooit.</p>
           <div class="d-flex gap-3 flex-wrap mt-4">
             <RouterLink to="/contact" class="btn btn-brand">Start Je Herstel</RouterLink>
-            <RouterLink to="/Behandelingen" class="btn btn-outline-brand" style="border-color: white; color: white;">Bekijk Aanpak</RouterLink>
+            <RouterLink to="#behandelingen" class="btn btn-outline-brand" style="border-color: white; color: white;">Bekijk Aanpak</RouterLink>
           </div>
         </div>
       </div>

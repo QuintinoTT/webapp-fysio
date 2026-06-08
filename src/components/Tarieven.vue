@@ -42,28 +42,25 @@ export default {
 }
 </script>
 <template>
-  <p style="background-image: url(@/assets/logoPFT-trimmed.png)"></p>
-  <section class="tarieven-section">
-      <div class="row justify-content-center">
-        <div class="col-lg-8 col-xl-6">
-          <h2 class="section-title">Onze tarieven</h2>
-          <hr class="title-rule" />
-          <div class="tarieven-card mt-4">
-            <table class="table tarieven-table">
-              <thead>
-              <tr>
-                <th><h6>Behandeling</h6></th>
-                <th class="text-end"><h6>Tarief</h6></th>
-              </tr>
-              </thead>
-              <tbody>
-              <tr v-for="item in tarieven">
-                <td>{{ item.omschrijving }}</td>
-                <td class="tarief-col">{{ formatTarief(item.tarief) }}</td>
-              </tr>
-              </tbody>
-            </table>
-          </div>
+  <section id="tarieven" class="tarieven-section">
+    <div class="container">
+        <h2 class="section-title">Onze<span style="color: var(--main)">tarieven</span></h2>
+        <hr class="title-rule" />
+        <div class="tarieven-card mt-4">
+          <table class="table tarieven-table">
+            <thead>
+            <tr>
+              <th><h6>Behandeling</h6></th>
+              <th class="text-end"><h6>Tarief</h6></th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr v-for="item in tarieven">
+              <td>{{ item.omschrijving }}</td>
+              <td class="tarief-col">{{ formatTarief(item.tarief) }}</td>
+            </tr>
+            </tbody>
+          </table>
         </div>
       </div>
   </section>
@@ -71,14 +68,12 @@ export default {
 <style>
 .tarieven-section {
   padding: 4rem 0 5rem;
-
 }
 
 .tarieven-section::before {
   content: '';
   position: absolute;
   inset: 0;
-  background-image: url('@/assets/logoPFT-trimmed.png');
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
