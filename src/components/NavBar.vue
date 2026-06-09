@@ -13,16 +13,16 @@
 
   <nav class="navbar navbar-expand-lg sticky-top">
     <div class="container">
-      <RouterLink class="navbar-brand" to="/home">PERFORMANCE<span style="color: var(--main)">FYSIO</span>TWENTE</RouterLink>
+      <RouterLink class="navbar-brand" to="/">PERFORMANCE<span style="color: var(--main)">FYSIO</span>TWENTE</RouterLink>
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
         <li class="nav-item">
-          <RouterLink class="nav-link" to="/home">Home</RouterLink>
+          <RouterLink class="nav-link" to="/">Home</RouterLink>
         </li>
         <li class="nav-item">
-          <RouterLink class="nav-link" to="/home#behandelingen">Behandelingen</RouterLink>
+          <RouterLink class="nav-link" to="/#behandelingen">Behandelingen</RouterLink>
         </li>
         <li class="nav-item">
-          <RouterLink class="nav-link" to="/home#tarieven">Tarieven</RouterLink>
+          <RouterLink class="nav-link" to="/#tarieven">Tarieven</RouterLink>
         </li>
       </ul>
       <RouterLink class="btn btn-brand" to="/contact">Maak Afspraak</RouterLink>

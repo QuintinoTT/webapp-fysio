@@ -26,7 +26,7 @@ export default {
         <div class="col-lg-3 col-md-6 ms-auto">
           <h5>Behandelingen</h5>
           <div v-for="item in behandelingen">
-            <a href="#" class="footer-link">{{item.behandeling}}</a>
+            <RouterLink to="/" class="footer-link">{{item.behandeling}}</RouterLink>
           </div>
         </div>
 
