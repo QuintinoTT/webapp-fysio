@@ -10,11 +10,7 @@
 
           <div class="check-item">
             <i class="bi bi-check2-square"></i>
-            <span>Binnen 24 uur een afspraak (ook in de avond)</span>
-          </div>
-          <div class="check-item">
-            <i class="bi bi-check2-square"></i>
-            <span>Geavanceerde test- en meetapparatuur</span>
+            <span>Binnen 1 week een afspraak (ook in de avond)</span>
           </div>
           <div class="check-item">
             <i class="bi bi-check2-square"></i>
