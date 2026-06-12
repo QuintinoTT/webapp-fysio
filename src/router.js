@@ -1,6 +1,6 @@
 import Contact from "@/pages/Contact.vue"
 import Home from "@/pages/Home.vue";
-import { createRouter, createWebHashHistory } from "vue-router";
+import {createRouter, createWebHistory} from "vue-router";
 
 const routes = [
     { path: '/', component: Home },
@@ -8,7 +8,7 @@ const routes = [
 ]
 
 export default createRouter({
-    history: createWebHashHistory(),
+    history: createWebHistory(),
     routes,
     scrollBehavior(to) {
         if (to.hash) {

@@ -14,13 +14,10 @@ export default {
     <div class="container">
       <div class="row gy-4">
         <div class="col-lg-4">
-          <h5 class="text-white mb-3">PERFORMANCE<span class="text-main">FYSIO</span></h5>
-          <p class="mb-4 pe-lg-4">Dé specialist in Enschede voor sportfysiotherapie, manuele therapie en actieve revalidatie. Presteer op jouw hoogste niveau.</p>
           <div class="d-flex gap-2">
-            <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
-            <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
-            <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+            <img src="@/assets/logoPFT-trimmed.png" alt="logo" class="img-fluid">
           </div>
+          <p class="mb-4 py-4 pe-lg-4">Dé specialist in Enschede voor sportfysiotherapie, manuele therapie en actieve revalidatie. Presteer op jouw hoogste niveau.</p>
         </div>
 
         <div class="col-lg-3 col-md-6 ms-auto">
@@ -44,10 +41,13 @@ export default {
       </div>
 
       <div class="row mt-5 pt-4 border-top border-secondary">
-        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+        <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
           <small>&copy; 2026 Performance Fysio Twente. Alle rechten voorbehouden.</small>
         </div>
-        <div class="col-md-6 text-center text-md-end">
+        <div class="col-md-4 text-center">
+          <small>kvk: 1234567890</small>
+        </div>
+        <div class="col-md-4 text-end">
           <small>
             <a href="#" class="text-muted text-decoration-none me-3">Privacybeleid</a>
             <a href="#" class="text-muted text-decoration-none">Klachtenregeling</a>
@@ -89,8 +89,4 @@ footer h5 {
   transition: background 0.3s;
 }
 .social-icon:hover { background-color: var(--main); }
-
-@media (max-width: 992px) {
-  .hero-section::before { display: none; }
-}
 </style>

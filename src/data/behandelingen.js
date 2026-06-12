@@ -1,13 +1,13 @@
 export const behandelingen = [
     {
-        icon: 'bi bi-activity',
-        behandeling: 'Sportfysiotherapie',
-        omschrijving: 'Specifiek gericht op sporters. Analyse van bewegingspatronen, sportspecifieke revalidatie en return-to-play protocollen.'
-    },
-    {
         icon: 'bi bi-person-arms-up',
         behandeling: 'Manuele Therapie',
         omschrijving: 'Effectieve behandeling voor complexe gewricht- en wervelkolomklachten. Direct meer bewegingsvrijheid en minder pijn.'
+    },
+    {
+        icon: 'bi bi-lungs',
+        behandeling: 'COPD',
+        omschrijving: 'Chronische longaandoening met blijvende luchtwegobstructie, waardoor inspanning beperkt wordt door kortademigheid en verminderde ventilatiecapaciteit.'
     },
     {
         icon: '"bi bi-lightning-charge',
