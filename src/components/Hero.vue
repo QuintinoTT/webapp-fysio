@@ -17,7 +17,7 @@
 <style>
 .hero-section {
   background: linear-gradient(135deg, rgba(15,23,42,0.95) 0%, rgba(15,23,42,0.8) 100%),
-  url('@/assets/logoPFT.png') center/cover no-repeat;
+  url('@/assets/background-TST.jpg') center/cover no-repeat;
   min-height: 85vh;
   display: flex;
   align-items: center;

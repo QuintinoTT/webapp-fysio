@@ -35,14 +35,7 @@ export default {
             <div class="col-md-6"><label class="contact-label">Achternaam</label><input type="text" class="contact-input" placeholder="Achternaam"/></div>
             <div class="col-md-6"><label class="contact-label">Telefoon</label><input type="text" class="contact-input" placeholder="06 12345678"/></div>
             <div class="col-md-6"><label class="contact-label">E-mail</label><input type="email" class="contact-input" placeholder="naam@email.nl"/></div>
-            <div class="col-12">
-              <label class="contact-label">Behandeling</label>
-              <select class="contact-input">
-                <option>Kies een behandeling...</option>
-                <option v-for="item in behandelingen">{{item.behandeling}}</option>
-              </select>
-            </div>
-            <div class="col-12"><label class="contact-label">Klacht</label><textarea class="contact-input" rows="4" placeholder="Beschrijf uw klacht…"></textarea></div>
+            <div class="col-12"><label class="contact-label">Klacht</label><textarea class="contact-input" rows="4" placeholder="Beschrijf uw klacht in het kort.."></textarea></div>
             <div class="col-12">
               <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="p3"/><label class="form-check-label" for="p3" style="font-size:.8rem;color:var(--mid)">Akkoord met <a href="#" style="color:var(--main)">privacyverklaring</a></label></div>
               <button class="btn-submit-blk">Afspraak aanvragen →</button>

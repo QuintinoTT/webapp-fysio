@@ -6,14 +6,15 @@
       </div>
       <div class="d-flex gap-4">
         <a href="tel:0531234567"><i class="bi bi-telephone-fill me-2 text-main"></i> 06 400 0000</a>
-        <a href="mailto:info@performancefysiotwente.nl"><i class="bi bi-envelope-fill me-2 text-main"></i>info@performancefysiotwente.nl</a>
+        <a href="mailto:info@performancefysiotwente.com"><i class="bi bi-envelope-fill me-2 text-main"></i>info@performancefysiotwente.com</a>
       </div>
     </div>
   </div>
 
   <nav class="navbar navbar-expand-lg sticky-top">
     <div class="container">
-      <RouterLink class="navbar-brand" to="/">PERFORMANCE<span style="color: var(--main)">FYSIO</span>TWENTE</RouterLink>
+    <img src="@/assets/logoPFT-trimmed.png" width="240">
+<!--      <RouterLink class="navbar-brand" to="/">PERFORMANCE<span style="color: var(&#45;&#45;main)">FYSIO</span>TWENTE</RouterLink>-->
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
         <li class="nav-item">
           <RouterLink class="nav-link" to="/">Home</RouterLink>

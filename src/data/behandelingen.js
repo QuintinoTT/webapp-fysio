@@ -26,7 +26,7 @@ export const behandelingen = [
     },
     {
         icon: 'bi bi-graph-up-arrow',
-        behandeling: 'Echografie',
-        omschrijving: 'Nauwkeurige diagnostiek van pezen, spieren en gewrichten om direct de juiste behandelstrategie te bepalen.'
+        behandeling: 'Fysiotraining',
+        omschrijving: 'Gepersonaliseerde trainingsprogramma’s gericht op herstel, krachtopbouw en het verbeteren van mobiliteit en belastbaarheid.'
     }
 ]
