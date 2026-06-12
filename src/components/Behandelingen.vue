@@ -15,7 +15,7 @@ export default {
     <div class="row mb-5">
       <div class="col-lg-8">
         <h2 class="section-title">Onze<span>Expertise</span></h2>
-        <p class="section-sub-title">Van acute sportblessures tot chronische klachten. Wij gebruiken de nieuwste methoden om jou zo snel mogelijk weer in beweging te krijgen.</p>
+        <p class="section-sub-title">Van acute sportblessures tot chronische klachten. Ik gebruik de nieuwste methoden om jou zo snel mogelijk weer in beweging te krijgen.</p>
       </div>
     </div>
 

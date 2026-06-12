@@ -5,7 +5,7 @@
         <div class="col-lg-6 mb-5 mb-lg-0">
           <h2 class="section-title mb-4">GEEN PLEISTERS PLAKKEN, <br><span class="text-main">MAAR OORZAKEN AANPAKKEN.</span></h2>
           <p class="mb-4" style="color: #cbd5e1; font-size: 1.1rem; line-height: 1.7;">
-            Bij Performance Fysio Twente geloven we niet in eindeloze massages zonder resultaat. We analyseren de oorzaak van je klacht, maken een strak plan en werken actief aan je herstel. Zodat jij je doelen kunt behalen.
+            Bij Performance Fysio Twente geloof ik niet in eindeloze massages zonder resultaat. Ik analyseer de oorzaak van uw klacht, maak een strak plan en werk actief aan je herstel. Zodat jij je doelen kunt behalen.
           </p>
 
           <div class="check-item">
@@ -24,7 +24,9 @@
         </div>
 
         <div class="col-lg-5 offset-lg-1">
-          <img class="position-relative" src="@/assets/logoPFT.png" alt="foto van fysiotherapeut">
+          <div class="image-frame">
+            <img class="img-fluid section-image" src="@/assets/fysio_1_trimmed.jpeg" alt="foto van fysiotherapeut">
+          </div>
         </div>
       </div>
     </div>
@@ -40,26 +42,45 @@
   color: white;
 }
 
-.check-item {
-  display: flex;
-  align-items: center;
-  margin-bottom: 1rem;
-  font-size: 1.1rem;
+.section-image {
+  max-height: 120%;
+  width: 80%;
+  object-fit: cover;
 }
-.check-item i {
-  color: var(--main);
-  font-size: 1.5rem;
-  margin-right: 1rem;
+
+.image-frame {
+  position: relative;
 }
-</style>
-<style scoped>
-.dark-info-section {
-  background-color: var(--brand-dark);
-  color: white;
-  padding: 5rem 0;
+
+.image-frame img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
 }
-.dark-info-section h2 {
-  color: white;
+
+.image-frame::before {
+  content: '';
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  width: 80px;
+  height: 80px;
+  border-top: 3px solid var(--main);
+  border-right: 3px solid var(--main);
+  z-index: 2;
+}
+
+.image-frame::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: -12px;
+  width: 80px;
+  height: 80px;
+  border-bottom: 3px solid var(--main);
+  border-left: 3px solid var(--main);
+  z-index: 2;
 }
 
 .check-item {
@@ -68,6 +89,7 @@
   margin-bottom: 1rem;
   font-size: 1.1rem;
 }
+
 .check-item i {
   color: var(--main);
   font-size: 1.5rem;

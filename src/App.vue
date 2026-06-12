@@ -4,7 +4,7 @@ import NavBar from "@/components/NavBar.vue";
 import Footer from "@/components/Footer.vue";
 
 export default defineComponent({
-  components: {Footer, NavBar }
+  components: { Footer, NavBar }
 })
 </script>
 <template>
