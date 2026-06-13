@@ -17,14 +17,14 @@ export default {
     <div class="container">
       <div class="row gy-4">
 
-        <div class="col-lg-4 col-md-4">
+        <div class="col-lg-4">
           <h5>Behandelingen</h5>
           <div v-for="item in behandelingen">
-            <RouterLink to="/" class="footer-link text-start">{{item.behandeling}}</RouterLink>
+            <RouterLink to="/" class="footer-link">{{item.behandeling}}</RouterLink>
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-4">
+        <div class="col-lg-4">
           <h5 class="">Openingstijden:</h5>
           <div v-for="tijd in openingstijden">
             <p class="footer-link">{{tijd.dag}}: {{tijd.openingstijd}}</p>
@@ -33,7 +33,7 @@ export default {
           <p>Komt een andere dag beter uit? <br> In overleg zijn andere dagen ook mogelijk</p>
         </div>
 
-        <div class="col-lg-4 col-md-4 text-end">
+        <div class="col-lg-4">
           <h5>Contactgegevens</h5>
           <p class="mb-2"><i class="bi bi-geo-alt-fill text-main me-2"></i> Rigtersbleek-Aalten 35<br><span class="ms-4">7521 RA Enschede </span></p>
           <p class="mb-2"><i class="bi bi-telephone-fill text-main me-2"></i> 06 400 0000</p>
