@@ -12,13 +12,14 @@ const routes = [
 export default createRouter({
     history: createWebHistory(),
     routes,
-    scrollBehavior(to) {
-        if (to.hash) {
+
+    scrollBehavior(to, from) {
+        if (to.path === from.path) {
             return {
                 el: to.hash,
                 behavior: "smooth",
             }
         }
-        return { top: 0 }
+        return { top: 0, behavior: "instant" }
     }
 })

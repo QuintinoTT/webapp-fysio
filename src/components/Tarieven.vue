@@ -54,8 +54,8 @@ export default {
             </tr>
             </thead>
             <tbody>
-            <tr v-for="item in tarieven">
-              <td>{{ item.omschrijving }}</td>
+            <tr v-for="(item, i) in tarieven" key="i" class="anim-fly-left" :style="{ '--delay': 0.1 * i + 's' }">
+              <td >{{ item.omschrijving }}</td>
               <td class="tarief-col">{{ formatTarief(item.tarief) }}</td>
             </tr>
             </tbody>

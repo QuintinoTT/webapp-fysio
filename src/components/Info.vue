@@ -1,3 +1,21 @@
+<script>
+import { useFlyInAnimation } from "@/data/scripts.js";
+
+export default {
+  setup() {
+    useFlyInAnimation()
+  },
+  data() {
+    return {
+      info: [
+        {text: 'Binnen 1 week een afspraak (ook in de avond)'},
+        {text: 'High-end oefenzaal voor optimale revalidatie'},
+        {text: 'Contracten met alle Nederlandse zorgverzekeraars'}
+      ]
+    }
+  }
+}
+</script>
 <template>
   <article id="info" class="dark-info-section">
     <div class="container">
@@ -8,17 +26,9 @@
             Bij Performance Fysio Twente geloof ik niet in eindeloze massages zonder resultaat. Ik analyseer de oorzaak van uw klacht, maak een strak plan en werk actief aan je herstel. Zodat jij je doelen kunt behalen.
           </p>
 
-          <div class="check-item">
+          <div v-for="(data, i) in info" :key="i" class="check-item anim-fly-right" :style="{ '--delay': `${i * 0.25}s` }">
             <i class="bi bi-check2-square"></i>
-            <span>Binnen 1 week een afspraak (ook in de avond)</span>
-          </div>
-          <div class="check-item">
-            <i class="bi bi-check2-square"></i>
-            <span>High-end oefenzaal voor optimale revalidatie</span>
-          </div>
-          <div class="check-item">
-            <i class="bi bi-check2-square"></i>
-            <span>Contracten met alle Nederlandse zorgverzekeraars</span>
+            <span>{{data.text}}</span>
           </div>
           <RouterLink to="/contact" class="btn btn-brand mt-4">Word Weer Fit</RouterLink>
         </div>

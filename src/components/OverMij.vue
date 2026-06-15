@@ -1,8 +1,10 @@
-
 <script>
 import { behandelingen } from "@/data/behandelingen.js";
-
+import { useFlyInAnimation } from "@/data/scripts.js";
 export default {
+  setup() {
+    useFlyInAnimation();
+  },
   name: 'OverMij',
   data() {
     return {
@@ -50,7 +52,7 @@ export default {
         <div class="row align-items-center">
           <div class="col-lg-6 mb-5 mb-lg-0">
             <p class="overmij-eyebrow">Fysiotherapeut, MSc.</p>
-            <h1 class="overmij-hero-title">
+            <h1 class="overmij-hero-title anim-fly-left">
               HALLO, IK BEN<br><span class="text-main">WOUTER SMOORS</span>
             </h1>
             <p class="overmij-hero-lead">
@@ -86,11 +88,8 @@ export default {
       <div class="container">
         <div class="row align-items-center g-5">
           <div class="col-lg-5">
-            <div class="verhaal-quote-block">
-              <i class="bi bi-quote verhaal-quote-icon"></i>
-              <p class="verhaal-quote">
-                "I am a great believer in luck, and I find the harder I work, the more I have of it."
-              </p>
+            <div class="verhaal-quote-block anim-fly-left">
+              <p class="verhaal-quote">"I am a great believer in luck, and I find the harder I work, the more I have of it."</p>
               <span class="verhaal-quote-attr">— Wouter Smoors, MSc Fysiotherapie</span>
             </div>
           </div>
@@ -107,8 +106,7 @@ export default {
               eindeloze behandelreeksen, maar een helder traject naar herstel.
             </p>
             <p class="verhaal-body">
-              Voordat ik mijn reguliere praktijk startte was ik sportfysiotherapeut bij een turnvereniging in Borne en
-              volgde ik voortdurend bij- en nascholing om de nieuwste inzichten in de behandelkamer te brengen.
+              Yap yap yap
             </p>
           </div>
         </div>
@@ -136,7 +134,9 @@ export default {
           </div>
           <div class="col-lg-5 offset-lg-1">
             <h5 class="spec-group-title"><i class="bi bi-award-fill me-2"></i>Specialisaties</h5>
-            <div v-for="(item, i) in behandelingen" :key="i" class="check-item">
+            <div v-for="(item, i) in behandelingen" :key="i"
+                 class="check-item anim-fly-right"
+                 :style="{ '--delay': `${i * 0.25}s` }">
               <i v-if="i <= 3" class="bi bi-check2-square"></i>
               <span v-if="i <= 3">{{item.behandeling}}</span>
             </div>
@@ -154,7 +154,8 @@ export default {
           </div>
         </div>
         <div class="row g-4">
-          <div v-for="(stap, i) in werkwijze" :key="i" class="col-md-6 col-lg-3">
+          <div v-for="(stap, i) in werkwijze" :key="i" class="col-md-6 col-lg-3 anim-fly-right"
+               :style="{ '--delay': `${i * 0.25}s` }">
             <div class="werkwijze-card">
               <div class="werkwijze-step-num">{{ String(i + 1).padStart(2, '0') }}</div>
               <i :class="stap.icon + ' werkwijze-icon'"></i>
@@ -169,6 +170,7 @@ export default {
 </template>
 
 <style scoped>
+
 .overmij-hero {
   padding: 5rem 0 4rem;
   background-color: #f8fafc;
