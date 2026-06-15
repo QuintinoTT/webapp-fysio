@@ -14,12 +14,14 @@ export default createRouter({
     routes,
 
     scrollBehavior(to, from) {
-        if (to.path === from.path) {
-            return {
-                el: to.hash,
-                behavior: "smooth",
-            }
+        if (to.path !== from.path) {
+            return { top: 0, behavior: 'instant' }
         }
-        return { top: 0, behavior: "instant" }
+
+        if (to.hash) {
+            return { el: to.hash, behavior: 'smooth', top: 80 }
+        }
+
+        return { top: 0, behavior: 'instant' }
     }
 })
