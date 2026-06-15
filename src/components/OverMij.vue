@@ -106,10 +106,10 @@ export default {
               eindeloze behandelreeksen, maar een helder traject naar herstel.
             </p>
             <p class="verhaal-body">
-              Zelf heb ik jaren op hoog niveau turnen beoefend bij Borne28. Die ervaring heeft mijn kijk op
+              Zelf heb ik jaren op hoog niveau turnen beoefend bij Borne' 28. Die ervaring heeft mijn kijk op
               bewegen en herstel fundamenteel gevormd. Ik weet wat het betekent om je lichaam tot het uiterste
               te pushen — en wat er nodig is om blessures écht te overwinnen. Daarom begeleid ik met veel
-              plezier turners en sporters die hetzelfde vuur kennen.
+              plezier mensen die hetzelfde vuur kennen.
             </p>
           </div>
         </div>
