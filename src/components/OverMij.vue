@@ -96,17 +96,18 @@ export default {
           <div class="col-lg-6 offset-lg-1">
             <h2 class="section-title">Mijn<span>Verhaal</span></h2>
             <p class="verhaal-body">
-              Na mijn studie Fysiotherapie aan de Saxion Hogeschool in Enschede werkte ik jarenlang in een grote
-              groepspraktijk. Wat ik daar merkte: veel behandelingen waren gericht op symptoombestrijding in plaats
-              van oorzaak. Massages, warmte, en rust — maar geen echt plan.
+              Lorem ipsum dolor sit amet. Ex eveniet ullam aut quod provident non autem beatae et totam possimus.
+              Et labore sunt qui vero incidunt ut voluptatem sequi eos voluptas beatae 33 iste impedit sed internos laboriosam non iste porro.
+              Et vero aliquam ut neque eveniet quo neque dolor sit voluptas iusto aut voluptate suscipit.
             </p>
             <p class="verhaal-body">
-              Dat wilde ik anders doen. In 2026 richtte ik Performance Fysio Twente op met één missie: een
-              praktijk die patiënten serieus neemt, diepgaand analyseert en resultaatgericht werkt. Geen
-              eindeloze behandelreeksen, maar een helder traject naar herstel.
+              Lorem ipsum dolor sit amet. Aut molestiae blanditiis quo neque aspernatur est provident odio eos repellendus tenetur ut dolorum neque.
+              Hic tempore dolor ex ipsam totam a reiciendis voluptatem At quibusdam dicta aut fugit sint non pariatur quod?
             </p>
             <p class="verhaal-body">
-              Yap yap yap
+              Aut voluptates saepe eos galisum voluptas aut deleniti earum et obcaecati illum non nobis odit id tempore quia.
+              In magnam quia est cumque minus qui fugit nobis et tempora deserunt ut libero odit in voluptas dolorem?
+              Sed modi maxime qui sint minus et sint vero qui molestias molestiae a repudiandae molestiae.
             </p>
           </div>
         </div>
