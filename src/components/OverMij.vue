@@ -62,7 +62,7 @@ export default {
           </div>
           <div class="col-lg-5 offset-lg-1">
             <div class="image-frame">
-              <img class="img-fluid" src="@/assets/fysio_1_trimmed.jpeg" alt="Portrait of Wouter Smoors, physiotherapist">
+              <img class="img-fluid" src="@/assets/fysio_2.jpeg" alt="Portrait of Wouter Smoors, physiotherapist">
               <div class="hero-stat-badge">
                 <span class="hero-stat-number">{{stats[0].number}}</span>
                 <span class="hero-stat-label">{{stats[0].label}}</span>
