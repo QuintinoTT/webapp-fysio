@@ -1,6 +1,10 @@
 <script>
 import { behandelingen } from "@/data/behandelingen";
+import {useFlyInAnimation} from "@/data/scripts.js";
 export default {
+  setup() {
+    useFlyInAnimation()
+  },
   data() {
     return {
       name: "Behandelingen",
@@ -14,17 +18,17 @@ export default {
   <div class="container">
     <div class="row mb-5">
       <div class="col-lg-8">
-        <h2 class="section-title">Onze<span>Expertise</span></h2>
-        <p class="section-sub-title">Van acute sportblessures tot chronische klachten. Wij gebruiken de nieuwste methoden om jou zo snel mogelijk weer in beweging te krijgen.</p>
+        <h2 class="section-title">Mijn<span>Expertise</span></h2>
+        <p class="section-sub-title">Van acute sportblessures tot chronische klachten. Ik gebruik de nieuwste methoden om jou zo snel mogelijk weer in beweging te krijgen.</p>
       </div>
     </div>
 
     <div class="row g-4">
-      <div v-for="item in behandelingen" class="col-md-6 col-lg-4">
-        <div class="service-card">
-          <i :class="item.icon + ' service-icon'"></i>
-          <h5>{{item.behandeling}}</h5>
-          <p>{{item.omschrijving}}</p>
+      <div v-for="(item, i) in behandelingen" :key="i" class="col-md-6 col-lg-4">
+        <div class="service-card" :class="i >= 3 ? 'anim-fly-right' : 'anim-fly-left'" :style="{ '--delay': 0.2 + 's' }">
+          <i class="service-icon" :class="item.icon"></i>
+          <h5>{{ item.behandeling }}</h5>
+          <p>{{ item.omschrijving }}</p>
         </div>
       </div>
     </div>
@@ -32,6 +36,10 @@ export default {
 </section>
 </template>
 <style>
+#behandelingen {
+  overflow: hidden;
+}
+
 .section-title {
   font-size: 2.5rem;
   margin-bottom: 1rem;

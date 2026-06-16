@@ -1,4 +1,4 @@
-export const behandelingen = [
+export const openingstijden = [
     {
         dag: "maandag",
         openingstijd: "09:00 - 17:00"
@@ -21,10 +21,10 @@ export const behandelingen = [
     },
     {
         dag: "zaterdag",
-        openingstijd: "10:00 - 14:00"
+        openingstijd: "09:00 - 12:00"
     },
     {
         dag: "zondag",
         openingstijd: "gesloten"
     }
-];
+]

@@ -13,8 +13,7 @@
 
   <nav class="navbar navbar-expand-lg sticky-top">
     <div class="container">
-    <img src="@/assets/logoPFT-trimmed.png" width="240">
-<!--      <RouterLink class="navbar-brand" to="/">PERFORMANCE<span style="color: var(&#45;&#45;main)">FYSIO</span>TWENTE</RouterLink>-->
+      <RouterLink to="/"><img src="@/assets/logoPFT-trimmed.png" height="60" alt="logo"></RouterLink>
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
         <li class="nav-item">
           <RouterLink class="nav-link" to="/">Home</RouterLink>
@@ -24,7 +23,9 @@
         </li>
         <li class="nav-item">
           <RouterLink class="nav-link" to="/#tarieven">Tarieven</RouterLink>
-        </li>
+        </li><li class="nav-item">
+        <RouterLink class="nav-link" to="/overmij">Over Mij</RouterLink>
+      </li>
       </ul>
       <RouterLink class="btn btn-brand" to="/contact">Maak Afspraak</RouterLink>
     </div>
@@ -46,20 +47,10 @@
   color: var(--main);
 }
 
-.navbar-brand {
-  font-family: 'Montserrat', sans-serif;
-  font-weight: 700;
-  color: var(--brand-dark);
-  text-transform: uppercase;
-}
 .navbar {
   background-color: white;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
   padding: 1rem 0;
-}
-.navbar-brand {
-  font-size: 1.5rem;
-  letter-spacing: -0.5px;
 }
 
 .nav-link {
@@ -70,6 +61,7 @@
   margin: 0 0.5rem;
   position: relative;
 }
+
 .nav-link::after {
   content: '';
   position: absolute;
@@ -82,5 +74,3 @@
   width: 100%;
 }
 </style>
-<script setup lang="ts">
-</script>

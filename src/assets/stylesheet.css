@@ -2,6 +2,7 @@
     --main: rgb(190, 166, 142);
     --brand-dark: rgba(0, 0, 0, 0.9);
     --brand-light: white;
+    --delay: 0.25s;
 }
 
 body {
@@ -58,4 +59,24 @@ h1, h2, h3, h4, h5, h6 {
 .btn-outline-brand:hover {
     background-color: var(--main);
     color: white;
+}
+
+.anim-fly-left,
+.anim-fly-right {
+    opacity: 0;
+    transition: opacity 1.6s ease var(--delay, 0s),
+    transform 1.6s ease var(--delay, 0s);
+}
+
+.anim-fly-left {
+    transform: translateX(-200px);
+}
+.anim-fly-right {
+    transform: translateX(200px);
+}
+
+.anim-fly-left.is-visible,
+.anim-fly-right.is-visible {
+    opacity: 1;
+    transform: translateX(0);
 }

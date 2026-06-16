@@ -4,7 +4,7 @@
       <div class="row">
         <div class="col-lg-7 col-xl-6">
           <h1>DOMINEER<br><span class="text-main">JOUW</span> HERSTEL.</h1>
-          <p>Geen standaard behandelingen. Wij bieden resultaatgerichte fysiotherapie en sportrevalidatie voor de actieve mens. Kom sterker terug dan ooit.</p>
+          <p>Geen standaard behandelingen. Ik bied resultaatgerichte fysiotherapie en sportrevalidatie voor de actieve mens. Kom sterker terug dan ooit.</p>
           <div class="d-flex gap-3 flex-wrap mt-4">
             <RouterLink to="/contact" class="btn btn-brand">Start Je Herstel</RouterLink>
             <RouterLink to="#behandelingen" class="btn btn-outline-brand" style="border-color: white; color: white;">Bekijk Aanpak</RouterLink>
@@ -16,7 +16,7 @@
 </template>
 <style>
 .hero-section {
-  background: linear-gradient(135deg, rgba(15,23,42,0.95) 0%, rgba(15,23,42,0.8) 100%),
+  background: linear-gradient(135deg, rgba(15,23,42, 90%) 0%, rgba(15,23,42,0.8) 40%),
   url('@/assets/background-TST.jpg') center/cover no-repeat;
   min-height: 85vh;
   display: flex;
@@ -60,6 +60,6 @@
 }
 
 @media (max-width: 992px) {
-  .hero-section::before {display: none}
+  .hero-section::before { display: none }
 }
 </style>
