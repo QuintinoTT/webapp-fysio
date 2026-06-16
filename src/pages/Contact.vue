@@ -146,5 +146,3 @@ export default {
   color: var(--mid);
 }
 </style>
-<script setup lang="ts">
-</script>
