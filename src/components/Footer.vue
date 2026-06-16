@@ -50,7 +50,7 @@ export default {
         </div>
         <div class="col-md-4 text-end">
           <small>
-            <a href="#" class="footer-link">Privacybeleid</a>
+            <RouterLink to="/privacy" class="footer-link">Privacybeleid</RouterLink>
           </small>
         </div>
       </div>
