@@ -54,10 +54,6 @@ export default {
             <h1 class="overmij-hero-title anim-fly-left">
               HALLO, IK BEN<br><span class="text-main">WOUTER SMOORS</span>
             </h1>
-            <p class="overmij-hero-lead">
-              Gespecialiseerd in sportrevalidatie en chronische klachten. Met meer dan {{stats[0].number}} jaar ervaring help ik
-              patiënten niet alleen van hun klacht af, maar ook sterker terug in het leven.
-            </p>
           </div>
           <div class="col-lg-5 offset-lg-1">
             <div class="image-frame">
