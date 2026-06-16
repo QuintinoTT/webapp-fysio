@@ -34,9 +34,10 @@ export default {
       this.isSending = true;
       this.statusMessage = '';
 
-      const SERVICE_ID = "service_1l2a3t4";
-      const TEMPLATE_ID = "template_a2cx0tk";
-      const PUBLIC_KEY = "Tf8AEFugZNXR7L3r6";
+      const SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+      const TEMPLATE_ID_BUSINESS = import.meta.env.VITE_EMAILJS_TEMPLATE_BUSINESS;
+      const TEMPLATE_ID_CUSTOMER = import.meta.env.VITE_EMAILJS_TEMPLATE_CUSTOMER;
+      const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
       const strip = (str) => str.replace(/<[^>]*>/g, '').trim();
 
@@ -49,9 +50,11 @@ export default {
       };
 
       try {
-        const response = await emailjs.send(SERVICE_ID, TEMPLATE_ID, templateParams, PUBLIC_KEY);
+        const responseBusiness = await emailjs.send(SERVICE_ID, TEMPLATE_ID_BUSINESS, templateParams, PUBLIC_KEY);
+        const responseCustomer = await emailjs.send(SERVICE_ID, TEMPLATE_ID_CUSTOMER, templateParams, PUBLIC_KEY);
 
-        if (response.status === 200) {
+
+        if (responseCustomer.status === 200 && responseBusiness.status === 200) {
           this.statusMessage = 'Uw aanvraag is succesvol verzonden!';
           this.formData = { voornaam: '', achternaam: '', telefoon: '', email: '', klacht: '', privacyAkkoord: false };
         }
