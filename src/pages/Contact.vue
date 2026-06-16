@@ -1,12 +1,14 @@
 <script>
 import { behandelingen } from "@/data/behandelingen";
 import emailjs from "@emailjs/browser";
+import {openingstijden} from "@/data/openingstijden.js";
 
 export default {
   data() {
     return {
       name: "Behandelingen",
       behandelingen,
+      openingstijden,
 
       formData: {
         voornaam: '',
@@ -75,13 +77,12 @@ export default {
           <div class="info-row"><i class="bi bi-envelope-fill info-icon"></i><div><div class="info-lbl">Email</div><div class="info-val"><a href="mailto:info@performancefysiotwente.nl">info@performancefysiotwente.nl</a></div></div></div>
           <hr style="border-color:var(--light-line)"/>
           <p style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-bottom:.8rem">Openingstijden</p>
-          <div class="hours-line"><span class="hl-day">Maandag</span><span class="hl-time">08:00–20:00</span></div>
-          <div class="hours-line"><span class="hl-day">Dinsdag</span><span class="hl-time">08:00–20:00</span></div>
-          <div class="hours-line"><span class="hl-day">Woensdag</span><span class="hl-time">08:00–18:00</span></div>
-          <div class="hours-line"><span class="hl-day">Donderdag</span><span class="hl-time">08:00–20:00</span></div>
-          <div class="hours-line"><span class="hl-day">Vrijdag</span><span class="hl-time">08:00–17:00</span></div>
-          <div class="hours-line"><span class="hl-day">Zaterdag</span><span class="hl-time">09:00–13:00</span></div>
-          <div class="hours-line"><span class="hl-day">Zondag</span><span class="hl-time">Gesloten</span></div>
+          <div v-for="tijd in openingstijden" :key="tijd.dag" class="d-flex justify-content-between info-lbl">
+            <span>{{ tijd.dag }}:</span>
+            <span>{{ tijd.openingstijd }}</span>
+          </div>
+          <hr>
+          <p class="info-lbl">Komt een andere dag beter uit? <br> In overleg zijn andere dagen ook mogelijk</p>
         </div>
 
         <div class="col-lg-8 d-flex flex-column" data-r data-d="1">

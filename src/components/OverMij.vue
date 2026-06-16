@@ -12,7 +12,7 @@ export default {
       stats: [
         { number: '5+', label: 'jaar ervaring' },
         { number: '800+', label: 'behandelde patiënten' },
-        { number: '4.9★', label: 'gemiddelde beoordeling' },
+        { number: '5.0★', label: 'gemiddelde beoordeling' },
         { number: '100%', label: 'zorgverzekeraars' },
       ],
       opleidingen: [
@@ -46,12 +46,11 @@ export default {
 };
 </script>
 <template>
-  <main>
     <section class="overmij-hero">
       <div class="container">
         <div class="row align-items-center">
           <div class="col-lg-6 mb-5 mb-lg-0">
-            <p class="overmij-eyebrow">Fysiotherapeut, MSc.</p>
+            <p class="overmij-eyebrow">Manueel Therapeut, MSc.</p>
             <h1 class="overmij-hero-title anim-fly-left">
               HALLO, IK BEN<br><span class="text-main">WOUTER SMOORS</span>
             </h1>
@@ -62,7 +61,7 @@ export default {
           </div>
           <div class="col-lg-5 offset-lg-1">
             <div class="image-frame">
-              <img class="img-fluid" src="@/assets/fysio_2.jpeg" alt="Portrait of Wouter Smoors, physiotherapist">
+              <img class="img-fluid" src="@/assets/fysio_1_trimmed.jpeg" alt="Portrait of Wouter Smoors, physiotherapist">
               <div class="hero-stat-badge">
                 <span class="hero-stat-number">{{stats[0].number}}</span>
                 <span class="hero-stat-label">{{stats[0].label}}</span>
@@ -89,87 +88,24 @@ export default {
         <div class="row align-items-center g-5">
           <div class="col-lg-5">
             <div class="verhaal-quote-block anim-fly-left">
-              <p class="verhaal-quote">"I am a great believer in luck, and I find the harder I work, the more I have of it."</p>
+              <p class="verhaal-quote">"Vooruitgang vraagt geen perfect plan, maar wel de discipline om te blijven bouwen."</p>
               <span class="verhaal-quote-attr">— Wouter Smoors, MSc Fysiotherapie</span>
             </div>
           </div>
           <div class="col-lg-6 offset-lg-1">
             <h2 class="section-title">Mijn<span>Verhaal</span></h2>
             <p class="verhaal-body">
-              Na mijn studie Fysiotherapie aan de Saxion Hogeschool in Enschede werkte ik jarenlang in een grote
-              groepspraktijk. Wat ik daar merkte: veel behandelingen waren gericht op symptoombestrijding in plaats
-              van oorzaak. Massages, warmte, en rust — maar geen echt plan.
+              Na mijn studie Fysiotherapie aan de Saxion Hogeschool in Enschede heb ik mijn kennis verder verdiept met de master Manuele Therapie aan SOMT University in Amersfoort.
+              Daar heb ik geleerd om verder te kijken dan alleen de plek waar iemand pijn heeft, en vooral te zoeken naar de oorzaak achter de klacht.
             </p>
             <p class="verhaal-body">
-              Dat wilde ik anders doen. In 2026 richtte ik Performance Fysio Twente op met één missie: een
-              praktijk die patiënten serieus neemt, diepgaand analyseert en resultaatgericht werkt. Geen
-              eindeloze behandelreeksen, maar een helder traject naar herstel.
-            </p>
-            <p class="verhaal-body">
-              Zelf heb ik jaren op hoog niveau turnen beoefend bij Borne' 28. Die ervaring heeft mijn kijk op
-              bewegen en herstel fundamenteel gevormd. Ik weet wat het betekent om je lichaam tot het uiterste
-              te pushen — en wat er nodig is om blessures écht te overwinnen. Daarom begeleid ik met veel
-              plezier mensen die hetzelfde vuur kennen.
+              Daarnaast heb ik jarenlang op hoogniveau geturnd bij Borne' 28. Die sportieve achtergrond heeft mijn kijk op bewegen, belasting en herstel sterk gevormd.
+              Ik weer hoe belangrijk vertrouwen in je lichaam is, zeker wanneer pijn of blessures je beperken.
             </p>
           </div>
         </div>
       </div>
     </section>
-
-    <section class="dark-info-section">
-      <div class="container">
-        <div class="row mb-5">
-          <div class="col-lg-8">
-            <h2 class="section-title mb-2">Opleiding &amp;<span> Specialisaties</span></h2>
-            <p style="color: #cbd5e1; font-size: 1.05rem;">Kennis die ik dagelijks inzet voor jouw herstel.</p>
-          </div>
-        </div>
-        <div class="row g-4">
-          <div class="col-lg-6">
-            <h5 class="spec-group-title"><i class="bi bi-mortarboard-fill me-2"></i>Opleiding</h5>
-            <div v-for="item in opleidingen" class="timeline-item">
-              <div class="timeline-year">{{ item.jaar }}</div>
-              <div>
-                <div class="timeline-title">{{ item.titel }}</div>
-                <div class="timeline-sub">{{ item.instelling }}</div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-5 offset-lg-1">
-            <h5 class="spec-group-title"><i class="bi bi-award-fill me-2"></i>Specialisaties</h5>
-            <div v-for="(item, i) in behandelingen" :key="i"
-                 class="check-item anim-fly-right"
-                 :style="{ '--delay': `${i * 0.25}s` }">
-              <i v-if="i <= 3" class="bi bi-check2-square"></i>
-              <span v-if="i <= 3">{{item.behandeling}}</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="werkwijze-section py-5 my-4">
-      <div class="container">
-        <div class="row mb-5">
-          <div class="col-lg-8">
-            <h2 class="section-title">Mijn<span>Werkwijze</span></h2>
-            <p class="section-sub-title">Elke behandeling volgt hetzelfde heldere proces van klacht tot resultaat.</p>
-          </div>
-        </div>
-        <div class="row g-4">
-          <div v-for="(stap, i) in werkwijze" :key="i" class="col-md-6 col-lg-3 anim-fly-right"
-               :style="{ '--delay': `${i * 0.25}s` }">
-            <div class="werkwijze-card">
-              <div class="werkwijze-step-num">{{ String(i + 1).padStart(2, '0') }}</div>
-              <i :class="stap.icon + ' werkwijze-icon'"></i>
-              <h5>{{ stap.titel }}</h5>
-              <p>{{ stap.omschrijving }}</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
 </template>
 
 <style scoped>

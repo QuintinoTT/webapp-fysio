@@ -7,7 +7,7 @@ export const behandelingen = [
     {
         icon: 'bi bi-lungs',
         behandeling: 'COPD',
-        omschrijving: 'Chronische longaandoening met blijvende luchtwegobstructie, waardoor inspanning beperkt wordt door kortademigheid en verminderde ventilatiecapaciteit.'
+        omschrijving: 'Effectieve begeleiding bij kortademigheid en verminderde belastbaarheid. Met gerichte training werken we aan conditie, kracht en beter functioneren in het dagelijks leven.'
     },
     {
         icon: '"bi bi-lightning-charge',
