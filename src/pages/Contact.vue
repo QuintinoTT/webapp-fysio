@@ -34,9 +34,9 @@ export default {
       this.isSending = true;
       this.statusMessage = '';
 
-      const SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
-      const TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
-      const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+      const SERVICE_ID = "service_1l2a3t4";
+      const TEMPLATE_ID = "template_a2cx0tk";
+      const PUBLIC_KEY = "Tf8AEFugZNXR7L3r6";
 
       const strip = (str) => str.replace(/<[^>]*>/g, '').trim();
 
