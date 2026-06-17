@@ -192,8 +192,4 @@ export default {
 .info-val { font-size: .9rem; font-weight: 700; color: var(--background); }
 .info-val a { color: var(--background); text-decoration: none; }
 .info-val a:hover { color: var(--main); }
-.hours-line { display: flex; justify-content: space-between; padding: .4rem 0; border-bottom: 1px solid var(--brand-light); font-size: .85rem; }
-.hours-line:last-child { border-bottom: none; }
-.hl-day { font-weight: 700; color: var(--background); }
-.hl-time { color: var(--mid); }
 </style>
