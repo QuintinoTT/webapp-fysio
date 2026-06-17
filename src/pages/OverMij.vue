@@ -57,7 +57,7 @@ export default {
           </div>
           <div class="col-lg-5 offset-lg-1">
             <div class="image-frame">
-              <img class="img-fluid" src="../../assets/fysio_1_trimmed.jpeg" alt="Portrait of Wouter Smoors, physiotherapist">
+              <img class="img-fluid" src="../assets/fysio_1_trimmed.jpeg" alt="Portrait of Wouter Smoors, physiotherapist">
               <div class="hero-stat-badge">
                 <span class="hero-stat-number">{{stats[0].number}}</span>
                 <span class="hero-stat-label">{{stats[0].label}}</span>
@@ -129,13 +129,6 @@ export default {
   margin-bottom: 1.5rem;
 }
 
-.overmij-hero-lead {
-  font-size: 1.1rem;
-  line-height: 1.8;
-  color: #475569;
-  margin-bottom: 2rem;
-  max-width: 520px;
-}
 .image-frame {
   position: relative;
 }
@@ -231,14 +224,6 @@ export default {
   position: relative;
 }
 
-.verhaal-quote-icon {
-  font-size: 3.5rem;
-  color: var(--main);
-  display: block;
-  line-height: 1;
-  margin-bottom: 1rem;
-}
-
 .verhaal-quote {
   font-size: 1.2rem;
   line-height: 1.7;
@@ -263,140 +248,10 @@ export default {
   margin-bottom: 1.2rem;
 }
 
-.dark-info-section {
-  background-color: var(--brand-dark);
-  color: white;
-  padding: 5rem 0;
-}
-
-.dark-info-section .section-title {
-  color: white;
-}
-
-.spec-group-title {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--main);
-  margin-bottom: 1.5rem;
-  font-weight: 700;
-}
-
-.timeline-item {
-  display: flex;
-  align-items: flex-start;
-  gap: 1.2rem;
-  margin-bottom: 1.5rem;
-  padding-bottom: 1.5rem;
-  border-bottom: 1px solid rgba(255,255,255,0.07);
-}
-
-.timeline-item:last-child {
-  border-bottom: none;
-  margin-bottom: 0;
-  padding-bottom: 0;
-}
-
-.timeline-year {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--main);
-  background-color: rgba(255,255,255,0.06);
-  padding: 0.3rem 0.6rem;
-  min-width: 52px;
-  text-align: center;
-  flex-shrink: 0;
-}
-
-.timeline-title {
-  font-weight: 600;
-  color: white;
-  font-size: 0.95rem;
-  margin-bottom: 0.15rem;
-}
-
-.timeline-sub {
-  font-size: 0.82rem;
-  color: #94a3b8;
-}
-
-.check-item {
-  display: flex;
-  align-items: center;
-  margin-bottom: 1rem;
-  font-size: 1rem;
-  color: #cbd5e1;
-}
-
 .check-item i {
   color: var(--main);
   font-size: 1.4rem;
   margin-right: 0.9rem;
   flex-shrink: 0;
-}
-
-.werkwijze-section {
-  background-color: #f8fafc;
-}
-
-.werkwijze-card {
-  background: white;
-  padding: 2rem;
-  border: 1px solid #e2e8f0;
-  border-radius: 0;
-  height: 100%;
-  position: relative;
-  overflow: hidden;
-  transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.werkwijze-card::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0;
-  width: 100%; height: 4px;
-  background-color: var(--main);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.3s ease;
-}
-
-.werkwijze-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 20px 25px -5px rgba(0,0,0,0.08);
-}
-
-.werkwijze-card:hover::before {
-  transform: scaleX(1);
-}
-
-.werkwijze-step-num {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 3rem;
-  font-weight: 800;
-  color: #f1f5f9;
-  line-height: 1;
-  margin-bottom: 0.5rem;
-}
-.werkwijze-icon {
-  font-size: 2rem;
-  color: var(--main);
-  margin-bottom: 1rem;
-  display: block;
-}
-.werkwijze-card h5 {
-  font-family: 'Montserrat', sans-serif;
-  font-weight: 700;
-  font-size: 1rem;
-  color: var(--brand-dark);
-  margin-bottom: 0.75rem;
-}
-.werkwijze-card p {
-  font-size: 0.9rem;
-  color: #64748b;
-  line-height: 1.7;
-  margin: 0;
 }
 </style>

@@ -1,7 +1,7 @@
 import Contact from "@/pages/Contact.vue"
 import Privacy from "@/pages/Privacy.vue"
 import Home from "@/pages/Home.vue";
-import OverMij from "@/pages/OverMijComponents/OverMij.vue";
+import OverMij from "@/pages/OverMij.vue";
 import { createRouter, createWebHistory } from "vue-router";
 
 const routes = [
