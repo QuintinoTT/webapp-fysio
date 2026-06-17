@@ -113,8 +113,6 @@
     </p>
   </div>
 </div>
-
-<p class="pf-meta">Laatst bijgewerkt: juni 2026</p>
 </div>
 
 </template>
