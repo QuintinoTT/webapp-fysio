@@ -1,5 +1,5 @@
 <script>
-import { behandelingen } from "@/data/behandelingen";
+import { behandelingen } from "@/data/behandelingen.js";
 import {useFlyInAnimation} from "@/data/scripts.js";
 export default {
   setup() {

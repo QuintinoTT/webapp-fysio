@@ -1,7 +1,7 @@
 <script>
 import {defineComponent} from "vue";
-import NavBar from "@/components/NavBar.vue";
-import Footer from "@/components/Footer.vue";
+import NavBar from "@/pages/GeneralComponents/NavBar.vue";
+import Footer from "@/pages/GeneralComponents/Footer.vue";
 
 export default defineComponent({
   components: { Footer, NavBar }

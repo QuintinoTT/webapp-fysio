@@ -16,16 +16,14 @@
       <RouterLink to="/"><img src="@/assets/logoPFT-trimmed.png" height="60" alt="logo"></RouterLink>
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
         <li class="nav-item">
-          <RouterLink class="nav-link" to="/">Home</RouterLink>
-        </li>
-        <li class="nav-item">
           <RouterLink class="nav-link" to="/#behandelingen">Behandelingen</RouterLink>
         </li>
         <li class="nav-item">
           <RouterLink class="nav-link" to="/#tarieven">Tarieven</RouterLink>
-        </li><li class="nav-item">
-        <RouterLink class="nav-link" to="/overmij">Over Mij</RouterLink>
-      </li>
+        </li>
+        <li class="nav-item">
+          <RouterLink class="nav-link" to="/overmij">Over Mij</RouterLink>
+        </li>
       </ul>
       <RouterLink class="btn btn-brand" to="/contact">Maak Afspraak</RouterLink>
     </div>

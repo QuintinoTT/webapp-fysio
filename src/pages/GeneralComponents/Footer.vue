@@ -1,5 +1,5 @@
 <script>
-import { behandelingen } from "@/data/behandelingen";
+import { behandelingen } from "@/data/behandelingen.js";
 import { openingstijden} from "@/data/openingstijden.js";
 
 export default {
