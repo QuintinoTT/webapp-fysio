@@ -3,8 +3,7 @@ import { behandelingen } from "@/data/behandelingen";
 import emailjs from "@emailjs/browser";
 import {openingstijden} from "@/data/openingstijden.js";
 
-import createDOMPurify from "dompurify";
-import { JSDOM } from "jsdom";
+import DOMPurify from "dompurify";
 
 export default {
   data() {
@@ -42,12 +41,9 @@ export default {
       const TEMPLATE_ID_CUSTOMER = import.meta.env.VITE_EMAILJS_TEMPLATE_ID_CUSTOMER;
       const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
-
-      const window = new JSDOM('').window;
-      const DOMPurify = createDOMPurify(window);
       const strip = (dirtyHtml) => {
         const cleanHtml = DOMPurify.sanitize(dirtyHtml);
-        const div = window.document.createElement('div');
+        const div = document.createElement('div');
         div.innerHTML = cleanHtml;
         return div.textContent.trim();
       };
