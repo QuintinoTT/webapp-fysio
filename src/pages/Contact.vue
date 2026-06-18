@@ -3,6 +3,9 @@ import { behandelingen } from "@/data/behandelingen";
 import emailjs from "@emailjs/browser";
 import {openingstijden} from "@/data/openingstijden.js";
 
+import createDOMPurify from "dompurify";
+import { JSDOM } from "jsdom";
+
 export default {
   data() {
     return {
@@ -17,7 +20,7 @@ export default {
         email: '',
         klacht: '',
         privacyAkkoord: false,
-        middlename: ''
+        middelsteNaam: ''
       },
       isSending: false,
       statusMessage: ''
@@ -25,7 +28,7 @@ export default {
   },
   methods: {
     async sendEmail() {
-      if (this.formData.middlename) return;
+      if (this.formData.middelsteNaam) return;
       if (!this.formData.privacyAkkoord) {
         this.statusMessage = 'U moet akkoord gaan met de privacyverklaring.';
         return;
@@ -39,7 +42,15 @@ export default {
       const TEMPLATE_ID_CUSTOMER = import.meta.env.VITE_EMAILJS_TEMPLATE_ID_CUSTOMER;
       const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
-      const strip = (str) => str.replace(/<[^>]*>/g, '').trim();
+
+      const window = new JSDOM('').window;
+      const DOMPurify = createDOMPurify(window);
+      const strip = (dirtyHtml) => {
+        const cleanHtml = DOMPurify.sanitize(dirtyHtml);
+        const div = window.document.createElement('div');
+        div.innerHTML = cleanHtml;
+        return div.textContent.trim();
+      };
 
       const templateParams = {
         voornaam: strip(this.formData.voornaam),
@@ -119,7 +130,7 @@ export default {
                         maxlength="200"
                         required></textarea>
             </div>
-            <input type="text" v-model="formData.middlename" style="display:none" tabindex="-1" autocomplete="off" />
+            <input type="text" v-model="formData.middelsteNaam" style="display:none" tabindex="-1" autocomplete="off" />
             <div>
               <div class="form-check mb-2">
                 <input class="form-check-input" type="checkbox" id="p3" v-model="formData.privacyAkkoord" required />
