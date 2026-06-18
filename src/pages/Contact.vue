@@ -104,12 +104,12 @@ export default {
             <div class="row g-3">
               <div class="col-md-6">
                 <label class="contact-label">Voornaam</label>
-                <input type="text" v-model="formData.voornaam" class="contact-input" placeholder="Voornaam" required />
+                <input type="text" v-model="formData.voornaam" class="contact-input" maxlength="20" placeholder="Voornaam" required />
               </div>
 
               <div class="col-md-6">
                 <label class="contact-label">Achternaam</label>
-                <input type="text" v-model="formData.achternaam" class="contact-input" placeholder="Achternaam" required />
+                <input type="text" v-model="formData.achternaam" class="contact-input" maxlength="20" placeholder="Achternaam" required />
               </div>
 
               <div class="col-md-6">
@@ -120,7 +120,7 @@ export default {
 
               <div class="col-md-6">
                 <label class="contact-label">E-mail</label>
-                <input type="email" v-model="formData.email" class="contact-input" placeholder="naam@email.nl" required />
+                <input type="email" v-model="formData.email" class="contact-input" maxlength="20" placeholder="naam@email.nl" required />
               </div>
             </div>
             <div class="d-flex flex-column flex-grow-1">
