@@ -116,7 +116,7 @@ export default {
 
               <div class="col-md-6">
                 <label class="contact-label">E-mail</label>
-                <input type="email" v-model="formData.email" class="contact-input" maxlength="20" placeholder="naam@email.nl" required />
+                <input type="email" v-model="formData.email" class="contact-input" maxlength="50" placeholder="naam@email.nl" required />
               </div>
             </div>
             <div class="d-flex flex-column flex-grow-1">
