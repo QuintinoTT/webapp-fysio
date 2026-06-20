@@ -5,7 +5,7 @@
         <i class="bi bi-geo-alt-fill me-2 text-main"></i> Rigtersbleek-Aalten 35, 7521 RA Enschede
       </div>
       <div class="d-flex gap-4">
-        <a href="tel:0531234567"><i class="bi bi-telephone-fill me-2 text-main"></i> 06 400 0000</a>
+        <a href="tel:06 27500183"><i class="bi bi-telephone-fill me-2 text-main"></i> 06 27500183</a>
         <a href="mailto:info@performancefysiotwente.com"><i class="bi bi-envelope-fill me-2 text-main"></i>info@performancefysiotwente.com</a>
       </div>
     </div>
