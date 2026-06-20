@@ -3,7 +3,7 @@
     <div class="container hero-content">
       <div class="row">
         <div class="col-lg-7 col-xl-6">
-          <h1>DOMINEER<br><span class="text-main">JOUW</span> HERSTEL.</h1>
+          <h1>START<br><span class="text-main">JOUW</span> HERSTEL.</h1>
           <p>Geen standaard behandelingen. Ik bied resultaatgerichte fysiotherapie en sportrevalidatie voor de actieve mens. Kom sterker terug dan ooit.</p>
           <div class="d-flex gap-3 flex-wrap mt-4">
             <RouterLink to="/contact" class="btn btn-brand">Start Je Herstel</RouterLink>

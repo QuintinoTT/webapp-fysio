@@ -83,8 +83,8 @@ export default {
       <div class="row g-4">
         <div class="col-lg-4" data-r>
           <div class="info-row"><i class="bi bi-geo-alt-fill info-icon"></i><div><div class="info-lbl">Adres</div><div class="info-val">Rigtersbleek-Aalten 35<br>7521 RA Enschede </div></div></div>
-          <div class="info-row"><i class="bi bi-telephone-fill info-icon"></i><div><div class="info-lbl">Telefoon</div><div class="info-val"><a href="tel:0534000000">053 400 0000</a></div></div></div>
-          <div class="info-row"><i class="bi bi-envelope-fill info-icon"></i><div><div class="info-lbl">Email</div><div class="info-val"><a href="mailto:info@performancefysiotwente.nl">info@performancefysiotwente.nl</a></div></div></div>
+          <div class="info-row"><i class="bi bi-telephone-fill info-icon"></i><div><div class="info-lbl">Telefoon</div><div class="info-val"><a href="tel:0627500183">06 27500183</a></div></div></div>
+          <div class="info-row"><i class="bi bi-envelope-fill info-icon"></i><div><div class="info-lbl">Email</div><div class="info-val"><a href="mailto:info@performancefysiotwente.com">info@performancefysiotwente.com</a></div></div></div>
           <hr style="border-color:var(--light-line)"/>
           <p style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-bottom:.8rem">Openingstijden</p>
           <div v-for="tijd in openingstijden" :key="tijd.dag" class="d-flex justify-content-between info-lbl">
