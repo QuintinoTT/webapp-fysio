@@ -22,6 +22,9 @@
           <RouterLink class="nav-link" to="/#tarieven">Tarieven</RouterLink>
         </li>
         <li class="nav-item">
+          <RouterLink class="nav-link" to="/informatie">Informatie</RouterLink>
+        </li>
+        <li class="nav-item">
           <RouterLink class="nav-link" to="/overmij">Over Mij</RouterLink>
         </li>
       </ul>
@@ -72,3 +75,5 @@
   width: 100%;
 }
 </style>
+<script setup lang="ts">
+</script>

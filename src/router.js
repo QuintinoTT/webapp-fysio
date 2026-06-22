@@ -1,6 +1,7 @@
 import Contact from "@/pages/Contact.vue"
 import Privacy from "@/pages/Privacy.vue"
 import Home from "@/pages/Home.vue";
+import Informatie from "@/pages/Informatie.vue";
 import OverMij from "@/pages/OverMij.vue";
 import { createRouter, createWebHistory } from "vue-router";
 
@@ -8,6 +9,7 @@ const routes = [
     { path: '/', component: Home },
     { path: '/contact', component: Contact },
     { path: '/overmij', component: OverMij },
+    { path: '/informatie', component: Informatie },
     { path: '/privacy', component: Privacy }
 ]
 
