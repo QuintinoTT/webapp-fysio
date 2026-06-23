@@ -55,7 +55,7 @@ const activeTab = ref('klachten')
 
         <h5>4. Externe klachtencommissie</h5>
         <p>
-          Indien u niet tevreden bent, kunt u terecht bij een onafhankelijke klachtenfunctionaris via uw beroepsorganisatie.
+          Indien u niet tevreden bent, kunt u terecht bij een onafhankelijke klachtenfunctionaris.
         </p>
 
         <h5>5. Vertrouwelijkheid</h5>
