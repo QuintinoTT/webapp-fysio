@@ -1,0 +1,100 @@
+{
+  "informatie": {
+    "title": "Praktijk",
+    "highlight": "informatie",
+    "subtitle": "Klachtenregeling & Huisregels",
+
+    "tabs": {
+      "klachten": "Klachtenregeling",
+      "huisregels": "Huisregels"
+    },
+
+    "klachten": {
+      "title": "Klachtenregeling",
+
+      "sections": {
+        "doel": {
+          "title": "1. Doel",
+          "text": "Wij streven naar hoogwaardige zorg en tevreden cliënten. Toch kan het voorkomen dat u ergens niet tevreden over bent. Wij nemen klachten serieus en zoeken samen naar een oplossing."
+        },
+
+        "bespreek": {
+          "title": "2. Bespreek uw klacht",
+          "text": "Bespreek uw klacht eerst met uw fysiotherapeut. Vaak kan dit direct worden opgelost."
+        },
+
+        "formeel": {
+          "title": "3. Formele klacht",
+          "text": "Indien nodig kunt u een schriftelijke klacht indienen met uw gegevens, datum en omschrijving."
+        },
+
+        "extern": {
+          "title": "4. Externe klachtencommissie",
+          "text": "Indien u niet tevreden bent, kunt u terecht bij een onafhankelijke klachtenfunctionaris."
+        },
+
+        "vertrouwelijk": {
+          "title": "5. Vertrouwelijkheid",
+          "text": "Alle klachten worden vertrouwelijk behandeld volgens de AVG."
+        }
+      }
+    },
+
+    "huisregels": {
+      "title": "Huisregels",
+
+      "sections": {
+        "algemeen": {
+          "title": "1. Algemeen",
+          "items": [
+            "Wees 5-10 minuten voor uw afspraak aanwezig.",
+            "Respecteer rust in de praktijk.",
+            "Volg aanwijzingen van medewerkers."
+          ]
+        },
+
+        "afspraken": {
+          "title": "2. Afspraken",
+          "items": [
+            "Minimaal 24 uur van tevoren annuleren.",
+            "Te late annuleringen kunnen worden gefactureerd.",
+            "Te laat komen kan de behandeltijd verkorten."
+          ]
+        },
+
+        "hygiene": {
+          "title": "3. Hygiëne",
+          "items": [
+            "Kom schoon naar de behandeling.",
+            "Draag geschikte kleding."
+          ]
+        },
+
+        "privacy": {
+          "title": "4. Privacy & gedrag",
+          "items": [
+            "Respecteer andere cliënten.",
+            "Geen foto/video zonder toestemming.",
+            "Gegevens worden vertrouwelijk behandeld."
+          ]
+        },
+
+        "betaling": {
+          "title": "5. Betaling",
+          "items": [
+            "Facturen dienen tijdig te worden betaald.",
+            "Controleer vergoeding bij uw zorgverzekeraar."
+          ]
+        },
+
+        "veiligheid": {
+          "title": "6. Veiligheid",
+          "items": [
+            "Volg instructies bij oefeningen.",
+            "Praktijk is niet verantwoordelijk voor verlies of diefstal."
+          ]
+        }
+      }
+    }
+  }
+}
