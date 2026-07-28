@@ -1,13 +1,21 @@
 <script setup>
 import { ref } from 'vue'
+import { useI18n } from 'vue-i18n'
+
+const { t, tm } = useI18n()
 
 const activeTab = ref('klachten')
+
+// section keys, in display order
+const klachtenSections = ['doel', 'bespreek', 'formeel', 'extern', 'vertrouwelijk']
+const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'betaling', 'veiligheid']
 </script>
+
 <template>
   <section class="container my-5">
     <div class="text-center mb-5">
-      <h1>Praktijk<span class="text-main">informatie</span></h1>
-      <p class="text-muted">Klachtenregeling & Huisregels</p>
+      <h1>{{ t('informatie.title') }}<span class="text-main">{{ t('informatie.highlight') }}</span></h1>
+      <p class="text-muted">{{ t('informatie.subtitle') }}</p>
     </div>
 
     <ul class="nav nav-tabs" role="tablist">
@@ -18,7 +26,7 @@ const activeTab = ref('klachten')
             type="button"
             @click="activeTab = 'klachten'"
         >
-          Klachtenregeling
+          {{ t('informatie.tabs.klachten') }}
         </button>
       </li>
       <li class="nav-item" role="presentation">
@@ -28,100 +36,54 @@ const activeTab = ref('klachten')
             type="button"
             @click="activeTab = 'huisregels'"
         >
-          Huisregels
+          {{ t('informatie.tabs.huisregels') }}
         </button>
       </li>
     </ul>
 
     <div class="p-4 bg-white">
       <div v-if="activeTab === 'klachten'">
-        <h3>Klachtenregeling</h3>
+        <h3>{{ t('informatie.klachten.title') }}</h3>
 
-        <h5 class="mt-4">1. Doel</h5>
-        <p>
-          Wij streven naar hoogwaardige zorg en tevreden cliënten. Toch kan het voorkomen dat u ergens niet tevreden over bent.
-          Wij nemen klachten serieus en zoeken samen naar een oplossing.
-        </p>
-
-        <h5>2. Bespreek uw klacht</h5>
-        <p>
-          Bespreek uw klacht eerst met uw fysiotherapeut. Vaak kan dit direct worden opgelost.
-        </p>
-
-        <h5>3. Formele klacht</h5>
-        <p>
-          Indien nodig kunt u een schriftelijke klacht indienen met uw gegevens, datum en omschrijving, naar <a class="text-main" href="mailto:info@performancefysiotwente.com">info@performancefysiotwente.com</a>
-        </p>
-
-        <h5>4. Externe klachtencommissie</h5>
-        <p>
-          Indien u niet tevreden bent, kunt u terecht bij een onafhankelijke klachtenfunctionaris via uw beroepsorganisatie.
-        </p>
-
-        <h5>5. Vertrouwelijkheid</h5>
-        <p>
-          Alle klachten worden vertrouwelijk behandeld volgens de AVG.
-        </p>
+        <template v-for="key in klachtenSections" :key="key">
+          <h5 class="mt-4">{{ t(`informatie.klachten.sections.${key}.title`) }}</h5>
+          <p v-if="key !== 'formeel'">
+            {{ t(`informatie.klachten.sections.${key}.text`) }}
+          </p>
+          <p v-else>
+            {{ t('informatie.klachten.sections.formeel.text') }}
+            <a class="text-main" href="mailto:info@performancefysiotwente.com">info@performancefysiotwente.com</a>
+          </p>
+        </template>
       </div>
 
       <div v-if="activeTab === 'huisregels'">
-        <h3>Huisregels</h3>
+        <h3>{{ t('informatie.huisregels.title') }}</h3>
 
-        <h5 class="mt-4">1. Algemeen</h5>
-        <ul>
-          <li>Wees 5-10 minuten voor uw afspraak aanwezig</li>
-          <li>Respecteer rust in de praktijk</li>
-          <li>Volg aanwijzingen van medewerkers</li>
-        </ul>
-
-        <h5>2. Afspraken</h5>
-        <ul>
-          <li>Minimaal 24 uur van tevoren annuleren</li>
-          <li>Te late annuleringen kunnen worden gefactureerd</li>
-          <li>Te laat komen kan de behandeltijd verkorten</li>
-        </ul>
-
-        <h5>3. Hygiëne</h5>
-        <ul>
-          <li>Kom schoon naar de behandeling</li>
-          <li>Draag geschikte kleding</li>
-        </ul>
-
-        <h5>4. Privacy & gedrag</h5>
-        <ul>
-          <li>Respecteer andere cliënten</li>
-          <li>Geen foto/video zonder toestemming</li>
-          <li>Gegevens worden vertrouwelijk behandeld</li>
-        </ul>
-
-        <h5>5. Betaling</h5>
-        <ul>
-          <li>Facturen dienen tijdig te worden betaald</li>
-          <li>Controleer vergoeding bij uw zorgverzekeraar</li>
-        </ul>
-
-        <h5>6. Veiligheid</h5>
-        <ul>
-          <li>Volg instructies bij oefeningen</li>
-          <li>Praktijk is niet verantwoordelijk voor verlies/diefstal</li>
-        </ul>
+        <template v-for="key in huisregelsSections" :key="key">
+          <h5 class="mt-4">{{ t(`informatie.huisregels.sections.${key}.title`) }}</h5>
+          <ul>
+            <li v-for="(item, i) in tm(`informatie.huisregels.sections.${key}.items`)" :key="i">
+              {{ item }}
+            </li>
+          </ul>
+        </template>
       </div>
     </div>
   </section>
 </template>
+
 <style scoped>
 .nav-tabs .nav-link {
   border: none;
   padding: 0.6rem 1.25rem;
 }
 
-
 h5 {
   font-size: 1rem;
   letter-spacing: 0.1em;
   color: var(--main);
 }
-
 
 ul {
   list-style: none;

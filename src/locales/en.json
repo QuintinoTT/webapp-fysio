@@ -1,0 +1,100 @@
+{
+  "informatie": {
+    "title": "Practice",
+    "highlight": "information",
+    "subtitle": "Complaints Procedure & House Rules",
+
+    "tabs": {
+      "klachten": "Complaints Procedure",
+      "huisregels": "House Rules"
+    },
+
+    "klachten": {
+      "title": "Complaints Procedure",
+
+      "sections": {
+        "doel": {
+          "title": "1. Purpose",
+          "text": "We strive to provide high-quality care and satisfied clients. However, it may happen that you are not satisfied with something. We take complaints seriously and look for a solution together."
+        },
+
+        "bespreek": {
+          "title": "2. Discuss your complaint",
+          "text": "First discuss your complaint with your physiotherapist. Often this can be resolved directly."
+        },
+
+        "formeel": {
+          "title": "3. Formal complaint",
+          "text": "If necessary, you can submit a written complaint including your details, the date, and a description."
+        },
+
+        "extern": {
+          "title": "4. External complaints committee",
+          "text": "If you are not satisfied, you can contact an independent complaints officer."
+        },
+
+        "vertrouwelijk": {
+          "title": "5. Confidentiality",
+          "text": "All complaints are handled confidentially in accordance with the GDPR."
+        }
+      }
+    },
+
+    "huisregels": {
+      "title": "House Rules",
+
+      "sections": {
+        "algemeen": {
+          "title": "1. General",
+          "items": [
+            "Please arrive 5-10 minutes before your appointment.",
+            "Respect the quiet atmosphere in the practice.",
+            "Follow staff instructions."
+          ]
+        },
+
+        "afspraken": {
+          "title": "2. Appointments",
+          "items": [
+            "Cancel at least 24 hours in advance.",
+            "Late cancellations may be invoiced.",
+            "Arriving late may shorten your treatment time."
+          ]
+        },
+
+        "hygiene": {
+          "title": "3. Hygiene",
+          "items": [
+            "Please arrive clean for your treatment.",
+            "Wear suitable clothing."
+          ]
+        },
+
+        "privacy": {
+          "title": "4. Privacy & conduct",
+          "items": [
+            "Respect other clients.",
+            "No photos/videos without permission.",
+            "Personal data is handled confidentially."
+          ]
+        },
+
+        "betaling": {
+          "title": "5. Payment",
+          "items": [
+            "Invoices must be paid on time.",
+            "Check your reimbursement with your health insurer."
+          ]
+        },
+
+        "veiligheid": {
+          "title": "6. Safety",
+          "items": [
+            "Follow instructions during exercises.",
+            "The practice is not responsible for lost or stolen items."
+          ]
+        }
+      }
+    }
+  }
+}

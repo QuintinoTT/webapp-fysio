@@ -1,3 +1,12 @@
+<!--<script>-->
+<!--import { useI18n } from 'vue-i18n'-->
+
+<!--const { locale } = useI18n()-->
+
+<!--function changeLanguage(lang) {-->
+<!--  locale.value = lang-->
+<!--}-->
+<!--</script>-->
 <template>
   <div class="top-bar d-none d-lg-block">
     <div class="container d-flex justify-content-between align-items-center">
@@ -75,5 +84,3 @@
   width: 100%;
 }
 </style>
-<script setup lang="ts">
-</script>
