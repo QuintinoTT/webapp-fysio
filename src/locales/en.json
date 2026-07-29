@@ -1,48 +1,147 @@
 {
+  "home": {
+    "hero": {
+      "titleLine1": "START",
+      "titleHighlight": "YOUR",
+      "titleLine2": "RECOVERY.",
+      "intro": "No standard treatments. I provide results-oriented physiotherapy and sports rehabilitation for active individuals. Come back stronger than ever.",
+      "ctaPrimary": "Start Your Recovery",
+      "ctaSecondary": "View Approach"
+    },
+
+    "info": {
+      "titleLine1": "NO QUICK FIXES,",
+      "titleLine2": "BUT ADDRESSING THE ROOT CAUSE.",
+      "text": "At Performance Fysio Twente, I do not believe in endless massages without results. I analyze the cause of your complaint, create a clear plan, and actively work on your recovery. So you can achieve your goals.",
+      "items": [
+        "An appointment within 1 week (including evenings)",
+        "High-end exercise facility for optimal rehabilitation",
+        "Contracts with all Dutch health insurers"
+      ],
+      "cta": "Get Fit Again"
+    },
+
+    "behandelingen": {
+      "titlePre": "My",
+      "titleHighlight": "Expertise",
+      "items": [
+        {
+          "behandeling": "Manual Therapy",
+          "omschrijving": "Effective treatment for complex joint and spinal complaints. Immediate improvement in mobility and reduced pain."
+        },
+        {
+          "behandeling": "COPD",
+          "omschrijving": "Effective guidance for shortness of breath and reduced physical capacity. Through targeted training, we work on fitness, strength, and improved daily functioning."
+        },
+        {
+          "behandeling": "Dry Needling",
+          "omschrijving": "A fast and highly effective method for treating muscle tightness (trigger points) that cause radiating pain."
+        },
+        {
+          "behandeling": "Post-Operative Rehabilitation",
+          "omschrijving": "Intensive guidance after surgeries such as knee replacement, hip replacement, or ACL reconstruction for maximum recovery."
+        },
+        {
+          "behandeling": "Medical Taping",
+          "omschrijving": "Support for muscles and joints without limiting freedom of movement. Ideal during sports activities."
+        },
+        {
+          "behandeling": "Physiotherapy Training",
+          "omschrijving": "Personalized training programs focused on recovery, building strength, and improving mobility and physical capacity."
+        }
+      ]
+    },
+
+    "tarieven": {
+      "titlePre": "Our",
+      "titleHighlight": "rates",
+      "tableHeaders": {
+        "behandeling": "Treatment",
+        "tarief": "Rate"
+      },
+      "items": [
+        { "omschrijving": "Physiotherapy session at the practice" },
+        { "omschrijving": "Manual therapy session at the practice" },
+        { "omschrijving": "Group session for specific treatment" },
+        { "omschrijving": "Screening, intake, and assessment" },
+        { "omschrijving": "Intake and assessment after referral" },
+        { "omschrijving": "Additional charge for home treatment" }
+      ]
+    },
+
+    "openingstijden": {
+      "items": [
+        { "dag": "Thursday" },
+        { "dag": "Friday" },
+        { "dag": "Saturday" }
+      ]
+    }
+  },
+
+  "footer": {
+    "behandelingen": {
+      "title": "Treatments"
+    },
+    "openingstijden": {
+      "title": "Opening Hours:",
+      "note1": "Would another day work better?",
+      "note2": "Other days are also possible by arrangement"
+    },
+    "contactFooter": {
+      "title": "Contact Details"
+    },
+    "bottom": {
+      "copyright": "© 2026 Performance Fysio Twente. All rights reserved.",
+      "kvk": "KVK: 42064201",
+      "privacyLink": "Privacy Policy"
+    }
+  },
+
+  "navbar": {
+    "links": {
+      "behandelingen": "Treatments",
+      "tarieven": "Rates",
+      "informatie": "Information",
+      "overMij": "About Me"
+    },
+    "cta": "Make Appointment"
+  },
+
   "informatie": {
     "title": "Practice",
     "highlight": "information",
     "subtitle": "Complaints Procedure & House Rules",
-
     "tabs": {
       "klachten": "Complaints Procedure",
       "huisregels": "House Rules"
     },
-
     "klachten": {
       "title": "Complaints Procedure",
-
       "sections": {
         "doel": {
           "title": "1. Purpose",
           "text": "We strive to provide high-quality care and satisfied clients. However, it may happen that you are not satisfied with something. We take complaints seriously and look for a solution together."
         },
-
         "bespreek": {
           "title": "2. Discuss your complaint",
           "text": "First discuss your complaint with your physiotherapist. Often this can be resolved directly."
         },
-
         "formeel": {
           "title": "3. Formal complaint",
           "text": "If necessary, you can submit a written complaint including your details, the date, and a description."
         },
-
         "extern": {
           "title": "4. External complaints committee",
           "text": "If you are not satisfied, you can contact an independent complaints officer."
         },
-
         "vertrouwelijk": {
           "title": "5. Confidentiality",
           "text": "All complaints are handled confidentially in accordance with the GDPR."
         }
       }
     },
-
     "huisregels": {
       "title": "House Rules",
-
       "sections": {
         "algemeen": {
           "title": "1. General",
@@ -52,7 +151,6 @@
             "Follow staff instructions."
           ]
         },
-
         "afspraken": {
           "title": "2. Appointments",
           "items": [
@@ -61,15 +159,12 @@
             "Arriving late may shorten your treatment time."
           ]
         },
-
         "hygiene": {
           "title": "3. Hygiene",
           "items": [
-            "Please arrive clean for your treatment.",
-            "Wear suitable clothing."
+            "Please arrive clean for your treatment.", "Wear suitable clothing."
           ]
         },
-
         "privacy": {
           "title": "4. Privacy & conduct",
           "items": [
@@ -78,15 +173,12 @@
             "Personal data is handled confidentially."
           ]
         },
-
         "betaling": {
           "title": "5. Payment",
           "items": [
-            "Invoices must be paid on time.",
-            "Check your reimbursement with your health insurer."
+            "Invoices must be paid on time.", "Check your reimbursement with your health insurer."
           ]
         },
-
         "veiligheid": {
           "title": "6. Safety",
           "items": [
@@ -101,47 +193,36 @@
     "eyebrow": "Manual Therapist, MSc.",
     "title": "HELLO, I'M",
     "name": "WOUTER SMOORS",
-
     "stats": [
       {
         "number": "5+",
         "label": "years of experience"
-      },
-      {
+      }, {
         "number": "800+",
         "label": "patients treated"
-      },
-      {
+      }, {
         "number": "5.0★",
         "label": "average rating"
-      },
-      {
+      }, {
         "number": "100%",
         "label": "insurance providers"
       }
     ],
-
     "quote": "Progress doesn't require a perfect plan, only the discipline to keep moving forward.",
     "quoteAuthor": "— Wouter Smoors, MSc Physiotherapy",
-
     "story": {
       "title": "My",
       "highlight": "Story",
-
       "paragraph1": "After graduating in Physiotherapy from Saxion University of Applied Sciences in Enschede, I continued my education with a Master's degree in Manual Therapy at SOMT University in Amersfoort. There I learned to look beyond the location of pain and focus on identifying the underlying cause of a complaint.",
-
       "paragraph2": "I also competed in gymnastics at a high level for many years with Borne '28. My sporting background has greatly influenced the way I view movement, physical load and recovery. I know how important it is to trust your body, especially when pain or injuries limit your performance."
     }
   },
-
   "privacy": {
     "title": "Privacy Policy",
-
     "intro": {
       "p1": "At PerformanceFysioTwente, we place great value on protecting your personal data. In this privacy policy, we explain which personal data we collect, why we process it, and how we protect your data.",
       "p2": "We process personal data solely in accordance with the General Data Protection Regulation (GDPR) and other applicable laws and regulations."
     },
-
     "personalData": {
       "title": "Personal Data We Process",
       "intro": "PerformanceFysioTwente processes personal data when you use our website, contact us, or request an appointment. We may process the following personal data, among others:",
@@ -157,12 +238,10 @@
       ],
       "footer": "We only process personal data that is necessary for the purpose for which it was provided."
     },
-
     "sensitiveData": {
       "title": "Special and/or Sensitive Personal Data",
       "text": "We do not actively request medical data or other special personal data through the website. If you voluntarily provide medical information relevant to your inquiry via a contact form, we process this data solely to answer your request or prepare for a possible treatment. We do not process personal data of individuals under 16 years of age without the consent of a parent or legal guardian."
     },
-
     "processing": {
       "title": "Purpose and Legal Basis for Processing",
       "cards": [
@@ -170,30 +249,25 @@
           "title": "Getting in touch",
           "description": "When you fill out a contact form or send us an email, we use your information to get in touch with you and answer your question.",
           "basis": "Performance of a contract or legitimate interest"
-        },
-        {
+        }, {
           "title": "Requesting an appointment",
           "description": "When you request an appointment, we use your information to contact you and schedule the appointment.",
           "basis": "Performance of a contract"
-        },
-        {
+        }, {
           "title": "Improving our website",
           "description": "We analyze the use of our website to improve its functioning, performance, and usability.",
           "basis": "Legitimate interest or consent"
-        },
-        {
+        }, {
           "title": "Legal obligations",
           "description": "In some cases, we are legally required to retain or provide certain data.",
           "basis": "Legal obligation"
         }
       ]
     },
-
     "automated": {
       "title": "Automated Decision-Making",
       "text": "PerformanceFysioTwente does not make decisions based on automated processing that could have consequences for individuals. No profiles are created and no automated decisions are made without human intervention."
     },
-
     "retention": {
       "title": "Retention Periods",
       "intro": "We do not retain personal data longer than necessary for the purposes for which it was collected:",
@@ -204,35 +278,64 @@
         "Medical records: in accordance with the statutory retention period within healthcare"
       ]
     },
-
     "thirdParties": {
       "title": "Sharing with Third Parties",
       "text": "We never sell your personal data to third parties. We only share personal data when necessary for our services or when legally required to do so. This includes hosting and website providers, email providers, analytics and statistics services, and software providers for scheduling or communication."
     },
-
     "cameras": {
       "title": "Camera Surveillance",
       "text": "Some PerformanceFysioTwente locations may use camera surveillance for the safety of visitors, staff, and property. Footage is used exclusively for security purposes."
     },
-
     "cookies": {
       "title": "Cookies",
       "text": "Our website uses cookies to ensure proper functioning, remember preferences, and gain insight into website usage. Analytical cookies are used to understand how our website is used, with IP addresses anonymized as much as possible."
     },
-
     "rights": {
       "title": "Your Rights",
       "text": "You have the right to access, correct, or delete your personal data, object to processing, withdraw consent, or request data portability. Please contact us for any of these requests."
     },
-
     "security": {
       "title": "Security",
       "text": "PerformanceFysioTwente takes appropriate technical and organizational measures to protect personal data against loss, misuse, unauthorized access, disclosure, or alteration (such as SSL/TLS connections and access restrictions)."
     },
-
     "contact": {
       "title": "Contact",
       "intro": "Do you have questions about this privacy policy? Please get in touch with us:"
+    }
+  },
+  "contact": {
+    "title": "PLAN YOUR",
+    "highlight": "APPOINTMENT",
+    "info": {
+      "address": {
+        "label": "Address",
+        "line1": "Rigtersbleek-Aalten 35",
+        "line2": "7521 RA Enschede"
+      },
+      "phone": {
+        "label": "Telephone"
+      }
+    },
+    "openingHours": {
+      "title": "Opening Hours",
+      "note1": "Would another day suit you better?",
+      "note2": "Other days are possible in consultation"
+    },
+    "form": {
+      "firstName": "First name",
+      "firstNamePlaceholder": "First name",
+      "lastName": "Last name",
+      "lastNamePlaceholder": "Last name",
+      "phone": "Phone",
+      "phonePlaceholder": "06 12345678",
+      "email": "Email",
+      "emailPlaceholder": "naam{'@'}email.nl",
+      "complaint": "Complaint",
+      "complaintPlaceholder": "Briefly describe your complaint...",
+      "agree": "I agree to the",
+      "privacyPolicy": "privacy policy",
+      "sending": "Sending...",
+      "submit": "Request appointment →"
     }
   }
 }

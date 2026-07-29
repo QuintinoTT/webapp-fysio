@@ -1,20 +1,17 @@
-<!--<script>-->
-<!--import { useI18n } from 'vue-i18n'-->
+<script setup>
+import { useI18n } from 'vue-i18n'
 
-<!--const { locale } = useI18n()-->
+const { t } = useI18n()
+</script>
 
-<!--function changeLanguage(lang) {-->
-<!--  locale.value = lang-->
-<!--}-->
-<!--</script>-->
 <template>
   <div class="top-bar d-none d-lg-block">
     <div class="container d-flex justify-content-between align-items-center">
       <div>
-        <i class="bi bi-geo-alt-fill me-2 text-main"></i> Rigtersbleek-Aalten 35, 7521 RA Enschede
+        <i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ t('navbar.topBar.address') }}
       </div>
       <div class="d-flex gap-4">
-        <a href="tel:06 27500183"><i class="bi bi-telephone-fill me-2 text-main"></i> 06 27500183</a>
+        <a href="tel:0627500183"><i class="bi bi-telephone-fill me-2 text-main"></i>06 27500183</a>
         <a href="mailto:info@performancefysiotwente.com"><i class="bi bi-envelope-fill me-2 text-main"></i>info@performancefysiotwente.com</a>
       </div>
     </div>
@@ -25,22 +22,23 @@
       <RouterLink to="/"><img src="@/assets/logoPFT-trimmed.png" height="60" alt="logo"></RouterLink>
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
         <li class="nav-item">
-          <RouterLink class="nav-link" to="/#behandelingen">Behandelingen</RouterLink>
+          <RouterLink class="nav-link" to="/#behandelingen">{{ t('navbar.links.behandelingen') }}</RouterLink>
         </li>
         <li class="nav-item">
-          <RouterLink class="nav-link" to="/#tarieven">Tarieven</RouterLink>
+          <RouterLink class="nav-link" to="/#tarieven">{{ t('navbar.links.tarieven') }}</RouterLink>
         </li>
         <li class="nav-item">
-          <RouterLink class="nav-link" to="/informatie">Informatie</RouterLink>
+          <RouterLink class="nav-link" to="/informatie">{{ t('navbar.links.informatie') }}</RouterLink>
         </li>
         <li class="nav-item">
-          <RouterLink class="nav-link" to="/overmij">Over Mij</RouterLink>
+          <RouterLink class="nav-link" to="/overmij">{{ t('navbar.links.overMij') }}</RouterLink>
         </li>
       </ul>
-      <RouterLink class="btn btn-brand" to="/contact">Maak Afspraak</RouterLink>
+      <RouterLink class="btn btn-brand" to="/contact">{{ t('navbar.cta') }}</RouterLink>
     </div>
   </nav>
 </template>
+
 <style>
 .top-bar {
   background-color: var(--brand-dark);

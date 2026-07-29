@@ -1,39 +1,46 @@
-<script>
-import { behandelingen } from "@/data/behandelingen.js";
-import {useFlyInAnimation} from "@/data/scripts.js";
-export default {
-  setup() {
-    useFlyInAnimation()
-  },
-  data() {
-    return {
-      name: "Behandelingen",
-      behandelingen
-    };
-  }
-};
+<script setup>
+import { computed } from 'vue'
+import { useI18n } from 'vue-i18n'
+import { behandelingen as behandelingenData } from "@/data/behandelingen.js"
+import { useFlyInAnimation } from "@/data/scripts.js"
+
+useFlyInAnimation()
+
+const { t, tm } = useI18n()
+
+const behandelingen = computed(() =>
+    tm('home.behandelingen.items').map((item, i) => ({
+      icon: behandelingenData[i].icon,
+      behandeling: item.behandeling,
+      omschrijving: item.omschrijving,
+    }))
+)
 </script>
+
 <template>
   <section id="behandelingen" class="py-5 my-4">
-  <div class="container">
-    <div class="row mb-5">
-      <div class="col-lg-8">
-        <h2 class="section-title">Mijn<span>Expertise</span></h2>
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col-lg-8">
+          <h2 class="section-title">
+            {{ t('home.behandelingen.titlePre') }}<span>{{ t('home.behandelingen.titleHighlight') }}</span>
+          </h2>
+        </div>
       </div>
-    </div>
 
-    <div class="row g-4">
-      <div v-for="(item, i) in behandelingen" :key="i" class="col-md-6 col-lg-4">
-        <div class="service-card" :class="i >= 3 ? 'anim-fly-right' : 'anim-fly-left'" :style="{ '--delay': 0.2 + 's' }">
-          <i class="service-icon" :class="item.icon"></i>
-          <h5>{{ item.behandeling }}</h5>
-          <p>{{ item.omschrijving }}</p>
+      <div class="row g-4">
+        <div v-for="(item, i) in behandelingen" :key="i" class="col-md-6 col-lg-4">
+          <div class="service-card" :class="i >= 3 ? 'anim-fly-right' : 'anim-fly-left'" :style="{ '--delay': 0.2 + 's' }">
+            <i class="service-icon" :class="item.icon"></i>
+            <h5>{{ item.behandeling }}</h5>
+            <p>{{ item.omschrijving }}</p>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 </template>
+
 <style>
 #behandelingen {
   overflow: hidden;
