@@ -1,58 +1,22 @@
-<script>
-import { behandelingen } from "@/data/behandelingen.js";
+<script setup>
+import { useI18n } from "vue-i18n";
 import { useFlyInAnimation } from "@/data/scripts.js";
-export default {
-  setup() {
-    useFlyInAnimation();
-  },
-  name: 'OverMij',
-  data() {
-    return {
-      behandelingen,
-      stats: [
-        { number: '5+', label: 'jaar ervaring' },
-        { number: '800+', label: 'behandelde patiënten' },
-        { number: '5.0★', label: 'gemiddelde beoordeling' },
-        { number: '100%', label: 'zorgverzekeraars' },
-      ],
-      opleidingen: [
-        { jaar: '2020', titel: 'Bachelor Fysiotherapie', instelling: 'Saxion Hogeschool Enschede' },
-        { jaar: '2026', titel: 'Manueel Therapeut (MSc)', instelling: 'SOMT University of Physiotherapy' },
-      ],
-      werkwijze: [
-        {
-          icon: 'bi bi-clipboard2-pulse',
-          titel: 'Intake & Analyse',
-          omschrijving: 'Een uitgebreide intake waarbij ik niet alleen de klacht, maar ook de oorzaak in kaart breng.',
-        },
-        {
-          icon: 'bi bi-map',
-          titel: 'Behandelplan',
-          omschrijving: 'Een helder, persoonlijk plan met concrete doelen en een realistisch tijdpad.',
-        },
-        {
-          icon: 'bi bi-activity',
-          titel: 'Actief Herstel',
-          omschrijving: 'Gerichte behandelingen in onze oefenzaal, afgestemd op jouw situatie.',
-        },
-        {
-          icon: 'bi bi-shield-check',
-          titel: 'Terugvalpreventie',
-          omschrijving: 'Ik zorg dat je niet alleen herstelt, maar ook weet hoe je klachten voorkomt.',
-        },
-      ],
-    };
-  },
-};
+
+useFlyInAnimation()
+
+const { t, tm } = useI18n();
+const stats = tm("overMij.stats")
 </script>
 <template>
     <section class="overmij-hero">
       <div class="container">
         <div class="row align-items-center">
           <div class="col-lg-6 mb-5 mb-lg-0">
-            <p class="overmij-eyebrow">Manueel Therapeut, MSc.</p>
+            <p class="overmij-eyebrow">{{ t('overMij.eyebrow') }}</p>
             <h1 class="overmij-hero-title anim-fly-left">
-              HALLO, IK BEN<br><span class="text-main">WOUTER SMOORS</span>
+              {{ t('overMij.title') }}
+              <br>
+              <span class="text-main">{{ t('overMij.name') }}</span>
             </h1>
           </div>
           <div class="col-lg-5 offset-lg-1">
@@ -84,19 +48,18 @@ export default {
         <div class="row align-items-center g-5">
           <div class="col-lg-5">
             <div class="verhaal-quote-block anim-fly-left">
-              <p class="verhaal-quote">"Vooruitgang vraagt geen perfect plan, maar wel de discipline om te blijven bouwen."</p>
-              <span class="verhaal-quote-attr">— Wouter Smoors, MSc Fysiotherapie</span>
+              <p class="verhaal-quote">"{{ t('overMij.quote') }}"</p>
+              <span class="verhaal-quote-attr">{{ t('overMij.quoteAuthor') }}</span>
             </div>
           </div>
           <div class="col-lg-6 offset-lg-1">
-            <h2 class="section-title">Mijn<span>Verhaal</span></h2>
+            <h2 class="section-title">{{ t('overMij.story.title') }}<span>{{ t('overMij.story.highlight') }}</span></h2>
             <p class="verhaal-body">
-              Na mijn studie Fysiotherapie aan de Saxion Hogeschool in Enschede heb ik mijn kennis verder verdiept met de master Manuele Therapie aan SOMT University in Amersfoort.
-              Daar heb ik geleerd om verder te kijken dan alleen de plek waar iemand pijn heeft, en vooral te zoeken naar de oorzaak achter de klacht.
+              {{ t('overMij.story.paragraph1') }}
             </p>
+
             <p class="verhaal-body">
-              Daarnaast heb ik jarenlang op hoogniveau geturnd bij Borne' 28. Die sportieve achtergrond heeft mijn kijk op bewegen, belasting en herstel sterk gevormd.
-              Ik weer hoe belangrijk vertrouwen in je lichaam is, zeker wanneer pijn of blessures je beperken.
+              {{ t('overMij.story.paragraph2') }}
             </p>
           </div>
         </div>

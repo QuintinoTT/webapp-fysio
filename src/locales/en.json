@@ -96,5 +96,143 @@
         }
       }
     }
+  },
+  "overMij": {
+    "eyebrow": "Manual Therapist, MSc.",
+    "title": "HELLO, I'M",
+    "name": "WOUTER SMOORS",
+
+    "stats": [
+      {
+        "number": "5+",
+        "label": "years of experience"
+      },
+      {
+        "number": "800+",
+        "label": "patients treated"
+      },
+      {
+        "number": "5.0★",
+        "label": "average rating"
+      },
+      {
+        "number": "100%",
+        "label": "insurance providers"
+      }
+    ],
+
+    "quote": "Progress doesn't require a perfect plan, only the discipline to keep moving forward.",
+    "quoteAuthor": "— Wouter Smoors, MSc Physiotherapy",
+
+    "story": {
+      "title": "My",
+      "highlight": "Story",
+
+      "paragraph1": "After graduating in Physiotherapy from Saxion University of Applied Sciences in Enschede, I continued my education with a Master's degree in Manual Therapy at SOMT University in Amersfoort. There I learned to look beyond the location of pain and focus on identifying the underlying cause of a complaint.",
+
+      "paragraph2": "I also competed in gymnastics at a high level for many years with Borne '28. My sporting background has greatly influenced the way I view movement, physical load and recovery. I know how important it is to trust your body, especially when pain or injuries limit your performance."
+    }
+  },
+
+  "privacy": {
+    "title": "Privacy Policy",
+
+    "intro": {
+      "p1": "At PerformanceFysioTwente, we place great value on protecting your personal data. In this privacy policy, we explain which personal data we collect, why we process it, and how we protect your data.",
+      "p2": "We process personal data solely in accordance with the General Data Protection Regulation (GDPR) and other applicable laws and regulations."
+    },
+
+    "personalData": {
+      "title": "Personal Data We Process",
+      "intro": "PerformanceFysioTwente processes personal data when you use our website, contact us, or request an appointment. We may process the following personal data, among others:",
+      "items": [
+        "First and last name",
+        "Phone number",
+        "Email address",
+        "Address details (if provided)",
+        "Information you enter in contact or request forms",
+        "IP address",
+        "Browser and device information",
+        "Data about your activity on our website"
+      ],
+      "footer": "We only process personal data that is necessary for the purpose for which it was provided."
+    },
+
+    "sensitiveData": {
+      "title": "Special and/or Sensitive Personal Data",
+      "text": "We do not actively request medical data or other special personal data through the website. If you voluntarily provide medical information relevant to your inquiry via a contact form, we process this data solely to answer your request or prepare for a possible treatment. We do not process personal data of individuals under 16 years of age without the consent of a parent or legal guardian."
+    },
+
+    "processing": {
+      "title": "Purpose and Legal Basis for Processing",
+      "cards": [
+        {
+          "title": "Getting in touch",
+          "description": "When you fill out a contact form or send us an email, we use your information to get in touch with you and answer your question.",
+          "basis": "Performance of a contract or legitimate interest"
+        },
+        {
+          "title": "Requesting an appointment",
+          "description": "When you request an appointment, we use your information to contact you and schedule the appointment.",
+          "basis": "Performance of a contract"
+        },
+        {
+          "title": "Improving our website",
+          "description": "We analyze the use of our website to improve its functioning, performance, and usability.",
+          "basis": "Legitimate interest or consent"
+        },
+        {
+          "title": "Legal obligations",
+          "description": "In some cases, we are legally required to retain or provide certain data.",
+          "basis": "Legal obligation"
+        }
+      ]
+    },
+
+    "automated": {
+      "title": "Automated Decision-Making",
+      "text": "PerformanceFysioTwente does not make decisions based on automated processing that could have consequences for individuals. No profiles are created and no automated decisions are made without human intervention."
+    },
+
+    "retention": {
+      "title": "Retention Periods",
+      "intro": "We do not retain personal data longer than necessary for the purposes for which it was collected:",
+      "items": [
+        "Contact requests: a maximum of 2 years after handling",
+        "Website analytics: a maximum of 26 months",
+        "Administrative data: in accordance with statutory retention periods",
+        "Medical records: in accordance with the statutory retention period within healthcare"
+      ]
+    },
+
+    "thirdParties": {
+      "title": "Sharing with Third Parties",
+      "text": "We never sell your personal data to third parties. We only share personal data when necessary for our services or when legally required to do so. This includes hosting and website providers, email providers, analytics and statistics services, and software providers for scheduling or communication."
+    },
+
+    "cameras": {
+      "title": "Camera Surveillance",
+      "text": "Some PerformanceFysioTwente locations may use camera surveillance for the safety of visitors, staff, and property. Footage is used exclusively for security purposes."
+    },
+
+    "cookies": {
+      "title": "Cookies",
+      "text": "Our website uses cookies to ensure proper functioning, remember preferences, and gain insight into website usage. Analytical cookies are used to understand how our website is used, with IP addresses anonymized as much as possible."
+    },
+
+    "rights": {
+      "title": "Your Rights",
+      "text": "You have the right to access, correct, or delete your personal data, object to processing, withdraw consent, or request data portability. Please contact us for any of these requests."
+    },
+
+    "security": {
+      "title": "Security",
+      "text": "PerformanceFysioTwente takes appropriate technical and organizational measures to protect personal data against loss, misuse, unauthorized access, disclosure, or alteration (such as SSL/TLS connections and access restrictions)."
+    },
+
+    "contact": {
+      "title": "Contact",
+      "intro": "Do you have questions about this privacy policy? Please get in touch with us:"
+    }
   }
 }

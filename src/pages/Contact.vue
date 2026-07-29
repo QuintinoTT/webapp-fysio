@@ -3,9 +3,15 @@ import { behandelingen } from "@/data/behandelingen";
 import emailjs from "@emailjs/browser";
 import {openingstijden} from "@/data/openingstijden.js";
 
+import { useI18n } from "vue-i18n";
+
+
 import DOMPurify from "dompurify";
 
 export default {
+  setup() {
+    const { t, tm } = useI18n();
+  },
   data() {
     return {
       name: "Behandelingen",

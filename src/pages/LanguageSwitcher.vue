@@ -13,7 +13,7 @@ function setLocale(lang) {
 <template>
   <div class="dropdown lang-switcher">
     <button
-        class="btn btn-outline-secondary dropdown-toggle shadow"
+        class="btn dropdown-toggle shadow"
         type="button"
         data-bs-toggle="dropdown"
         aria-expanded="false"

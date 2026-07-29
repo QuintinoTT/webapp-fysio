@@ -6,7 +6,6 @@ const { t, tm } = useI18n()
 
 const activeTab = ref('klachten')
 
-// section keys, in display order
 const klachtenSections = ['doel', 'bespreek', 'formeel', 'extern', 'vertrouwelijk']
 const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'betaling', 'veiligheid']
 </script>
@@ -47,13 +46,15 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
 
         <template v-for="key in klachtenSections" :key="key">
           <h5 class="mt-4">{{ t(`informatie.klachten.sections.${key}.title`) }}</h5>
-          <p v-if="key !== 'formeel'">
-            {{ t(`informatie.klachten.sections.${key}.text`) }}
-          </p>
-          <p v-else>
-            {{ t('informatie.klachten.sections.formeel.text') }}
-            <a class="text-main" href="mailto:info@performancefysiotwente.com">info@performancefysiotwente.com</a>
-          </p>
+          <ul>
+            <li v-if="key !== 'formeel'">
+              {{ t(`informatie.klachten.sections.${key}.text`) }}
+            </li>
+            <li v-else>
+              {{ t('informatie.klachten.sections.formeel.text') }}
+              <a class="text-main" href="mailto:info@performancefysiotwente.com">info@performancefysiotwente.com</a>
+            </li>
+          </ul>
         </template>
       </div>
 
