@@ -91,8 +91,6 @@ export default {
             <span>{{ tijd.dag }}:</span>
             <span>{{ tijd.openingstijd }}</span>
           </div>
-          <hr>
-          <p class="info-lbl">Komt een andere dag beter uit? <br> In overleg zijn andere dagen ook mogelijk</p>
         </div>
 
         <div class="col-lg-8 d-flex flex-column" data-r data-d="1">

@@ -29,8 +29,6 @@ export default {
           <div v-for="tijd in openingstijden">
             <p class="footer-link">{{tijd.dag}}: {{tijd.openingstijd}}</p>
           </div>
-          <hr>
-          <p>Komt een andere dag beter uit? <br> In overleg zijn andere dagen ook mogelijk</p>
         </div>
 
         <div class="col-lg-4">
