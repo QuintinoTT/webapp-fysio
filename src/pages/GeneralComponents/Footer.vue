@@ -7,10 +7,10 @@ const { t, tm } = useI18n()
 
 const currentYear = new Date().getFullYear()
 
-const behandelingen = computed(() => tm('home.behandelingen.items'))
+const behandelingen = computed(() => tm('treatments.items'))
 
 const openingstijden = computed(() =>
-    tm('home.openingstijden.items').map((item, i) => ({
+    tm('common.openingstijden.items').map((item, i) => ({
       dag: item.dag,
       openingstijd: openingstijdenData[i].openingstijd,
     }))
@@ -23,23 +23,23 @@ const openingstijden = computed(() =>
       <div class="row gy-4">
 
         <div class="col-lg-4">
-          <h5>{{ t('footer.behandelingen.title') }}</h5>
+          <h5>{{ t('common.footer.behandelingen.title') }}</h5>
           <div v-for="(item, i) in behandelingen" :key="i">
             <RouterLink to="/" class="footer-link">{{ item.behandeling }}</RouterLink>
           </div>
         </div>
 
         <div class="col-lg-4">
-          <h5>{{ t('footer.openingstijden.title') }}</h5>
+          <h5>{{ t('common.footer.openingstijden.title') }}</h5>
           <div v-for="(tijd, i) in openingstijden" :key="i">
             <p class="footer-link">{{ tijd.dag }}: {{ tijd.openingstijd }}</p>
           </div>
           <hr>
-          <p>{{ t('footer.openingstijden.note1') }} <br> {{ t('footer.openingstijden.note2') }}</p>
+          <p>{{ t('common.footer.openingstijden.note1') }} <br> {{ t('common.footer.openingstijden.note2') }}</p>
         </div>
 
         <div class="col-lg-4">
-          <h5>{{ t('footer.contactFooter.title') }}</h5>
+          <h5>{{ t('common.footer.contactFooter.title') }}</h5>
           <p class="mb-2"><i class="bi bi-geo-alt-fill text-main me-2"></i>Rigtersbleek-Aalten 35<br><span class="ms-4">7521 RA Enschede </span></p>
           <p class="mb-2"><i class="bi bi-telephone-fill text-main me-2"></i>06 27500183</p>
           <p class="mb-4"><i class="bi bi-envelope-fill text-main me-2"></i> info@performancefysiotwente.com</p>
@@ -48,14 +48,14 @@ const openingstijden = computed(() =>
 
       <div class="row mt-5 pt-4 border-top border-secondary">
         <div class="col-md-4 text-start text-md-start mb-3 mb-md-0">
-          <small>{{ t('footer.bottom.copyright', { year: currentYear }) }}</small>
+          <small>{{ t('common.footer.bottom.copyright', { year: currentYear }) }}</small>
         </div>
         <div class="col-md-4 text-center">
-          <small>{{ t('footer.bottom.kvk') }}</small>
+          <small>{{ t('common.footer.bottom.kvk', { kvk: t('common.siteData.kvk') }) }}</small>
         </div>
         <div class="col-md-4 text-end">
           <small>
-            <RouterLink to="/privacy" class="footer-link">{{ t('footer.bottom.privacyLink') }}</RouterLink>
+            <RouterLink to="/privacy" class="footer-link">{{ t('common.footer.bottom.privacyLink') }}</RouterLink>
           </small>
         </div>
       </div>

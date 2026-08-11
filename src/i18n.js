@@ -8,8 +8,8 @@ function loadMessages() {
     for (const path in modules) {
         const match = path.match(/\.\/locales\/([^/]+)\/([^/]+)\.json$/)
         if (!match) continue
-
         const [, locale, namespace] = match
+
         messages[locale] = messages[locale] || {}
         messages[locale][namespace] = modules[path].default
     }

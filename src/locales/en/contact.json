@@ -1,1 +1,21 @@
+{
+  "title": "PLAN UW",
+  "highlight": "AFSPRAAK",
+
+
+  "form": {
+    "firstName": "Voornaam",
+    "firstNamePlaceholder": "Voornaam",
+    "lastName": "Achternaam",
+    "lastNamePlaceholder": "Achternaam",
+    "email": "E-mail",
+    "emailPlaceholder": "naam{'@'}email.nl",
+    "complaint": "Klacht",
+    "complaintPlaceholder": "Beschrijf uw klacht in het kort...",
+    "agree": "Akkoord met",
+    "privacyPolicy": "privacyverklaring",
+    "sending": "Verzenden...",
+    "submit": "Afspraak aanvragen →"
+  }
+}
 
