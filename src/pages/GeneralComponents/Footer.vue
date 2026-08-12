@@ -1,20 +1,24 @@
 <script setup>
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { openingstijden as openingstijdenData } from "@/data/openingstijden.js"
 
 const { t, tm } = useI18n()
 
 const currentYear = new Date().getFullYear()
 
-const behandelingen = computed(() => tm('treatments.items'))
-
 const openingstijden = computed(() =>
-    tm('common.openingstijden.items').map((item, i) => ({
+    tm('common.openingstijden.items').map(item => ({
       dag: item.dag,
-      openingstijd: openingstijdenData[i].openingstijd,
+      openingstijd: item.tijd,
     }))
 )
+
+const behandelingen = computed(() =>
+    tm('treatments.behandelingen').map(item => ({
+      behandeling: item.behandeling
+    }))
+)
+
 </script>
 
 <template>
@@ -30,12 +34,10 @@ const openingstijden = computed(() =>
         </div>
 
         <div class="col-lg-4">
-          <h5>{{ t('common.footer.openingstijden.title') }}</h5>
+          <h5>{{ t('common.openingstijden.title') }}</h5>
           <div v-for="(tijd, i) in openingstijden" :key="i">
             <p class="footer-link">{{ tijd.dag }}: {{ tijd.openingstijd }}</p>
           </div>
-          <hr>
-          <p>{{ t('common.footer.openingstijden.note1') }} <br> {{ t('common.footer.openingstijden.note2') }}</p>
         </div>
 
         <div class="col-lg-4">
@@ -51,7 +53,7 @@ const openingstijden = computed(() =>
           <small>{{ t('common.footer.bottom.copyright', { year: currentYear }) }}</small>
         </div>
         <div class="col-md-4 text-center">
-          <small>{{ t('common.footer.bottom.kvk', { kvk: t('common.siteData.kvk') }) }}</small>
+          <small>KVK: {{ t('common.siteData.kvk') }}</small>
         </div>
         <div class="col-md-4 text-end">
           <small>

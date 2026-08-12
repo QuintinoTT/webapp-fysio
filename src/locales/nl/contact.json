@@ -1,7 +1,9 @@
 {
     "title": "PLAN UW",
     "highlight": "AFSPRAAK",
-
+    "phoneLabel": "telefoon",
+    "phonePlaceholder": "06 12345678",
+    "adresLabel": "adres",
 
     "form": {
       "firstName": "Voornaam",

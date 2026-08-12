@@ -1,7 +1,6 @@
 <script setup>
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { behandelingen as behandelingenData } from "@/data/behandelingen.js"
 import { useFlyInAnimation } from "@/data/scripts.js"
 
 useFlyInAnimation()
@@ -9,12 +8,13 @@ useFlyInAnimation()
 const { t, tm } = useI18n()
 
 const behandelingen = computed(() =>
-    tm('home.behandelingen.items').map((item, i) => ({
-      icon: behandelingenData[i].icon,
+    tm('treatments.behandelingen').map(item => ({
+      icon: item.icon,
       behandeling: item.behandeling,
       omschrijving: item.omschrijving,
     }))
 )
+
 </script>
 
 <template>

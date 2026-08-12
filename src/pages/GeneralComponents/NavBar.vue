@@ -8,7 +8,7 @@ const { t } = useI18n()
   <div class="top-bar d-none d-lg-block">
     <div class="container d-flex justify-content-between align-items-center">
       <div>
-        <i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ t('navbar.topBar.address') }}
+        <i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ t('common.siteData.address.street') }}, {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}
       </div>
       <div class="d-flex gap-4">
         <a href="tel:0627500183"><i class="bi bi-telephone-fill me-2 text-main"></i>06 27500183</a>
@@ -22,19 +22,19 @@ const { t } = useI18n()
       <RouterLink to="/"><img src="@/assets/logoPFT-trimmed.png" height="60" alt="logo"></RouterLink>
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
         <li class="nav-item">
-          <RouterLink class="nav-link" to="/#behandelingen">{{ t('navbar.links.behandelingen') }}</RouterLink>
+          <RouterLink class="nav-link" to="/#behandelingen">{{ t('common.navbar.links.behandelingen') }}</RouterLink>
         </li>
         <li class="nav-item">
-          <RouterLink class="nav-link" to="/#tarieven">{{ t('navbar.links.tarieven') }}</RouterLink>
+          <RouterLink class="nav-link" to="/#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
         </li>
         <li class="nav-item">
-          <RouterLink class="nav-link" to="/informatie">{{ t('navbar.links.informatie') }}</RouterLink>
+          <RouterLink class="nav-link" to="/informatie">{{ t('common.navbar.links.informatie') }}</RouterLink>
         </li>
         <li class="nav-item">
-          <RouterLink class="nav-link" to="/overmij">{{ t('navbar.links.overMij') }}</RouterLink>
+          <RouterLink class="nav-link" to="/overmij">{{ t('common.navbar.links.overMij') }}</RouterLink>
         </li>
       </ul>
-      <RouterLink class="btn btn-brand" to="/contact">{{ t('navbar.cta') }}</RouterLink>
+      <RouterLink class="btn btn-brand" to="/contact">{{ t('common.navbar.cta') }}</RouterLink>
     </div>
   </nav>
 </template>

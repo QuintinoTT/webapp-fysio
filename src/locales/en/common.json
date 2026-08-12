@@ -10,7 +10,7 @@
       "country": "Nederland"
     },
     "phone": "06 27500183",
-    "email": "info@performancefysiotwente.com",
+    "email": "info{'@'}performancefysiotwente.com",
     "kvk": "42064201"
   },
 
@@ -23,7 +23,8 @@
     },
     "bottom": {
       "copyright": "© 2026 Performance Fysio Twente. Alle rechten voorbehouden.",
-      "privacyLink": "Privacybeleid"
+      "privacyLink": "Privacybeleid",
+      "kvk": "kvk"
     }
   },
 
@@ -38,30 +39,31 @@
   },
 
   "openingstijden": {
+    "title": "openingstijden",
     "items": [
       {
         "dag": "maandag",
-        "tijd":  "09:00 - 21:00 "
+        "tijd":  "09:00 - 21:00"
       },
       {
         "dag": "dinsdag",
-        "tijd":  "09:00 - 21:00 "
+        "tijd":  "09:00 - 21:00"
       },
       {
         "dag": "woensdag",
-        "tijd":  "09:00 - 21:00 "
+        "tijd":  "09:00 - 21:00"
       },
       {
         "dag": "donderdag",
-        "tijd":  "09:00 - 21:00 "
+        "tijd":  "09:00 - 21:00"
       },
       {
         "dag": "vrijdag",
-        "tijd":  "09:00 - 21:00 "
+        "tijd":  "09:00 - 21:00"
       },
       {
         "dag": "zaterdag",
-        "tijd":  "09:00 - 21:00 "
+        "tijd":  "09:00 - 21:00"
       }
     ]
   }

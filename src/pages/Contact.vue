@@ -1,22 +1,30 @@
 <script setup>
 import { useI18n } from "vue-i18n";
+import {computed} from "vue";
 
-const { t } = useI18n();
+const { t, tm } = useI18n()
+
+const openingstijden = computed(() =>
+    tm('common.openingstijden.items').map(item => ({
+      dag: item.dag,
+      openingstijd: item.tijd,
+    }))
+)
 </script>
 <script>
 import { behandelingen } from "@/data/behandelingen.js";
 import emailjs from "@emailjs/browser";
-import { openingstijden } from "@/data/openingstijden.js";
 
 import { useI18n } from "vue-i18n";
 import DOMPurify from "dompurify";
+import {computed} from "vue";
+
 
 export default {
   data() {
     return {
       name: "Behandelingen",
       behandelingen,
-      openingstijden,
 
       formData: {
         voornaam: '',
@@ -99,10 +107,10 @@ export default {
           <div class="info-row">
             <i class="bi bi-geo-alt-fill info-icon"></i>
             <div>
-              <div class="info-lbl">{{ t('contact.info.address.label') }}</div>
+              <div class="info-lbl">{{ t('contact.adresLabel') }}</div>
               <div class="info-val">
-                {{ t('contact.info.address.line1') }}<br>
-                {{ t('contact.info.address.line2') }}
+                {{ t('common.siteData.address.street') }}<br>
+                {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}
               </div>
             </div>
           </div>
@@ -110,10 +118,10 @@ export default {
           <div class="info-row">
             <i class="bi bi-telephone-fill info-icon"></i>
             <div>
-              <div class="info-lbl">{{ t('contact.info.phone.label') }}</div>
+              <div class="info-lbl">{{ t('contact.phoneLabel') }}</div>
               <div class="info-val">
                 <a href="tel:0627500183">
-                  06 27500183
+                  {{ t('common.siteData.phone') }}
                 </a>
               </div>
             </div>
@@ -125,7 +133,7 @@ export default {
               <div class="info-lbl">EMAIL</div>
               <div class="info-val">
                 <a href="mailto:info@performancefysiotwente.com">
-                  info@performancefysiotwente.com
+                  {{ t('common.siteData.email') }}
                 </a>
               </div>
             </div>
@@ -136,7 +144,7 @@ export default {
           <p
               style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-bottom:.8rem"
           >
-            {{ t('contact.openingHours.title') }}
+            {{ t('common.openingstijden.title') }}
           </p>
 
           <div
@@ -147,16 +155,7 @@ export default {
             <span>{{ tijd.dag }}:</span>
             <span>{{ tijd.openingstijd }}</span>
           </div>
-
-          <hr>
-
-          <p class="info-lbl">
-            {{ t('contact.openingHours.note1') }}<br>
-            {{ t('contact.openingHours.note2') }}
-          </p>
-
         </div>
-
         <div class="col-lg-8 d-flex flex-column" data-r data-d="1">
 
           <form
@@ -198,7 +197,7 @@ export default {
 
               <div class="col-md-6">
                 <label class="contact-label">
-                  {{ t('contact.form.phone') }}
+                  {{ t('contact.phoneLabel') }}
                 </label>
 
                 <input
@@ -206,7 +205,7 @@ export default {
                     pattern="[0-9\s\+\-]{10,15}"
                     v-model="formData.telefoon"
                     class="contact-input"
-                    :placeholder="t('contact.form.phonePlaceholder')"
+                    :placeholder="t('contact.phonePlaceholder')"
                     required
                 />
               </div>

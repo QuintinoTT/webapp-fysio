@@ -10,7 +10,7 @@
       "country": "Nederland"
     },
     "phone": "06 27500183",
-    "email": "info@performancefysiotwente.com",
+    "email": "info{'@'}performancefysiotwente.com",
     "kvk": "42064201"
   },
 
@@ -38,6 +38,7 @@
   },
 
   "openingstijden": {
+    "title": "openingstijden",
     "items": [
       {
         "dag": "maandag",

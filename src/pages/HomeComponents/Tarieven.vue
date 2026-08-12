@@ -4,19 +4,10 @@ import { useI18n } from 'vue-i18n'
 
 const { t, tm, locale } = useI18n()
 
-const tarievenData = [
-  { tarief: 47.80 },
-  { tarief: 58.80 },
-  { tarief: 42.50 },
-  { tarief: 58.80 },
-  { tarief: 58.80 },
-  { tarief: 18.40 },
-]
-
 const tarieven = computed(() =>
-    tm('home.tarieven.items').map((item, i) => ({
+    tm('pricing.items').map((item) => ({
       omschrijving: item.omschrijving,
-      tarief: tarievenData[i].tarief,
+      tarief: item.price,
     }))
 )
 
@@ -33,14 +24,14 @@ function formatTarief(bedrag) {
   <section id="tarieven" class="tarieven-section">
     <div class="container">
       <h2 class="section-title">
-        {{ t('home.tarieven.titlePre') }}<span style="color: var(--main)">{{ t('home.tarieven.titleHighlight') }}</span>
+        {{ t('pricing.titlePre') }}<span style="color: var(--main)">{{ t('pricing.titleHighlight') }}</span>
       </h2>
       <div class="tarieven-card mt-4">
         <table class="table tarieven-table">
           <thead>
           <tr>
-            <th><h6>{{ t('home.tarieven.tableHeaders.behandeling') }}</h6></th>
-            <th class="text-end"><h6>{{ t('home.tarieven.tableHeaders.tarief') }}</h6></th>
+            <th><h6>{{ t('pricing.tableHeaderBehandeling') }}</h6></th>
+            <th class="text-end"><h6>{{ t('pricing.tableHeaderPrice') }}</h6></th>
           </tr>
           </thead>
           <tbody>
