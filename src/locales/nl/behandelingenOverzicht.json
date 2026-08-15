@@ -1,0 +1,10 @@
+{
+  "title": "Onze behandelingen",
+  "subtitle": "Ontdek onze zes behandelingen en lees welke aanpak het beste bij uw klachten past.",
+  "readMore": "Meer informatie",
+  "notFound": {
+    "title": "Behandeling niet gevonden",
+    "text": "Deze behandeling bestaat niet of is verplaatst.",
+    "back": "Bekijk alle behandelingen"
+  }
+}

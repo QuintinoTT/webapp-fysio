@@ -22,7 +22,7 @@ const { t } = useI18n()
       <RouterLink to="/"><img src="@/assets/logoPFT-trimmed.png" height="60" alt="logo"></RouterLink>
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
         <li class="nav-item">
-          <RouterLink class="nav-link" to="/#behandelingen">{{ t('common.navbar.links.behandelingen') }}</RouterLink>
+          <RouterLink class="nav-link" to="/behandelingen">{{ t('common.navbar.links.behandelingen') }}</RouterLink>
         </li>
         <li class="nav-item">
           <RouterLink class="nav-link" to="/#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>

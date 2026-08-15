@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Hart-, vaat- en longfysiotherapie | Performance Fysiotherapie Twente",
+    "description": "Hart-, vaat- en longfysiotherapie bij Performance Fysiotherapie Twente: veilig werken aan conditie en herstel bij hart-, vaat- en longaandoeningen."
+  },
+  "card": {
+    "title": "Hart-, vaat- en longfysiotherapie",
+    "description": "Begeleiding bij hart-, vaat- en longaandoeningen, gericht op conditie, ademhaling en zelfstandigheid."
+  },
+  "image": {
+    "alt": "Fysiotherapeut begeleidt patiënt bij conditietraining voor hart-, vaat- en longklachten"
+  },
+  "hero": {
+    "title": "Hart-, vaat- en longfysiotherapie",
+    "subtitle": "Gespecialiseerde begeleiding bij hart-, vaat- en longaandoeningen"
+  },
+  "intro": {
+    "title": "Wat is hart-, vaat- en longfysiotherapie?",
+    "paragraphs": [
+      "Hart-, vaat- en longfysiotherapie is een gespecialiseerde vorm van fysiotherapie voor mensen met aandoeningen aan het hart, de bloedvaten of de longen. De begeleiding is gericht op het verbeteren van de conditie, het verminderen van benauwdheid en vermoeidheid en het vergroten van de zelfstandigheid in het dagelijks leven.",
+      "De behandeling kan bestaan uit conditie- en krachttraining, ademhalingsoefeningen, advies over het verdelen van energie en begeleiding bij het verantwoord opbouwen van activiteiten. De oefeningen worden afgestemd op je gezondheid, belastbaarheid en persoonlijke doelen.",
+      "Wanneer dat nodig is, wordt de behandeling afgestemd met de huisarts, longarts, cardioloog of andere betrokken zorgverleners."
+    ]
+  },
+  "indications": {
+    "title": "Met welke klachten kun je terecht?",
+    "items": [
+      "COPD en andere chronische longaandoeningen",
+      "Astma of terugkerende benauwdheidsklachten",
+      "Verminderde conditie door een hart- of longaandoening",
+      "Herstel na een hartinfarct, hartoperatie of ziekenhuisopname",
+      "Hartfalen of coronair vaatlijden",
+      "Etalagebenen door vernauwing van de bloedvaten in de benen",
+      "Kortademigheid en moeite met dagelijkse inspanningen",
+      "Onzekerheid bij het hervatten van bewegen of sporten"
+    ]
+  },
+  "approach": {
+    "text": "Bij Performance Fysiotherapie Twente begeleiden we je bij het veilig en doelgericht opbouwen van je conditie en belastbaarheid. Samen werken we aan meer vertrouwen in bewegen en een zo zelfstandig mogelijk dagelijks functioneren."
+  },
+  "cta": {
+    "title": "Meer weten over hart-, vaat- en longfysiotherapie?",
+    "text": "Neem contact met ons op om te bespreken hoe we jouw conditie en herstel veilig kunnen begeleiden.",
+    "button": "Maak een afspraak"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Manuele therapie | Performance Fysiotherapie Twente",
+    "description": "Manuele therapie bij Performance Fysiotherapie Twente: gerichte behandeling van nek-, rug- en gewrichtsklachten door een gespecialiseerd manueel therapeut."
+  },
+  "card": {
+    "title": "Manuele therapie",
+    "description": "Gerichte behandeling van klachten aan de wervelkolom en gewrichten door middel van mobilisaties en oefentherapie."
+  },
+  "image": {
+    "alt": "Fysiotherapeut past manuele therapie toe bij een patiënt"
+  },
+  "hero": {
+    "title": "Manuele therapie",
+    "subtitle": "Onderzoek en behandeling van klachten aan de wervelkolom en gewrichten"
+  },
+  "intro": {
+    "title": "Wat is manuele therapie?",
+    "paragraphs": [
+      "Manuele therapie is gericht op het onderzoeken en behandelen van klachten aan de wervelkolom en de gewrichten van de armen en benen. Een manueel therapeut kijkt niet alleen naar de plek waar je pijn ervaart, maar onderzoekt ook hoe je beweegt en welke factoren mogelijk bijdragen aan het ontstaan of aanhouden van je klachten.",
+      "De behandeling kan bestaan uit gerichte mobilisaties, oefeningen, advies en begeleiding bij het opbouwen van dagelijkse activiteiten of sport. Het doel is om je bewegingsvrijheid te verbeteren, pijn te verminderen en ervoor te zorgen dat je weer met vertrouwen kunt bewegen.",
+      "Een manueel therapeut heeft na de opleiding fysiotherapie een gespecialiseerde masteropleiding in de manuele therapie gevolgd."
+    ]
+  },
+  "indications": {
+    "title": "Met welke klachten kun je terecht?",
+    "items": [
+      "Hoofd- en nekpijn, eventueel in combinatie met een stijve bovenrug",
+      "Nekpijn, met of zonder uitstraling naar de arm",
+      "Klachten van de bovenrug, ribben of borstkas",
+      "Lage-rugpijn, eventueel met uitstraling naar het been",
+      "Schouderklachten, soms in combinatie met nekklachten",
+      "Pijn en stijfheid bij een frozen shoulder",
+      "Heup- of elleboogklachten",
+      "Bepaalde vormen van duizeligheid die samenhangen met het bewegen van de nek"
+    ]
+  },
+  "approach": {
+    "text": "Bij Performance Fysiotherapie Twente kun je terecht voor manuele therapie in Twente. We onderzoeken zorgvuldig waar je klachten vandaan kunnen komen en stellen samen een behandelplan op dat past bij jouw situatie en doelen."
+  },
+  "cta": {
+    "title": "Meer weten over manuele therapie?",
+    "text": "Neem gerust contact met ons op om te bespreken of manuele therapie bij jouw klachten past.",
+    "button": "Maak een afspraak"
+  }
+}

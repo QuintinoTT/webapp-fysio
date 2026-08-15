@@ -41,27 +41,27 @@
     "title": "openingstijden",
     "items": [
       {
-        "dag": "maandag",
+        "dag": "Maandag",
         "tijd":  "09:00 - 21:00 "
       },
       {
-        "dag": "dinsdag",
+        "dag": "Dinsdag",
         "tijd":  "09:00 - 21:00 "
       },
       {
-        "dag": "woensdag",
+        "dag": "Woensdag",
         "tijd":  "09:00 - 21:00 "
       },
       {
-        "dag": "donderdag",
+        "dag": "Donderdag",
         "tijd":  "09:00 - 21:00 "
       },
       {
-        "dag": "vrijdag",
+        "dag": "Vrijdag",
         "tijd":  "09:00 - 21:00 "
       },
       {
-        "dag": "zaterdag",
+        "dag": "Zaterdag",
         "tijd":  "09:00 - 21:00 "
       }
     ]

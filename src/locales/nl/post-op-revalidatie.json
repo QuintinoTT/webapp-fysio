@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Fysiotherapie na een operatie | Performance Fysiotherapie Twente",
+    "description": "Revalidatie na een operatie bij Performance Fysiotherapie Twente: een persoonlijk opbouwprogramma afgestemd op jouw operatie en herstel."
+  },
+  "card": {
+    "title": "Fysiotherapie na een operatie",
+    "description": "Persoonlijke revalidatiebegeleiding na een operatie, afgestemd op jouw hersteltraject."
+  },
+  "image": {
+    "alt": "Fysiotherapeut begeleidt patiënt tijdens revalidatie na een operatie"
+  },
+  "hero": {
+    "title": "Fysiotherapie na een operatie",
+    "subtitle": "Veilig en verantwoord herstellen na een operatie"
+  },
+  "intro": {
+    "title": "Wat is fysiotherapie na een operatie?",
+    "paragraphs": [
+      "Na een operatie heeft je lichaam tijd nodig om te herstellen. Fysiotherapie helpt je om op een veilige en verantwoorde manier weer te bewegen en dagelijkse activiteiten stap voor stap op te bouwen.",
+      "De behandeling wordt afgestemd op de uitgevoerde operatie, de instructies van de behandelend specialist en jouw persoonlijke doelen. Afhankelijk van de herstelfase kan de begeleiding bestaan uit oefeningen voor mobiliteit, spierkracht, stabiliteit, lopen en het hervatten van werk of sport.",
+      "Tijdens de revalidatie evalueren we regelmatig hoe het herstel verloopt. De belasting wordt aangepast aan de reactie van je lichaam en aan het revalidatieprotocol van het ziekenhuis."
+    ]
+  },
+  "indications": {
+    "title": "Met welke klachten kun je terecht?",
+    "items": [
+      "Herstel na een knie- of heupoperatie",
+      "Revalidatie na een knie- of heupprothese",
+      "Herstel na een schouderoperatie of schouderprothese",
+      "Revalidatie na een operatie vanwege een botbreuk",
+      "Stijfheid, krachtsverlies of zwelling na een operatie",
+      "Problemen met lopen, traplopen of dagelijkse handelingen",
+      "Begeleiding bij het afbouwen van krukken of andere hulpmiddelen",
+      "Opbouw naar werk, sport of hobby's"
+    ]
+  },
+  "approach": {
+    "text": "Bij Performance Fysiotherapie Twente krijg je een persoonlijk revalidatieprogramma dat aansluit op jouw operatie, uitgangsniveau en doelen. Waar nodig stemmen we de behandeling af met de orthopedisch chirurg, huisarts of andere betrokken zorgverleners."
+  },
+  "cta": {
+    "title": "Meer weten over revalidatie na een operatie?",
+    "text": "Neem contact met ons op om jouw revalidatietraject te bespreken.",
+    "button": "Maak een afspraak"
+  }
+}
