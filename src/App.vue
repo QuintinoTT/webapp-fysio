@@ -13,6 +13,6 @@ export default defineComponent({
   <NavBar></NavBar>
   <RouterView />
   <LanguageSwitcher></LanguageSwitcher>
-  <WhatsAppWidget></WhatsAppWidget>
+<!--  <WhatsAppWidget></WhatsAppWidget>-->
   <Footer></Footer>
 </template>

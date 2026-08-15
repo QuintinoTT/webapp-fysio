@@ -12,6 +12,7 @@ const behandelingen = computed(() =>
       icon: item.icon,
       behandeling: item.behandeling,
       omschrijving: item.omschrijving,
+      slug: item.slug
     }))
 )
 
