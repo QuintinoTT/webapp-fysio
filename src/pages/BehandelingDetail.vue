@@ -12,7 +12,7 @@ const slug = computed(() => route.params.slug)
 
 const exists = computed(() => te(`${slug.value}.meta.title`))
 
-const imageSrc = computed(() => `/assets/${slug.value}-action-image.jpg`)
+const imageSrc = computed(() => `src/assets/${slug.value}-action-image.jpg`)
 const imageError = ref(false)
 watch(slug, () => { imageError.value = false })
 
@@ -68,7 +68,6 @@ watchEffect(() => {
       </div>
     </section>
 
-    <!-- Indications + action image -->
     <section class="dark-info-section">
       <div class="container">
         <div class="row align-items-center g-5">
@@ -101,7 +100,6 @@ watchEffect(() => {
       </div>
     </section>
 
-    <!-- Approach -->
     <section class="py-5">
       <div class="container">
         <div class="approach-callout mx-auto">
@@ -110,7 +108,6 @@ watchEffect(() => {
       </div>
     </section>
 
-    <!-- CTA -->
     <section class="py-5 text-center">
       <div class="container">
         <h2>{{ t(`${slug}.cta.title`) }}</h2>

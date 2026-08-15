@@ -12,20 +12,16 @@ const openingstijden = computed(() =>
 )
 </script>
 <script>
-import { behandelingen } from "@/data/behandelingen.js";
 import emailjs from "@emailjs/browser";
 
 import { useI18n } from "vue-i18n";
 import DOMPurify from "dompurify";
-import {computed} from "vue";
+import { computed } from "vue";
 
 
 export default {
   data() {
     return {
-      name: "Behandelingen",
-      behandelingen,
-
       formData: {
         voornaam: '',
         achternaam: '',
