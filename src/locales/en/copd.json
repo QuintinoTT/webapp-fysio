@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Cardiopulmonary & Vascular Physiotherapy | Performance Fysiotherapie Twente",
+    "description": "Cardiopulmonary and vascular physiotherapy at Performance Fysiotherapie Twente: safely building fitness and recovery for heart, vascular, and lung conditions."
+  },
+  "card": {
+    "title": "Cardiopulmonary & Vascular Physiotherapy",
+    "description": "Guidance for heart, vascular, and lung conditions, focused on fitness, breathing, and independence."
+  },
+  "image": {
+    "alt": "Physiotherapist guiding a patient through fitness training for heart, vascular, and lung conditions"
+  },
+  "hero": {
+    "title": "Cardiopulmonary & Vascular Physiotherapy",
+    "subtitle": "Specialized guidance for heart, vascular, and lung conditions"
+  },
+  "intro": {
+    "title": "What is cardiopulmonary and vascular physiotherapy?",
+    "paragraphs": [
+      "Cardiopulmonary and vascular physiotherapy is a specialized form of physiotherapy for people with conditions affecting the heart, blood vessels, or lungs. The guidance focuses on improving fitness, reducing breathlessness and fatigue, and increasing independence in daily life.",
+      "Treatment may include fitness and strength training, breathing exercises, advice on managing energy levels, and support in safely building up activity. The exercises are tailored to your health, physical capacity, and personal goals.",
+      "Where needed, treatment is coordinated with your GP, pulmonologist, cardiologist, or other healthcare providers involved in your care."
+    ]
+  },
+  "indications": {
+    "title": "What complaints can we help with?",
+    "items": [
+      "COPD and other chronic lung conditions",
+      "Asthma or recurring breathlessness",
+      "Reduced fitness due to a heart or lung condition",
+      "Recovery after a heart attack, heart surgery, or hospital stay",
+      "Heart failure or coronary artery disease",
+      "Intermittent claudication (leg pain from narrowed blood vessels)",
+      "Shortness of breath and difficulty with everyday exertion",
+      "Uncertainty about resuming exercise or sports"
+    ]
+  },
+  "approach": {
+    "text": "At Performance Fysiotherapie Twente, we guide you in safely and purposefully building up your fitness and physical capacity. Together, we work toward greater confidence in movement and the most independent daily functioning possible."
+  },
+  "cta": {
+    "title": "Want to know more about cardiopulmonary and vascular physiotherapy?",
+    "text": "Get in touch to discuss how we can safely support your fitness and recovery.",
+    "button": "Book an Appointment"
+  }
+}

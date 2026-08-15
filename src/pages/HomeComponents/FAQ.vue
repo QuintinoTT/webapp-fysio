@@ -1,4 +1,3 @@
-```vue
 <script>
 import { defineComponent, ref } from "vue";
 import { useI18n } from "vue-i18n";
@@ -31,7 +30,7 @@ export default defineComponent({
       <div class="row justify-content-center">
         <div class="col-lg-8 text-center">
 
-          <h2 class="section-title"">
+          <h2 class="section-title">
             {{ t("faq.title") }}
           </h2>
 
@@ -194,4 +193,3 @@ export default defineComponent({
   }
 }
 </style>
-```

@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Dry Needling | Performance Fysiotherapie Twente",
+    "description": "Dry needling at Performance Fysiotherapie Twente: treatment of myofascial trigger points as part of a personalized treatment plan."
+  },
+  "card": {
+    "title": "Dry Needling",
+    "description": "Treatment of tight muscles and trigger points using a thin needle, combined with exercise therapy."
+  },
+  "image": {
+    "alt": "Physiotherapist performing dry needling on a patient"
+  },
+  "hero": {
+    "title": "Dry Needling",
+    "subtitle": "Targeted treatment of tight muscles and trigger points"
+  },
+  "intro": {
+    "title": "What is dry needling?",
+    "paragraphs": [
+      "Dry needling is a physiotherapy technique in which a thin, sterile needle is used to treat tight or sensitive spots in a muscle. These spots are often called myofascial trigger points and can cause local or referred pain.",
+      "When the needle reaches a sensitive spot, the muscle may briefly twitch or tighten. Afterward, the muscle can feel temporarily less tense, making movement easier. No fluid or medication is injected.",
+      "Dry needling is usually not used as a stand-alone treatment. It's combined with exercises, movement advice, and a gradual build-up of activity to support lasting recovery."
+    ]
+  },
+  "indications": {
+    "title": "What complaints can we help with?",
+    "items": [
+      "Muscle pain and stiffness",
+      "Neck and shoulder complaints",
+      "Headaches where tense neck or shoulder muscles play a role",
+      "Lower back pain",
+      "Hip and buttock complaints",
+      "Calf and thigh complaints",
+      "Overuse injuries and sports injuries",
+      "Restricted movement due to increased muscle tension"
+    ]
+  },
+  "approach": {
+    "text": "At Performance Fysiotherapie Twente, we first assess whether tight or sensitive muscles are actually contributing to your complaints. When dry needling is appropriate, we use it in a targeted way as part of a personalized treatment plan."
+  },
+  "cta": {
+    "title": "Want to know more about dry needling?",
+    "text": "Wondering if dry needling is right for your complaints? Feel free to get in touch.",
+    "button": "Book an Appointment"
+  }
+}

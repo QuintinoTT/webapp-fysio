@@ -48,6 +48,7 @@ function formatTarief(bedrag) {
 
 <style>
 .tarieven-section {
+  background-color: #f8f8f7;
   padding: 4rem 0 5rem;
 }
 

@@ -1,4 +1,3 @@
-
 <script setup>
 import { computed, watchEffect, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
@@ -7,13 +6,16 @@ import { useI18n } from 'vue-i18n'
 const route = useRoute()
 const { t, te, tm } = useI18n()
 
-
 const slug = computed(() => route.params.slug)
 
 const exists = computed(() => te(`${slug.value}.meta.title`))
 
-const imageSrc = computed(() => `src/assets/${slug.value}-action-image.jpg`)
+const images = import.meta.glob('/src/assets/*.jpg', { eager: true, import: 'default' })
+
+const imageSrc = computed(() => images[`/src/assets/${slug.value}.jpg`] ?? null)
+
 const imageError = ref(false)
+
 watch(slug, () => { imageError.value = false })
 
 watchEffect(() => {
@@ -29,10 +31,24 @@ watchEffect(() => {
   }
   metaDescriptionTag.setAttribute('content', t(`${slug.value}.meta.description`))
 })
+
+watchEffect(() => {
+  if (!exists.value) return
+
+  document.title = t(`${slug.value}.meta.title`)
+
+  let metaDescriptionTag = document.querySelector('meta[name="description"]')
+  if (!metaDescriptionTag) {
+    metaDescriptionTag = document.createElement('meta')
+    metaDescriptionTag.setAttribute('name', 'description')
+    document.head.appendChild(metaDescriptionTag)
+  }
+  metaDescriptionTag.setAttribute('content', t(`${slug.value}.meta.description`))
+})
 </script>
+
 <template>
   <div v-if="exists">
-    <!-- Hero -->
     <section class="treatment-hero anim-fly-left is-visible">
       <div class="container py-5">
         <nav aria-label="breadcrumb">

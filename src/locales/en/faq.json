@@ -1,0 +1,38 @@
+{
+  "title": "Frequently Asked Questions",
+  "subtitle": "Here you'll find answers to the questions we're asked most often.",
+  "questions": [
+    {
+      "question": "How can I book an appointment?",
+      "answer": "You can easily get in touch with me through the contact form or by phone. Together we'll find the appointment that suits you best."
+    },
+    {
+      "question": "How long does a treatment take?",
+      "answer": "The length of a treatment varies depending on the treatment and your personal situation. You'll receive more information about this when booking your appointment."
+    },
+    {
+      "question": "How often will I need treatment?",
+      "answer": "This depends on your personal situation and the goal of the treatment. We'll discuss what works best for you during your first appointment."
+    },
+    {
+      "question": "Can I still cancel or reschedule my appointment?",
+      "answer": "Yes, in most cases it's possible to cancel or reschedule an appointment. Please get in touch as soon as possible to do so."
+    },
+    {
+      "question": "What should I bring to my appointment?",
+      "answer": "In most cases, you don't need to bring anything special. If something specific is needed for your treatment, I'll let you know in advance."
+    },
+    {
+      "question": "Can I ask questions during a treatment?",
+      "answer": "Of course. It's important to me that you feel comfortable and understand what's happening during the treatment, so feel free to ask questions at any time."
+    },
+    {
+      "question": "Are the treatments suitable for everyone?",
+      "answer": "Not every treatment is suitable for everyone. During an initial conversation, we'll discuss your situation and determine which treatment is safe and appropriate for you."
+    },
+    {
+      "question": "What if I'm not sure yet which treatment I need?",
+      "answer": "That's not a problem. We can discuss your wishes and expectations together, after which I can advise you on the most suitable treatment."
+    }
+  ]
+}
