@@ -1,0 +1,197 @@
+```vue
+<script>
+import { defineComponent, ref } from "vue";
+import { useI18n } from "vue-i18n";
+
+export default defineComponent({
+  name: "FAQ",
+
+  setup() {
+    const { t, tm } = useI18n();
+    const activeIndex = ref(null);
+
+    const toggle = (index) => {
+      activeIndex.value =
+          activeIndex.value === index ? null : index;
+    };
+
+    return {
+      t,
+      tm,
+      activeIndex,
+      toggle
+    };
+  }
+});
+</script>
+
+<template>
+  <section id="faq" class="faq-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+
+          <h2 class="section-title"">
+            {{ t("faq.title") }}
+          </h2>
+
+          <p class="faq-subtitle">
+            {{ t("faq.subtitle") }}
+          </p>
+        </div>
+      </div>
+
+      <div class="row justify-content-center mt-4">
+        <div class="col-lg-9">
+          <div class="faq-list">
+            <div
+                v-for="(item, index) in tm('faq.questions')"
+                :key="index"
+                class="faq-item"
+            >
+              <button
+                  type="button"
+                  class="faq-question"
+                  :class="{ open: activeIndex === index }"
+                  :aria-expanded="activeIndex === index"
+                  :aria-controls="`faq-answer-${index}`"
+                  @click="toggle(index)"
+              >
+                <span>{{ item.question }}</span>
+
+                <span class="faq-icon">
+                  <i
+                      class="bi"
+                      :class="
+                      activeIndex === index
+                        ? 'bi-dash'
+                        : 'bi-plus'
+                    "
+                  ></i>
+                </span>
+              </button>
+
+              <div
+                  :id="`faq-answer-${index}`"
+                  class="faq-answer"
+                  :class="{ open: activeIndex === index }"
+              >
+                <div class="faq-answer-inner">
+                  {{ item.answer }}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</template>
+
+<style scoped>
+.faq-section {
+  padding: 5rem 0;
+  background-color: #f8f8f7;
+}
+
+.section-title {
+  margin-bottom: 1rem;
+}
+
+.faq-subtitle {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.faq-list {
+  border-top: 1px solid #e2e8f0;
+}
+
+.faq-item {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-top: 0;
+}
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 1.4rem 1.5rem;
+  border: 0;
+  background: white;
+  color: var(--brand-dark);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: left;
+  transition: color 0.25s ease, background-color 0.25s ease;
+}
+
+.faq-question:hover,
+.faq-question.open {
+  color: var(--main);
+  background-color: #fcfcfb;
+}
+
+.faq-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  margin-left: 1rem;
+  border: 1px solid var(--main);
+  color: var(--main);
+  font-size: 1.1rem;
+  transition: all 0.25s ease;
+}
+
+.faq-question.open .faq-icon {
+  background-color: var(--main);
+  color: white;
+}
+
+.faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+
+.faq-answer.open {
+  grid-template-rows: 1fr;
+}
+
+.faq-answer-inner {
+  min-height: 0;
+  overflow: hidden;
+  padding: 0 1.5rem;
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.faq-answer.open .faq-answer-inner {
+  padding-bottom: 1.5rem;
+}
+
+@media (max-width: 767.98px) {
+  .faq-section {
+    padding: 4rem 0;
+  }
+
+  .faq-question {
+    padding: 1.2rem;
+    font-size: 0.95rem;
+  }
+
+  .faq-answer-inner {
+    padding-left: 1.2rem;
+    padding-right: 1.2rem;
+  }
+}
+</style>
+```
