@@ -5,7 +5,7 @@ import { useI18n } from 'vue-i18n'
 const { t } = useI18n()
 
 const whatsappLink = computed(() => {
-  const raw = t('common.siteData.whatsapp')
+  const raw = t('common.siteData.phone')
   const clean = raw.replace(/[^0-9]/g, '')
   const international = clean.startsWith('31') ? clean : '31' + clean.replace(/^0/, '')
   return `https://wa.me/${international}`
