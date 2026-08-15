@@ -1,36 +1,29 @@
-<script>
-import { useFlyInAnimation } from "@/data/scripts.js";
+<script setup>
+import { useI18n } from 'vue-i18n'
+import { useFlyInAnimation } from "@/data/scripts.js"
 
-export default {
-  setup() {
-    useFlyInAnimation()
-  },
-  data() {
-    return {
-      info: [
-        {text: 'Binnen 1 week een afspraak (ook in de avond)'},
-        {text: 'High-end oefenzaal voor optimale revalidatie'},
-        {text: 'Contracten met alle Nederlandse zorgverzekeraars'}
-      ]
-    }
-  }
-}
+useFlyInAnimation()
+
+const { t, tm } = useI18n()
 </script>
+
 <template>
   <article id="info" class="dark-info-section">
     <div class="container">
       <div class="row align-items-center">
         <div class="col-lg-6 mb-5 mb-lg-0">
-          <h2 class="section-title mb-4">GEEN PLEISTERS PLAKKEN, <br><span class="text-main">MAAR OORZAKEN AANPAKKEN.</span></h2>
+          <h2 class="section-title mb-4">
+            {{ t('home.info.titleLine1') }} <br><span class="text-main">{{ t('home.info.titleLine2') }}</span>
+          </h2>
           <p class="mb-4" style="color: #cbd5e1; font-size: 1.1rem; line-height: 1.7;">
-            Bij Performance Fysio Twente geloof ik niet in eindeloze massages zonder resultaat. Ik analyseer de oorzaak van uw klacht, maak een strak plan en werk actief aan je herstel. Zodat jij je doelen kunt behalen.
+            {{ t('home.info.text') }}
           </p>
 
-          <div v-for="(data, i) in info" :key="i" class="check-item anim-fly-right" :style="{ '--delay': `${i * 0.25}s` }">
+          <div v-for="(text, i) in tm('home.info.items')" :key="i" class="check-item anim-fly-right" :style="{ '--delay': `${i * 0.25}s` }">
             <i class="bi bi-check2-square"></i>
-            <span>{{data.text}}</span>
+            <span>{{ text }}</span>
           </div>
-          <RouterLink to="/contact" class="btn btn-brand mt-4">Word Weer Fit</RouterLink>
+          <RouterLink to="/contact" class="btn btn-brand mt-4">{{ t('home.info.cta') }}</RouterLink>
         </div>
 
         <div class="col-lg-5 offset-lg-1">

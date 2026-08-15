@@ -1,120 +1,126 @@
+<script setup>
+import { useI18n } from "vue-i18n";
+
+const { t, tm } = useI18n();
+</script>
 <template>
-<div class="pf-wrap">
-<h1>Privacyverklaring</h1>
-<div class="pf-hero-bar"></div>
+  <div class="pf-wrap">
+    <h1>{{ t("privacy.title") }}</h1>
+    <div class="pf-hero-bar"></div>
 
-<div class="pf-intro">
-  <p>Bij PerformanceFysioTwente hechten wij veel waarde aan de bescherming van jouw persoonsgegevens. In deze privacyverklaring leggen wij uit welke persoonsgegevens wij verzamelen, waarom wij deze verwerken en hoe wij jouw gegevens beschermen.</p>
-  <p style="margin-bottom:0;">Wij verwerken persoonsgegevens uitsluitend in overeenstemming met de Algemene Verordening Gegevensbescherming (AVG) en andere toepasselijke wet- en regelgeving.</p>
-</div>
+    <div class="pf-intro">
+      <p>{{ t("privacy.intro.p1") }}</p>
+      <p style="margin-bottom:0;">
+        {{ t("privacy.intro.p2") }}
+      </p>
+    </div>
 
-<div class="pf-section">
-  <h2>Persoonsgegevens die wij verwerken</h2>
-  <p>PerformanceFysioTwente verwerkt persoonsgegevens wanneer je gebruik maakt van onze website, contact met ons opneemt of een afspraak aanvraagt. Wij kunnen onder andere de volgende persoonsgegevens verwerken:</p>
-  <ul>
-    <li>Voor- en achternaam</li>
-    <li>Telefoonnummer</li>
-    <li>E-mailadres</li>
-    <li>Adresgegevens (indien verstrekt)</li>
-    <li>Gegevens die je invult in contact- of aanvraagformulieren</li>
-    <li>IP-adres</li>
-    <li>Browser- en apparaatgegevens</li>
-    <li>Gegevens over jouw activiteiten op onze website</li>
-  </ul>
-  <p>Wij verwerken uitsluitend persoonsgegevens die noodzakelijk zijn voor het doel waarvoor ze zijn verstrekt.</p>
-</div>
+    <div class="pf-section">
+      <h2>{{ t("privacy.personalData.title") }}</h2>
 
-<div class="pf-section">
-  <h2>Bijzondere en/of gevoelige persoonsgegevens</h2>
-  <p>Via de website vragen wij niet actief om medische gegevens of andere bijzondere persoonsgegevens. Wanneer je via een contactformulier vrijwillig medische informatie verstrekt die relevant is voor jouw hulpvraag, verwerken wij deze gegevens uitsluitend voor het beantwoorden van jouw aanvraag of het voorbereiden van een eventuele behandeling. Wij verwerken geen persoonsgegevens van personen jonger dan 16 jaar zonder toestemming van een ouder of wettelijke vertegenwoordiger.</p>
-</div>
+      <p>{{ t("privacy.personalData.intro") }}</p>
 
-<div class="pf-section">
-  <h2>Doel en grondslag van verwerking</h2>
+      <ul>
+        <li
+            v-for="item in tm('privacy.personalData.items')"
+            :key="item"
+        >
+          {{ item }}
+        </li>
+      </ul>
 
-  <div class="pf-card" style="margin-bottom: 1rem;">
-    <h3>Contact opnemen</h3>
-    <p style="margin-bottom:0.4rem;">Wanneer je een contactformulier invult of ons een e-mail stuurt, gebruiken wij jouw gegevens om contact met je op te nemen en jouw vraag te beantwoorden.</p>
-    <span class="pf-grondslag">Uitvoering van een overeenkomst of gerechtvaardigd belang</span>
+      <p>{{ t("privacy.personalData.footer") }}</p>
+    </div>
+
+    <div class="pf-section">
+      <h2>{{ t("privacy.sensitiveData.title") }}</h2>
+      <p>{{ t("privacy.sensitiveData.text") }}</p>
+    </div>
+
+    <div class="pf-section">
+      <h2>{{ t("privacy.processing.title") }}</h2>
+
+      <div
+          class="pf-card"
+          v-for="card in tm('privacy.processing.cards')"
+          :key="card.title"
+          style="margin-bottom:1rem;"
+      >
+        <h3>{{ card.title }}</h3>
+
+        <p style="margin-bottom:0.4rem;">
+          {{ card.description }}
+        </p>
+
+        <span class="pf-grondslag">
+          {{ card.basis }}
+        </span>
+      </div>
+    </div>
+
+    <div class="pf-section">
+      <h2>{{ t("privacy.automated.title") }}</h2>
+      <p>{{ t("privacy.automated.text") }}</p>
+    </div>
+
+    <div class="pf-section">
+      <h2>{{ t("privacy.retention.title") }}</h2>
+
+      <p>{{ t("privacy.retention.intro") }}</p>
+
+      <ul>
+        <li
+            v-for="item in tm('privacy.retention.items')"
+            :key="item"
+        >
+          {{ item }}
+        </li>
+      </ul>
+    </div>
+
+    <div class="pf-section">
+      <h2>{{ t("privacy.thirdParties.title") }}</h2>
+      <p>{{ t("privacy.thirdParties.text") }}</p>
+    </div>
+
+    <div class="pf-section">
+      <h2>{{ t("privacy.cameras.title") }}</h2>
+      <p>{{ t("privacy.cameras.text") }}</p>
+    </div>
+
+    <div class="pf-section">
+      <h2>{{ t("privacy.cookies.title") }}</h2>
+      <p>{{ t("privacy.cookies.text") }}</p>
+    </div>
+
+    <div class="pf-section">
+      <h2>{{ t("privacy.rights.title") }}</h2>
+      <p>{{ t("privacy.rights.text") }}</p>
+    </div>
+
+    <div class="pf-section">
+      <h2>{{ t("privacy.security.title") }}</h2>
+      <p>{{ t("privacy.security.text") }}</p>
+    </div>
+
+    <div class="pf-section">
+      <h2>{{ t("privacy.contact.title") }}</h2>
+
+      <p>{{ t("privacy.contact.intro") }}</p>
+
+      <div class="pf-contact-block">
+        <p>
+          <strong>PerformanceFysioTwente</strong>
+        </p>
+        <hr/>
+        <p>
+          Rigtersbleek-Aalten 34<br>
+          7521 RA Enschede<br>
+          info@performancefysiotwente.com
+        </p>
+      </div>
+    </div>
   </div>
-
-  <div class="pf-card" style="margin-bottom: 1rem;">
-    <h3>Afspraak aanvragen</h3>
-    <p style="margin-bottom:0.4rem;">Wanneer je een afspraak aanvraagt, gebruiken wij jouw gegevens om contact met je op te nemen en een afspraak in te plannen.</p>
-    <span class="pf-grondslag">Uitvoering van een overeenkomst</span>
-  </div>
-
-  <div class="pf-card" style="margin-bottom: 1rem;">
-    <h3>Verbeteren van onze website</h3>
-    <p style="margin-bottom:0.4rem;">Wij analyseren het gebruik van onze website om de werking, prestaties en gebruiksvriendelijkheid te verbeteren.</p>
-    <span class="pf-grondslag">Gerechtvaardigd belang of toestemming</span>
-  </div>
-
-  <div class="pf-card">
-    <h3>Wettelijke verplichtingen</h3>
-    <p style="margin-bottom:0.4rem;">In sommige gevallen zijn wij wettelijk verplicht bepaalde gegevens te bewaren of te verstrekken.</p>
-    <span class="pf-grondslag">Wettelijke verplichting</span>
-  </div>
-</div>
-
-<div class="pf-section">
-  <h2>Geautomatiseerde besluitvorming</h2>
-  <p>PerformanceFysioTwente neemt geen besluiten op basis van geautomatiseerde verwerkingen die gevolgen kunnen hebben voor personen. Er worden geen profielen opgesteld en er worden geen geautomatiseerde beslissingen genomen zonder menselijke tussenkomst.</p>
-</div>
-
-<div class="pf-section">
-  <h2>Bewaartermijnen</h2>
-  <p>Wij bewaren persoonsgegevens niet langer dan noodzakelijk is voor de doeleinden waarvoor deze zijn verzameld:</p>
-  <ul>
-    <li>Contactaanvragen: maximaal 2 jaar na afhandeling</li>
-    <li>Website-analyses: maximaal 26 maanden</li>
-    <li>Administratieve gegevens: conform wettelijke bewaartermijnen</li>
-    <li>Medische dossiers: conform de wettelijke bewaartermijn binnen de gezondheidszorg</li>
-  </ul>
-</div>
-
-<div class="pf-section">
-  <h2>Delen met derden</h2>
-  <p>Wij verkopen jouw persoonsgegevens nooit aan derden. Wij delen persoonsgegevens uitsluitend wanneer dit noodzakelijk is voor onze dienstverlening of wanneer wij daartoe wettelijk verplicht zijn. Denk hierbij aan hosting- en websiteleveranciers, e-mailproviders, analyse- en statistiekdiensten en softwareleveranciers voor planning of communicatie.</p>
-</div>
-
-<div class="pf-section">
-  <h2>Cameratoezicht</h2>
-  <p>Op sommige locaties van PerformanceFysioTwente kan gebruik worden gemaakt van cameratoezicht ten behoeve van de veiligheid van bezoekers, medewerkers en eigendommen. Beelden worden uitsluitend gebruikt voor beveiligingsdoeleinden.</p>
-</div>
-
-<div class="pf-section">
-  <h2>Cookies</h2>
-  <p>Onze website maakt gebruik van cookies om de website goed te laten functioneren, voorkeuren te onthouden en inzicht te krijgen in het gebruik van de website. Analytische cookies worden gebruikt om inzicht te krijgen in het gebruik van onze website, waarbij IP-adressen zo veel mogelijk worden geanonimiseerd.</p>
-</div>
-
-<div class="pf-section">
-  <h2>Jouw rechten</h2>
-  <p>Je hebt het recht om jouw persoonsgegevens in te zien, te corrigeren, te verwijderen, bezwaar te maken tegen verwerking, toestemming in te trekken of gegevensoverdraagbaarheid aan te vragen. Neem hiervoor contact met ons op.</p>
-</div>
-
-<div class="pf-section">
-  <h2>Beveiliging</h2>
-  <p>PerformanceFysioTwente neemt passende technische en organisatorische maatregelen om persoonsgegevens te beschermen tegen verlies, misbruik, onbevoegde toegang, openbaarmaking of wijziging (zoals SSL/TLS-verbindingen en toegangsbeperking).</p>
-</div>
-
-<div class="pf-section">
-  <h2>Contact</h2>
-  <p>Heb je vragen over deze privacyverklaring? Neem dan contact met ons op:</p>
-  <div class="pf-contact-block">
-    <p>
-      <strong>PerformanceFysioTwente</strong>
-    </p>
-      <hr>
-    <p>
-      Rigtersbleek-Aalten 34<br>
-      7521 RA Enschede<br>
-      info@performancefysiotwente.com
-    </p>
-  </div>
-</div>
-</div>
-
 </template>
 <style>
 
@@ -259,5 +265,3 @@
   margin-top: 0.25rem;
 }
 </style>
-<script setup lang="ts">
-</script>

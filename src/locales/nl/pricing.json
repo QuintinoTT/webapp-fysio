@@ -1,0 +1,32 @@
+{
+    "titlePre": "Onze",
+    "titleHighlight": "Tarieven",
+    "tableHeaderBehandeling": "Behandeling",
+    "tableHeaderPrice": "Tarief",
+    "items": [
+        {
+          "omschrijving": "Zitting fysiotherapie in de praktijk",
+          "price": "47.80"
+        },
+        {
+          "omschrijving": "Zitting manuele therapie in de praktijk",
+          "price": "58.80"
+        },
+        {
+          "omschrijving": "Groepszitting specifieke behandeling",
+          "price": "42.50"
+        },
+        {
+          "omschrijving": "Screening, intake en onderzoek",
+          "price": "58.80"
+        },
+        {
+          "omschrijving": "Intake en onderzoek na verwijzing",
+          "price": "52.80"
+        },
+        {
+          "omschrijving": "Toeslag voor behandeling aan huis",
+          "price": "18.40"
+        }
+    ]
+}

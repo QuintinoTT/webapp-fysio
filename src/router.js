@@ -3,6 +3,8 @@ import Privacy from "@/pages/Privacy.vue"
 import Home from "@/pages/Home.vue";
 import Informatie from "@/pages/Informatie.vue";
 import OverMij from "@/pages/OverMij.vue";
+import BehandelingenOverzicht from "@/pages/BehandelingenOverzicht.vue";
+import BehandelingDetail from "@/pages/BehandelingDetail.vue";
 import { createRouter, createWebHistory } from "vue-router";
 
 const routes = [
@@ -10,7 +12,9 @@ const routes = [
     { path: '/contact', component: Contact },
     { path: '/overmij', component: OverMij },
     { path: '/informatie', component: Informatie },
-    { path: '/privacy', component: Privacy }
+    { path: '/privacy', component: Privacy },
+    { path: '/behandelingen', component: BehandelingenOverzicht },
+    { path: '/behandelingen/:slug', component: BehandelingDetail }
 ]
 
 function smoothScrollTo(element, offset = 80, duration = 800) {

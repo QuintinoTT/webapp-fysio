@@ -1,0 +1,28 @@
+{
+  "title": "HALLO, IK BEN",
+  "name": "WOUTER SMOORS",
+  "eyebrow": "Manueel Therapeut, MSc.",
+  "stats": [
+    {
+      "number": "5+",
+      "label": "jaar ervaring"
+    }, {
+      "number": "800+",
+      "label": "behandelde patiënten"
+    }, {
+      "number": "5.0★",
+      "label": "gemiddelde beoordeling"
+    }, {
+      "number": "100%",
+      "label": "zorgverzekeraars"
+    }
+  ],
+  "quote": "Vooruitgang vraagt geen perfect plan, maar wel de discipline om te blijven bouwen.",
+  "quoteAuthor": "— Wouter Smoors, MSc Fysiotherapie",
+  "story": {
+    "title": "Mijn",
+    "highlight": "Verhaal",
+    "paragraph1": "Na mijn studie Fysiotherapie aan de Saxion Hogeschool in Enschede heb ik mijn kennis verder verdiept met de master Manuele Therapie aan SOMT University in Amersfoort. Daar heb ik geleerd om verder te kijken dan alleen de plek waar iemand pijn heeft, en vooral te zoeken naar de oorzaak achter de klacht.",
+    "paragraph2": "Daarnaast heb ik jarenlang op hoog niveau geturnd bij Borne '28. Die sportieve achtergrond heeft mijn kijk op bewegen, belasting en herstel sterk gevormd. Ik weet hoe belangrijk vertrouwen in je lichaam is, zeker wanneer pijn of blessures je beperken."
+  }
+}

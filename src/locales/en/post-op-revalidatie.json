@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Post-Surgery Physiotherapy | Performance Fysiotherapie Twente",
+    "description": "Post-surgery rehabilitation at Performance Fysiotherapie Twente: a personalized recovery program tailored to your surgery and rehabilitation."
+  },
+  "card": {
+    "title": "Post-Surgery Physiotherapy",
+    "description": "Personalized rehabilitation guidance after surgery, tailored to your recovery journey."
+  },
+  "image": {
+    "alt": "Physiotherapist guiding a patient through rehabilitation after surgery"
+  },
+  "hero": {
+    "title": "Post-Surgery Physiotherapy",
+    "subtitle": "Safe and responsible recovery after surgery"
+  },
+  "intro": {
+    "title": "What is post-surgery physiotherapy?",
+    "paragraphs": [
+      "After surgery, your body needs time to recover. Physiotherapy helps you move safely and responsibly again, building up daily activities step by step.",
+      "Treatment is tailored to the surgery you've had, the instructions from your treating specialist, and your personal goals. Depending on the stage of recovery, guidance may include exercises for mobility, muscle strength, stability, walking, and returning to work or sports.",
+      "Throughout rehabilitation, we regularly evaluate how recovery is progressing. The level of activity is adjusted based on how your body responds and in line with the hospital's rehabilitation protocol."
+    ]
+  },
+  "indications": {
+    "title": "What complaints can we help with?",
+    "items": [
+      "Recovery after knee or hip surgery",
+      "Rehabilitation after a knee or hip replacement",
+      "Recovery after shoulder surgery or a shoulder replacement",
+      "Rehabilitation after surgery for a bone fracture",
+      "Stiffness, loss of strength, or swelling after surgery",
+      "Difficulty walking, climbing stairs, or daily activities",
+      "Support in gradually stopping the use of crutches or other aids",
+      "Building back up to work, sports, or hobbies"
+    ]
+  },
+  "approach": {
+    "text": "At Performance Fysiotherapie Twente, you'll receive a personalized rehabilitation program tailored to your surgery, starting point, and goals. Where needed, we coordinate treatment with the orthopedic surgeon, GP, or other healthcare providers involved in your care."
+  },
+  "cta": {
+    "title": "Want to know more about rehabilitation after surgery?",
+    "text": "Get in touch to discuss your rehabilitation journey.",
+    "button": "Book an Appointment"
+  }
+}

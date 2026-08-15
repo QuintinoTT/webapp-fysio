@@ -1,71 +1,54 @@
-<script>
-export default {
-  data() {
-    return {
-      tarieven: [
-        {
-          omschrijving: 'Zitting fysiotherapie in de praktijk',
-          tarief: 47.80
-        },
-        {
-          omschrijving: 'Zitting manuele therapie in de praktijk',
-          tarief: 58.80
-        },
-        {
-          omschrijving: 'Groepszitting specifieke behandeling',
-          tarief: 42.50
-        },
-        {
-          omschrijving: 'Screening, intake en onderzoek',
-          tarief: 58.80,
-        },
-        {
-          omschrijving: 'Intake en onderzoek na verwijzing',
-          tarief: 58.80
-        },
-        {
-          omschrijving: 'Toeslag voor behandeling aan huis',
-          tarief: 18.40
-        },
-      ],
-    };
-  },
+<script setup>
+import { computed } from 'vue'
+import { useI18n } from 'vue-i18n'
 
-  methods: {
-    formatTarief(bedrag) {
-      return new Intl.NumberFormat('nl-NL', {
-        style: 'currency',
-        currency: 'EUR',
-      }).format(bedrag);
-    },
-  },
+const { t, tm, locale } = useI18n()
+
+const tarieven = computed(() =>
+    tm('pricing.items').map((item) => ({
+      omschrijving: item.omschrijving,
+      tarief: item.price,
+    }))
+)
+
+function formatTarief(bedrag) {
+  const localeMap = { nl: 'nl-NL', en: 'en-GB' }
+  return new Intl.NumberFormat(localeMap[locale.value] || 'nl-NL', {
+    style: 'currency',
+    currency: 'EUR',
+  }).format(bedrag)
 }
 </script>
+
 <template>
   <section id="tarieven" class="tarieven-section">
     <div class="container">
-        <h2 class="section-title">Onze<span style="color: var(--main)">tarieven</span></h2>
-        <div class="tarieven-card mt-4">
-          <table class="table tarieven-table">
-            <thead>
-            <tr>
-              <th><h6>Behandeling</h6></th>
-              <th class="text-end"><h6>Tarief</h6></th>
-            </tr>
-            </thead>
-            <tbody>
-            <tr v-for="(item, i) in tarieven" key="i" class="anim-fly-left" :style="{ '--delay': 0.1 * i + 's' }">
-              <td >{{ item.omschrijving }}</td>
-              <td class="tarief-col">{{ formatTarief(item.tarief) }}</td>
-            </tr>
-            </tbody>
-          </table>
-        </div>
+      <h2 class="section-title">
+        {{ t('pricing.titlePre') }}<span style="color: var(--main)">{{ t('pricing.titleHighlight') }}</span>
+      </h2>
+      <div class="tarieven-card mt-4">
+        <table class="table tarieven-table">
+          <thead>
+          <tr>
+            <th><h6>{{ t('pricing.tableHeaderBehandeling') }}</h6></th>
+            <th class="text-end"><h6>{{ t('pricing.tableHeaderPrice') }}</h6></th>
+          </tr>
+          </thead>
+          <tbody>
+          <tr v-for="(item, i) in tarieven" :key="i" class="anim-fly-left" :style="{ '--delay': 0.1 * i + 's' }">
+            <td>{{ item.omschrijving }}</td>
+            <td class="tarief-col">{{ formatTarief(item.tarief) }}</td>
+          </tr>
+          </tbody>
+        </table>
       </div>
+    </div>
   </section>
 </template>
+
 <style>
 .tarieven-section {
+  background-color: #f8f8f7;
   padding: 4rem 0 5rem;
 }
 

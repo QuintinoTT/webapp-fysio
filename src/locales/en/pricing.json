@@ -1,0 +1,32 @@
+{
+  "titlePre": "Our",
+  "titleHighlight": "Rates",
+  "tableHeaderBehandeling": "Treatment",
+  "tableHeaderPrice": "Rate",
+  "items": [
+    {
+      "omschrijving": "Physiotherapy session at the practice",
+      "price": "47.80"
+    },
+    {
+      "omschrijving": "Manual therapy session at the practice",
+      "price": "58.80"
+    },
+    {
+      "omschrijving": "Group session specific treatment",
+      "price": "42.50"
+    },
+    {
+      "omschrijving": "Screening, intake and examination",
+      "price": "58.80"
+    },
+    {
+      "omschrijving": "Intake and examination after referral",
+      "price": "52.80"
+    },
+    {
+      "omschrijving": "Surcharge for at-home treatment",
+      "price": "18.40"
+    }
+  ]
+}

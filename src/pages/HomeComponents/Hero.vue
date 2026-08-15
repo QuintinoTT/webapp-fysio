@@ -1,13 +1,19 @@
+<script setup>
+import { useI18n } from 'vue-i18n'
+
+const { t } = useI18n()
+</script>
+
 <template>
   <header class="hero-section" id="hero">
     <div class="container hero-content">
       <div class="row">
         <div class="col-lg-7 col-xl-6">
-          <h1>START<br><span class="text-main">JOUW</span> HERSTEL.</h1>
-          <p>Geen standaard behandelingen. Ik bied resultaatgerichte fysiotherapie en sportrevalidatie voor de actieve mens. Kom sterker terug dan ooit.</p>
+          <h1>{{ t('home.hero.titleLine1') }}<br><span class="text-main">{{ t('home.hero.titleHighlight') }}</span> {{ t('home.hero.titleLine2') }}</h1>
+          <p>{{ t('home.hero.intro') }}</p>
           <div class="d-flex gap-3 flex-wrap mt-4">
-            <RouterLink to="/contact" class="btn btn-brand">Start Je Herstel</RouterLink>
-            <RouterLink to="#behandelingen" class="btn btn-outline-brand" style="border-color: white; color: white;">Bekijk Aanpak</RouterLink>
+            <RouterLink to="/contact" class="btn btn-brand">{{ t('home.hero.ctaPrimary') }}</RouterLink>
+            <RouterLink to="#behandelingen" class="btn btn-outline-brand" style="border-color: white; color: white;">{{ t('home.hero.ctaSecondary') }}</RouterLink>
           </div>
         </div>
       </div>

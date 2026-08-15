@@ -1,0 +1,31 @@
+{
+  "title": "Veelgestelde vragen",
+  "subtitle": "Hier vind je de antwoorden op de vragen die het vaakst worden gesteld.",
+  "questions": [
+    {
+      "question": "Hoe kan ik een afspraak maken?",
+      "answer": "Je kunt eenvoudig contact met mij opnemen via het contactformulier of telefonisch. Samen bekijken we welke afspraak het beste bij je past." },
+    {
+      "question": "Hoe lang duurt een behandeling?",
+      "answer": "De duur van een behandeling verschilt per behandeling en persoonlijke situatie. Bij het maken van de afspraak ontvang je hierover meer informatie." },
+    {
+      "question": "Hoe vaak heb ik een behandeling nodig?",
+      "answer": "Dit is afhankelijk van je persoonlijke situatie en het doel van de behandeling. Tijdens een eerste afspraak bespreken we wat voor jou passend is."
+    },
+    {
+      "question": "Kan ik mijn afspraak nog annuleren of verplaatsen?",
+      "answer": "Ja, in de meeste gevallen is het mogelijk om een afspraak te annuleren of te verplaatsen. Neem hiervoor zo snel mogelijk contact op." },
+    {
+      "question": "Wat moet ik meenemen naar mijn afspraak?",
+      "answer": "In de meeste gevallen hoef je niets speciaals mee te nemen. Mocht er voor jouw behandeling iets nodig zijn, dan laat ik dit vooraf weten." },
+    {
+      "question": "Kan ik tijdens een behandeling vragen stellen?",
+      "answer": "Natuurlijk. Ik vind het belangrijk dat je je comfortabel voelt en begrijpt wat er tijdens de behandeling gebeurt. Je kunt daarom altijd vragen stellen." },
+    {
+      "question": "Zijn de behandelingen geschikt voor iedereen?",
+      "answer": "Niet iedere behandeling is voor iedereen geschikt. Tijdens een eerste gesprek bespreken we jouw situatie en kijken we welke behandeling verantwoord en passend is." },
+    {
+      "question": "Wat als ik nog niet zeker weet welke behandeling ik nodig heb?",
+      "answer": "Dat is geen probleem. We kunnen samen bespreken wat je wensen en verwachtingen zijn, waarna ik je kan adviseren over de meest geschikte behandeling." }
+  ]
+}

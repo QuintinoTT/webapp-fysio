@@ -1,0 +1,69 @@
+{
+  "siteData": {
+    "businessName": "Performance Fysio Twente",
+    "owner": "Wouter Smoors",
+    "ownerTitle": "Manueel Therapeut, MSc.",
+    "address": {
+      "street": "Rigtersbleek-Aalten 35",
+      "postalCode": "7521 RA",
+      "city": "Enschede",
+      "country": "Nederland"
+    },
+    "phone": "06 27500183",
+    "email": "info{'@'}performancefysiotwente.com",
+    "kvk": "42064201"
+  },
+
+  "footer": {
+    "behandelingen": {
+      "title": "Behandelingen"
+    },
+    "contactFooter": {
+      "title": "Contactgegevens"
+    },
+    "bottom": {
+      "copyright": "© 2026 Performance Fysio Twente. Alle rechten voorbehouden.",
+      "privacyLink": "Privacybeleid"
+    }
+  },
+
+  "navbar": {
+    "links": {
+      "behandelingen": "Behandelingen",
+      "tarieven": "Tarieven",
+      "informatie": "Informatie",
+      "overMij": "Over Mij"
+    },
+    "cta": "Maak Afspraak"
+  },
+
+  "openingstijden": {
+    "title": "openingstijden",
+    "items": [
+      {
+        "dag": "Maandag",
+        "tijd":  "09:00 - 21:00 "
+      },
+      {
+        "dag": "Dinsdag",
+        "tijd":  "09:00 - 21:00 "
+      },
+      {
+        "dag": "Woensdag",
+        "tijd":  "09:00 - 21:00 "
+      },
+      {
+        "dag": "Donderdag",
+        "tijd":  "09:00 - 21:00 "
+      },
+      {
+        "dag": "Vrijdag",
+        "tijd":  "09:00 - 21:00 "
+      },
+      {
+        "dag": "Zaterdag",
+        "tijd":  "09:00 - 21:00 "
+      }
+    ]
+  }
+}

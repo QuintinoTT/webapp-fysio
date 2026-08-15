@@ -1,17 +1,27 @@
-<script>
-import { behandelingen } from "@/data/behandelingen";
-import emailjs from "@emailjs/browser";
-import {openingstijden} from "@/data/openingstijden.js";
+<script setup>
+import { useI18n } from "vue-i18n";
+import {computed} from "vue";
 
+const { t, tm } = useI18n()
+
+const openingstijden = computed(() =>
+    tm('common.openingstijden.items').map(item => ({
+      dag: item.dag,
+      openingstijd: item.tijd,
+    }))
+)
+</script>
+<script>
+import emailjs from "@emailjs/browser";
+
+import { useI18n } from "vue-i18n";
 import DOMPurify from "dompurify";
+import { computed } from "vue";
+
 
 export default {
   data() {
     return {
-      name: "Behandelingen",
-      behandelingen,
-      openingstijden,
-
       formData: {
         voornaam: '',
         achternaam: '',
@@ -78,71 +88,217 @@ export default {
 <template>
   <section id="contact" class="min-vh-100">
     <div class="container-xl py-5">
-      <h2 class="section-h">PLAN UW <span style="color: var(--main)">AFSPRAAK</span></h2>
+      <h2 class="section-h">
+        {{ t('contact.title') }}
+        <span style="color: var(--main)">
+          {{ t('contact.highlight') }}
+        </span>
+      </h2>
+
       <hr class="title-rule" />
+
       <div class="row g-4">
         <div class="col-lg-4" data-r>
-          <div class="info-row"><i class="bi bi-geo-alt-fill info-icon"></i><div><div class="info-lbl">Adres</div><div class="info-val">Rigtersbleek-Aalten 35<br>7521 RA Enschede </div></div></div>
-          <div class="info-row"><i class="bi bi-telephone-fill info-icon"></i><div><div class="info-lbl">Telefoon</div><div class="info-val"><a href="tel:0627500183">06 27500183</a></div></div></div>
-          <div class="info-row"><i class="bi bi-envelope-fill info-icon"></i><div><div class="info-lbl">Email</div><div class="info-val"><a href="mailto:info@performancefysiotwente.com">info@performancefysiotwente.com</a></div></div></div>
-          <hr style="border-color:var(--light-line)"/>
-          <p style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-bottom:.8rem">Openingstijden</p>
-          <div v-for="tijd in openingstijden" :key="tijd.dag" class="d-flex justify-content-between info-lbl">
+
+          <div class="info-row">
+            <i class="bi bi-geo-alt-fill info-icon"></i>
+            <div>
+              <div class="info-lbl">{{ t('contact.adresLabel') }}</div>
+              <div class="info-val">
+                {{ t('common.siteData.address.street') }}<br>
+                {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}
+              </div>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <i class="bi bi-telephone-fill info-icon"></i>
+            <div>
+              <div class="info-lbl">{{ t('contact.phoneLabel') }}</div>
+              <div class="info-val">
+                <a href="tel:0627500183">
+                  {{ t('common.siteData.phone') }}
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <i class="bi bi-envelope-fill info-icon"></i>
+            <div>
+              <div class="info-lbl">EMAIL</div>
+              <div class="info-val">
+                <a href="mailto:info@performancefysiotwente.com">
+                  {{ t('common.siteData.email') }}
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <hr style="border-color:var(--light-line)" />
+
+          <p
+              style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-bottom:.8rem"
+          >
+            {{ t('common.openingstijden.title') }}
+          </p>
+
+          <div
+              v-for="tijd in openingstijden"
+              :key="tijd.dag"
+              class="d-flex justify-content-between info-lbl"
+          >
             <span>{{ tijd.dag }}:</span>
             <span>{{ tijd.openingstijd }}</span>
           </div>
         </div>
-
         <div class="col-lg-8 d-flex flex-column" data-r data-d="1">
-          <form @submit.prevent="sendEmail" class="d-flex flex-column h-100 gap-3">
+
+          <form
+              @submit.prevent="sendEmail"
+              class="d-flex flex-column h-100 gap-3"
+          >
+
             <div class="row g-3">
-              <div class="col-md-6">
-                <label class="contact-label">Voornaam</label>
-                <input type="text" v-model="formData.voornaam" class="contact-input" maxlength="20" placeholder="Voornaam" required />
-              </div>
 
               <div class="col-md-6">
-                <label class="contact-label">Achternaam</label>
-                <input type="text" v-model="formData.achternaam" class="contact-input" maxlength="20" placeholder="Achternaam" required />
-              </div>
-
-              <div class="col-md-6">
-                <label class="contact-label">Telefoon</label>
-                <input type="tel" pattern="[0-9\s\+\-]{10,15}" v-model="formData.telefoon"
-                       class="contact-input" placeholder="06 12345678" required />
-              </div>
-
-              <div class="col-md-6">
-                <label class="contact-label">E-mail</label>
-                <input type="email" v-model="formData.email" class="contact-input" maxlength="50" placeholder="naam@email.nl" required />
-              </div>
-            </div>
-            <div class="d-flex flex-column flex-grow-1">
-              <label class="contact-label">Klacht</label>
-              <textarea v-model="formData.klacht" class="contact-input flex-grow-1"
-                        placeholder="Beschrijf uw klacht in het kort.."
-                        maxlength="200"
-                        required></textarea>
-            </div>
-            <input type="text" v-model="formData.middelsteNaam" style="display:none" tabindex="-1" autocomplete="off" />
-            <div>
-              <div class="form-check mb-2">
-                <input class="form-check-input" type="checkbox" id="p3" v-model="formData.privacyAkkoord" required />
-                <label class="form-check-label" for="p3" style="font-size:.8rem;color:var(--mid)">
-                  Akkoord met <router-link to="/privacy" style="color:var(--main)">privacyverklaring</router-link>
+                <label class="contact-label">
+                  {{ t('contact.form.firstName') }}
                 </label>
+
+                <input
+                    type="text"
+                    v-model="formData.voornaam"
+                    class="contact-input"
+                    maxlength="20"
+                    :placeholder="t('contact.form.firstNamePlaceholder')"
+                    required
+                />
               </div>
 
-              <button type="submit" class="btn-submit-blk" :disabled="isSending">
-                {{ isSending ? 'Verzenden...' : 'Afspraak aanvragen →' }}
+              <div class="col-md-6">
+                <label class="contact-label">
+                  {{ t('contact.form.lastName') }}
+                </label>
+
+                <input
+                    type="text"
+                    v-model="formData.achternaam"
+                    class="contact-input"
+                    maxlength="20"
+                    :placeholder="t('contact.form.lastNamePlaceholder')"
+                    required
+                />
+              </div>
+
+              <div class="col-md-6">
+                <label class="contact-label">
+                  {{ t('contact.phoneLabel') }}
+                </label>
+
+                <input
+                    type="tel"
+                    pattern="[0-9\s\+\-]{10,15}"
+                    v-model="formData.telefoon"
+                    class="contact-input"
+                    :placeholder="t('contact.phonePlaceholder')"
+                    required
+                />
+              </div>
+
+              <div class="col-md-6">
+                <label class="contact-label">
+                  {{ t('contact.form.email') }}
+                </label>
+
+                <input
+                    type="email"
+                    v-model="formData.email"
+                    class="contact-input"
+                    maxlength="50"
+                    :placeholder="t('contact.form.emailPlaceholder')"
+                    required
+                />
+              </div>
+
+            </div>
+
+            <div class="d-flex flex-column flex-grow-1">
+
+              <label class="contact-label">
+                {{ t('contact.form.complaint') }}
+              </label>
+
+              <textarea
+                  v-model="formData.klacht"
+                  class="contact-input flex-grow-1"
+                  :placeholder="t('contact.form.complaintPlaceholder')"
+                  maxlength="200"
+                  required
+              ></textarea>
+
+            </div>
+
+            <input
+                type="text"
+                v-model="formData.middelsteNaam"
+                style="display:none"
+                tabindex="-1"
+                autocomplete="off"
+            />
+
+            <div>
+
+              <div class="form-check mb-2">
+
+                <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="p3"
+                    v-model="formData.privacyAkkoord"
+                    required
+                />
+
+                <label
+                    class="form-check-label"
+                    for="p3"
+                    style="font-size:.8rem;color:var(--mid)"
+                >
+                  {{ t('contact.form.agree') }}
+                  <router-link
+                      to="/privacy"
+                      style="color:var(--main)"
+                  >
+                    {{ t('contact.form.privacyPolicy') }}
+                  </router-link>
+                </label>
+
+              </div>
+
+              <button
+                  type="submit"
+                  class="btn-submit-blk"
+                  :disabled="isSending"
+              >
+                {{
+                  isSending
+                      ? t('contact.form.sending')
+                      : t('contact.form.submit')
+                }}
               </button>
 
-              <div v-if="statusMessage" class="mt-2" style="font-size: 0.9rem; font-weight: bold; color: var(--main);">
+              <div
+                  v-if="statusMessage"
+                  class="mt-2"
+                  style="font-size:0.9rem;font-weight:bold;color:var(--main)"
+              >
                 {{ statusMessage }}
               </div>
+
             </div>
 
           </form>
+
         </div>
       </div>
     </div>

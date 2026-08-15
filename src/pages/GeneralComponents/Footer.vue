@@ -1,60 +1,70 @@
-<script>
-import { behandelingen } from "@/data/behandelingen.js";
-import { openingstijden} from "@/data/openingstijden.js";
+<script setup>
+import { computed } from 'vue'
+import { useI18n } from 'vue-i18n'
 
-export default {
-  data() {
-    return {
-      name: "FooterData",
-      behandelingen,
-      openingstijden
-    };
-  }
-};
+const { t, tm } = useI18n()
+
+const currentYear = new Date().getFullYear()
+
+const openingstijden = computed(() =>
+    tm('common.openingstijden.items').map(item => ({
+      dag: item.dag,
+      openingstijd: item.tijd,
+    }))
+)
+
+const behandelingen = computed(() =>
+    tm('treatments.behandelingen').map(item => ({
+      behandeling: item.behandeling
+    }))
+)
+
 </script>
+
 <template>
   <footer id="footer">
     <div class="container">
       <div class="row gy-4">
 
         <div class="col-lg-4">
-          <h5>Behandelingen</h5>
-          <div v-for="item in behandelingen">
-            <RouterLink to="/" class="footer-link">{{item.behandeling}}</RouterLink>
+          <h5>{{ t('common.footer.behandelingen.title') }}</h5>
+          <div v-for="(item, i) in behandelingen" :key="i">
+            <RouterLink to="/" class="footer-link">{{ item.behandeling }}</RouterLink>
           </div>
         </div>
 
         <div class="col-lg-4">
-          <h5 class="">Openingstijden:</h5>
-          <div v-for="tijd in openingstijden">
-            <p class="footer-link">{{tijd.dag}}: {{tijd.openingstijd}}</p>
+          <h5>{{ t('common.openingstijden.title') }}</h5>
+          <div v-for="(tijd, i) in openingstijden" :key="i">
+            <p class="footer-link">{{ tijd.dag }}: {{ tijd.openingstijd }}</p>
           </div>
         </div>
 
         <div class="col-lg-4">
-          <h5>Contactgegevens</h5>
-          <p class="mb-2"><i class="bi bi-geo-alt-fill text-main me-2"></i> Rigtersbleek-Aalten 35<br><span class="ms-4">7521 RA Enschede </span></p>
-          <p class="mb-2"><i class="bi bi-telephone-fill text-main me-2"></i> 06 27500183</p>
+          <h5>{{ t('common.footer.contactFooter.title') }}</h5>
+          <p class="mb-2"><i class="bi bi-geo-alt-fill text-main me-2"></i>Rigtersbleek-Aalten 35<br><span class="ms-4">7521 RA Enschede </span></p>
+          <p class="mb-2"><i class="bi bi-telephone-fill text-main me-2"></i>06 27500183</p>
           <p class="mb-4"><i class="bi bi-envelope-fill text-main me-2"></i> info@performancefysiotwente.com</p>
         </div>
       </div>
 
       <div class="row mt-5 pt-4 border-top border-secondary">
         <div class="col-md-4 text-start text-md-start mb-3 mb-md-0">
-          <small>&copy; 2026 Performance Fysio Twente. Alle rechten voorbehouden.</small>
+          <small>{{ t('common.footer.bottom.copyright', { year: currentYear }) }}</small>
         </div>
         <div class="col-md-4 text-center">
-          <small>KVK: 42064201</small>
+          <small>KVK: {{ t('common.siteData.kvk') }}</small>
         </div>
         <div class="col-md-4 text-end">
           <small>
-            <RouterLink to="/privacy" class="footer-link">Privacybeleid</RouterLink>
+            <RouterLink to="/privacy" class="footer-link">{{ t('common.footer.bottom.privacyLink') }}</RouterLink>
           </small>
         </div>
       </div>
     </div>
   </footer>
 </template>
+
 <style>
 :root {
   --footer-main: #94a3b8;

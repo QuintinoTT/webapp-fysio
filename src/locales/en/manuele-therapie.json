@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Manual Therapy | Performance Fysiotherapie Twente",
+    "description": "Manual therapy at Performance Fysiotherapie Twente: targeted treatment of neck, back, and joint complaints by a specialized manual therapist."
+  },
+  "card": {
+    "title": "Manual Therapy",
+    "description": "Targeted treatment of spinal and joint complaints through mobilizations and exercise therapy."
+  },
+  "image": {
+    "alt": "Physiotherapist performing manual therapy on a patient"
+  },
+  "hero": {
+    "title": "Manual Therapy",
+    "subtitle": "Assessment and treatment of spinal and joint complaints"
+  },
+  "intro": {
+    "title": "What is manual therapy?",
+    "paragraphs": [
+      "Manual therapy focuses on assessing and treating complaints of the spine and the joints of the arms and legs. A manual therapist looks not only at the spot where you feel pain, but also examines how you move and which factors might be contributing to the onset or persistence of your complaints.",
+      "Treatment can include targeted mobilizations, exercises, advice, and guidance in building back up to daily activities or sports. The goal is to improve your freedom of movement, reduce pain, and help you move with confidence again.",
+      "A manual therapist has completed a specialized Master's degree in manual therapy following their physiotherapy training."
+    ]
+  },
+  "indications": {
+    "title": "What complaints can we help with?",
+    "items": [
+      "Headaches and neck pain, sometimes combined with a stiff upper back",
+      "Neck pain, with or without radiating pain into the arm",
+      "Complaints of the upper back, ribs, or chest",
+      "Lower back pain, possibly radiating into the leg",
+      "Shoulder complaints, sometimes combined with neck complaints",
+      "Pain and stiffness from a frozen shoulder",
+      "Hip or elbow complaints",
+      "Certain types of dizziness related to neck movement"
+    ]
+  },
+  "approach": {
+    "text": "At Performance Fysiotherapie Twente, you can turn to us for manual therapy in Twente. We carefully investigate the possible source of your complaints and work with you to create a treatment plan that fits your situation and goals."
+  },
+  "cta": {
+    "title": "Want to know more about manual therapy?",
+    "text": "Feel free to get in touch to discuss whether manual therapy is a good fit for your complaints.",
+    "button": "Book an Appointment"
+  }
+}
