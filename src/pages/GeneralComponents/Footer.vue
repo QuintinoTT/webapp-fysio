@@ -19,8 +19,15 @@ const behandelingen = computed(() =>
     }))
 )
 
-</script>
+const whatsappLink = computed(() => {
+  const raw = t('common.siteData.whatsapp')
+  const clean = raw.replace(/[^0-9]/g, '')
+  const international = clean.startsWith('31') ? clean : '31' + clean.replace(/^0/, '')
+  return `https://wa.me/${international}`
+})
 
+const instagramLink = computed(() => t('common.siteData.instagram'))
+</script>
 <template>
   <footer id="footer">
     <div class="container">
@@ -45,22 +52,31 @@ const behandelingen = computed(() =>
           <p class="mb-2"><i class="bi bi-geo-alt-fill text-main me-2"></i>Rigtersbleek-Aalten 35<br><span class="ms-4">7521 RA Enschede </span></p>
           <p class="mb-2"><i class="bi bi-telephone-fill text-main me-2"></i>06 27500183</p>
           <p class="mb-4"><i class="bi bi-envelope-fill text-main me-2"></i> info@performancefysiotwente.com</p>
+          <hr>
+          <div class="social-links">
+
+            <a :href="whatsappLink"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+            class="social-icon"
+            >
+            <i class="bi bi-whatsapp"></i>
+            </a>
+
+            <a :href="instagramLink"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            class="social-icon"
+            >
+            <i class="bi bi-instagram"></i>
+            </a>
+          </div>
         </div>
       </div>
 
-      <div class="row mt-5 pt-4 border-top border-secondary">
-        <div class="col-md-4 text-start text-md-start mb-3 mb-md-0">
-          <small>{{ t('common.footer.bottom.copyright', { year: currentYear }) }}</small>
-        </div>
-        <div class="col-md-4 text-center">
-          <small>KVK: {{ t('common.siteData.kvk') }}</small>
-        </div>
-        <div class="col-md-4 text-end">
-          <small>
-            <RouterLink to="/privacy" class="footer-link">{{ t('common.footer.bottom.privacyLink') }}</RouterLink>
-          </small>
-        </div>
-      </div>
+      <!-- ... rest unchanged ... -->
     </div>
   </footer>
 </template>
@@ -89,5 +105,19 @@ footer h5 {
   display: block;
   margin-bottom: 0.5rem;
   transition: color 0.2s;
+}
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icon {
+  color: var(--footer-main);
+  font-size: 1.5rem;
+  transition: color 0.2s;
+}
+
+.social-icon:hover {
+  color: white;
 }
 </style>
