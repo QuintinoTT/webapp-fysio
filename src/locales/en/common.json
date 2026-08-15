@@ -2,12 +2,12 @@
   "siteData": {
     "businessName": "Performance Fysio Twente",
     "owner": "Wouter Smoors",
-    "ownerTitle": "Manueel Therapeut, MSc.",
+    "ownerTitle": "Manual Therapist, MSc.",
     "address": {
       "street": "Rigtersbleek-Aalten 35",
       "postalCode": "7521 RA",
       "city": "Enschede",
-      "country": "Nederland"
+      "country": "Netherlands"
     },
     "phone": "06 27500183",
     "email": "info{'@'}performancefysiotwente.com",
@@ -16,54 +16,53 @@
 
   "footer": {
     "behandelingen": {
-      "title": "Behandelingen"
+      "title": "Treatments"
     },
     "contactFooter": {
-      "title": "Contactgegevens"
+      "title": "Contact Details"
     },
     "bottom": {
-      "copyright": "© 2026 Performance Fysio Twente. Alle rechten voorbehouden.",
-      "privacyLink": "Privacybeleid",
-      "kvk": "kvk"
+      "copyright": "© 2026 Performance Fysio Twente. All rights reserved.",
+      "privacyLink": "Privacy Policy"
     }
   },
 
   "navbar": {
     "links": {
-      "behandelingen": "Behandelingen",
-      "tarieven": "Tarieven",
-      "informatie": "Informatie",
-      "overMij": "Over Mij"
+      "behandelingen": "Treatments",
+      "tarieven": "Rates",
+      "informatie": "Information",
+      "overMij": "About Me"
     },
-    "cta": "Maak Afspraak"
+    "cta": "Book Appointment"
   },
 
   "openingstijden": {
-    "title": "openingstijden",
+    "title": "opening hours",
     "items": [
       {
-        "dag": "maandag",
-        "tijd":  "09:00 - 21:00"
+        "dag": "Monday",
+        "tijd": "09:00 - 21:00"
       },
       {
-        "dag": "dinsdag",
-        "tijd":  "09:00 - 21:00"
+        "dag": "Tuesday",
+        "tijd": "09:00 - 21:00"
       },
       {
-        "dag": "woensdag",
-        "tijd":  "09:00 - 21:00"
+        "dag": "Wednesday",
+        "tijd": "09:00 - 21:00"
       },
       {
-        "dag": "donderdag",
-        "tijd":  "09:00 - 21:00"
+        "dag": "Thursday",
+        "tijd": "09:00 - 21:00"
       },
       {
-        "dag": "vrijdag",
-        "tijd":  "09:00 - 21:00"
+        "dag": "Friday",
+        "tijd": "09:00 - 21:00"
       },
       {
-        "dag": "zaterdag",
-        "tijd":  "09:00 - 21:00"
+        "dag": "Saturday",
+        "tijd": "09:00 - 21:00"
       }
     ]
   }

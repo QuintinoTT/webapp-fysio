@@ -1,29 +1,31 @@
 {
-  "titlePre": "Onze",
-  "titleHighlight": "Tarieven",
+  "titlePre": "Our",
+  "titleHighlight": "Rates",
+  "tableHeaderBehandeling": "Treatment",
+  "tableHeaderPrice": "Rate",
   "items": [
     {
-      "omschrijving": "Zitting fysiotherapie in de praktijk",
+      "omschrijving": "Physiotherapy session at the practice",
       "price": "47.80"
     },
     {
-      "omschrijving": "Zitting manuele therapie in de praktijk",
+      "omschrijving": "Manual therapy session at the practice",
       "price": "58.80"
     },
     {
-      "omschrijving": "Groepszitting specifieke behandeling",
+      "omschrijving": "Group session specific treatment",
       "price": "42.50"
     },
     {
-      "omschrijving": "Screening, intake en onderzoek",
+      "omschrijving": "Screening, intake and examination",
       "price": "58.80"
     },
     {
-      "omschrijving": "Intake en onderzoek na verwijzing",
+      "omschrijving": "Intake and examination after referral",
       "price": "52.80"
     },
     {
-      "omschrijving": "Toeslag voor behandeling aan huis",
+      "omschrijving": "Surcharge for at-home treatment",
       "price": "18.40"
     }
   ]

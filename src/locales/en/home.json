@@ -1,21 +1,25 @@
 {
   "hero": {
     "titleLine1": "START",
-    "titleHighlight": "JOUW",
-    "titleLine2": "HERSTEL.",
-    "intro": "Geen standaard behandelingen. Ik bied resultaatgerichte fysiotherapie en sportrevalidatie voor de actieve mens. Kom sterker terug dan ooit.",
-    "ctaPrimary": "Start Je Herstel",
-    "ctaSecondary": "Bekijk Aanpak"
+    "titleHighlight": "YOUR",
+    "titleLine2": "RECOVERY.",
+    "intro": "No cookie-cutter treatments. I offer results-driven physiotherapy and sports rehabilitation for active people. Come back stronger than ever.",
+    "ctaPrimary": "Start Your Recovery",
+    "ctaSecondary": "See My Approach"
+  },
+  "behandelingen": {
+    "titlePre": "MY",
+    "titleHighlight": "EXPERTISE"
   },
   "info": {
-    "titleLine1": "GEEN PLEISTERS PLAKKEN,",
-    "titleLine2": "MAAR OORZAKEN AANPAKKEN.",
-    "text": "Bij Performance Fysio Twente geloof ik niet in eindeloze massages zonder resultaat. Ik analyseer de oorzaak van uw klacht, maak een strak plan en werk actief aan je herstel. Zodat jij je doelen kunt behalen.",
+    "titleLine1": "NOT JUST TREATING SYMPTOMS,",
+    "titleLine2": "BUT TACKLING ROOT CAUSES.",
+    "text": "At Performance Fysio Twente, I don't believe in endless massages that get you nowhere. I analyze the cause of your complaint, build a focused plan, and actively work toward your recovery — so you can reach your goals.",
     "items": [
-      "Binnen 1 week een afspraak (ook in de avond)",
-      "High-end oefenzaal voor optimale revalidatie",
-      "Contracten met alle Nederlandse zorgverzekeraars"
+      "Appointment within 1 week (evening slots available)",
+      "High-end training facility for optimal rehabilitation",
+      "Contracts with all Dutch health insurers"
     ],
-    "cta": "Word Weer Fit"
+    "cta": "Get Fit Again"
   }
 }

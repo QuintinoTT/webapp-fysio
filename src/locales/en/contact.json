@@ -1,23 +1,22 @@
 {
-  "title": "PLAN UW",
-  "highlight": "AFSPRAAK",
-  "phoneLabel": "telefoon",
+  "title": "PLAN YOUR",
+  "highlight": "APPOINTMENT",
+  "phoneLabel": "phone",
   "phonePlaceholder": "06 12345678",
-  "adresLabel": "adres",
+  "adresLabel": "address",
 
   "form": {
-    "firstName": "Voornaam",
-    "firstNamePlaceholder": "Voornaam",
-    "lastName": "Achternaam",
-    "lastNamePlaceholder": "Achternaam",
-    "email": "E-mail",
-    "emailPlaceholder": "naam{'@'}email.nl",
-    "complaint": "Klacht",
-    "complaintPlaceholder": "Beschrijf uw klacht in het kort...",
-    "agree": "Akkoord met",
-    "privacyPolicy": "privacyverklaring",
-    "sending": "Verzenden...",
-    "submit": "Afspraak aanvragen →"
+    "firstName": "First Name",
+    "firstNamePlaceholder": "First Name",
+    "lastName": "Last Name",
+    "lastNamePlaceholder": "Last Name",
+    "email": "Email",
+    "emailPlaceholder": "name{'@'}email.com",
+    "complaint": "Complaint",
+    "complaintPlaceholder": "Briefly describe your complaint...",
+    "agree": "I agree to the",
+    "privacyPolicy": "privacy policy",
+    "sending": "Sending...",
+    "submit": "Request Appointment →"
   }
 }
-

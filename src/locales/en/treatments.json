@@ -1,36 +1,36 @@
 {
-  "titlePre": "Mijn",
+  "titlePre": "My",
   "titleHighlight": "Expertise",
   "behandelingen": [
     {
       "icon": "bi bi-person-arms-up",
-      "behandeling": "Manuele Therapie",
-      "omschrijving": "Effectieve behandeling voor complexe gewricht- en wervelkolomklachten. Direct meer bewegingsvrijheid en minder pijn."
+      "behandeling": "Manual Therapy",
+      "omschrijving": "Effective treatment for complex joint and spinal complaints. Immediate improvement in mobility and pain reduction."
     },
     {
       "icon": "bi bi-lungs",
       "behandeling": "COPD",
-      "omschrijving": "Effectieve begeleiding bij kortademigheid en verminderde belastbaarheid. Met gerichte training werken we aan conditie, kracht en beter functioneren in het dagelijks leven."
+      "omschrijving": "Effective support for shortness of breath and reduced physical capacity. Through targeted training, we work on fitness, strength, and better functioning in daily life."
     },
     {
       "icon": "bi bi-lightning-charge",
       "behandeling": "Dry Needling",
-      "omschrijving": "Snelle en uiterst effectieve methode voor het uitschakelen van spierverhardingen (trigger points) die pijn uitstralen."
+      "omschrijving": "Fast and highly effective method for releasing muscle tightness (trigger points) that causes referred pain."
     },
     {
       "icon": "bi bi-heart-pulse",
-      "behandeling": "Post-OP Revalidatie",
-      "omschrijving": "Intensieve begeleiding na operaties zoals een nieuwe knie, heup of kruisbandreconstructie voor maximaal resultaat."
+      "behandeling": "Post-Op Rehabilitation",
+      "omschrijving": "Intensive guidance after surgeries such as knee or hip replacement or ACL reconstruction, for maximum results."
     },
     {
       "icon": "bi bi-bandaid",
       "behandeling": "Medical Taping",
-      "omschrijving": "Ondersteuning van spieren en gewrichten zonder bewegingsvrijheid te beperken. Ideaal tijdens sportwedstrijden."
+      "omschrijving": "Supports muscles and joints without restricting freedom of movement. Ideal for use during sports competitions."
     },
     {
       "icon": "bi bi-graph-up-arrow",
-      "behandeling": "Fysiotraining",
-      "omschrijving": "Gepersonaliseerde trainingsprogramma’s gericht op herstel, krachtopbouw en het verbeteren van mobiliteit en belastbaarheid."
+      "behandeling": "Physio Training",
+      "omschrijving": "Personalized training programs focused on recovery, building strength, and improving mobility and physical capacity."
     }
   ]
 }

@@ -1,81 +1,81 @@
 {
-  "title": "Praktijk",
-  "highlight": "informatie",
-  "subtitle": "Klachtenregeling & Huisregels",
+  "title": "Practice",
+  "highlight": "information",
+  "subtitle": "Complaints Procedure & House Rules",
   "tabs": {
-    "klachten": "Klachtenregeling",
-    "huisregels": "Huisregels"
+    "klachten": "Complaints Procedure",
+    "huisregels": "House Rules"
   },
   "klachten": {
-    "title": "Klachtenregeling",
+    "title": "Complaints Procedure",
     "sections": {
       "doel": {
-        "title": "1. Doel",
-        "text": "Wij streven naar hoogwaardige zorg en tevreden cliënten. Toch kan het voorkomen dat u ergens niet tevreden over bent. Wij nemen klachten serieus en zoeken samen naar een oplossing."
+        "title": "1. Purpose",
+        "text": "We strive to provide high-quality care and satisfied clients. Even so, there may be times when you're not happy with something. We take complaints seriously and work together with you to find a solution."
       },
       "bespreek": {
-        "title": "2. Bespreek uw klacht",
-        "text": "Bespreek uw klacht eerst met uw fysiotherapeut. Vaak kan dit direct worden opgelost."
+        "title": "2. Discuss Your Complaint",
+        "text": "First discuss your complaint with your physiotherapist. In most cases, this resolves the issue right away."
       },
       "formeel": {
-        "title": "3. Formele klacht",
-        "text": "Indien nodig kunt u een schriftelijke klacht indienen met uw gegevens, datum en omschrijving."
+        "title": "3. Formal Complaint",
+        "text": "If necessary, you can submit a written complaint including your details, the date, and a description of the issue."
       },
       "extern": {
-        "title": "4. Externe klachtencommissie",
-        "text": "Indien u niet tevreden bent, kunt u terecht bij een onafhankelijke klachtenfunctionaris."
+        "title": "4. External Complaints Committee",
+        "text": "If you remain unsatisfied, you can contact an independent complaints officer."
       },
       "vertrouwelijk": {
-        "title": "5. Vertrouwelijkheid",
-        "text": "Alle klachten worden vertrouwelijk behandeld volgens de AVG."
+        "title": "5. Confidentiality",
+        "text": "All complaints are handled confidentially in accordance with GDPR."
       }
     }
   },
   "huisregels": {
-    "title": "Huisregels",
+    "title": "House Rules",
     "sections": {
       "algemeen": {
-        "title": "1. Algemeen",
+        "title": "1. General",
         "items": [
-          "Wees 5-10 minuten voor uw afspraak aanwezig.",
-          "Respecteer rust in de praktijk.",
-          "Volg aanwijzingen van medewerkers."
+          "Please arrive 5-10 minutes before your appointment.",
+          "Respect the quiet atmosphere of the practice.",
+          "Follow staff instructions."
         ]
       },
       "afspraken": {
-        "title": "2. Afspraken",
+        "title": "2. Appointments",
         "items": [
-          "Minimaal 24 uur van tevoren annuleren.",
-          "Te late annuleringen kunnen worden gefactureerd.",
-          "Te laat komen kan de behandeltijd verkorten."
+          "Cancel at least 24 hours in advance.",
+          "Late cancellations may be charged.",
+          "Arriving late may shorten your treatment time."
         ]
       },
       "hygiene": {
-        "title": "3. Hygiëne",
+        "title": "3. Hygiene",
         "items": [
-          "Kom schoon naar de behandeling.", "Draag geschikte kleding."
+          "Arrive clean for your treatment.", "Wear suitable clothing."
         ]
       },
       "privacy": {
-        "title": "4. Privacy & gedrag",
+        "title": "4. Privacy & Conduct",
         "items": [
-          "Respecteer andere cliënten.",
-          "Geen foto/video zonder toestemming.",
-          "Gegevens worden vertrouwelijk behandeld."
+          "Respect other clients.",
+          "No photos/video without permission.",
+          "Your data is handled confidentially."
         ]
       },
       "betaling": {
-        "title": "5. Betaling",
+        "title": "5. Payment",
         "items": [
-          "Facturen dienen tijdig te worden betaald.",
-          "Controleer vergoeding bij uw zorgverzekeraar."
+          "Invoices must be paid on time.",
+          "Check your coverage with your health insurer."
         ]
       },
       "veiligheid": {
-        "title": "6. Veiligheid",
+        "title": "6. Safety",
         "items": [
-          "Volg instructies bij oefeningen.",
-          "Praktijk is niet verantwoordelijk voor verlies of diefstal."
+          "Follow instructions during exercises.",
+          "The practice is not responsible for loss or theft."
         ]
       }
     }

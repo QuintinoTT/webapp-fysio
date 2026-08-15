@@ -5,18 +5,18 @@ import { useFlyInAnimation } from "@/data/scripts.js";
 useFlyInAnimation()
 
 const { t, tm } = useI18n();
-const stats = tm("overMij.stats")
+const stats = tm("aboutme.stats")
 </script>
 <template>
     <section class="overmij-hero">
       <div class="container">
         <div class="row align-items-center">
           <div class="col-lg-6 mb-5 mb-lg-0">
-            <p class="overmij-eyebrow">{{ t('overMij.eyebrow') }}</p>
+            <p class="overmij-eyebrow">{{ t('aboutme.eyebrow') }}</p>
             <h1 class="overmij-hero-title anim-fly-left">
-              {{ t('overMij.title') }}
+              {{ t('aboutme.title') }}
               <br>
-              <span class="text-main">{{ t('overMij.name') }}</span>
+              <span class="text-main">{{ t('aboutme.name') }}</span>
             </h1>
           </div>
           <div class="col-lg-5 offset-lg-1">
@@ -48,18 +48,18 @@ const stats = tm("overMij.stats")
         <div class="row align-items-center g-5">
           <div class="col-lg-5">
             <div class="verhaal-quote-block anim-fly-left">
-              <p class="verhaal-quote">"{{ t('overMij.quote') }}"</p>
-              <span class="verhaal-quote-attr">{{ t('overMij.quoteAuthor') }}</span>
+              <p class="verhaal-quote">"{{ t('aboutme.quote') }}"</p>
+              <span class="verhaal-quote-attr">{{ t('aboutme.quoteAuthor') }}</span>
             </div>
           </div>
           <div class="col-lg-6 offset-lg-1">
-            <h2 class="section-title">{{ t('overMij.story.title') }}<span>{{ t('overMij.story.highlight') }}</span></h2>
+            <h2 class="section-title">{{ t('aboutme.story.title') }}<span>{{ t('aboutme.story.highlight') }}</span></h2>
             <p class="verhaal-body">
-              {{ t('overMij.story.paragraph1') }}
+              {{ t('aboutme.story.paragraph1') }}
             </p>
 
             <p class="verhaal-body">
-              {{ t('overMij.story.paragraph2') }}
+              {{ t('aboutme.story.paragraph2') }}
             </p>
           </div>
         </div>
