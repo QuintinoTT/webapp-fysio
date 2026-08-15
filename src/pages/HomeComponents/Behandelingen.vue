@@ -29,12 +29,22 @@ const behandelingen = computed(() =>
       </div>
 
       <div class="row g-4">
-        <div v-for="(item, i) in behandelingen" :key="i" class="col-md-6 col-lg-4">
-          <div class="service-card" :class="i >= 3 ? 'anim-fly-right' : 'anim-fly-left'" :style="{ '--delay': 0.2 + 's' }">
-            <i class="service-icon" :class="item.icon"></i>
-            <h5>{{ item.behandeling }}</h5>
-            <p>{{ item.omschrijving }}</p>
-          </div>
+        <div
+            class="col-md-6 col-lg-4"
+            v-for="item in behandelingen"
+            :key="item.behandeling"
+        >
+          <RouterLink :to="`/behandelingen/${item.slug}`" style="text-decoration: none;">
+            <div class="service-card h-100">
+              <i :class="['bi', item.icon, 'service-icon']"></i>
+              <h5>{{ t(`${item.behandeling}`) }}</h5>
+              <p class="mb-3">{{ t(`${item.omschrijving}`) }}</p>
+              <span class="read-more">
+                {{ t('behandelingenOverzicht.readMore') }}
+                <i class="bi bi-arrow-right"></i>
+              </span>
+            </div>
+          </RouterLink>
         </div>
       </div>
     </div>
@@ -64,6 +74,8 @@ const behandelingen = computed(() =>
   transition: transform 0.3s, box-shadow 0.3s;
   position: relative;
   overflow: hidden;
+  color: var(--brand-dark);
+  text-decoration: none;
 }
 .service-card::before {
   content: '';
@@ -85,5 +97,13 @@ const behandelingen = computed(() =>
   font-size: 2.5rem;
   color: var(--main);
   margin-bottom: 1.5rem;
+}
+
+.read-more {
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--main);
 }
 </style>
