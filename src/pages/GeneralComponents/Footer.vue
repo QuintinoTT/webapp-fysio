@@ -4,8 +4,6 @@ import { useI18n } from 'vue-i18n'
 
 const { t, tm } = useI18n()
 
-const currentYear = new Date().getFullYear()
-
 const openingstijden = computed(() =>
     tm('common.openingstijden.items').map(item => ({
       dag: item.dag,
@@ -15,7 +13,8 @@ const openingstijden = computed(() =>
 
 const behandelingen = computed(() =>
     tm('treatments.behandelingen').map(item => ({
-      behandeling: item.behandeling
+      behandeling: item.behandeling,
+      slug: item.slug
     }))
 )
 
@@ -36,7 +35,7 @@ const instagramLink = computed(() => t('common.siteData.instagram'))
         <div class="col-lg-4">
           <h5>{{ t('common.footer.behandelingen.title') }}</h5>
           <div v-for="(item, i) in behandelingen" :key="i">
-            <RouterLink to="/" class="footer-link">{{ item.behandeling }}</RouterLink>
+            <RouterLink :to="`/behandelingen/${item.slug}`" class="footer-link">{{ item.behandeling }}</RouterLink>
           </div>
         </div>
 
@@ -76,7 +75,6 @@ const instagramLink = computed(() => t('common.siteData.instagram'))
         </div>
       </div>
 
-      <!-- ... rest unchanged ... -->
     </div>
   </footer>
 </template>

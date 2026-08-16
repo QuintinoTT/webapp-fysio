@@ -31,20 +31,6 @@ watchEffect(() => {
   }
   metaDescriptionTag.setAttribute('content', t(`${slug.value}.meta.description`))
 })
-
-watchEffect(() => {
-  if (!exists.value) return
-
-  document.title = t(`${slug.value}.meta.title`)
-
-  let metaDescriptionTag = document.querySelector('meta[name="description"]')
-  if (!metaDescriptionTag) {
-    metaDescriptionTag = document.createElement('meta')
-    metaDescriptionTag.setAttribute('name', 'description')
-    document.head.appendChild(metaDescriptionTag)
-  }
-  metaDescriptionTag.setAttribute('content', t(`${slug.value}.meta.description`))
-})
 </script>
 
 <template>
@@ -54,10 +40,10 @@ watchEffect(() => {
         <nav aria-label="breadcrumb">
           <ol class="breadcrumb">
             <li class="breadcrumb-item">
-              <router-link to="/">Home</router-link>
+              <RouterLink to="/">Home</RouterLink>
             </li>
             <li class="breadcrumb-item">
-              <router-link to="/behandelingen">{{ t('behandelingenOverzicht.title') }}</router-link>
+              <RouterLink to="/#behandelingen">{{ t('behandelingenOverzicht.title') }}</RouterLink>
             </li>
             <li class="breadcrumb-item active" aria-current="page">
               {{ t(`${slug}.hero.title`) }}

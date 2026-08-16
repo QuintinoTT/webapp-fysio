@@ -13,7 +13,7 @@ const routes = [
     { path: '/overmij', component: OverMij },
     { path: '/informatie', component: Informatie },
     { path: '/privacy', component: Privacy },
-    { path: '/behandelingen', component: BehandelingenOverzicht },
+    // { path: '/behandelingen', component: BehandelingenOverzicht },
     { path: '/behandelingen/:slug', component: BehandelingDetail }
 ]
 
