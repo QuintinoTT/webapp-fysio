@@ -3,7 +3,6 @@ import Privacy from "@/pages/Privacy.vue"
 import Home from "@/pages/Home.vue";
 import Informatie from "@/pages/Informatie.vue";
 import OverMij from "@/pages/OverMij.vue";
-import BehandelingenOverzicht from "@/pages/BehandelingenOverzicht.vue";
 import BehandelingDetail from "@/pages/BehandelingDetail.vue";
 import { createRouter, createWebHistory } from "vue-router";
 
@@ -40,7 +39,7 @@ function smoothScrollTo(element, offset = 80, duration = 800) {
     requestAnimationFrame(step)
 }
 
-export default createRouter({
+const router = createRouter({
     history: createWebHistory(),
     routes,
 
@@ -70,3 +69,17 @@ export default createRouter({
         return { top: 0, behavior: 'instant' }
     }
 })
+
+const SITE_ORIGIN = 'https://www.performancefysiotwente.com'
+
+router.afterEach((to) => {
+    let canonicalTag = document.querySelector('link[rel="canonical"]')
+    if (!canonicalTag) {
+        canonicalTag = document.createElement('link')
+        canonicalTag.setAttribute('rel', 'canonical')
+        document.head.appendChild(canonicalTag)
+    }
+    canonicalTag.setAttribute('href', `${SITE_ORIGIN}${to.path}`)
+})
+
+export default router
