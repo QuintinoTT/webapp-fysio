@@ -5,6 +5,9 @@ import { useI18n } from "vue-i18n";
 const { t, tm } = useI18n()
 
 const activeTab = ref('klachten')
+const klachtenSections = ['doel', 'bespreek', 'formeel', 'extern', 'vertrouwelijk']
+const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'betaling', 'veiligheid']
+
 </script>
 <template>
   <section class="container my-5">
