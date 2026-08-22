@@ -1,7 +1,9 @@
 to do:
-metadata pages
-console still display some issues - fix
-seo stuff
-check for and remove dead code
+1. console still display some issues - fix
+2. seo stuff:
+    metadata pages - better seo and hopefully better indexing
+    LocalBusiness JSON-LD - eligibility in AI search, better search appearance (not improvement)
+    image compression - faster first load time (better seo on mobile)
+3. check for and remove dead code
 
 total time spend after last complete (guess): 12h30 - 14h00
