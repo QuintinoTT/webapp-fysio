@@ -38,10 +38,10 @@ const behandelingen = computed(() =>
           <RouterLink :to="`/behandelingen/${item.slug}`" style="text-decoration: none;">
             <div class="service-card h-100">
               <i :class="['bi', item.icon, 'service-icon']"></i>
-              <h5>{{ t(item.behandeling) }}</h5>
-              <p class="mb-3">{{ t(item.omschrijving) }}</p>
+              <h5>{{ item.behandeling }}</h5>
+              <p class="mb-3">{{ item.omschrijving }}</p>
               <span class="read-more">
-                {{ t('behandelingenOverzicht.readMore') }}
+                {{ t('treatments.readMore') }}
                 <i class="bi bi-arrow-right"></i>
               </span>
             </div>
