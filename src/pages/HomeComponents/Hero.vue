@@ -23,7 +23,7 @@ const { t } = useI18n()
 <style>
 .hero-section {
   background: linear-gradient(135deg, rgba(15,23,42, 90%) 0%, rgba(15,23,42,0.8) 40%),
-  url('@/assets/background-TST.jpg') center/cover no-repeat;
+  url('@/assets/background-TST_2.jpg') center/cover no-repeat;
   min-height: 85vh;
   display: flex;
   align-items: center;
