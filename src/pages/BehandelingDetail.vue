@@ -13,7 +13,7 @@ const exists = computed(() => te(`${slug.value}.meta.title`))
 const images = import.meta.glob('/src/assets/*.jpg', { eager: true, import: 'default' })
 
 const imageSrc = computed(() => images[`/src/assets/${slug.value}.jpg`] ?? null)
-
+console.log(slug.value)
 const imageError = ref(false)
 
 watch(slug, () => { imageError.value = false })
