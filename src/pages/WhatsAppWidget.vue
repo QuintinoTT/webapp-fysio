@@ -20,7 +20,6 @@ const whatsappLink = computed(() => {
   aria-label="Chat op WhatsApp"
   >
   <i class="bi bi-whatsapp"></i>
-  <span class="pulse-ring"></span>
   </a>
 </template>
 
