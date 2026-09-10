@@ -16,7 +16,7 @@ export default defineComponent({
   <RouterView />
   <LanguageSwitcher></LanguageSwitcher>
   <WhatsAppWidget></WhatsAppWidget>
-  <InstagramWidget></InstagramWidget>
-  <FacebookWidget></FacebookWidget>
+<!--  <InstagramWidget></InstagramWidget>-->
+<!--  <FacebookWidget></FacebookWidget>-->
   <Footer></Footer>
 </template>
