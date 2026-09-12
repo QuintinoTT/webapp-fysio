@@ -9,7 +9,6 @@ import FacebookWidget from "@/Widgets/FacebookWidget.vue";
 
 export default defineComponent({
   components: {
-    SocialsWidget,
     FacebookWidget, InstagramWidget, WhatsAppWidget, LanguageSwitcher, Footer, NavBar }
 })
 </script>
