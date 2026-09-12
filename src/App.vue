@@ -6,7 +6,6 @@ import LanguageSwitcher from "@/pages/LanguageSwitcher.vue";
 import WhatsAppWidget from "@/Widgets/WhatsAppWidget.vue";
 import InstagramWidget from "@/Widgets/InstagramWidget.vue";
 import FacebookWidget from "@/Widgets/FacebookWidget.vue";
-import SocialsWidget from "@/Widgets/SocialsWidget.vue";
 
 export default defineComponent({
   components: {
