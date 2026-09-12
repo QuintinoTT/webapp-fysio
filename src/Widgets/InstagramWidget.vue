@@ -3,17 +3,15 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
-
 const instagramLink = computed(() => t('common.siteData.instagram'))
 </script>
 
 <template>
-
-
- <a  :href="instagramLink"
+  <a
+  :href="instagramLink"
   target="_blank"
   rel="noopener noreferrer"
-  class="instagram-widget"
+  class="social-icon instagram"
   aria-label="Volg ons op Instagram"
   >
   <i class="bi bi-instagram"></i>
@@ -21,36 +19,40 @@ const instagramLink = computed(() => t('common.siteData.instagram'))
 </template>
 
 <style scoped>
-.instagram-widget {
-  position: fixed;
-  bottom: 24px;
-  left: 168px;
-  width: 60px;
-  height: 60px;
-  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+.social-icon {
+  width: 55px;
+  height: 55px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   color: white;
-  font-size: 2rem;
+  font-size: 1.6rem;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-  z-index: 1000;
   transition: transform 0.2s ease;
 }
 
-.instagram-widget:hover {
+.social-icon:hover {
   transform: scale(1.08);
   color: white;
 }
 
+.instagram {
+  background: radial-gradient(
+      circle at 30% 107%,
+      #fdf497 0%,
+      #fdf497 5%,
+      #fd5949 45%,
+      #d6249f 60%,
+      #285AEB 90%
+  );
+}
+
 @media (max-width: 576px) {
-  .instagram-widget {
-    width: 52px;
-    height: 52px;
-    font-size: 1.6rem;
-    bottom: 16px;
-    left: 80px;
+  .social-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 1.4rem;
   }
 }
 </style>
