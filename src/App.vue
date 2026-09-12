@@ -18,9 +18,8 @@ export default defineComponent({
   <NavBar></NavBar>
   <RouterView />
   <LanguageSwitcher></LanguageSwitcher>
-<!--  <WhatsAppWidget></WhatsAppWidget>-->
-<!--  <InstagramWidget></InstagramWidget>-->
-<!--  <FacebookWidget></FacebookWidget>-->
-  <SocialsWidget></SocialsWidget>
+  <WhatsAppWidget></WhatsAppWidget>
+  <InstagramWidget></InstagramWidget>
+  <FacebookWidget></FacebookWidget>
   <Footer></Footer>
 </template>

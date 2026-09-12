@@ -3,7 +3,7 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
-const facebookLink = computed(() => t('common.siteData.facebook'))
+const facebookLink = computed(() => t('common.facebook'))
 </script>
 
 <template>
@@ -20,6 +20,9 @@ const facebookLink = computed(() => t('common.siteData.facebook'))
 
 <style scoped>
 .social-icon {
+  position: fixed;
+  bottom: 158px;
+  left: 24px;
   width: 55px;
   height: 55px;
   border-radius: 50%;
@@ -29,6 +32,7 @@ const facebookLink = computed(() => t('common.siteData.facebook'))
   color: white;
   font-size: 1.6rem;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
@@ -47,6 +51,8 @@ const facebookLink = computed(() => t('common.siteData.facebook'))
 
 @media (max-width: 576px) {
   .social-icon {
+    bottom: 132px;
+    left: 16px;
     width: 48px;
     height: 48px;
     font-size: 1.4rem;

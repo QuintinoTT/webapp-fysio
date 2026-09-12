@@ -3,7 +3,7 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
-const instagramLink = computed(() => t('common.siteData.instagram'))
+const instagramLink = computed(() => t('common.instagram'))
 </script>
 
 <template>
@@ -20,6 +20,9 @@ const instagramLink = computed(() => t('common.siteData.instagram'))
 
 <style scoped>
 .social-icon {
+  position: fixed;
+  bottom: 91px;
+  left: 24px;
   width: 55px;
   height: 55px;
   border-radius: 50%;
@@ -29,6 +32,7 @@ const instagramLink = computed(() => t('common.siteData.instagram'))
   color: white;
   font-size: 1.6rem;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
   transition: transform 0.2s ease;
 }
 
@@ -50,6 +54,8 @@ const instagramLink = computed(() => t('common.siteData.instagram'))
 
 @media (max-width: 576px) {
   .social-icon {
+    bottom: 74px;
+    left: 16px;
     width: 48px;
     height: 48px;
     font-size: 1.4rem;
