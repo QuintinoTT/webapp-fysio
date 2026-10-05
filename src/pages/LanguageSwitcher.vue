@@ -1,5 +1,6 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
+import 'flag-icons/css/flag-icons.min.css'
 
 const { locale } = useI18n()
 
@@ -17,8 +18,9 @@ function toggleLocale() {
         type="button"
         @click="toggleLocale"
     >
-      <span class="flag" :class="{ swap: true }">
-        {{ locale === 'nl' ? '🇳🇱 NL' : '🇬🇧 EN' }}
+      <span class="flag-icon">
+        <span :class="['fi', locale === 'nl' ? 'fi-nl' : 'fi-gb']"></span>
+          {{ locale === 'nl' ? 'NL' : 'EN' }}
       </span>
     </button>
   </div>
@@ -104,11 +106,15 @@ function toggleLocale() {
   transform: translateY(0) scale(0.97);
 }
 
-.flag {
-  display: inline-block;
-  animation: pop 0.25s ease;
-  position: relative;
-  z-index: 1;
+.flag-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.fi {
+  border-radius: 2px;
+  overflow: hidden;
 }
 
 @keyframes pop {
