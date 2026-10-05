@@ -38,6 +38,12 @@
           "behandeling": "Fysiotraining",
           "omschrijving": "Gepersonaliseerde trainingsprogramma’s gericht op herstel, krachtopbouw en het verbeteren van mobiliteit en belastbaarheid.",
           "slug": "fysio-training"
+        },
+        {
+          "icon": "bi bi-soundwave",
+          "behandeling": "Shockwave Therapie",
+          "omschrijving": "Krachtige drukgolven voor hardnekkige peesklachten en spierpijn, zoals tennisarm, hielspoor en schouderklachten. Stimuleert het herstel waar andere behandelingen stoppen.",
+          "slug": "shockwave-therapie"
         }
     ]
 }

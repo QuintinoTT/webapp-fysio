@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Shockwave therapie | Performance Fysiotherapie Twente",
+    "description": "Shockwave therapie bij Performance Fysiotherapie Twente: behandeling van hardnekkige pees- en spierklachten met drukgolven als onderdeel van een persoonlijk behandelplan."
+  },
+  "card": {
+    "title": "Shockwave therapie",
+    "description": "Behandeling van hardnekkige pees- en spierklachten met drukgolven, gecombineerd met oefentherapie."
+  },
+  "image": {
+    "alt": "Fysiotherapeut past shockwave therapie toe bij een patiënt"
+  },
+  "hero": {
+    "title": "Shockwave therapie",
+    "subtitle": "Gerichte behandeling van hardnekkige pees- en spierklachten met drukgolven"
+  },
+  "intro": {
+    "title": "Wat is shockwave therapie?",
+    "paragraphs": [
+      "Shockwave therapie is een behandelmethode waarbij met een speciaal apparaat korte, krachtige drukgolven door de huid heen worden afgegeven aan het te behandelen weefsel. Deze golven kunnen de doorbloeding en het herstelvermogen van het weefsel stimuleren en worden vaak ingezet bij klachten die al langere tijd aanhouden.",
+      "Tijdens de behandeling wordt het apparaat op de pijnlijke plek geplaatst. Je kunt de drukgolven voelen als een tikkend of pulserend gevoel, dat soms licht ongemakkelijk is. Een sessie duurt meestal slechts enkele minuten en er worden geen naalden of medicatie gebruikt.",
+      "Shockwave therapie wordt meestal niet als losstaande behandeling gebruikt. Het wordt gecombineerd met oefeningen, advies en het geleidelijk opbouwen van belasting om het herstel duurzaam te ondersteunen."
+    ]
+  },
+  "indications": {
+    "title": "Met welke klachten kun je terecht?",
+    "items": [
+      "Tennisarm of golfarm",
+      "Hielspoor en pijn onder de voetzool",
+      "Achillespeesklachten",
+      "Schouderklachten, zoals een kalkafzetting of peesirritatie",
+      "Knieklachten, zoals een springersknie",
+      "Heup- en bilklachten, zoals pijn aan de zijkant van de heup",
+      "Hardnekkige spierpijn en triggerpoints",
+      "Overbelastingsklachten en sportblessures die niet goed herstellen"
+    ]
+  },
+  "approach": {
+    "text": "Bij Performance Fysiotherapie Twente beoordelen we eerst of shockwave therapie past bij de oorzaak van jouw klachten. Wanneer de behandeling geschikt is, zetten we deze gericht in als onderdeel van een persoonlijk behandelplan, in combinatie met actief oefenen en gericht advies."
+  },
+  "cta": {
+    "title": "Meer weten over shockwave therapie?",
+    "text": "Benieuwd of shockwave therapie geschikt is voor jouw klachten? Neem gerust contact met ons op.",
+    "button": "Maak een afspraak"
+  }
+}

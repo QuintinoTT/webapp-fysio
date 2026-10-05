@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Shockwave therapy | Performance Fysiotherapie Twente",
+    "description": "Shockwave therapy at Performance Fysiotherapie Twente: treatment of persistent tendon and muscle complaints with pressure waves as part of a personal treatment plan."
+  },
+  "card": {
+    "title": "Shockwave therapy",
+    "description": "Treatment of persistent tendon and muscle complaints with pressure waves, combined with exercise therapy."
+  },
+  "image": {
+    "alt": "Physiotherapist applying shockwave therapy to a patient"
+  },
+  "hero": {
+    "title": "Shockwave therapy",
+    "subtitle": "Targeted treatment of persistent tendon and muscle complaints with pressure waves"
+  },
+  "intro": {
+    "title": "What is shockwave therapy?",
+    "paragraphs": [
+      "Shockwave therapy is a treatment method in which a special device delivers short, powerful pressure waves through the skin to the tissue being treated. These waves can stimulate blood flow and the tissue's ability to heal, and they are often used for complaints that have lasted for a long time.",
+      "During the treatment, the device is placed on the painful area. You may feel the pressure waves as a tapping or pulsing sensation, which can be slightly uncomfortable at times. A session usually lasts only a few minutes, and no needles or medication are used.",
+      "Shockwave therapy is usually not used as a stand-alone treatment. It is combined with exercises, advice, and the gradual build-up of load to support lasting recovery."
+    ]
+  },
+  "indications": {
+    "title": "Which complaints can you come with?",
+    "items": [
+      "Tennis elbow or golfer's elbow",
+      "Heel spurs and pain under the sole of the foot",
+      "Achilles tendon complaints",
+      "Shoulder complaints, such as calcific deposits or tendon irritation",
+      "Knee complaints, such as jumper's knee",
+      "Hip and buttock complaints, such as pain on the outside of the hip",
+      "Persistent muscle pain and trigger points",
+      "Overuse complaints and sports injuries that do not heal well"
+    ]
+  },
+  "approach": {
+    "text": "At Performance Fysiotherapie Twente, we first assess whether shockwave therapy suits the cause of your complaints. When the treatment is suitable, we use it in a targeted way as part of a personal treatment plan, combined with active exercise and tailored advice."
+  },
+  "cta": {
+    "title": "Want to know more about shockwave therapy?",
+    "text": "Curious whether shockwave therapy is suitable for your complaints? Feel free to contact us.",
+    "button": "Book an appointment"
+  }
+}
