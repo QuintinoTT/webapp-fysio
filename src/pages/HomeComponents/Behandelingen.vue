@@ -31,7 +31,7 @@ const behandelingen = computed(() =>
 
       <div class="row g-4">
         <div
-            class="col-md-6 col-lg-4"
+            class="col-md-6 col-lg-3"
             v-for="item in behandelingen"
             :key="item.behandeling"
         >
