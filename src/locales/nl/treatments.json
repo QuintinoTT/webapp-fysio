@@ -28,6 +28,12 @@
           "slug": "post-op-revalidatie"
         },
         {
+          "icon": "bi bi-clipboard-pulse",
+          "behandeling": "Pre-op Revalidatie",
+          "omschrijving": "Gerichte training vóór je operatie voor meer kracht, conditie en vertrouwen, zodat je herstel daarna een goede start maakt.",
+          "slug": "pre-op-revalidatie"
+        },
+        {
           "icon": "bi bi-bandaid",
           "behandeling": "Medical Taping",
           "omschrijving": "Ondersteuning van spieren en gewrichten zonder bewegingsvrijheid te beperken. Ideaal tijdens sportwedstrijden.",

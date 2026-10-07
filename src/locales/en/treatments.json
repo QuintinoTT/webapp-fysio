@@ -28,6 +28,12 @@
       "slug": "post-op-revalidatie"
     },
     {
+      "icon": "bi bi-clipboard-pulse",
+      "behandeling": "Pre-op Rehabilitation",
+      "omschrijving": "Targeted training before your surgery for more strength, fitness, and confidence, so your recovery gets off to a good start.",
+      "slug": "pre-op-rehabilitation"
+    },
+    {
       "icon": "bi bi-bandaid",
       "behandeling": "Medical Taping",
       "omschrijving": "Supports muscles and joints without restricting freedom of movement. Ideal for use during sports competitions.",

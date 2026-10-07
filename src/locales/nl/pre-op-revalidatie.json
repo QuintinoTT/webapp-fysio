@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Pre-op revalidatie | Performance Fysiotherapie Twente",
+    "description": "Pre-op revalidatie bij Performance Fysiotherapie Twente: een persoonlijk trainingsprogramma om je optimaal voor te bereiden op je operatie en daarna sneller op te bouwen."
+  },
+  "card": {
+    "title": "Pre-op revalidatie",
+    "description": "Persoonlijke training en begeleiding vóór je operatie, gericht op kracht, conditie en een goede start van je herstel."
+  },
+  "image": {
+    "alt": "Fysiotherapeut begeleidt patiënt tijdens training ter voorbereiding op een operatie"
+  },
+  "hero": {
+    "title": "Pre-op revalidatie",
+    "subtitle": "Goed voorbereid je operatie in"
+  },
+  "intro": {
+    "title": "Wat is pre-op revalidatie?",
+    "paragraphs": [
+      "Pre-op revalidatie, ook wel prehabilitatie genoemd, is fysiotherapie in de periode voorafgaand aan een geplande operatie. Het doel is om je lichaam zo goed mogelijk voor te bereiden, zodat je met een betere uitgangssituatie aan je operatie begint.",
+      "Tijdens de begeleiding werken we aan spierkracht, conditie, mobiliteit en stabiliteit. Daarnaast oefenen we vaak al met zaken die na de operatie belangrijk zijn, zoals het gebruik van krukken, het opstaan uit bed of van een stoel en het veilig traplopen. Je krijgt ook uitleg over wat je na de operatie kunt verwachten.",
+      "Een goede voorbereiding kan je helpen om met meer vertrouwen naar de operatie toe te gaan en het herstel daarna gerichter op te bouwen. De training wordt afgestemd op jouw klachten, belastbaarheid en de aanwijzingen van de behandelend specialist."
+    ]
+  },
+  "indications": {
+    "title": "Voor wie is het geschikt?",
+    "items": [
+      "Een geplande knie- of heupoperatie, zoals een knie- of heupprothese",
+      "Een geplande schouderoperatie",
+      "Een geplande kruisbandreconstructie",
+      "Een geplande rugoperatie",
+      "Verminderde spierkracht of conditie door langdurige pijn of klachten",
+      "Stijfheid of beperkte beweeglijkheid van het gewricht",
+      "Onzekerheid of spanning over de operatie en het herstel",
+      "De wens om actief bij te dragen aan een voorspoedig herstel"
+    ]
+  },
+  "approach": {
+    "text": "Bij Performance Fysiotherapie Twente stellen we een persoonlijk programma op dat past bij jouw operatie, jouw uitgangsniveau en de tijd die je nog hebt tot de ingreep. Na de operatie kunnen we het traject naadloos voortzetten met revalidatie, zodat je begeleiding krijgt van een therapeut die jou en jouw situatie al kent."
+  },
+  "cta": {
+    "title": "Meer weten over pre-op revalidatie?",
+    "text": "Sta je op de wachtlijst of is je operatie gepland? Neem contact met ons op om te bespreken hoe je je zo goed mogelijk kunt voorbereiden.",
+    "button": "Maak een afspraak"
+  }
+}
