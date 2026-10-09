@@ -1,6 +1,7 @@
 import { watchEffect } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
+import { buildSchema } from './schema.js'
 
 export const SITE_ORIGIN = 'https://www.performancefysiotwente.com'
 const OG_IMAGE = `${SITE_ORIGIN}/og-image.jpg`
@@ -14,6 +15,21 @@ function upsertMeta(attr, key, content) {
         document.head.appendChild(tag)
     }
     tag.setAttribute('content', content)
+}
+
+function upsertJsonLd(data) {
+    let tag = document.head.querySelector('script#ld-json')
+    if (!data) {
+        tag?.remove()
+        return
+    }
+    if (!tag) {
+        tag = document.createElement('script')
+        tag.id = 'ld-json'
+        tag.type = 'application/ld+json'
+        document.head.appendChild(tag)
+    }
+    tag.textContent = JSON.stringify(data)
 }
 
 function upsertCanonical(href) {
@@ -32,7 +48,7 @@ function upsertCanonical(href) {
 
 export function useRouteSeo() {
     const route = useRoute()
-    const { t, te, locale } = useI18n()
+    const { t, te, tm, rt, locale } = useI18n()
 
     watchEffect(() => {
         const slug = route.params.slug
@@ -67,7 +83,13 @@ export function useRouteSeo() {
 
         upsertMeta('name', 'description', description)
         upsertMeta('name', 'robots', robots)
-        upsertCanonical(robots.startsWith('noindex') ? null : url)
+        const indexable = !robots.startsWith('noindex')
+        upsertCanonical(indexable ? url : null)
+        upsertJsonLd(
+            indexable
+                ? buildSchema({ t, tm, rt, route, locale: locale.value, origin: SITE_ORIGIN, url })
+                : null
+        )
 
         upsertMeta('property', 'og:title', title)
         upsertMeta('property', 'og:description', description)
