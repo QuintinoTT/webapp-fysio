@@ -1,7 +1,8 @@
 <script setup>
-import { computed, watchEffect, ref, watch } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
+import NotFound from "@/pages/NotFound.vue";
 
 const route = useRoute()
 const { t, te, tm } = useI18n()
@@ -13,24 +14,9 @@ const exists = computed(() => te(`${slug.value}.meta.title`))
 const images = import.meta.glob('/src/assets/*.jpg', { eager: true, import: 'default' })
 
 const imageSrc = computed(() => images[`/src/assets/${slug.value}.jpg`] ?? null)
-console.log(slug.value)
 const imageError = ref(false)
 
 watch(slug, () => { imageError.value = false })
-
-watchEffect(() => {
-  if (!exists.value) return
-
-  document.title = t(`${slug.value}.meta.title`)
-
-  let metaDescriptionTag = document.querySelector('meta[name="description"]')
-  if (!metaDescriptionTag) {
-    metaDescriptionTag = document.createElement('meta')
-    metaDescriptionTag.setAttribute('name', 'description')
-    document.head.appendChild(metaDescriptionTag)
-  }
-  metaDescriptionTag.setAttribute('content', t(`${slug.value}.meta.description`))
-})
 </script>
 
 <template>
@@ -121,13 +107,7 @@ watchEffect(() => {
     </section>
   </div>
 
-  <div v-else class="container py-5 text-center">
-    <h1>{{ t('behandelingenOverzicht.notFound.title') }}</h1>
-    <p>{{ t('behandelingenOverzicht.notFound.text') }}</p>
-    <router-link to="/behandelingen" class="btn btn-outline-brand mt-3">
-      {{ t('behandelingenOverzicht.notFound.back') }}
-    </router-link>
-  </div>
+  <NotFound v-else />
 </template>
 
 

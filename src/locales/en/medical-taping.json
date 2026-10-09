@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Medical Taping | Performance Fysiotherapie Twente",
+    "description": "Medical taping at Performance Fysiotherapie Twente: elastic tape as a functional addition to exercise therapy and advice."
+  },
+  "card": {
+    "title": "Medical Taping",
+    "description": "Support for muscles and joints with elastic tape, as a complement to active treatment."
+  },
+  "image": {
+    "alt": "Physiotherapist applying medical tape to a patient"
+  },
+  "hero": {
+    "title": "Medical Taping",
+    "subtitle": "Temporary support for muscles and joints with elastic tape"
+  },
+  "intro": {
+    "title": "What is medical taping?",
+    "paragraphs": [
+      "Medical taping is a treatment method in which elastic tape is applied to the skin. The tape moves with the body and can temporarily support muscles, joints and other tissues without fully restricting movement.",
+      "The tape continuously provides stimuli to the skin. Some people experience temporarily less pain, better movement control or a greater sense of support during daily activities or sports.",
+      "Medical taping is usually not a stand-alone treatment. The tape is used as a complement to exercises, advice and the gradual build-up of your capacity to handle load."
+    ]
+  },
+  "indications": {
+    "title": "What complaints can we help with?",
+    "items": [
+      "Muscle pain and muscle tension",
+      "Sports injuries and overuse complaints",
+      "Neck, shoulder and back complaints",
+      "Knee, ankle and foot complaints",
+      "Irritation of tendons or muscles",
+      "A temporary feeling of instability around a joint",
+      "Posture and movement problems",
+      "Temporary swelling or fluid retention"
+    ]
+  },
+  "approach": {
+    "text": "At Performance Fysiotherapie Twente, we only use medical taping when it is a meaningful addition to your treatment. We first investigate which factors influence your complaints, and where needed we combine the tape with active exercise and targeted advice."
+  },
+  "cta": {
+    "title": "Want to know more about medical taping?",
+    "text": "Curious whether medical taping could complement your treatment? Feel free to get in touch.",
+    "button": "Book an appointment"
+  }
+}

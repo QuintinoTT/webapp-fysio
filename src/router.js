@@ -4,16 +4,17 @@ import Home from "@/pages/Home.vue";
 import Informatie from "@/pages/Informatie.vue";
 import OverMij from "@/pages/OverMij.vue";
 import BehandelingDetail from "@/pages/BehandelingDetail.vue";
+import NotFound from "@/pages/NotFound.vue";
 import { createRouter, createWebHistory } from "vue-router";
 
 const routes = [
-    { path: '/', component: Home },
-    { path: '/contact', component: Contact },
-    { path: '/overmij', component: OverMij },
-    { path: '/informatie', component: Informatie },
-    { path: '/privacy', component: Privacy },
-    // { path: '/behandelingen', component: BehandelingenOverzicht },
-    { path: '/behandelingen/:slug', component: BehandelingDetail }
+    { path: '/', component: Home, meta: { seo: 'home' } },
+    { path: '/contact', component: Contact, meta: { seo: 'contact' } },
+    { path: '/overmij', component: OverMij, meta: { seo: 'overmij' } },
+    { path: '/informatie', component: Informatie, meta: { seo: 'informatie' } },
+    { path: '/privacy', component: Privacy, meta: { seo: 'privacy' } },
+    { path: '/behandelingen/:slug', component: BehandelingDetail },
+    { path: '/:pathMatch(.*)*', component: NotFound }
 ]
 
 function smoothScrollTo(element, offset = 80, duration = 800) {
@@ -68,18 +69,6 @@ const router = createRouter({
 
         return { top: 0, behavior: 'instant' }
     }
-})
-
-const SITE_ORIGIN = 'https://www.performancefysiotwente.com'
-
-router.afterEach((to) => {
-    let canonicalTag = document.querySelector('link[rel="canonical"]')
-    if (!canonicalTag) {
-        canonicalTag = document.createElement('link')
-        canonicalTag.setAttribute('rel', 'canonical')
-        document.head.appendChild(canonicalTag)
-    }
-    canonicalTag.setAttribute('href', `${SITE_ORIGIN}${to.path}`)
 })
 
 export default router

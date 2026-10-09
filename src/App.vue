@@ -6,10 +6,14 @@ import LanguageSwitcher from "@/pages/LanguageSwitcher.vue";
 import WhatsAppWidget from "@/Widgets/WhatsAppWidget.vue";
 import InstagramWidget from "@/Widgets/InstagramWidget.vue";
 import FacebookWidget from "@/Widgets/FacebookWidget.vue";
+import {useRouteSeo} from "@/seo.js";
 
 export default defineComponent({
   components: {
-    FacebookWidget, InstagramWidget, WhatsAppWidget, LanguageSwitcher, Footer, NavBar }
+    FacebookWidget, InstagramWidget, WhatsAppWidget, LanguageSwitcher, Footer, NavBar },
+  setup() {
+    useRouteSeo()
+  }
 })
 </script>
 <template>
