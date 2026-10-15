@@ -1,54 +1,16 @@
-import { watchEffect } from 'vue'
+import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
+import { useHead } from '@unhead/vue'
 import { buildSchema } from './schema.js'
 
 export const SITE_ORIGIN = 'https://www.performancefysiotwente.com'
 const OG_IMAGE = `${SITE_ORIGIN}/og-image.jpg`
 const OG_LOCALES = { nl: 'nl_NL', en: 'en_GB' }
 
-function upsertMeta(attr, key, content) {
-    let tag = document.head.querySelector(`meta[${attr}="${key}"]`)
-    if (!tag) {
-        tag = document.createElement('meta')
-        tag.setAttribute(attr, key)
-        document.head.appendChild(tag)
-    }
-    tag.setAttribute('content', content)
-}
-
-function upsertJsonLd(data) {
-    let tag = document.head.querySelector('script#ld-json')
-    if (!data) {
-        tag?.remove()
-        return
-    }
-    if (!tag) {
-        tag = document.createElement('script')
-        tag.id = 'ld-json'
-        tag.type = 'application/ld+json'
-        document.head.appendChild(tag)
-    }
-    tag.textContent = JSON.stringify(data)
-}
-
-function upsertCanonical(href) {
-    let tag = document.head.querySelector('link[rel="canonical"]')
-    if (!href) {
-        tag?.remove()
-        return
-    }
-    if (!tag) {
-        tag = document.createElement('link')
-        tag.setAttribute('rel', 'canonical')
-        document.head.appendChild(tag)
-    }
-    tag.setAttribute('href', href)
-}
-
 /**
- * Call once in App.vue. Keeps <title>, description, canonical, robots,
- * Open Graph tags and <html lang> in sync with the current route and locale.
+ * Call once in App.vue. Describes the <head> for the current route and locale.
+ * Works in the browser and during the prerender build (via @unhead/vue).
  *
  * Treatment pages read `${slug}.meta.*`; all other routes read `seo.<route.meta.seo>.*`.
  */
@@ -63,7 +25,7 @@ export function useRouteSeo() {
         return typeof m === 'string' ? m : rt(m)
     }
 
-    watchEffect(() => {
+    const seo = computed(() => {
         const slug = route.params.slug
         let title, description, robots = 'index, follow'
 
@@ -90,24 +52,38 @@ export function useRouteSeo() {
 
         const path = route.path === '/' ? '/' : route.path.replace(/\/+$/, '')
         const url = `${SITE_ORIGIN}${path}`
-
-        document.title = title
-        document.documentElement.lang = locale.value
-
-        upsertMeta('name', 'description', description)
-        upsertMeta('name', 'robots', robots)
         const indexable = !robots.startsWith('noindex')
-        upsertCanonical(indexable ? url : null)
-        upsertJsonLd(
-            indexable
+
+        return {
+            title,
+            description,
+            robots,
+            url,
+            indexable,
+            schema: indexable
                 ? buildSchema({ t, tm, rt, route, locale: locale.value, origin: SITE_ORIGIN, url })
                 : null
-        )
+        }
+    })
 
-        upsertMeta('property', 'og:title', title)
-        upsertMeta('property', 'og:description', description)
-        upsertMeta('property', 'og:url', url)
-        upsertMeta('property', 'og:locale', OG_LOCALES[locale.value] ?? 'nl_NL')
-        upsertMeta('property', 'og:image', OG_IMAGE)
+    useHead(() => {
+        const s = seo.value
+        return {
+            title: s.title,
+            htmlAttrs: { lang: locale.value },
+            meta: [
+                { name: 'description', content: s.description },
+                { name: 'robots', content: s.robots },
+                { property: 'og:title', content: s.title },
+                { property: 'og:description', content: s.description },
+                { property: 'og:url', content: s.url },
+                { property: 'og:locale', content: OG_LOCALES[locale.value] ?? 'nl_NL' },
+                { property: 'og:image', content: OG_IMAGE }
+            ],
+            link: s.indexable ? [{ rel: 'canonical', href: s.url }] : [],
+            script: s.schema
+                ? [{ id: 'ld-json', type: 'application/ld+json', innerHTML: JSON.stringify(s.schema) }]
+                : []
+        }
     })
 }
