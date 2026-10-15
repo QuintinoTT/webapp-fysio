@@ -11,9 +11,9 @@ const slug = computed(() => route.params.slug)
 
 const exists = computed(() => te(`${slug.value}.meta.title`))
 
-const images = import.meta.glob('/src/assets/*.jpg', { eager: true, import: 'default' })
+const images = import.meta.glob('/src/assets/*.webp', { eager: true, import: 'default' })
 
-const imageSrc = computed(() => images[`/src/assets/${slug.value}.jpg`] ?? null)
+const imageSrc = computed(() => images[`/src/assets/${slug.value}.webp`] ?? null)
 const imageError = ref(false)
 
 watch(slug, () => { imageError.value = false })

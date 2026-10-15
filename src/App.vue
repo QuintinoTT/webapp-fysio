@@ -15,8 +15,6 @@ export default defineComponent({
   setup() {
     useRouteSeo()
 
-    // The prerendered HTML is Dutch. Restore the visitor's saved language only after
-    // hydration has finished, otherwise the page would not match the server HTML.
     const { locale } = useI18n()
     onMounted(() => {
       const saved = localStorage.getItem('locale')
