@@ -4,6 +4,48 @@
 @import "bootstrap/scss/maps";
 @import "bootstrap/scss/mixins";
 @import "bootstrap/scss/utilities";
+$utilities: (
+        "display": map-get($utilities, "display"),
+        "flex": map-get($utilities, "flex"),
+        "flex-direction": map-get($utilities, "flex-direction"),
+        "flex-grow": map-get($utilities, "flex-grow"),
+        "flex-wrap": map-get($utilities, "flex-wrap"),
+        "justify-content": map-get($utilities, "justify-content"),
+        "align-items": map-get($utilities, "align-items"),
+        "order": map-get($utilities, "order"),
+
+        "margin": map-get($utilities, "margin"),
+        "margin-x": map-get($utilities, "margin-x"),
+        "margin-y": map-get($utilities, "margin-y"),
+        "margin-top": map-get($utilities, "margin-top"),
+        "margin-end": map-get($utilities, "margin-end"),
+        "margin-bottom": map-get($utilities, "margin-bottom"),
+        "margin-start": map-get($utilities, "margin-start"),
+
+        "padding": map-get($utilities, "padding"),
+        "padding-x": map-get($utilities, "padding-x"),
+        "padding-y": map-get($utilities, "padding-y"),
+        "padding-top": map-get($utilities, "padding-top"),
+        "padding-end": map-get($utilities, "padding-end"),
+        "padding-bottom": map-get($utilities, "padding-bottom"),
+        "padding-start": map-get($utilities, "padding-start"),
+
+        "gap": map-get($utilities, "gap"),
+        "row-gap": map-get($utilities, "row-gap"),
+        "column-gap": map-get($utilities, "column-gap"),
+        "gutters": map-get($utilities, "gutters"),
+
+        "text-align": map-get($utilities, "text-align"),
+        "font-size": map-get($utilities, "font-size"),
+        "color": map-get($utilities, "color"),
+        "background-color": map-get($utilities, "background-color"),
+
+        "width": map-get($utilities, "width"),
+        "height": map-get($utilities, "height"),
+        "min-viewport-height": map-get($utilities, "min-viewport-height"),
+        "position": map-get($utilities, "position")
+);
+
 
 @import "bootstrap/scss/root";
 @import "bootstrap/scss/reboot";
@@ -23,3 +65,4 @@
 @import "bootstrap/scss/breadcrumb";
 
 @import "bootstrap/scss/utilities/api";
+
