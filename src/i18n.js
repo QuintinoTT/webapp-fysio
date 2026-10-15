@@ -17,13 +17,14 @@ function loadMessages() {
     return messages
 }
 
-const locale = localStorage.getItem('locale') || 'nl'
-
-const i18n = createI18n({
-    legacy: false,
-    locale,
-    fallbackLocale: 'nl',
-    messages: loadMessages()
-})
-
-export default i18n
+// A factory instead of a module-level instance: the prerender build needs a fresh
+// i18n per page, and there is no localStorage on the server. The saved language is
+// restored in App.vue after the page has hydrated.
+export function createAppI18n() {
+    return createI18n({
+        legacy: false,
+        locale: 'nl',
+        fallbackLocale: 'nl',
+        messages: loadMessages()
+    })
+}

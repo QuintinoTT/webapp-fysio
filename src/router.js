@@ -5,14 +5,14 @@ import Informatie from "@/pages/Informatie.vue";
 import OverMij from "@/pages/OverMij.vue";
 import BehandelingDetail from "@/pages/BehandelingDetail.vue";
 import NotFound from "@/pages/NotFound.vue";
-import { createRouter, createWebHistory } from "vue-router";
 
-const routes = [
+export const routes = [
     { path: '/', component: Home, meta: { seo: 'home' } },
     { path: '/contact', component: Contact, meta: { seo: 'contact' } },
     { path: '/overmij', component: OverMij, meta: { seo: 'overmij' } },
     { path: '/informatie', component: Informatie, meta: { seo: 'informatie' } },
     { path: '/privacy', component: Privacy, meta: { seo: 'privacy' } },
+    // { path: '/behandelingen', component: BehandelingenOverzicht },
     { path: '/behandelingen/:slug', component: BehandelingDetail },
     { path: '/:pathMatch(.*)*', component: NotFound }
 ]
@@ -40,35 +40,28 @@ function smoothScrollTo(element, offset = 80, duration = 800) {
     requestAnimationFrame(step)
 }
 
-const router = createRouter({
-    history: createWebHistory(),
-    routes,
-
-    scrollBehavior(to, from) {
-        if (to.path !== from.path) {
-            window.scrollTo({ top: 0, behavior: 'instant' })
-
-            if (to.hash) {
-                return new Promise(resolve => {
-                    setTimeout(() => {
-                        const el = document.querySelector(to.hash)
-                        if (el) smoothScrollTo(el, 80, 800)
-                        resolve(false)
-                    }, 100)
-                })
-            }
-
-            return { top: 0, behavior: 'instant' }
-        }
+export function scrollBehavior(to, from) {
+    if (to.path !== from.path) {
+        window.scrollTo({ top: 0, behavior: 'instant' })
 
         if (to.hash) {
-            const el = document.querySelector(to.hash)
-            if (el) smoothScrollTo(el, 80, 800)
-            return false
+            return new Promise(resolve => {
+                setTimeout(() => {
+                    const el = document.querySelector(to.hash)
+                    if (el) smoothScrollTo(el, 80, 800)
+                    resolve(false)
+                }, 100)
+            })
         }
 
         return { top: 0, behavior: 'instant' }
     }
-})
 
-export default router
+    if (to.hash) {
+        const el = document.querySelector(to.hash)
+        if (el) smoothScrollTo(el, 80, 800)
+        return false
+    }
+
+    return { top: 0, behavior: 'instant' }
+}

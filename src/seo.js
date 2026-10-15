@@ -46,9 +46,22 @@ function upsertCanonical(href) {
     tag.setAttribute('href', href)
 }
 
+/**
+ * Call once in App.vue. Keeps <title>, description, canonical, robots,
+ * Open Graph tags and <html lang> in sync with the current route and locale.
+ *
+ * Treatment pages read `${slug}.meta.*`; all other routes read `seo.<route.meta.seo>.*`.
+ */
 export function useRouteSeo() {
     const route = useRoute()
     const { t, te, tm, rt, locale } = useI18n()
+
+    // vue-i18n treats "|" as a plural separator, so t() would cut a title like
+    // "Page | Brand" after the first part. Read the raw message instead.
+    const raw = (key) => {
+        const m = tm(key)
+        return typeof m === 'string' ? m : rt(m)
+    }
 
     watchEffect(() => {
         const slug = route.params.slug
@@ -56,21 +69,21 @@ export function useRouteSeo() {
 
         if (slug) {
             if (te(`${slug}.meta.title`)) {
-                title = t(`${slug}.meta.title`)
-                description = t(`${slug}.meta.description`)
+                title = raw(`${slug}.meta.title`)
+                description = raw(`${slug}.meta.description`)
             } else {
-                title = t('seo.notFound.title')
-                description = t('seo.notFound.description')
+                title = raw('seo.notFound.title')
+                description = raw('seo.notFound.description')
                 robots = 'noindex, follow'
             }
         } else {
             const key = route.meta.seo
             if (key && te(`seo.${key}.title`)) {
-                title = t(`seo.${key}.title`)
-                description = t(`seo.${key}.description`)
+                title = raw(`seo.${key}.title`)
+                description = raw(`seo.${key}.description`)
             } else {
-                title = t('seo.notFound.title')
-                description = t('seo.notFound.description')
+                title = raw('seo.notFound.title')
+                description = raw('seo.notFound.description')
                 robots = 'noindex, follow'
             }
         }

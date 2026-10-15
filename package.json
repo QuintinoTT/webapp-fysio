@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node -e \"process.getBuiltinModule('node:fs').copyFileSync('dist/index.html','dist/404.html')\"",
+    "build": "vite-ssg build",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -19,9 +19,11 @@
   },
   "devDependencies": {
     "@types/jsdom": "^28.0.3",
+    "@unhead/vue": "^3.4.3",
     "@vitejs/plugin-vue": "^6.0.6",
     "vite": "^8.0.8",
-    "vite-plugin-vue-devtools": "^8.1.1"
+    "vite-plugin-vue-devtools": "^8.1.1",
+    "vite-ssg": "^28.3.0"
   },
   "engines": {
     "node": "^20.19.0 || >=22.12.0"
