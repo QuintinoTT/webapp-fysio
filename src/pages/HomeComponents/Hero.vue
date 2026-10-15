@@ -9,7 +9,7 @@ const { t } = useI18n()
     <div class="container hero-content">
       <div class="row">
         <div class="col-lg-7 col-xl-6">
-          <h1>{{ t('home.hero.titleLine1') }}<br><span class="text-main">{{ t('home.hero.titleHighlight') }}</span> {{ t('home.hero.titleLine2') }}</h1>
+          <h1><span class="hero-eyebrow text-main">{{ t('home.hero.eyebrow') }}</span>{{ t('home.hero.titleLine1') }}<br><span class="text-main">{{ t('home.hero.titleHighlight') }}</span> {{ t('home.hero.titleLine2') }}</h1>
           <p>{{ t('home.hero.intro') }}</p>
           <div class="d-flex gap-3 flex-wrap mt-4">
             <RouterLink to="/contact" class="btn btn-brand">{{ t('home.hero.ctaPrimary') }}</RouterLink>
@@ -31,6 +31,15 @@ const { t } = useI18n()
   overflow: hidden;
 }
 
+.hero-section .hero-eyebrow {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  line-height: 1.4;
+  margin-bottom: 0.75rem;
+}
 
 .hero-section::before {
   content: '';

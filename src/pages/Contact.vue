@@ -88,12 +88,12 @@ export default {
 <template>
   <section id="contact" class="min-vh-100">
     <div class="container-xl py-5">
-      <h2 class="section-h">
+      <h1 class="section-h">
         {{ t('contact.title') }}
         <span style="color: var(--main)">
           {{ t('contact.highlight') }}
         </span>
-      </h2>
+      </h1>
 
       <hr class="title-rule" />
 
