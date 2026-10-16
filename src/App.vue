@@ -25,7 +25,9 @@ export default defineComponent({
 </script>
 <template>
   <NavBar></NavBar>
-  <RouterView />
+  <main>
+    <RouterView />
+  </main>
   <LanguageSwitcher></LanguageSwitcher>
   <WhatsAppWidget></WhatsAppWidget>
   <InstagramWidget></InstagramWidget>
