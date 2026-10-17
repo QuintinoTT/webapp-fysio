@@ -24,21 +24,21 @@ const behandelingen = computed(() =>
       <div class="row gy-4">
 
         <div class="col-lg-4">
-          <h5>{{ t('common.footer.behandelingen.title') }}</h5>
+          <h2>{{ t('common.footer.behandelingen.title') }}</h2>
           <div v-for="(item, i) in behandelingen" :key="i">
             <RouterLink :to="`/behandelingen/${item.slug}`" class="footer-link">{{ item.behandeling }}</RouterLink>
           </div>
         </div>
 
         <div class="col-lg-4">
-          <h5>{{ t('common.openingstijden.title') }}</h5>
+          <h2>{{ t('common.openingstijden.title') }}</h2>
           <div v-for="(tijd, i) in openingstijden" :key="i">
             <p class="footer-link">{{ tijd.dag }}: {{ tijd.openingstijd }}</p>
           </div>
         </div>
 
         <div class="col-lg-4">
-          <h5>{{ t('common.footer.contactFooter.title') }}</h5>
+          <h2>{{ t('common.footer.contactFooter.title') }}</h2>
           <p class="mb-2"><i class="bi bi-geo-alt-fill text-main me-2"></i>Rigtersbleek-Aalten 35<br><span class="ms-4">7521 RA Enschede </span></p>
           <p class="mb-2"><i class="bi bi-telephone-fill text-main me-2"></i>06 27500183</p>
           <p class="mb-4"><i class="bi bi-envelope-fill text-main me-2"></i> info@performancefysiotwente.com</p>
@@ -61,7 +61,7 @@ footer {
   padding: 4rem;
 }
 
-footer h5 {
+footer h2 {
   color: white;
   font-size: 1.2rem;
   margin-bottom: 1.5rem;
