@@ -28,7 +28,7 @@ const { t, tm } = useI18n()
 
         <div class="col-lg-5 offset-lg-1">
           <div class="image-frame">
-            <img class="img-fluid section-image" src="@/assets/img/fysio_4-513.webp" alt="Fysiotherapeut van performance fysio twente">
+            <img class="img-fluid section-image" src="@/assets/img/fysio_4-1026.webp" height="1026" alt="Fysiotherapeut van Performance fysio Twente">
           </div>
         </div>
       </div>
