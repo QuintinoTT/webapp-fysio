@@ -22,9 +22,11 @@
     "vue-router": "^5.1.0"
   },
   "devDependencies": {
+    "@fullhuman/postcss-purgecss": "^8.0.0",
     "@types/jsdom": "^28.0.3",
     "@unhead/vue": "^3.4.3",
     "@vitejs/plugin-vue": "^6.0.6",
+    "beasties": "^0.3.5",
     "purgecss": "^8.0.0",
     "sass": "^1.105.1",
     "vite": "^8.0.8",
