@@ -12,7 +12,6 @@ export const routes = [
     { path: '/overmij', component: OverMij, meta: { seo: 'overmij' } },
     { path: '/informatie', component: Informatie, meta: { seo: 'informatie' } },
     { path: '/privacy', component: Privacy, meta: { seo: 'privacy' } },
-    // { path: '/behandelingen', component: BehandelingenOverzicht },
     { path: '/behandelingen/:slug', component: BehandelingDetail },
     { path: '/:pathMatch(.*)*', component: NotFound }
 ]

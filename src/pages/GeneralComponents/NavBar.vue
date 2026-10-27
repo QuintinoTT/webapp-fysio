@@ -1,7 +1,45 @@
 <script setup>
+import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
+import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 
-const { t } = useI18n()
+const { t, tm } = useI18n()
+const route = useRoute()
+
+const netwerken = computed(() =>
+    tm('common.netwerken.netwerken').map(item => ({
+      netwerk: item.netwerk,
+      link: item.link
+    }))
+)
+
+const dropdownOpen = ref(false)
+const dropdownRef = ref(null)
+
+function toggleDropdown() {
+  dropdownOpen.value = !dropdownOpen.value
+}
+
+function onDocumentClick(e) {
+  if (dropdownRef.value && !dropdownRef.value.contains(e.target)) {
+    dropdownOpen.value = false
+  }
+}
+
+function onKeydown(e) {
+  if (e.key === 'Escape') dropdownOpen.value = false
+}
+
+watch(() => route.fullPath, () => { dropdownOpen.value = false })
+
+onMounted(() => {
+  document.addEventListener('click', onDocumentClick)
+  document.addEventListener('keydown', onKeydown)
+})
+onBeforeUnmount(() => {
+  document.removeEventListener('click', onDocumentClick)
+  document.removeEventListener('keydown', onKeydown)
+})
 </script>
 
 <template>
@@ -23,6 +61,30 @@ const { t } = useI18n()
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
         <li class="nav-item">
           <RouterLink class="nav-link" to="/#behandelingen">{{ t('common.navbar.links.behandelingen') }}</RouterLink>
+        </li>
+        <li class="nav-item nav-dropdown" ref="dropdownRef">
+          <button
+              type="button"
+              class="nav-link nav-dropdown-toggle"
+              aria-haspopup="true"
+              aria-controls="nav-dropdown-menu"
+              :aria-expanded="dropdownOpen"
+              @click="toggleDropdown"
+          >
+            {{ t('common.netwerken.title') }}
+            <i class="bi bi-chevron-down nav-chevron" :class="{ open: dropdownOpen }"></i>
+          </button>
+          <ul id="nav-dropdown-menu" class="nav-dropdown-menu" :class="{ show: dropdownOpen }">
+            <li v-for="item in netwerken" :key="item.slug">
+              <a
+                 class="nav-dropdown-item"
+                 :href="item.link"
+                 target="_blank"
+              >
+                {{ item.netwerk }}
+              </a>
+            </li>
+          </ul>
         </li>
         <li class="nav-item">
           <RouterLink class="nav-link" to="/#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
@@ -80,5 +142,66 @@ const { t } = useI18n()
 }
 .nav-link:hover::after {
   width: 100%;
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown-toggle {
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.nav-chevron {
+  font-size: 0.7rem;
+  margin-left: 0.25rem;
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+.nav-chevron.open {
+  transform: rotate(180deg);
+}
+
+.nav-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 260px;
+  margin: 0.5rem 0 0;
+  padding: 0.5rem 0;
+  list-style: none;
+  background: white;
+  border-top: 3px solid var(--main);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  z-index: 1030;
+}
+.nav-dropdown-menu.show {
+  display: block;
+}
+
+.nav-dropdown-item {
+  display: block;
+  padding: 0.6rem 1.25rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--brand-dark);
+  text-decoration: none;
+  transition: color 0.2s, background-color 0.2s;
+}
+.nav-dropdown-item:hover {
+  color: var(--main);
+  background-color: #faf9f7;
+}
+
+@media (max-width: 991.98px) {
+  .nav-dropdown-menu {
+    position: static;
+    box-shadow: none;
+    margin-top: 0;
+  }
 }
 </style>
