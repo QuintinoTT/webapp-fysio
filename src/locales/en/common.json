@@ -29,6 +29,20 @@
     }
   },
 
+  "netwerken": {
+    "title": "Networks",
+    "netwerken": [
+      {
+        "netwerk": "AdviesBijKlachten",
+        "link": "https://www.adviesbijklachten.nl/"
+      },
+      {
+        "netwerk": "ChronischZorgNet",
+        "link": "https://www.chronischzorgnet.nl/"
+      }
+    ]
+  },
+
   "navbar": {
     "links": {
       "behandelingen": "Treatments",
