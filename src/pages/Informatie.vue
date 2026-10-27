@@ -41,10 +41,10 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
 
     <div class="p-4 bg-white">
       <div v-if="activeTab === 'klachten'">
-        <h3>{{ t('informatie.klachten.title') }}</h3>
+        <h2>{{ t('informatie.klachten.title') }}</h2>
 
         <template v-for="key in klachtenSections" :key="key">
-          <h5 class="mt-4">{{ t(`informatie.klachten.sections.${key}.title`) }}</h5>
+          <h3 class="mt-4">{{ t(`informatie.klachten.sections.${key}.title`) }}</h3>
           <ul>
             <li v-if="key !== 'formeel'">
               {{ t(`informatie.klachten.sections.${key}.text`) }}
@@ -58,10 +58,10 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
       </div>
 
       <div v-if="activeTab === 'huisregels'">
-        <h3>{{ t('informatie.huisregels.title') }}</h3>
+        <h2>{{ t('informatie.huisregels.title') }}</h2>
 
         <template v-for="key in huisregelsSections" :key="key">
-          <h5 class="mt-4">{{ t(`informatie.huisregels.sections.${key}.title`) }}</h5>
+          <h3 class="mt-4">{{ t(`informatie.huisregels.sections.${key}.title`) }}</h3>
           <ul>
             <li v-for="(item, i) in tm(`informatie.huisregels.sections.${key}.items`)" :key="i">
               {{ item }}
@@ -79,7 +79,7 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
 }
 
 
-h5 {
+h3 {
   font-size: 1rem;
   letter-spacing: 0.1em;
   color: var(--main);

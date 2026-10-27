@@ -8,18 +8,10 @@ export const SITE_ORIGIN = 'https://www.performancefysiotwente.com'
 const OG_IMAGE = `${SITE_ORIGIN}/og-image.jpg`
 const OG_LOCALES = { nl: 'nl_NL', en: 'en_GB' }
 
-/**
- * Call once in App.vue. Describes the <head> for the current route and locale.
- * Works in the browser and during the prerender build (via @unhead/vue).
- *
- * Treatment pages read `${slug}.meta.*`; all other routes read `seo.<route.meta.seo>.*`.
- */
 export function useRouteSeo() {
     const route = useRoute()
     const { t, te, tm, rt, locale } = useI18n()
 
-    // vue-i18n treats "|" as a plural separator, so t() would cut a title like
-    // "Page | Brand" after the first part. Read the raw message instead.
     const raw = (key) => {
         const m = tm(key)
         return typeof m === 'string' ? m : rt(m)

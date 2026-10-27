@@ -30,8 +30,8 @@ function formatTarief(bedrag) {
         <table class="table tarieven-table">
           <thead>
           <tr>
-            <th><h6>{{ t('pricing.tableHeaderBehandeling') }}</h6></th>
-            <th class="text-end"><h6>{{ t('pricing.tableHeaderPrice') }}</h6></th>
+            <th>{{ t('pricing.tableHeaderBehandeling') }}</th>
+            <th class="text-end">{{ t('pricing.tableHeaderPrice') }}</th>
           </tr>
           </thead>
           <tbody>

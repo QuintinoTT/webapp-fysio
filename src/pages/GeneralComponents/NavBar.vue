@@ -57,7 +57,7 @@ onBeforeUnmount(() => {
 
   <nav class="navbar navbar-expand-lg sticky-top">
     <div class="container">
-      <RouterLink to="/"><img src="@/assets/logoPFT-trimmed.png" height="60" alt="logo"></RouterLink>
+      <RouterLink to="/"><img src="../../assets/img/logoPFT-trimmed.webp" height="60" alt="logo"></RouterLink>
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
         <li class="nav-item">
           <RouterLink class="nav-link" to="/#behandelingen">{{ t('common.navbar.links.behandelingen') }}</RouterLink>

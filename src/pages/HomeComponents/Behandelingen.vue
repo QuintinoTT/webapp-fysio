@@ -38,7 +38,7 @@ const behandelingen = computed(() =>
           <RouterLink :to="`/behandelingen/${item.slug}`" style="text-decoration: none;">
             <div class="service-card h-100">
               <i :class="['bi', item.icon, 'service-icon']"></i>
-              <h5>{{ item.behandeling }}</h5>
+              <h3 class="service-title">{{ item.behandeling }}</h3>
               <p class="mb-3">{{ item.omschrijving }}</p>
               <span class="read-more">
                 {{ t('treatments.readMore') }}
@@ -52,7 +52,7 @@ const behandelingen = computed(() =>
   </section>
 </template>
 
-<style>
+<style scoped>
 #behandelingen {
   overflow: hidden;
 }
@@ -78,6 +78,11 @@ const behandelingen = computed(() =>
   color: var(--brand-dark);
   text-decoration: none;
 }
+
+.service-card .service-title {
+  font-size: 1.2rem;
+}
+
 .service-card::before {
   content: '';
   position: absolute;

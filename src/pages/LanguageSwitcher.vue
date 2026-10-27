@@ -1,6 +1,5 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
-import 'flag-icons/css/flag-icons.min.css'
 
 const { locale } = useI18n()
 
@@ -126,5 +125,37 @@ function toggleLocale() {
     opacity: 1;
     transform: scale(1) translateY(0);
   }
+}
+
+.fi {
+  display: inline-block;
+  width: 1.333333em;
+  height: 1em;
+  line-height: 1em;
+  background-size: contain;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.fi {
+  display: inline-block;
+  width: 1.333333em;
+  height: 1em;
+  line-height: 1em;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.fi-nl {
+  background-image: url('@/assets/nl.svg');
+}
+
+.fi-gb {
+  background-image: url('@/assets/gb.svg');
 }
 </style>

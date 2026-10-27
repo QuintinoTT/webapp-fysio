@@ -1,7 +1,7 @@
 <script>
 import { defineComponent } from "vue";
 import { useI18n } from "vue-i18n";
-import zorgverzekeraarsImage from "@/assets/Zorgverzekeraars.png";
+import zorgverzekeraarsImage from "@/assets/img/Zorgverzekeraars.webp";
 
 export default defineComponent({
   name: "Zorgverzekeraars",

@@ -31,7 +31,7 @@
       "icon": "bi bi-clipboard-pulse",
       "behandeling": "Pre-op Rehabilitation",
       "omschrijving": "Targeted training before your surgery for more strength, fitness, and confidence, so your recovery gets off to a good start.",
-      "slug": "pre-op-rehabilitation"
+      "slug": "pre-op-revalidatie"
     },
     {
       "icon": "bi bi-bandaid",
@@ -47,8 +47,8 @@
     },
     {
       "icon": "bi bi-soundwave",
-      "behandeling": "Shockwave Therapie",
-      "omschrijving": "Krachtige drukgolven voor hardnekkige peesklachten en spierpijn, zoals tennisarm, hielspoor en schouderklachten. Stimuleert het herstel waar andere behandelingen stoppen.",
+      "behandeling": "Shockwave Therapy",
+      "omschrijving": "Powerful pressure waves for stubborn tendon complaints and muscle pain, such as tennis elbow, heel spurs, and shoulder complaints. Stimulates recovery where other treatments fall short.",
       "slug": "shockwave-therapie"
     }
   ]

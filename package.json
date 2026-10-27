@@ -10,6 +10,10 @@
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
+    "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/roboto": "^5.3.0",
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.2",
     "dompurify": "^3.4.11",
     "flag-icons": "^7.5.0",
     "jsdom": "^29.1.1",
@@ -18,9 +22,13 @@
     "vue-router": "^5.1.0"
   },
   "devDependencies": {
+    "@fullhuman/postcss-purgecss": "^8.0.0",
     "@types/jsdom": "^28.0.3",
     "@unhead/vue": "^3.4.3",
     "@vitejs/plugin-vue": "^6.0.6",
+    "beasties": "^0.3.5",
+    "purgecss": "^8.0.0",
+    "sass": "^1.105.1",
     "vite": "^8.0.8",
     "vite-plugin-vue-devtools": "^8.1.1",
     "vite-ssg": "^28.3.0"

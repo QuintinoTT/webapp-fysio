@@ -114,7 +114,7 @@ const { t, tm } = useI18n();
         </p>
         <hr/>
         <p>
-          Rigtersbleek-Aalten 34<br>
+          Rigtersbleek-Aalten 35<br>
           7521 RA Enschede<br>
           info@performancefysiotwente.com
         </p>
