@@ -13,6 +13,7 @@ const netwerken = computed(() =>
     }))
 )
 
+const menuOpen = ref(false)
 const dropdownOpen = ref(false)
 const dropdownRef = ref(null)
 
@@ -27,10 +28,16 @@ function onDocumentClick(e) {
 }
 
 function onKeydown(e) {
-  if (e.key === 'Escape') dropdownOpen.value = false
+  if (e.key === 'Escape') {
+    dropdownOpen.value = false
+    menuOpen.value = false
+  }
 }
 
-watch(() => route.fullPath, () => { dropdownOpen.value = false })
+watch(() => route.fullPath, () => {
+  dropdownOpen.value = false
+  menuOpen.value = false
+})
 
 onMounted(() => {
   document.addEventListener('click', onDocumentClick)
@@ -58,45 +65,60 @@ onBeforeUnmount(() => {
   <nav class="navbar navbar-expand-lg sticky-top">
     <div class="container">
       <RouterLink to="/"><img src="../../assets/img/logoPFT-trimmed.webp" height="60" alt="logo"></RouterLink>
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <RouterLink class="nav-link" to="/#behandelingen">{{ t('common.navbar.links.behandelingen') }}</RouterLink>
-        </li>
-        <li class="nav-item nav-dropdown" ref="dropdownRef">
-          <button
-              type="button"
-              class="nav-link nav-dropdown-toggle"
-              aria-haspopup="true"
-              aria-controls="nav-dropdown-menu"
-              :aria-expanded="dropdownOpen"
-              @click="toggleDropdown"
-          >
-            {{ t('common.netwerken.title') }}
-            <i class="bi bi-chevron-down nav-chevron" :class="{ open: dropdownOpen }"></i>
-          </button>
-          <ul id="nav-dropdown-menu" class="nav-dropdown-menu" :class="{ show: dropdownOpen }">
-            <li v-for="item in netwerken" :key="item.slug">
-              <a
-                 class="nav-dropdown-item"
-                 :href="item.link"
-                 target="_blank"
-              >
-                {{ item.netwerk }}
-              </a>
-            </li>
-          </ul>
-        </li>
-        <li class="nav-item">
-          <RouterLink class="nav-link" to="/#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
-        </li>
-        <li class="nav-item">
-          <RouterLink class="nav-link" to="/informatie">{{ t('common.navbar.links.informatie') }}</RouterLink>
-        </li>
-        <li class="nav-item">
-          <RouterLink class="nav-link" to="/overmij">{{ t('common.navbar.links.overMij') }}</RouterLink>
-        </li>
-      </ul>
-      <RouterLink class="btn btn-brand" to="/contact">{{ t('common.navbar.cta') }}</RouterLink>
+
+      <button
+          class="nav-toggler d-lg-none ms-auto"
+          type="button"
+          aria-label="Menu"
+          aria-controls="main-nav"
+          :aria-expanded="menuOpen"
+          @click="menuOpen = !menuOpen"
+      >
+        <i class="bi" :class="menuOpen ? 'bi-x-lg' : 'bi-list'"></i>
+      </button>
+
+      <div id="main-nav" class="nav-menu" :class="{ open: menuOpen }">
+        <ul class="navbar-nav ms-lg-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <RouterLink class="nav-link" to="/#behandelingen">{{ t('common.navbar.links.behandelingen') }}</RouterLink>
+          </li>
+          <li class="nav-item nav-dropdown" ref="dropdownRef">
+            <button
+                type="button"
+                class="nav-link nav-dropdown-toggle"
+                aria-haspopup="true"
+                aria-controls="nav-dropdown-menu"
+                :aria-expanded="dropdownOpen"
+                @click="toggleDropdown"
+            >
+              {{ t('common.netwerken.title') }}
+              <i class="bi bi-chevron-down nav-chevron" :class="{ open: dropdownOpen }"></i>
+            </button>
+            <ul id="nav-dropdown-menu" class="nav-dropdown-menu" :class="{ show: dropdownOpen }">
+              <li v-for="item in netwerken" :key="item.link">
+                <a
+                    class="nav-dropdown-item"
+                    :href="item.link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                  {{ item.netwerk }}
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <RouterLink class="nav-link" to="/#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
+          </li>
+          <li class="nav-item">
+            <RouterLink class="nav-link" to="/informatie">{{ t('common.navbar.links.informatie') }}</RouterLink>
+          </li>
+          <li class="nav-item">
+            <RouterLink class="nav-link" to="/overmij">{{ t('common.navbar.links.overMij') }}</RouterLink>
+          </li>
+        </ul>
+        <RouterLink class="btn btn-brand nav-cta" to="/contact">{{ t('common.navbar.cta') }}</RouterLink>
+      </div>
     </div>
   </nav>
 </template>
@@ -144,6 +166,57 @@ onBeforeUnmount(() => {
   width: 100%;
 }
 
+.nav-toggler {
+  background: transparent;
+  border: 1px solid var(--main);
+  color: var(--main);
+  font-size: 1.6rem;
+  line-height: 1;
+  padding: 0.3rem 0.6rem;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.nav-menu {
+  display: none;
+  flex-basis: 100%;
+  width: 100%;
+  padding-top: 1rem;
+}
+.nav-menu.open {
+  display: block;
+}
+.nav-menu .nav-link {
+  margin: 0;
+  padding: 0.75rem 0;
+  display: inline-block;
+}
+.nav-menu .nav-cta {
+  display: block;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 992px) {
+  .nav-menu {
+    display: flex;
+    flex-basis: auto;
+    width: auto;
+    flex-grow: 1;
+    align-items: center;
+    padding-top: 0;
+  }
+  .nav-menu .nav-link {
+    margin: 0 0.5rem;
+    padding: 0.5rem 0;
+  }
+  .nav-menu .nav-cta {
+    margin-top: 0;
+    margin-left: 1rem;
+  }
+}
+
+/* Networks dropdown */
 .nav-dropdown {
   position: relative;
 }
