@@ -45,7 +45,7 @@ const stats = tm("aboutme.stats")
 
     <section id="verhaal" class="verhaal-section py-5 my-4">
       <div class="container">
-        <div class="row align-items-center g-5">
+        <div class="row align-items-center gy-5 gx-lg-5">
           <div class="col-lg-5">
             <div class="verhaal-quote-block anim-fly-left">
               <p class="verhaal-quote">"{{ t('aboutme.quote') }}"</p>
@@ -68,10 +68,10 @@ const stats = tm("aboutme.stats")
 </template>
 
 <style scoped>
-
 .overmij-hero {
   padding: 5rem 0 4rem;
   background-color: #f8fafc;
+  overflow: clip;
 }
 
 .overmij-eyebrow {

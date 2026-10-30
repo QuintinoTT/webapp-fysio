@@ -58,7 +58,7 @@ watch(slug, () => { imageError.value = false })
 
     <section class="dark-info-section">
       <div class="container">
-        <div class="row align-items-center g-5">
+        <div class="row align-items-center gy-5 gx-lg-5">
           <div class="col-lg-6 order-lg-2">
             <div class="image-frame">
               <img
@@ -115,7 +115,7 @@ watch(slug, () => { imageError.value = false })
 .treatment-hero {
   background-color: var(--brand-dark);
   color: white;
-  overflow: hidden;
+  overflow: clip;
 }
 .treatment-hero h1 {
   color: white;

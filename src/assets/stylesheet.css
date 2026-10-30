@@ -68,11 +68,12 @@ h1, h2, h3, h4, h5, h6 {
     transform 1.6s ease var(--delay, 0s);
 }
 
-.anim-fly-left {
-    transform: translateX(-200px);
-}
-.anim-fly-right {
-    transform: translateX(200px);
+.anim-fly-left  { transform: translateX(0px); }
+.anim-fly-right { transform: translateX(0px); }
+
+@media (min-width: 992px) {
+    .anim-fly-left  { transform: translateX(-200px); }
+    .anim-fly-right { transform: translateX(200px); }
 }
 
 .anim-fly-left.is-visible,

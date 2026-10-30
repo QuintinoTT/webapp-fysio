@@ -74,7 +74,7 @@ onBeforeUnmount(() => {
           :aria-expanded="menuOpen"
           @click="menuOpen = !menuOpen"
       >
-        <i class="bi" :class="menuOpen ? 'bi-arrow-up' : 'bi-list'"></i>
+        <i class="bi" :class="menuOpen ? 'bi-x' : 'bi-list'"></i>
       </button>
 
       <div id="main-nav" class="nav-menu" :class="{ open: menuOpen }">
