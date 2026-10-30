@@ -115,6 +115,7 @@ watch(slug, () => { imageError.value = false })
 .treatment-hero {
   background-color: var(--brand-dark);
   color: white;
+  overflow: hidden;
 }
 .treatment-hero h1 {
   color: white;

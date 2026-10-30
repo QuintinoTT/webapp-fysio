@@ -74,7 +74,7 @@ onBeforeUnmount(() => {
           :aria-expanded="menuOpen"
           @click="menuOpen = !menuOpen"
       >
-        <i class="bi" :class="menuOpen ? 'bi-x-lg' : 'bi-list'"></i>
+        <i class="bi" :class="menuOpen ? 'bi-arrow-up' : 'bi-list'"></i>
       </button>
 
       <div id="main-nav" class="nav-menu" :class="{ open: menuOpen }">
@@ -216,7 +216,6 @@ onBeforeUnmount(() => {
   }
 }
 
-/* Networks dropdown */
 .nav-dropdown {
   position: relative;
 }
@@ -270,7 +269,7 @@ onBeforeUnmount(() => {
   background-color: #faf9f7;
 }
 
-@media (max-width: 991.98px) {
+@media (max-width: 992px) {
   .nav-dropdown-menu {
     position: static;
     box-shadow: none;
