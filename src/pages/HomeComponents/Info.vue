@@ -40,7 +40,6 @@ const { t, tm } = useI18n()
   background-color: var(--brand-dark);
   color: white;
   padding: 5rem 0;
-  overflow-x: clip;
 }
 .dark-info-section h2 {
   color: white;

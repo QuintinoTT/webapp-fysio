@@ -28,7 +28,7 @@ export default defineComponent({
   <main>
     <RouterView />
   </main>
-<!--  <LanguageSwitcher></LanguageSwitcher>-->
+  <LanguageSwitcher></LanguageSwitcher>
   <WhatsAppWidget></WhatsAppWidget>
   <InstagramWidget></InstagramWidget>
   <FacebookWidget></FacebookWidget>
