@@ -101,6 +101,7 @@ const stats = tm("aboutme.stats")
   display: block;
   width: 100%;
 }
+
 .image-frame::before {
   content: '';
   position: absolute;
