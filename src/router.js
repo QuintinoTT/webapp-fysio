@@ -1,17 +1,14 @@
-import Contact from "@/pages/Contact.vue"
-import Privacy from "@/pages/Privacy.vue"
 import Home from "@/pages/Home.vue";
-import Informatie from "@/pages/Informatie.vue";
 import OverMij from "@/pages/OverMij.vue";
 import BehandelingDetail from "@/pages/BehandelingDetail.vue";
 import NotFound from "@/pages/NotFound.vue";
 
 export const routes = [
     { path: '/', component: Home, meta: { seo: 'home' } },
-    { path: '/contact', component: Contact, meta: { seo: 'contact' } },
+    { path: '/contact', component: () => import('@/pages/Contact.vue'), meta: { seo: 'contact' } },
     { path: '/overmij', component: OverMij, meta: { seo: 'overmij' } },
-    { path: '/informatie', component: Informatie, meta: { seo: 'informatie' } },
-    { path: '/privacy', component: Privacy, meta: { seo: 'privacy' } },
+    { path: '/informatie', component: () => import( '@/pages/Informatie.vue'), meta: { seo: 'informatie' } },
+    { path: '/privacy', component: () => import('@/pages/Privacy.vue'), meta: { seo: 'privacy' } },
     { path: '/behandelingen/:slug', component: BehandelingDetail },
     { path: '/:pathMatch(.*)*', component: NotFound }
 ]
