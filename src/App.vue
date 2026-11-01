@@ -3,15 +3,13 @@ import { defineComponent, onMounted } from "vue";
 import { useI18n } from "vue-i18n";
 import NavBar from "@/pages/GeneralComponents/NavBar.vue";
 import Footer from "@/pages/GeneralComponents/Footer.vue";
-import LanguageSwitcher from "@/pages/LanguageSwitcher.vue";
-import WhatsAppWidget from "@/Widgets/WhatsAppWidget.vue";
-import InstagramWidget from "@/Widgets/InstagramWidget.vue";
-import FacebookWidget from "@/Widgets/FacebookWidget.vue";
+import LanguageSwitcher from "@/Widgets/LanguageSwitcher.vue";
+import SocialsWidget from "@/Widgets/SocialsWidget.vue";
 import { useRouteSeo } from "@/seo.js";
 
 export default defineComponent({
   components: {
-    FacebookWidget, InstagramWidget, WhatsAppWidget, LanguageSwitcher, Footer, NavBar },
+    SocialsWidget, LanguageSwitcher, Footer, NavBar },
   setup() {
     useRouteSeo()
 
@@ -29,8 +27,6 @@ export default defineComponent({
     <RouterView />
   </main>
   <LanguageSwitcher></LanguageSwitcher>
-  <WhatsAppWidget></WhatsAppWidget>
-  <InstagramWidget></InstagramWidget>
-  <FacebookWidget></FacebookWidget>
+  <SocialsWidget></SocialsWidget>
   <Footer></Footer>
 </template>
