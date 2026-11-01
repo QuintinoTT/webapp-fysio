@@ -21,6 +21,7 @@ export default defineConfig({
     },
     ssgOptions: {
         dirStyle: 'flat',
+        formatting: 'prettify',
         beastiesOptions: { preload: 'swap' },
         includedRoutes(paths) {
             return [
