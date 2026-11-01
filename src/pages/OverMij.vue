@@ -211,11 +211,4 @@ const stats = tm("aboutme.stats")
   line-height: 1.8;
   margin-bottom: 1.2rem;
 }
-
-.check-item i {
-  color: var(--main);
-  font-size: 1.4rem;
-  margin-right: 0.9rem;
-  flex-shrink: 0;
-}
 </style>

@@ -244,14 +244,6 @@ const { t, tm } = useI18n();
   line-height: 1.8;
 }
 
-.pf-meta {
-  margin-top: 2.5rem;
-  padding-top: 1rem;
-  border-top: 1px solid #e8e0d8;
-  font-size: 0.82rem;
-  color: #888;
-}
-
 .pf-grondslag {
   display: inline-block;
   background: #f5f0ea;

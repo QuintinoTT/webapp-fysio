@@ -52,17 +52,6 @@ function formatTarief(bedrag) {
   padding: 4rem 0 5rem;
 }
 
-.tarieven-section::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
-  opacity: 0.20;
-  pointer-events: none;
-}
-
 .tarieven-card {
   border: none;
   border-radius: 1rem;

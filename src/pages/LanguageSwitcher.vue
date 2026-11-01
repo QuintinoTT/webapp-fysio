@@ -112,22 +112,6 @@ function toggleLocale() {
 }
 
 .fi {
-  border-radius: 2px;
-  overflow: hidden;
-}
-
-@keyframes pop {
-  0% {
-    opacity: 0;
-    transform: scale(0.7) translateY(2px);
-  }
-  100% {
-    opacity: 1;
-    transform: scale(1) translateY(0);
-  }
-}
-
-.fi {
   display: inline-block;
   width: 1.333333em;
   height: 1em;
@@ -135,18 +119,6 @@ function toggleLocale() {
   background-size: contain;
   background-position: 50%;
   background-repeat: no-repeat;
-  border-radius: 2px;
-  overflow: hidden;
-}
-
-.fi {
-  display: inline-block;
-  width: 1.333333em;
-  height: 1em;
-  line-height: 1em;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: contain;
   border-radius: 2px;
   overflow: hidden;
 }

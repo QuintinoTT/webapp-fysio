@@ -4,12 +4,15 @@ import { readFileSync } from 'node:fs'
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import vueDevTools from 'vite-plugin-vue-devtools'
+import purgeCSSModule from '@fullhuman/postcss-purgecss'
+
+const purgeCSSPlugin = purgeCSSModule.purgeCSSPlugin ?? purgeCSSModule
 
 const slugs = JSON.parse(
     readFileSync(new URL('./src/locales/nl/treatments.json', import.meta.url), 'utf8')
 ).behandelingen.map((b) => b.slug)
 
-export default defineConfig({
+export default defineConfig(({ command }) => ({
     plugins: [
         vue(),
         vueDevTools(),
@@ -18,6 +21,19 @@ export default defineConfig({
         alias: {
             '@': fileURLToPath(new URL('./src', import.meta.url))
         },
+    },
+    css: {
+        postcss: {
+            plugins: command === 'build'
+                ? [purgeCSSPlugin({
+                    content: ['./index.html', './src/**/*.{vue,js,json}'],
+                    safelist: {
+                        standard: ['is-visible', 'active', 'show', 'open'],
+                        greedy: [/data-v-/]
+                    }
+                })]
+                : []
+        }
     },
     ssgOptions: {
         dirStyle: 'flat',
@@ -31,4 +47,4 @@ export default defineConfig({
             ]
         }
     }
-})
+}))

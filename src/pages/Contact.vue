@@ -312,9 +312,8 @@ export default {
   border-radius: 0;
   padding: .75rem .9rem;
   font-size: .9rem;
-  font-family: 'Barlow', sans-serif;
+  font-family: 'Roboto', sans-serif;
   width: 100%;
-  color: var(--background);
   transition: border-color .2s;
 }
 .contact-input:focus {
