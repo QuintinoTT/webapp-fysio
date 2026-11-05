@@ -53,9 +53,11 @@ onBeforeUnmount(() => {
   <div class="top-bar d-none d-lg-block">
     <div class="container d-flex justify-content-between align-items-center">
       <div>
-        <i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ t('common.siteData.address.street') }}, {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}
+        <RouterLink to="/"><img src="../../assets/img/logoPFT-trimmed.webp" height="60" alt="logo"></RouterLink>
+
       </div>
       <div class="d-flex gap-4">
+        <a href="https://www.google.com/maps/place/?q=place_id:ChIJCy7aEgK4uEcRzmmYsMHBjnM" target="_blank"><i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ t('common.siteData.address.street') }}, {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}</a>
         <a href="tel:0627500183"><i class="bi bi-telephone-fill me-2 text-main"></i>06 27500183</a>
         <a href="mailto:info@performancefysiotwente.com"><i class="bi bi-envelope-fill me-2 text-main"></i>info@performancefysiotwente.com</a>
       </div>
@@ -64,8 +66,6 @@ onBeforeUnmount(() => {
 
   <nav class="navbar navbar-expand-lg sticky-top">
     <div class="container">
-      <RouterLink to="/"><img src="../../assets/img/logoPFT-trimmed.webp" height="60" alt="logo"></RouterLink>
-
       <button
           class="nav-toggler d-lg-none ms-auto"
           type="button"
@@ -78,9 +78,15 @@ onBeforeUnmount(() => {
       </button>
 
       <div id="main-nav" class="nav-menu" :class="{ open: menuOpen }">
-        <ul class="navbar-nav ms-lg-auto mb-2 mb-lg-0">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item">
+            <RouterLink class="nav-link" to="/">Home</RouterLink>
+          </li>
           <li class="nav-item">
             <RouterLink class="nav-link" to="/#behandelingen">{{ t('common.navbar.links.behandelingen') }}</RouterLink>
+          </li>
+          <li class="nav-item">
+            <RouterLink class="nav-link" to="/#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
           </li>
           <li class="nav-item nav-dropdown" ref="dropdownRef">
             <button
@@ -108,30 +114,30 @@ onBeforeUnmount(() => {
             </ul>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
-          </li>
-          <li class="nav-item">
             <RouterLink class="nav-link" to="/informatie">{{ t('common.navbar.links.informatie') }}</RouterLink>
           </li>
           <li class="nav-item">
             <RouterLink class="nav-link" to="/overmij">{{ t('common.navbar.links.overMij') }}</RouterLink>
           </li>
         </ul>
-        <RouterLink class="btn btn-brand nav-cta" to="/contact">{{ t('common.navbar.cta') }}</RouterLink>
+        <RouterLink class="btn btn-brand nav-cta ms-lg-auto" to="/contact">{{ t('common.navbar.cta') }}</RouterLink>
       </div>
     </div>
   </nav>
 </template>
 
-<style>
+<style scoped>
 .top-bar {
-  background-color: var(--brand-dark);
-  color: #cbd5e1;
+  background-color: var(--brand-light);
+  color: var(--brand-dark);
   font-size: 0.85rem;
   padding: 0.5rem 0;
+  position: relative;
+  z-index: 1040;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 .top-bar a {
-  color: #cbd5e1;
+  color: var(--brand-dark);
   text-decoration: none;
   transition: color 0.2s;
 }
@@ -140,9 +146,9 @@ onBeforeUnmount(() => {
 }
 
 .navbar {
-  background-color: white;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  background-color: var(--brand-light);
   padding: 1rem 0;
+
 }
 
 .nav-link {

@@ -13,6 +13,8 @@ export const routes = [
     { path: '/:pathMatch(.*)*', component: NotFound }
 ]
 
+
+
 function smoothScrollTo(element, offset = 80, duration = 800) {
     const targetY = element.getBoundingClientRect().top + window.scrollY - offset
     const startY = window.scrollY
@@ -38,7 +40,7 @@ function smoothScrollTo(element, offset = 80, duration = 800) {
 
 export function scrollBehavior(to, from) {
     if (to.path !== from.path) {
-        window.scrollTo({ top: 0, behavior: 'instant' })
+        window.scrollTo({ top: 0, behavior: 'smooth' })
 
         if (to.hash) {
             return new Promise(resolve => {
@@ -50,7 +52,7 @@ export function scrollBehavior(to, from) {
             })
         }
 
-        return { top: 0, behavior: 'instant' }
+        return { top: 0, behavior: 'smooth' }
     }
 
     if (to.hash) {
@@ -59,5 +61,5 @@ export function scrollBehavior(to, from) {
         return false
     }
 
-    return { top: 0, behavior: 'instant' }
+    return { top: 0, behavior: 'smooth' }
 }

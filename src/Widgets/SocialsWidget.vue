@@ -130,7 +130,8 @@ onBeforeUnmount(() => {
   background-color: var(--main);
 }
 .social-toggle:hover {
-  background-color: var(--brand-dark);
+  background-color: transparent;
+  color: var(--main);
 }
 
 .social-list li {
@@ -141,7 +142,6 @@ onBeforeUnmount(() => {
       opacity 0.25s ease,
       transform 0.25s ease,
       visibility 0s linear 0.25s;
-  /* closing: last item disappears first */
   transition-delay: calc((2 - var(--i)) * 0.04s), calc((2 - var(--i)) * 0.04s), 0.25s;
 }
 .social-widget.open .social-list li {
