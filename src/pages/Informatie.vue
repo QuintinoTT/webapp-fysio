@@ -79,6 +79,28 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
 }
 
 
+.nav-link {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  color: var(--brand-dark) !important;
+  font-size: 0.9rem;
+  margin: 0 0.5rem;
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0; height: 2px;
+  bottom: 0; left: 0;
+  background-color: var(--main);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
 h3 {
   font-size: 1rem;
   letter-spacing: 0.1em;

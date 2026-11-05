@@ -13,29 +13,42 @@ const netwerken = computed(() =>
     }))
 )
 
-const menuOpen = ref(false)
-const dropdownOpen = ref(false)
-const dropdownRef = ref(null)
+const behandelingen = computed(() =>
+    tm('treatments.behandelingen').map(item => ({
+      icon: item.icon,
+      behandeling: item.behandeling,
+      omschrijving: item.omschrijving,
+      slug: item.slug
+    }))
+)
 
-function toggleDropdown() {
-  dropdownOpen.value = !dropdownOpen.value
+const menuOpen = ref(false)
+const activeDropdown = ref(null)
+
+function toggleDropdown(name) {
+  activeDropdown.value =
+      activeDropdown.value === name ? null : name
+}
+
+function closeDropdowns() {
+  activeDropdown.value = null
 }
 
 function onDocumentClick(e) {
-  if (dropdownRef.value && !dropdownRef.value.contains(e.target)) {
-    dropdownOpen.value = false
+  if (!e.target.closest('.nav-dropdown')) {
+    closeDropdowns()
   }
 }
 
 function onKeydown(e) {
   if (e.key === 'Escape') {
-    dropdownOpen.value = false
+    closeDropdowns()
     menuOpen.value = false
   }
 }
 
 watch(() => route.fullPath, () => {
-  dropdownOpen.value = false
+  closeDropdowns()
   menuOpen.value = false
 })
 
@@ -43,6 +56,7 @@ onMounted(() => {
   document.addEventListener('click', onDocumentClick)
   document.addEventListener('keydown', onKeydown)
 })
+
 onBeforeUnmount(() => {
   document.removeEventListener('click', onDocumentClick)
   document.removeEventListener('keydown', onKeydown)
@@ -82,25 +96,47 @@ onBeforeUnmount(() => {
           <li class="nav-item">
             <RouterLink class="nav-link" to="/">Home</RouterLink>
           </li>
-          <li class="nav-item">
-            <RouterLink class="nav-link" to="/#behandelingen">{{ t('common.navbar.links.behandelingen') }}</RouterLink>
-          </li>
-          <li class="nav-item">
-            <RouterLink class="nav-link" to="/#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
-          </li>
-          <li class="nav-item nav-dropdown" ref="dropdownRef">
+          <li class="nav-item nav-dropdown">
             <button
                 type="button"
                 class="nav-link nav-dropdown-toggle"
                 aria-haspopup="true"
-                aria-controls="nav-dropdown-menu"
-                :aria-expanded="dropdownOpen"
-                @click="toggleDropdown"
+                aria-controls="netwerken-dropdown"
+                :aria-expanded="activeDropdown === 'behandelingen'"
+                @click="toggleDropdown('behandelingen')"
+            >
+              {{ t('treatments.name') }}
+
+              <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'behandelingen' }"></i>
+            </button>
+
+            <ul id="netwerken-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'behandelingen' }">
+              <li v-for="item in behandelingen" :key="item.behandeling">
+                <RouterLink class="nav-dropdown-item"
+                    :to="`/behandelingen/${item.slug}`">
+                  {{ item.behandeling }}
+                </RouterLink>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <RouterLink class="nav-link" to="/#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
+          </li>
+          <li class="nav-item nav-dropdown">
+            <button
+                type="button"
+                class="nav-link nav-dropdown-toggle"
+                aria-haspopup="true"
+                aria-controls="netwerken-dropdown"
+                :aria-expanded="activeDropdown === 'netwerken'"
+                @click="toggleDropdown('netwerken')"
             >
               {{ t('common.netwerken.title') }}
-              <i class="bi bi-chevron-down nav-chevron" :class="{ open: dropdownOpen }"></i>
+
+              <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'netwerken' }"></i>
             </button>
-            <ul id="nav-dropdown-menu" class="nav-dropdown-menu" :class="{ show: dropdownOpen }">
+
+            <ul id="netwerken-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'netwerken' }">
               <li v-for="item in netwerken" :key="item.link">
                 <a
                     class="nav-dropdown-item"
