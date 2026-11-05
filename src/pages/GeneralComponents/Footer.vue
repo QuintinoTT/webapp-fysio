@@ -10,61 +10,41 @@ const openingstijden = computed(() =>
       openingstijd: item.tijd,
     }))
 )
-
-const netwerken = computed(() =>
-    tm('common.netwerken.netwerken').map(item => ({
-      netwerk: item.netwerk,
-      link: item.link
-    }))
-)
-
-const behandelingen = computed(() =>
-    tm('treatments.behandelingen').map(item => ({
-      behandeling: item.behandeling,
-      slug: item.slug
-    }))
-)
 </script>
 <template>
   <footer id="footer">
     <div class="container">
       <div class="row gy-4">
-
-        <div class="col-lg-3">
-          <h2>{{ t('common.footer.behandelingen.title') }}</h2>
-          <div v-for="(item, i) in behandelingen" :key="i">
-            <RouterLink :to="`/behandelingen/${item.slug}`" class="footer-link">{{ item.behandeling }}</RouterLink>
-          </div>
+        <div class="col-lg-4">
+          <h2>{{ t('common.footer.pages.title') }}</h2>
+          <p class="nav-item">
+            <RouterLink class="nav-link" to="/">Home</RouterLink>
+          </p>
+          <p class="nav-item">
+            <RouterLink class="nav-link" to="/#behandelingen">{{ t('common.navbar.links.behandelingen') }}</RouterLink>
+          </p><p class="nav-item">
+          <RouterLink class="nav-link" to="/informate">{{ t('common.navbar.links.informatie') }}</RouterLink>
+        </p>
+          <p class="nav-item">
+            <RouterLink class="nav-link" to="/overmij">{{ t('common.navbar.links.overMij') }}</RouterLink>
+          </p>
         </div>
 
-        <div class="col-lg-3">
+        <div class="col-lg-4">
           <h2>{{ t('common.openingstijden.title') }}</h2>
           <div v-for="(tijd, i) in openingstijden" :key="i">
             <p class="footer-link">{{ tijd.dag }}: {{ tijd.openingstijd }}</p>
           </div>
         </div>
 
-        <div class="col-lg-3">
-          <h2>{{ t('common.netwerken.title') }}</h2>
-          <div v-for="item in netwerken" :key="item">
-            <a
-                class="footer-link"
-               :href="item.link"
-               target="_blank"
-            >
-              {{ item.netwerk }}
-            </a>
-          </div>
-        </div>
-
-        <div class="col-lg-3">
+        <div class="col-lg-4">
           <h2>{{ t('common.footer.contactFooter.title') }}</h2>
-          <p class="mb-2"><i class="bi bi-geo-alt-fill text-main me-2"></i>Rigtersbleek-Aalten 35<br><span class="ms-4">7521 RA Enschede </span></p>
+          <p class="mb-2"><i class="bi bi-geo-alt-fill text-main me-2"></i>Rigtersbleek-Aalten 35, 7521 RA Enschede</p>
           <p class="mb-2"><i class="bi bi-telephone-fill text-main me-2"></i>06 27500183</p>
-          <p class="mb-4"><i class="bi bi-envelope-fill text-main me-2"></i> info@performancefysiotwente.com</p>
+          <p class="mb-2"><i class="bi bi-envelope-fill text-main me-2"></i>info@performancefysiotwente.com</p>
+          <p class="mb-2"><i class="bi bi-clock-history text-main me-2"></i>Binnen 1 minuut een afspraak geregeld</p>
         </div>
       </div>
-
     </div>
   </footer>
 </template>
