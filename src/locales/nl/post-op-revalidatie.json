@@ -1,46 +1,47 @@
+
 {
   "meta": {
-    "title": "Fysiotherapie na een operatie | Performance Fysiotherapie Twente",
-    "description": "Revalidatie na een operatie bij Performance Fysiotherapie Twente: een persoonlijk opbouwprogramma afgestemd op jouw operatie en herstel."
+    "title": "Fysiotherapie na een operatie in Enschede | Performance Fysiotherapie Twente",
+    "description": "Fysiotherapie na een operatie in Enschede bij Performance Fysiotherapie Twente: persoonlijke postoperatieve revalidatie, afgestemd op jouw operatie, herstel en doelen."
   },
   "card": {
-    "title": "Fysiotherapie na een operatie",
-    "description": "Persoonlijke revalidatiebegeleiding na een operatie, afgestemd op jouw hersteltraject."
+    "title": "Fysiotherapie na een operatie in Enschede",
+    "description": "Persoonlijke revalidatiebegeleiding na een operatie, gericht op veilig en verantwoord herstel."
   },
   "image": {
-    "alt": "Fysiotherapeut begeleidt patiënt tijdens revalidatie na een operatie"
+    "alt": "Fysiotherapeut begeleidt patiënt tijdens revalidatie na een operatie in Enschede"
   },
   "hero": {
-    "title": "Fysiotherapie na een operatie",
-    "subtitle": "Veilig en verantwoord herstellen na een operatie"
+    "title": "Fysiotherapie na een operatie in Enschede",
+    "subtitle": "Veilig en verantwoord werken aan je herstel"
   },
   "intro": {
-    "title": "Wat is fysiotherapie na een operatie?",
+    "title": "Wat is fysiotherapie na een operatie in Enschede?",
     "paragraphs": [
-      "Na een operatie heeft je lichaam tijd nodig om te herstellen. Fysiotherapie helpt je om op een veilige en verantwoorde manier weer te bewegen en dagelijkse activiteiten stap voor stap op te bouwen.",
-      "De behandeling wordt afgestemd op de uitgevoerde operatie, de instructies van de behandelend specialist en jouw persoonlijke doelen. Afhankelijk van de herstelfase kan de begeleiding bestaan uit oefeningen voor mobiliteit, spierkracht, stabiliteit, lopen en het hervatten van werk of sport.",
-      "Tijdens de revalidatie evalueren we regelmatig hoe het herstel verloopt. De belasting wordt aangepast aan de reactie van je lichaam en aan het revalidatieprotocol van het ziekenhuis."
+      "Zoek je fysiotherapie na een operatie in Enschede? Bij Performance Fysiotherapie Twente in Enschede begeleiden we je om weer verantwoord te bewegen en dagelijkse activiteiten stap voor stap op te bouwen. Deze begeleiding wordt ook postoperatieve revalidatie genoemd.",
+      "Je fysiotherapeut in Enschede stemt het behandelplan af op de uitgevoerde operatie, de instructies van je behandelend specialist en jouw persoonlijke doelen. Herstellen na een knie- of heupoperatie vraagt bijvoorbeeld om andere aandachtspunten dan revalideren na een schouderoperatie.",
+      "Tijdens de revalidatie evalueren we regelmatig hoe je herstel verloopt. We passen de belasting aan op de reactie van je lichaam en de geldende instructies of het revalidatieprotocol van het ziekenhuis. Zo blijft het programma afgestemd op jouw situatie."
     ]
   },
   "indications": {
-    "title": "Met welke klachten kun je terecht?",
+    "title": "Waarbij kan postoperatieve revalidatie helpen?",
     "items": [
-      "Herstel na een knie- of heupoperatie",
-      "Revalidatie na een knie- of heupprothese",
-      "Herstel na een schouderoperatie of schouderprothese",
-      "Revalidatie na een operatie vanwege een botbreuk",
-      "Stijfheid, krachtsverlies of zwelling na een operatie",
-      "Problemen met lopen, traplopen of dagelijkse handelingen",
-      "Begeleiding bij het afbouwen van krukken of andere hulpmiddelen",
-      "Opbouw naar werk, sport of hobby's"
+      "Herstel na een knieoperatie",
+      "Herstel na een heupoperatie",
+      "Revalidatie na een schouderoperatie",
+      "Herstel na andere operaties waarbij fysiotherapie nodig is",
+      "Opbouwen van mobiliteit na een operatie",
+      "Werken aan spierkracht en stabiliteit tijdens het herstel",
+      "Opnieuw leren lopen en veilig traplopen",
+      "Dagelijkse activiteiten weer zelfstandig uitvoeren"
     ]
   },
   "approach": {
-    "text": "Bij Performance Fysiotherapie Twente krijg je een persoonlijk revalidatieprogramma dat aansluit op jouw operatie, uitgangsniveau en doelen. Waar nodig stemmen we de behandeling af met de orthopedisch chirurg, huisarts of andere betrokken zorgverleners."
+    "text": "Tijdens de revalidatie aan de Rigtersbleek-Aalten in Enschede werken we, afhankelijk van de herstelfase, aan mobiliteit, spierkracht, stabiliteit en lopen. Ook oefenen we bewegingen die je thuis nodig hebt, zoals opstaan, traplopen en veilig verplaatsen. Later kan de begeleiding zich richten op het hervatten van werk, sport of hobby's. We evalueren regelmatig hoe je herstel verloopt en passen de belasting aan op de reactie van je lichaam en de geldende instructies of het revalidatieprotocol van het ziekenhuis."
   },
   "cta": {
-    "title": "Meer weten over revalidatie na een operatie?",
-    "text": "Neem contact met ons op om jouw revalidatietraject te bespreken.",
+    "title": "Revalideren na een operatie in Enschede",
+    "text": "Woon je in Enschede of elders in Twente en zoek je begeleiding na een operatie? Neem contact op met Performance Fysiotherapie Twente in Enschede, aan de Rigtersbleek-Aalten 35. Neem bij je eerste afspraak de beschikbare informatie van het ziekenhuis mee, zodat we de behandeling daarop kunnen afstemmen.",
     "button": "Maak een afspraak"
   }
 }

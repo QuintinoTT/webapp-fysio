@@ -1,46 +1,47 @@
+
 {
   "meta": {
-    "title": "Pre-op revalidatie | Performance Fysiotherapie Twente",
-    "description": "Pre-op revalidatie bij Performance Fysiotherapie Twente: een persoonlijk trainingsprogramma om je optimaal voor te bereiden op je operatie en daarna sneller op te bouwen."
+    "title": "Pre-op revalidatie in Enschede | Performance Fysiotherapie Twente",
+    "description": "Pre-op revalidatie in Enschede bij Performance Fysiotherapie Twente: fysiotherapie voorafgaand aan een geplande operatie, gericht op kracht, conditie, mobiliteit en een goede voorbereiding."
   },
   "card": {
-    "title": "Pre-op revalidatie",
-    "description": "Persoonlijke training en begeleiding vóór je operatie, gericht op kracht, conditie en een goede start van je herstel."
+    "title": "Pre-op revalidatie in Enschede",
+    "description": "Fysiotherapie en persoonlijke begeleiding vóór je operatie, gericht op een goede lichamelijke voorbereiding."
   },
   "image": {
-    "alt": "Fysiotherapeut begeleidt patiënt tijdens training ter voorbereiding op een operatie"
+    "alt": "Fysiotherapeut begeleidt patiënt tijdens prehabilitatie ter voorbereiding op een operatie in Enschede"
   },
   "hero": {
-    "title": "Pre-op revalidatie",
-    "subtitle": "Goed voorbereid je operatie in"
+    "title": "Pre-op revalidatie in Enschede",
+    "subtitle": "Goed voorbereid je operatie in met prehabilitatie"
   },
   "intro": {
-    "title": "Wat is pre-op revalidatie?",
+    "title": "Wat is pre-op revalidatie in Enschede?",
     "paragraphs": [
-      "Pre-op revalidatie, ook wel prehabilitatie genoemd, is fysiotherapie in de periode voorafgaand aan een geplande operatie. Het doel is om je lichaam zo goed mogelijk voor te bereiden, zodat je met een betere uitgangssituatie aan je operatie begint.",
-      "Tijdens de begeleiding werken we aan spierkracht, conditie, mobiliteit en stabiliteit. Daarnaast oefenen we vaak al met zaken die na de operatie belangrijk zijn, zoals het gebruik van krukken, het opstaan uit bed of van een stoel en het veilig traplopen. Je krijgt ook uitleg over wat je na de operatie kunt verwachten.",
-      "Een goede voorbereiding kan je helpen om met meer vertrouwen naar de operatie toe te gaan en het herstel daarna gerichter op te bouwen. De training wordt afgestemd op jouw klachten, belastbaarheid en de aanwijzingen van de behandelend specialist."
+      "Pre-op revalidatie in Enschede is fysiotherapie voorafgaand aan een geplande operatie. Deze voorbereiding wordt ook prehabilitatie genoemd. Bij Performance Fysiotherapie Twente in Enschede helpen we je om binnen jouw mogelijkheden aan je lichamelijke voorbereiding te werken.",
+      "Tijdens de intake bij onze fysiotherapiepraktijk in Enschede bespreken we welke beperkingen je nu ervaart, welke operatie gepland staat en welke activiteiten belangrijk zijn voor je herstel daarna. Het doel is om met een zo goed mogelijke uitgangssituatie aan je operatie te beginnen.",
+      "Het verloop van je herstel blijft afhankelijk van onder andere de ingreep en je gezondheid. De begeleiding wordt daarom afgestemd op jouw persoonlijke situatie en de aanwijzingen van je behandelend specialist."
     ]
   },
   "indications": {
-    "title": "Voor wie is het geschikt?",
+    "title": "Voor wie is pre-op revalidatie geschikt?",
     "items": [
-      "Een geplande knie- of heupoperatie, zoals een knie- of heupprothese",
-      "Een geplande schouderoperatie",
-      "Een geplande kruisbandreconstructie",
-      "Een geplande rugoperatie",
-      "Verminderde spierkracht of conditie door langdurige pijn of klachten",
-      "Stijfheid of beperkte beweeglijkheid van het gewricht",
-      "Onzekerheid of spanning over de operatie en het herstel",
-      "De wens om actief bij te dragen aan een voorspoedig herstel"
+      "Mensen met een geplande operatie",
+      "Mensen die hun spierkracht willen verbeteren vóór een operatie",
+      "Mensen die hun conditie willen opbouwen ter voorbereiding op een ingreep",
+      "Mensen met beperkte mobiliteit of stabiliteit",
+      "Mensen die zich willen voorbereiden op bewegen na een operatie",
+      "Mensen die alvast willen oefenen met krukken",
+      "Mensen die willen oefenen met opstaan uit bed of van een stoel",
+      "Mensen die veilig willen leren traplopen na een operatie"
     ]
   },
   "approach": {
-    "text": "Bij Performance Fysiotherapie Twente stellen we een persoonlijk programma op dat past bij jouw operatie, jouw uitgangsniveau en de tijd die je nog hebt tot de ingreep. Na de operatie kunnen we het traject naadloos voortzetten met revalidatie, zodat je begeleiding krijgt van een therapeut die jou en jouw situatie al kent."
+    "text": "Bij prehabilitatie aan de Rigtersbleek-Aalten 35 in Enschede kunnen we werken aan spierkracht, conditie, mobiliteit en stabiliteit. Je fysiotherapeut stemt de training af op je klachten, belastbaarheid, de beschikbare voorbereidingstijd en de aanwijzingen van je behandelend specialist. Als dat voor jouw operatie relevant is, oefenen we alvast met krukken, opstaan uit bed of van een stoel en veilig traplopen. Ook bespreken we wat je na de operatie kunt verwachten en welke afspraken met het ziekenhuis belangrijk zijn. Met fysiotherapie vóór je operatie werk je aan je voorbereiding en vertrouwen."
   },
   "cta": {
-    "title": "Meer weten over pre-op revalidatie?",
-    "text": "Sta je op de wachtlijst of is je operatie gepland? Neem contact met ons op om te bespreken hoe je je zo goed mogelijk kunt voorbereiden.",
+    "title": "Fysiotherapie vóór een operatie in Enschede",
+    "text": "Zoek je pre-op revalidatie in Twente? Neem contact op met Performance Fysiotherapie Twente in Enschede, aan de Rigtersbleek-Aalten 35. Samen bekijken we welke voorbereiding past bij jouw situatie en je geplande operatie.",
     "button": "Maak een afspraak"
   }
 }

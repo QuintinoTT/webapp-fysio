@@ -1,46 +1,44 @@
+
 {
   "meta": {
-    "title": "Dry needling | Performance Fysiotherapie Twente",
-    "description": "Dry needling bij Performance Fysiotherapie Twente: behandeling van myofasciale triggerpoints als onderdeel van een persoonlijk behandelplan."
+    "title": "Dry needling in Enschede | Performance Fysiotherapie Twente",
+    "description": "Dry needling in Enschede bij Performance Fysiotherapie Twente: gerichte behandeling van gespannen spieren en triggerpoints als aanvulling op fysiotherapie."
   },
   "card": {
-    "title": "Dry needling",
-    "description": "Behandeling van gespannen spieren en triggerpoints met een dunne naald, gecombineerd met oefentherapie."
+    "title": "Dry needling in Enschede",
+    "description": "Gerichte behandeling van gespannen spieren en triggerpoints met een dunne, steriele naald."
   },
   "image": {
-    "alt": "Fysiotherapeut past dry needling toe bij een patiënt"
+    "alt": "Fysiotherapeut past dry needling toe bij een patiënt in Enschede"
   },
   "hero": {
-    "title": "Dry needling",
+    "title": "Dry needling in Enschede",
     "subtitle": "Gerichte behandeling van gespannen spieren en triggerpoints"
   },
   "intro": {
-    "title": "Wat is dry needling?",
+    "title": "Wat is dry needling in Enschede?",
     "paragraphs": [
-      "Dry needling is een behandelmethode binnen de fysiotherapie waarbij met een dunne, steriele naald gespannen of gevoelige plekken in een spier worden behandeld. Deze plekken worden vaak myofasciale triggerpoints genoemd en kunnen lokale of uitstralende pijn veroorzaken.",
-      "Wanneer de naald een gevoelige plek bereikt, kan de spier kort aanspannen. Daarna kan de spier tijdelijk minder gespannen aanvoelen en kan bewegen gemakkelijker worden. Er wordt geen vloeistof of medicatie ingespoten.",
-      "Dry needling wordt meestal niet als losstaande behandeling gebruikt. Het wordt gecombineerd met oefeningen, bewegingsadvies en het geleidelijk opbouwen van belasting om het herstel duurzaam te ondersteunen."
+      "Zoek je dry needling in Enschede bij gespannen of gevoelige spieren? Bij deze behandelmethode gebruikt de fysiotherapeut een dunne, steriele naald om gevoelige plekken in een spier te behandelen. Deze plekken worden vaak myofasciale triggerpoints genoemd en kunnen samengaan met lokale of uitstralende pijn.",
+      "Bij Performance Fysiotherapie Twente in Enschede onderzoeken we eerst je klachten en bewegingsmogelijkheden. Onze fysiotherapeut in Enschede bespreekt daarna met je of dry needling een passende aanvulling kan zijn op je behandelplan.",
+      "Wanneer de naald een gevoelige plek bereikt, kan de spier kort aanspannen. Daarna kan de spier tijdelijk minder gespannen aanvoelen en kan bewegen gemakkelijker worden. Er wordt geen vloeistof of medicatie ingespoten. Het effect verschilt per persoon."
     ]
   },
   "indications": {
-    "title": "Met welke klachten kun je terecht?",
+    "title": "Wanneer kan dry needling worden toegepast?",
     "items": [
-      "Spierpijn en spierstijfheid",
-      "Nek- en schouderklachten",
-      "Hoofdpijn waarbij gespannen nek- of schouderspieren een rol spelen",
-      "Lage-rugklachten",
-      "Heup- en bilklachten",
-      "Kuit- en bovenbeenklachten",
-      "Overbelastingsklachten en sportblessures",
-      "Bewegingsbeperkingen door verhoogde spierspanning"
+      "Gespannen of gevoelige spieren",
+      "Myofasciale triggerpoints",
+      "Lokale spierpijn",
+      "Uitstralende pijn vanuit gevoelige spierplekken",
+      "Spierklachten die invloed hebben op je bewegingsmogelijkheden"
     ]
   },
   "approach": {
-    "text": "Bij Performance Fysiotherapie Twente beoordelen we eerst of gespannen of gevoelige spieren daadwerkelijk een rol spelen bij jouw klachten. Wanneer dry needling geschikt is, zetten we het gericht in als onderdeel van een persoonlijk behandelplan."
+    "text": "Tijdens je behandeling aan de Rigtersbleek-Aalten in Enschede kan de spier kort aanspannen wanneer de naald een gevoelige plek bereikt. Ook na een dry needlingbehandeling kun je tijdelijk spierpijn, gevoeligheid of een blauwe plek ervaren. Vooraf bespreken we de mogelijke bijwerkingen en risico's. Vertel welke medicijnen je gebruikt en of je relevante aandoeningen hebt. Dry needling in Enschede wordt binnen onze praktijk gecombineerd met oefeningen, bewegingsadvies en het geleidelijk opbouwen van belasting. Zo werken we aan wat je in het dagelijks leven of tijdens sport weer wilt kunnen."
   },
   "cta": {
-    "title": "Meer weten over dry needling?",
-    "text": "Benieuwd of dry needling geschikt is voor jouw klachten? Neem gerust contact met ons op.",
+    "title": "Dry needling en fysiotherapie in Enschede combineren",
+    "text": "Woon je in Twente en wil je weten of deze aanpak bij je past? Neem contact op met Performance Fysiotherapie Twente in Enschede, aan de Rigtersbleek-Aalten 35, voor een intake.",
     "button": "Maak een afspraak"
   }
 }

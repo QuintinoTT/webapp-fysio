@@ -108,7 +108,7 @@ watch(slug, () => { imageError.value = false })
           <RouterLink to="/contact" class="btn btn-brand flex-fill py-3">
             {{ t(`${slug}.cta.button`) }}
           </RouterLink>
-          <span class="fw-semibold text-nowrap" style="text-transform: uppercase;">
+          <span class="fw-semibold text-nowrap" style="text-transform: uppercase; font-weight: bold;">
         -- {{ t(`behandelingenOverzicht.detailText.of`) }} --
           </span>
           <a href="tel:0627500183" class="btn btn-brand flex-fill py-3">

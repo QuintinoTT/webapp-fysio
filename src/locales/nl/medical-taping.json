@@ -1,46 +1,44 @@
+
 {
   "meta": {
-    "title": "Medical taping | Performance Fysiotherapie Twente",
-    "description": "Medical taping bij Performance Fysiotherapie Twente: elastische tape als functionele aanvulling op oefentherapie en advies."
+    "title": "Medical taping in Enschede | Performance Fysiotherapie Twente",
+    "description": "Medical taping in Enschede bij Performance Fysiotherapie Twente: tijdelijke ondersteuning van spieren en gewrichten met elastische tape als aanvulling op fysiotherapie."
   },
   "card": {
-    "title": "Medical taping",
-    "description": "Ondersteuning van spieren en gewrichten met elastische tape, als aanvulling op actieve behandeling."
+    "title": "Medical taping in Enschede",
+    "description": "Tijdelijke ondersteuning van spieren en gewrichten met elastische tape, als aanvulling op fysiotherapie."
   },
   "image": {
-    "alt": "Fysiotherapeut brengt medical tape aan bij een patiënt"
+    "alt": "Fysiotherapeut brengt elastische medical tape aan bij een patiënt in Enschede"
   },
   "hero": {
-    "title": "Medical taping",
+    "title": "Medical taping in Enschede",
     "subtitle": "Tijdelijke ondersteuning van spieren en gewrichten met elastische tape"
   },
   "intro": {
-    "title": "Wat is medical taping?",
+    "title": "Wat is medical taping in Enschede?",
     "paragraphs": [
-      "Medical taping is een behandelmethode waarbij elastische tape op de huid wordt aangebracht. De tape beweegt mee met het lichaam en kan spieren, gewrichten en andere weefsels tijdelijk ondersteunen zonder de beweging volledig te beperken.",
-      "De tape geeft voortdurend prikkels aan de huid. Sommige mensen ervaren hierdoor tijdelijk minder pijn, meer bewegingscontrole of een groter gevoel van ondersteuning tijdens dagelijkse activiteiten of sport.",
-      "Medical taping is meestal geen zelfstandige behandeling. De tape wordt gebruikt als aanvulling op oefeningen, advies en het geleidelijk opbouwen van de belastbaarheid."
+      "Medical taping in Enschede is een mogelijke aanvulling op fysiotherapie waarbij elastische tape op de huid wordt aangebracht. De tape beweegt mee met het lichaam en kan een tijdelijk gevoel van ondersteuning geven, zonder de beweging volledig te beperken.",
+      "Bij Performance Fysiotherapie Twente in Enschede bekijken we eerst je klachten, hoe je beweegt en welke activiteiten problemen geven. Onze fysiotherapeut in Enschede bespreekt daarna met je of elastische tape een zinvolle aanvulling kan zijn op je behandeling.",
+      "De tape geeft prikkels aan de huid. Sommige mensen ervaren hierdoor tijdelijk minder pijn, meer bewegingscontrole of een groter gevoel van ondersteuning tijdens dagelijkse activiteiten of sport. Het effect verschilt per persoon en per klacht."
     ]
   },
   "indications": {
-    "title": "Met welke klachten kun je terecht?",
+    "title": "Wanneer kan medical taping worden toegepast?",
     "items": [
-      "Spierpijn en spierspanning",
-      "Sportblessures en overbelastingsklachten",
-      "Nek-, schouder- en rugklachten",
-      "Knie-, enkel- en voetklachten",
-      "Irritatie van pezen of spieren",
-      "Een tijdelijk gevoel van instabiliteit rond een gewricht",
-      "Houdings- en bewegingsproblemen",
-      "Tijdelijke zwelling of vochtophoping"
+      "Klachten waarbij tijdelijke ondersteuning van spieren gewenst is",
+      "Gewrichtsklachten waarbij extra bewegingscontrole gewenst is",
+      "Klachten tijdens dagelijkse activiteiten",
+      "Klachten tijdens het sporten",
+      "Bewegingsproblemen waarbij elastische tape mogelijk ondersteuning biedt"
     ]
   },
   "approach": {
-    "text": "Bij Performance Fysiotherapie Twente gebruiken we medical taping alleen wanneer het een zinvolle aanvulling is op jouw behandeling. We onderzoeken eerst welke factoren je klachten beïnvloeden en combineren de tape waar nodig met actief oefenen en gericht advies."
+    "text": "Tijdens je afspraak aan de Rigtersbleek-Aalten in Enschede brengen we de elastische tape aan op het te behandelen gebied. Medical taping wordt binnen onze praktijk doorgaans gecombineerd met oefeningen, advies en het opbouwen van belastbaarheid. Taping neemt de oorzaak van klachten niet automatisch weg. Je krijgt uitleg over het dragen en verwijderen van de tape. Ontstaan jeuk, huidirritatie of andere klachten, verwijder de tape dan en overleg met je fysiotherapeut."
   },
   "cta": {
-    "title": "Meer weten over medical taping?",
-    "text": "Benieuwd of medical taping een aanvulling kan zijn op jouw behandeling? Neem gerust contact op.",
+    "title": "Medical taping bij jouw fysiotherapeut in Enschede",
+    "text": "Zoek je in Twente een fysiotherapeut die medical taping aanbiedt? Neem contact op met Performance Fysiotherapie Twente in Enschede. In onze praktijk aan de Rigtersbleek-Aalten 35 bekijken we welke behandeling past bij jouw klachten en bewegingsdoelen.",
     "button": "Maak een afspraak"
   }
 }
