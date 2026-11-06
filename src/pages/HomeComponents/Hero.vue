@@ -1,3 +1,4 @@
+```vue
 <script setup>
 import { useI18n } from 'vue-i18n'
 import heroImg from '@/assets/img/background-TST_2.webp'
@@ -16,17 +17,41 @@ const { t } = useI18n()
         fetchpriority="high"
         decoding="async"
     />
+
     <div class="hero-overlay"></div>
 
     <div class="container hero-content">
       <div class="row">
         <div class="col-lg-7 col-xl-6">
-          <h1><span class="hero-eyebrow text-main">{{ t('home.hero.eyebrow') }}</span>{{ t('home.hero.titleLine1') }}<br><span class="text-main">{{ t('home.hero.titleHighlight') }}</span> {{ t('home.hero.titleLine2') }}</h1>
-          <p>{{ t('home.hero.intro') }}</p>
-          <div class="d-flex gap-3 flex-wrap mt-4">
-            <RouterLink to="/contact" class="btn btn-brand">{{ t('home.hero.ctaPrimary') }}</RouterLink>
-            <RouterLink to="#behandelingen" class="btn btn-outline-brand" style="border-color: white; color: white;">{{ t('home.hero.ctaSecondary') }}</RouterLink>
+
+          <h1 class="hero-eyebrow text-main">
+            {{ t('home.hero.eyebrow') }}
+          </h1>
+
+          <div class="hero-title">
+            {{ t('home.hero.titleLine1') }}<br>
+            <span class="text-main">
+              {{ t('home.hero.titleHighlight') }}
+            </span><br>
+            {{ t('home.hero.titleLine2') }}
           </div>
+
+          <p>{{ t('home.hero.intro') }}</p>
+
+          <div class="d-flex gap-3 flex-wrap mt-4">
+            <RouterLink to="/contact" class="btn btn-brand">
+              {{ t('home.hero.ctaPrimary') }}
+            </RouterLink>
+
+            <RouterLink
+                to="#behandelingen"
+                class="btn btn-outline-brand"
+                style="border-color: white; color: white;"
+            >
+              {{ t('home.hero.ctaSecondary') }}
+            </RouterLink>
+          </div>
+
         </div>
       </div>
     </div>
@@ -58,7 +83,11 @@ const { t } = useI18n()
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(135deg, rgba(15,23,42,0.9) 0%, rgba(15,23,42,0.8) 40%);
+  background: linear-gradient(
+      135deg,
+      rgba(15, 23, 42, 0.9) 0%,
+      rgba(15, 23, 42, 0.8) 40%
+  );
 }
 
 .hero-section::before {
@@ -81,21 +110,26 @@ const { t } = useI18n()
 
 .hero-section .hero-eyebrow {
   display: block;
-  font-size: 1.1rem;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2rem;
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
-  line-height: 1.4;
-  margin-bottom: 0.75rem;
+  line-height: 1.3;
+  margin-bottom: 1.25rem;
+  color: var(--main);
 }
 
-.hero-section h1 {
+.hero-section .hero-title {
   color: white;
-  font-size: clamp(3rem, 6vw, 5rem);
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(3rem, 6vw, 4.5rem);
   font-weight: 900;
-  line-height: 1.1;
+  line-height: 0.9;
+  text-transform: uppercase;
   margin-bottom: 1.5rem;
 }
+
 .hero-section p {
   color: #e2e8f0;
   font-size: 1.1rem;
@@ -105,6 +139,23 @@ const { t } = useI18n()
 }
 
 @media (max-width: 992px) {
-  .hero-section::before { display: none }
+  .hero-section::before {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    min-height: 75vh;
+  }
+
+  .hero-section .hero-eyebrow {
+    font-size: 1.75rem;
+  }
+
+  .hero-section .hero-title {
+    font-size: 1.5rem;
+  }
 }
 </style>
+```
