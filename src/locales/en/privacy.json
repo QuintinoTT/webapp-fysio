@@ -1,0 +1,89 @@
+{
+  "title": "Privacy Policy",
+  "intro": {
+    "p1": "At PerformanceFysioTwente, we place great importance on protecting your personal data. This privacy policy explains what personal data we collect, why we process it, and how we protect your information.",
+    "p2": "We process personal data exclusively in accordance with the General Data Protection Regulation (GDPR) and other applicable laws and regulations."
+  },
+  "personalData": {
+    "title": "Personal Data We Process",
+    "intro": "PerformanceFysioTwente processes personal data when you use our website, contact us, or request an appointment. We may process the following types of personal data:",
+    "items": [
+      "First and last name",
+      "Phone number",
+      "Email address",
+      "Address details (if provided)",
+      "Information you enter in contact or request forms",
+      "IP address",
+      "Browser and device information",
+      "Information about your activities on our website"
+    ],
+    "footer": "We only process personal data that is necessary for the purpose for which it was provided."
+  },
+  "sensitiveData": {
+    "title": "Special Categories of Personal Data and/or Sensitive Information",
+    "text": "We do not actively request medical information or other special categories of personal data through our website. If you voluntarily provide medical information through a contact form that is relevant to your request for assistance, we will process this information solely to respond to your inquiry or prepare for a potential treatment. We do not process personal data of individuals under the age of 16 without the consent of a parent or legal guardian."
+  },
+  "processing": {
+    "title": "Purpose and Legal Basis for Processing",
+    "cards": [
+      {
+        "title": "Contacting You",
+        "description": "When you complete a contact form or send us an email, we use your information to contact you and respond to your inquiry.",
+        "basis": "Performance of a contract or legitimate interest"
+      },
+      {
+        "title": "Appointment Requests",
+        "description": "When you request an appointment, we use your information to contact you and schedule an appointment.",
+        "basis": "Performance of a contract"
+      },
+      {
+        "title": "Improving Our Website",
+        "description": "We analyze how our website is used to improve its functionality, performance, and user-friendliness.",
+        "basis": "Legitimate interest or consent"
+      },
+      {
+        "title": "Legal Obligations",
+        "description": "In certain cases, we are legally required to retain or disclose specific information.",
+        "basis": "Legal obligation"
+      }
+    ]
+  },
+  "automated": {
+    "title": "Automated Decision-Making",
+    "text": "PerformanceFysioTwente does not make decisions based on automated processing that could have consequences for individuals. No profiles are created, and no automated decisions are made without human intervention."
+  },
+  "retention": {
+    "title": "Data Retention Periods",
+    "intro": "We do not retain personal data for longer than necessary for the purposes for which it was collected:",
+    "items": [
+      "Contact inquiries: up to 2 years after resolution",
+      "Website analytics: up to 26 months",
+      "Administrative records: in accordance with statutory retention periods",
+      "Medical records: in accordance with the statutory retention period applicable to healthcare"
+    ]
+  },
+  "thirdParties": {
+    "title": "Sharing Data with Third Parties",
+    "text": "We never sell your personal data to third parties. We only share personal data when necessary to provide our services or when legally required to do so. This may include hosting and website providers, email providers, analytics and statistics services, and software providers for scheduling or communication."
+  },
+  "cameras": {
+    "title": "Video Surveillance",
+    "text": "Some PerformanceFysioTwente locations may use video surveillance to ensure the safety of visitors, employees, and property. Footage is used exclusively for security purposes."
+  },
+  "cookies": {
+    "title": "Cookies",
+    "text": "Our website uses cookies to ensure the website functions properly, remember preferences, and gain insights into website usage. Analytical cookies are used to understand how our website is used, with IP addresses anonymized as much as possible."
+  },
+  "rights": {
+    "title": "Your Rights",
+    "text": "You have the right to access, correct, and delete your personal data, object to its processing, withdraw your consent, or request data portability. Please contact us to exercise these rights."
+  },
+  "security": {
+    "title": "Security",
+    "text": "PerformanceFysioTwente takes appropriate technical and organizational measures to protect personal data against loss, misuse, unauthorized access, disclosure, or alteration (such as SSL/TLS connections and access restrictions)."
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "If you have any questions about this privacy policy, please contact us:"
+  }
+}

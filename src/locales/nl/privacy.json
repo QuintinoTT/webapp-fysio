@@ -1,0 +1,86 @@
+{
+    "title": "Privacyverklaring",
+    "intro": {
+      "p1": "Bij PerformanceFysioTwente hechten wij veel waarde aan de bescherming van jouw persoonsgegevens. In deze privacyverklaring leggen wij uit welke persoonsgegevens wij verzamelen, waarom wij deze verwerken en hoe wij jouw gegevens beschermen.",
+      "p2": "Wij verwerken persoonsgegevens uitsluitend in overeenstemming met de Algemene Verordening Gegevensbescherming (AVG) en andere toepasselijke wet- en regelgeving."
+    },
+    "personalData": {
+      "title": "Persoonsgegevens die wij verwerken",
+      "intro": "PerformanceFysioTwente verwerkt persoonsgegevens wanneer je gebruik maakt van onze website, contact met ons opneemt of een afspraak aanvraagt. Wij kunnen onder andere de volgende persoonsgegevens verwerken:",
+      "items": [
+        "Voor- en achternaam",
+        "Telefoonnummer",
+        "E-mailadres",
+        "Adresgegevens (indien verstrekt)",
+        "Gegevens die je invult in contact- of aanvraagformulieren",
+        "IP-adres",
+        "Browser- en apparaatgegevens",
+        "Gegevens over jouw activiteiten op onze website"
+      ],
+      "footer": "Wij verwerken uitsluitend persoonsgegevens die noodzakelijk zijn voor het doel waarvoor ze zijn verstrekt."
+    },
+    "sensitiveData": {
+      "title": "Bijzondere en/of gevoelige persoonsgegevens",
+      "text": "Via de website vragen wij niet actief om medische gegevens of andere bijzondere persoonsgegevens. Wanneer je via een contactformulier vrijwillig medische informatie verstrekt die relevant is voor jouw hulpvraag, verwerken wij deze gegevens uitsluitend voor het beantwoorden van jouw aanvraag of het voorbereiden van een eventuele behandeling. Wij verwerken geen persoonsgegevens van personen jonger dan 16 jaar zonder toestemming van een ouder of wettelijke vertegenwoordiger."
+    },
+    "processing": {
+      "title": "Doel en grondslag van verwerking",
+      "cards": [
+        {
+          "title": "Contact opnemen",
+          "description": "Wanneer je een contactformulier invult of ons een e-mail stuurt, gebruiken wij jouw gegevens om contact met je op te nemen en jouw vraag te beantwoorden.",
+          "basis": "Uitvoering van een overeenkomst of gerechtvaardigd belang"
+        }, {
+          "title": "Afspraak aanvragen",
+          "description": "Wanneer je een afspraak aanvraagt, gebruiken wij jouw gegevens om contact met je op te nemen en een afspraak in te plannen.",
+          "basis": "Uitvoering van een overeenkomst"
+        }, {
+          "title": "Verbeteren van onze website",
+          "description": "Wij analyseren het gebruik van onze website om de werking, prestaties en gebruiksvriendelijkheid te verbeteren.",
+          "basis": "Gerechtvaardigd belang of toestemming"
+        }, {
+          "title": "Wettelijke verplichtingen",
+          "description": "In sommige gevallen zijn wij wettelijk verplicht bepaalde gegevens te bewaren of te verstrekken.",
+          "basis": "Wettelijke verplichting"
+        }
+      ]
+    },
+    "automated": {
+      "title": "Geautomatiseerde besluitvorming",
+      "text": "PerformanceFysioTwente neemt geen besluiten op basis van geautomatiseerde verwerkingen die gevolgen kunnen hebben voor personen. Er worden geen profielen opgesteld en er worden geen geautomatiseerde beslissingen genomen zonder menselijke tussenkomst."
+    },
+    "retention": {
+      "title": "Bewaartermijnen",
+      "intro": "Wij bewaren persoonsgegevens niet langer dan noodzakelijk is voor de doeleinden waarvoor deze zijn verzameld:",
+      "items": [
+        "Contactaanvragen: maximaal 2 jaar na afhandeling",
+        "Website-analyses: maximaal 26 maanden",
+        "Administratieve gegevens: conform wettelijke bewaartermijnen",
+        "Medische dossiers: conform de wettelijke bewaartermijn binnen de gezondheidszorg"
+      ]
+    },
+    "thirdParties": {
+      "title": "Delen met derden",
+      "text": "Wij verkopen jouw persoonsgegevens nooit aan derden. Wij delen persoonsgegevens uitsluitend wanneer dit noodzakelijk is voor onze dienstverlening of wanneer wij daartoe wettelijk verplicht zijn. Denk hierbij aan hosting- en websiteleveranciers, e-mailproviders, analyse- en statistiekdiensten en softwareleveranciers voor planning of communicatie."
+    },
+    "cameras": {
+      "title": "Cameratoezicht",
+      "text": "Op sommige locaties van PerformanceFysioTwente kan gebruik worden gemaakt van cameratoezicht ten behoeve van de veiligheid van bezoekers, medewerkers en eigendommen. Beelden worden uitsluitend gebruikt voor beveiligingsdoeleinden."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "text": "Onze website maakt gebruik van cookies om de website goed te laten functioneren, voorkeuren te onthouden en inzicht te krijgen in het gebruik van de website. Analytische cookies worden gebruikt om inzicht te krijgen in het gebruik van onze website, waarbij IP-adressen zo veel mogelijk worden geanonimiseerd."
+    },
+    "rights": {
+      "title": "Jouw rechten",
+      "text": "Je hebt het recht om jouw persoonsgegevens in te zien, te corrigeren, te verwijderen, bezwaar te maken tegen verwerking, toestemming in te trekken of gegevensoverdraagbaarheid aan te vragen. Neem hiervoor contact met ons op."
+    },
+    "security": {
+      "title": "Beveiliging",
+      "text": "PerformanceFysioTwente neemt passende technische en organisatorische maatregelen om persoonsgegevens te beschermen tegen verlies, misbruik, onbevoegde toegang, openbaarmaking of wijziging (zoals SSL/TLS-verbindingen en toegangsbeperking)."
+    },
+    "contact": {
+      "title": "Contact",
+      "intro": "Heb je vragen over deze privacyverklaring? Neem dan contact met ons op:"
+    }
+}
