@@ -6,5 +6,9 @@
     "title": "Behandeling niet gevonden",
     "text": "Deze behandeling bestaat niet of is verplaatst.",
     "back": "Bekijk alle behandelingen"
+  },
+  "detailText": {
+    "of": "of",
+    "bel": "bel"
   }
 }

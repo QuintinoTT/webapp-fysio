@@ -99,14 +99,28 @@ watch(slug, () => { imageError.value = false })
     <section class="py-5 text-center">
       <div class="container">
         <h2>{{ t(`${slug}.cta.title`) }}</h2>
-        <p class="mx-auto mb-4" style="max-width: 560px;">{{ t(`${slug}.cta.text`) }}</p>
-        <router-link to="/contact" class="btn btn-brand">
-          {{ t(`${slug}.cta.button`) }}
-        </router-link>
+        <p class="mx-auto mb-4" style="max-width: 560px;">
+          {{ t(`${slug}.cta.text`) }}
+        </p>
+
+        <div class="d-flex align-items-center justify-content-center gap-3 mx-auto"
+             style="max-width: 750px;">
+          <RouterLink to="/contact" class="btn btn-brand flex-fill py-3">
+            {{ t(`${slug}.cta.button`) }}
+          </RouterLink>
+          <span class="text-muted fw-semibold text-nowrap" style="text-transform: uppercase;">
+        -- {{ t(`behandelingenOverzicht.detailText.of`) }} --
+          </span>
+          <a href="tel:0627500183" class="btn btn-brand flex-fill py-3">
+            <i class="bi bi-telephone-fill me-2"></i>
+            {{ t(`behandelingenOverzicht.detailText.bel`) }}
+            {{ t(`common.siteData.phone`) }}
+          </a>
+
+        </div>
       </div>
     </section>
   </div>
-
   <NotFound v-else />
 </template>
 
