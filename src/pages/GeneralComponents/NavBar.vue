@@ -64,7 +64,8 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div class="top-bar d-none d-lg-block">
+<header class="site-header sticky-top">
+  <div class="top-bar d-none d-lg-block ">
     <div class="container d-flex justify-content-between align-items-center">
       <div>
         <RouterLink to="/"><img src="../../assets/img/logoPFT-trimmed.webp" height="60" width="181" alt="logo"></RouterLink>
@@ -78,7 +79,7 @@ onBeforeUnmount(() => {
     </div>
   </div>
 
-  <nav class="navbar navbar-expand-lg sticky-top">
+  <nav class="navbar navbar-expand-lg ">
     <div class="container">
       <RouterLink to="/" class="nav-logo d-lg-none">
         <img
@@ -180,6 +181,7 @@ onBeforeUnmount(() => {
       </div>
     </div>
   </nav>
+</header>
 </template>
 
 <style scoped>
