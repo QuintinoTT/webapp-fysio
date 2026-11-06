@@ -6,5 +6,9 @@
     "title": "Treatment Not Found",
     "text": "This treatment doesn't exist or has been moved.",
     "back": "View All Treatments"
+  },
+  "detailText": {
+    "of": "or",
+    "bel": "call"
   }
 }

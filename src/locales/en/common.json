@@ -50,7 +50,8 @@
       "informatie": "Information",
       "overMij": "About Me"
     },
-    "cta": "Book Appointment"
+    "cta": "Book Appointment",
+    "route": "Plan route"
   },
 
   "openingstijden": {
