@@ -48,16 +48,12 @@ const openingstijden = computed(() =>
   </footer>
 </template>
 
-<style>
-:root {
-  --footer-main: #94a3b8;
-  --footer-text: #020617;
-}
-
+<style scoped>
 footer {
-  background-color: var(--footer-text);
-  color: var(--footer-main);
+  background-color: #020617;
+  color: #94a3b8;
   padding: 4rem;
+  padding-bottom: 0;
 }
 
 footer h2 {
@@ -67,7 +63,7 @@ footer h2 {
 }
 
 .footer-link {
-  color: var(--footer-main);
+  color: #94a3b8;
   text-decoration: none;
   display: block;
   margin-bottom: 0.5rem;
@@ -76,8 +72,7 @@ footer h2 {
 
 .footer-bottom {
   opacity: 0.5;
-  color: var(--footer-main);
+  color: #94a3b8;
   text-decoration: none;
-  margin-bottom: 1rem;
 }
 </style>
