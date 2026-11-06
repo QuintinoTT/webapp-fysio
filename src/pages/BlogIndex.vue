@@ -16,7 +16,7 @@ const { t } = useI18n()
           <RouterLink :to="`/blog/${post.slug}`" style="text-decoration: none;">
             <article class="blog-card h-100" lang="nl">
               <h2 class="blog-card-title">{{ post.title }}</h2>
-              <p class="mb-3">{{ post.subtitle }}</p>
+              <p class="mb-3">{{ post.metaDescription }}</p>
               <span class="read-more">{{ t('blog.readMore') }} <i class="bi bi-arrow-right"></i></span>
             </article>
           </RouterLink>

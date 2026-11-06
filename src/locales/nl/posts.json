@@ -1,250 +1,638 @@
 [
   {
-    "slug": "manuele-therapie-enschede",
+    "slug": "wat-is-fysiotherapie-enschede",
+    "treatmentSlug": null,
+    "navTitle": "Fysiotherapie uitgelegd",
+    "datePublished": "2026-11-06",
+    "metaTitle": "Fysiotherapie Enschede uitgelegd | Performance Fysio Twente",
+    "metaDescription": "Wat doet een fysiotherapeut? Lees hoe fysiotherapie in Enschede helpt bij pijn, blessures en herstel bij Performance Fysiotherapie Twente.",
+    "title": "Fysiotherapie in Enschede: een complete uitleg",
+    "intro": [
+      "Pijn bij het lopen, een stijve nek na een werkdag of een blessure waardoor je niet meer kunt sporten: lichamelijke klachten kunnen je dagelijks leven behoorlijk beïnvloeden. Misschien weet je wat de klachten heeft uitgelokt, maar twijfel je wat je nu het beste kunt doen. Fysiotherapie helpt je om daar meer duidelijkheid over te krijgen en gericht te werken aan wat je weer wilt kunnen.",
+      "Bij **Performance Fysiotherapie Twente in Enschede** kijken we naar jouw klachten, hoe je beweegt en welke activiteiten belangrijk voor je zijn. Vanuit [onze praktijk](/) aan de Rigtersbleek-Aalten werken we aan een aanpak die past bij jouw lichaam, doelen en dagelijks leven. In dit artikel lees je wat fysiotherapie inhoudt en hoe een behandeltraject eruit kan zien."
+    ],
+    "sections": [
+      {
+        "heading": "Wat doet een fysiotherapeut?",
+        "body": [
+          "Een fysiotherapeut onderzoekt en behandelt klachten die samenhangen met bewegen. Denk aan pijn, stijfheid, krachtsverlies of moeite met het opbouwen van activiteiten. Het onderzoek gaat verder dan alleen de plek waar je pijn voelt. Ook je werk, sport, eerdere blessures en de manier waarop je belasting verdeelt kunnen relevant zijn.",
+          "De behandeling kan bestaan uit uitleg, oefeningen, trainingsadvies en waar passend een aanvullende behandeltechniek. Je leert wat je zelf kunt doen en hoe je activiteiten verantwoord opbouwt. Niet iedere klacht vraagt om dezelfde behandeling en niet iedereen heeft een uitgebreid traject nodig. Soms helpen een onderzoek, duidelijke uitleg en een gericht oefenadvies je al op weg."
+        ]
+      },
+      {
+        "heading": "Wanneer kan fysiotherapie in Enschede zinvol zijn?",
+        "body": [
+          "Je kunt contact opnemen als bewegen lastig wordt, als je onzeker bent over een blessure of als klachten steeds terugkomen. Bijvoorbeeld bij:",
+          [
+            "Rug-, nek- of schouderklachten die je dagelijkse activiteiten beperken.",
+            "Een knie of enkel die na een blessure nog niet goed meedoet.",
+            "Minder kracht of conditie na een operatie of periode van weinig bewegen.",
+            "Problemen bij het hervatten van werk, wandelen of sport.",
+            "Twijfel over welke belasting passend is tijdens je herstel."
+          ],
+          "Je hoeft niet eerst weken met klachten te blijven lopen. Tegelijk vraagt niet ieder pijntje direct om behandeling. Samen bekijken we of fysiotherapie iets kan toevoegen of dat advies, afwachten of onderzoek door een arts beter past."
+        ]
+      },
+      {
+        "heading": "Zo verloopt een eerste afspraak",
+        "body": [
+          "We beginnen met jouw verhaal. Wanneer zijn de klachten ontstaan? Wat lukt nog wel, wat gaat moeilijker en waar wil je naartoe? Vervolgens onderzoeken we onder meer beweeglijkheid, kracht en de bewegingen die voor jou relevant zijn.",
+          "Daarna bespreken we onze bevindingen. Het is niet altijd mogelijk of nodig om één beschadigd onderdeel als oorzaak aan te wijzen. Ook dan kunnen we vaak een bruikbaar plan maken om je functioneren te verbeteren. Zijn er aanwijzingen voor een probleem dat eerst medisch moet worden beoordeeld, dan bespreken we contact met je huisarts."
+        ]
+      },
+      {
+        "heading": "Welke behandelingen zijn er?",
+        "body": [
+          "Bij **Performance Fysiotherapie Twente in Enschede** ligt de nadruk op actief herstel. Afhankelijk van je situatie kan dat worden aangevuld met [manuele therapie in Enschede](/behandelingen/manuele-therapie), [dry needling](/behandelingen/dry-needling) of een andere passende behandeling. Deze technieken zijn geen automatisch onderdeel van ieder traject.",
+          "Na een operatie kan [revalidatie in Enschede](/behandelingen/post-op-revalidatie) helpen om lopen, kracht en dagelijkse handelingen op te bouwen. Met [fysiotraining in Enschede](/behandelingen/fysio-training) werk je gericht aan belastbaarheid en de stap naar zelfstandig bewegen."
+        ]
+      },
+      {
+        "heading": "Hoe lang duurt een behandeltraject?",
+        "body": [
+          "Dat hangt af van je hulpvraag, het verloop van de klachten en wat je weer wilt kunnen. We spreken doelen af en beoordelen onderweg of de behandeling voldoende oplevert. Je oefeningen en activiteiten buiten de praktijk zijn daarbij een belangrijk onderdeel van het plan.",
+          "Neem voor vragen over vergoeding je verzekeringspolis en eventuele verwijzing erbij. Een contract met een verzekeraar betekent niet dat elke behandeling voor iedereen wordt vergoed."
+        ]
+      },
+      {
+        "heading": "Een afspraak voor fysiotherapie in Enschede",
+        "body": [
+          "Wil je weten welke aanpak bij jouw klachten past? Bij **Performance Fysiotherapie Twente in Enschede** bespreken we wat je nodig hebt om weer met vertrouwen te bewegen. Neem contact op voor een afspraak aan Rigtersbleek-Aalten 35."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "manuele-therapie-uitleg-enschede",
     "treatmentSlug": "manuele-therapie",
+    "navTitle": "Manuele therapie uitgelegd",
     "datePublished": "2026-11-06",
-    "metaTitle": "Manuele therapie in Enschede | Performance Fysiotherapie Twente",
-    "metaDescription": "Manuele therapie in Enschede voor nek-, rug- en gewrichtsklachten. Lees hoe onderzoek en behandeling bij Performance Fysiotherapie Twente verlopen.",
-    "title": "Manuele therapie in Enschede",
-    "subtitle": "Onderzoek en behandeling van klachten aan de wervelkolom en gewrichten",
+    "metaTitle": "Manuele therapie Enschede | Performance Fysio Twente",
+    "metaDescription": "Zoek je manuele therapie in Enschede? Lees over onderzoek, behandeling en actief herstel bij Wouter Smoors van Performance Fysiotherapie Twente.",
+    "title": "Manuele therapie in Enschede: een complete uitleg",
+    "intro": [
+      "Kun je moeilijk achteromkijken, voelt je rug stijf of beperkt je schouder je tijdens het sporten? Dan wil je weten wat er speelt en hoe je weer gemakkelijker kunt bewegen. Manuele therapie kan bij bepaalde klachten aan gewrichten en de wervelkolom een aanvulling zijn op oefeningen en advies.",
+      "Voor [manuele therapie in Enschede](/behandelingen/manuele-therapie) kun je terecht bij **Performance Fysiotherapie Twente in Enschede**. Wouter Smoors volgde na zijn opleiding Fysiotherapie aan Saxion de master Manuele Therapie aan SOMT. In onze praktijk aan de Rigtersbleek-Aalten combineren we onderzoek en behandeling met een actieve aanpak die aansluit op jouw doelen."
+    ],
     "sections": [
       {
-        "heading": "Wat is manuele therapie in Enschede?",
-        "paragraphs": [
-          "Zoek je manuele therapie in Enschede voor nekklachten, rugklachten of een gewricht dat minder soepel beweegt? Bij Performance Fysiotherapie Twente in Enschede onderzoeken en behandelen we klachten aan de wervelkolom en de gewrichten van je armen en benen.",
-          "Onze manueel therapeut in Enschede kijkt verder dan de plek waar je pijn ervaart. Tijdens het onderzoek bespreken we je klachten en onderzoeken we hoe je beweegt. Ook kijken we naar factoren die mogelijk bijdragen aan het ontstaan of aanhouden van je klachten, zoals de belasting tijdens werk, sport en dagelijkse activiteiten."
+        "heading": "Wat is het verschil met fysiotherapie?",
+        "body": [
+          "Een manueel therapeut is een fysiotherapeut die een aanvullende opleiding heeft gevolgd in het onderzoeken en behandelen van bewegingsproblemen, met bijzondere aandacht voor gewrichten en de wervelkolom. Daarbij wordt gekeken naar de samenhang tussen je klachten, bewegingen en dagelijkse belasting.",
+          "Het verschil is dus niet dat een fysiotherapeut alleen spieren behandelt en een manueel therapeut alleen botten. Beide kijken naar het bewegen als geheel. De extra scholing geeft de manueel therapeut aanvullende mogelijkheden om klachten te beoordelen en passende behandeltechnieken te kiezen."
         ]
       },
       {
-        "heading": "Hoe verloopt manuele therapie bij onze praktijk in Enschede?",
-        "paragraphs": [
-          "In onze fysiotherapiepraktijk aan de Rigtersbleek-Aalten bestaat de behandeling uit een aanpak die past bij jouw klachten en doelen. Dat kan een combinatie zijn van gerichte mobilisaties, oefeningen, advies en begeleiding bij het opbouwen van activiteiten. Als een manipulatie passend is, bespreken we vooraf het doel, de mogelijke bijwerkingen en de alternatieven. Je beslist samen met de therapeut welke aanpak bij jou past.",
-          "Met manuele therapie in Enschede werken we aan het verbeteren van je bewegingsvrijheid, het verminderen van pijn en het herstellen van vertrouwen in bewegen. Je wordt begeleid door een manueel therapeut die na de opleiding fysiotherapie een gespecialiseerde masteropleiding heeft gevolgd."
+        "heading": "Bij welke klachten kan manuele therapie helpen?",
+        "body": [
+          "Manuele therapie kan worden overwogen bij onder meer nekpijn, bepaalde vormen van hoofdpijn, rugklachten en bewegingsbeperkingen van een gewricht. Ook bij schouder- of heupklachten kan het onderzoek door een manueel therapeut zinvol zijn. Welke behandeling geschikt is, hangt af van de uitkomst van het onderzoek.",
+          "Niet alle hoofdpijn komt vanuit de nek en niet alle uitstralende pijn heeft dezelfde oorzaak. Daarom beginnen we niet met een techniek, maar met jouw verhaal en een lichamelijk onderzoek. We bespreken ook je gezondheid, medicijngebruik en eventuele signalen waarvoor eerst een arts nodig is."
         ]
       },
       {
-        "heading": "Een afspraak voor manuele therapie in Enschede",
-        "paragraphs": [
-          "Woon je in Enschede of elders in Twente en zoek je een manueel therapeut? Neem contact op met Performance Fysiotherapie Twente in Enschede, aan de Rigtersbleek-Aalten 35. Tijdens een intake onderzoeken we welke begeleiding voor jou geschikt is."
+        "heading": "Hoe verloopt manuele therapie in Enschede?",
+        "body": [
+          "Bij **Performance Fysiotherapie Twente in Enschede** onderzoeken we welke bewegingen moeilijk zijn en wat je daarin wilt verbeteren. Denk aan autorijden, werken achter een bureau, tillen of trainen. Op basis daarvan bespreken we een behandelplan.",
+          "Dat plan kan bestaan uit rustige mobilisaties, oefeningen, uitleg en advies over belasting. Soms kan een manipulatie passend zijn. Dat is een korte, gerichte beweging van een gewricht waarbij een knappend geluid kan ontstaan. Een manipulatie is geen verplicht onderdeel van manuele therapie. We bespreken vooraf het doel, de mogelijke reacties, risico’s en alternatieven. Jij beslist mee en kunt een techniek weigeren."
+        ]
+      },
+      {
+        "heading": "Wordt een gewricht weer rechtgezet?",
+        "body": [
+          "Manuele therapie is niet bedoeld om standaard ‘scheve’ wervels terug te zetten. Een knappend geluid bewijst ook niet dat een gewricht eerst verkeerd stond. We beoordelen de behandeling op veranderingen die voor jou belangrijk zijn: kun je gemakkelijker bewegen, zijn klachten beter hanteerbaar en lukt je dagelijkse belasting beter?",
+          "Een handmatige techniek kan tijdelijk ruimte geven om te bewegen. Om verder te komen is het vaak belangrijk om die beweging en belastbaarheid zelf te oefenen."
+        ]
+      },
+      {
+        "heading": "Waarom oefeningen onderdeel van het herstel zijn",
+        "body": [
+          "Een nek die na behandeling gemakkelijker draait, moet ook weer meedoen tijdens je werk of sport. Daarom koppelen we behandeling waar passend aan oefeningen voor beweeglijkheid, kracht en controle. Met [fysiotraining in Enschede](/behandelingen/fysio-training) kan de nadruk verder verschuiven naar opbouw en zelfstandig trainen.",
+          "We evalueren of de gekozen aanpak voldoende helpt. Bij uitblijvende verbetering passen we het plan aan of bespreken we of aanvullend onderzoek nodig is."
+        ]
+      },
+      {
+        "heading": "Wat kun je na een behandeling merken?",
+        "body": [
+          "Soms voelt een behandeld gebied tijdelijk gevoeliger of stijver. Ook vermoeidheid kan voorkomen. Bespreek vooraf welke reactie je kunt verwachten en neem contact op bij twijfel of aanhoudende toename. Plotselinge hevige hoofd- of nekpijn of nieuwe klachten zoals dubbelzien, spraakproblemen of krachtsverlies vragen om directe medische beoordeling.",
+          "Wil je bespreken of manuele therapie in Enschede past bij jouw klachten? Maak een afspraak bij **Performance Fysiotherapie Twente in Enschede** aan Rigtersbleek-Aalten 35."
         ]
       }
     ]
   },
   {
-    "slug": "hart-vaat-en-longfysiotherapie-enschede",
-    "treatmentSlug": "copd",
-    "datePublished": "2026-11-06",
-    "metaTitle": "Hart-, vaat- en longfysiotherapie in Enschede | Performance Fysiotherapie Twente",
-    "metaDescription": "Hart-, vaat- en longfysiotherapie in Enschede: begeleiding bij conditie, benauwdheid en vermoeidheid. Lees hoe wij je bij Performance Fysiotherapie Twente helpen.",
-    "title": "Hart-, vaat- en longfysiotherapie in Enschede",
-    "subtitle": "Begeleiding bij bewegen met een hart-, vaat- of longaandoening",
-    "sections": [
-      {
-        "heading": "Wat is hart-, vaat- en longfysiotherapie in Enschede?",
-        "paragraphs": [
-          "Zoek je hart-, vaat- en longfysiotherapie in Enschede? Bij Performance Fysiotherapie Twente in Enschede bieden we fysiotherapeutische begeleiding aan mensen met een aandoening aan het hart, de bloedvaten of de longen. Deze aandoeningen kunnen invloed hebben op je conditie, energie en vertrouwen in bewegen.",
-          "Met hart-, vaat- en longfysiotherapie in Twente kun je gericht werken aan je conditie, het omgaan met benauwdheid en vermoeidheid en je zelfstandigheid. Tijdens de intake bespreken we welke dagelijkse activiteiten lastig zijn en wat je graag weer wilt kunnen."
-        ]
-      },
-      {
-        "heading": "Begeleid bewegen bij onze fysiotherapiepraktijk in Enschede",
-        "paragraphs": [
-          "Je fysiotherapeut in Enschede stelt samen met jou een programma op dat kan bestaan uit conditie- en krachttraining, ademhalingsoefeningen en advies over het verdelen van je energie. Je leert hoe je activiteiten verantwoord kunt opbouwen en rekening houdt met de signalen van je lichaam.",
-          "In onze praktijk aan de Rigtersbleek-Aalten stemmen we de oefeningen af op je gezondheid, belastbaarheid en persoonlijke doelen. Waar nodig vindt afstemming plaats met je huisarts, longarts, cardioloog of andere betrokken zorgverleners. Welke begeleiding passend is, hangt af van je aandoening en medische situatie."
-        ]
-      },
-      {
-        "heading": "Fysiotherapeutische begeleiding in Enschede",
-        "paragraphs": [
-          "Wil je in Enschede werken aan je conditie met begeleiding bij een hart-, vaat- of longaandoening? Neem contact op met Performance Fysiotherapie Twente in Enschede. Je vindt onze praktijk aan de Rigtersbleek-Aalten 35. Ook als je elders in Twente woont, kun je hier je hulpvraag en de behandelmogelijkheden bespreken."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "dry-needling-enschede",
-    "treatmentSlug": "dry-needling",
-    "datePublished": "2026-11-06",
-    "metaTitle": "Dry needling in Enschede | Performance Fysiotherapie Twente",
-    "metaDescription": "Dry needling in Enschede bij gespannen spieren en triggerpoints. Lees wat je kunt verwachten van deze behandeling bij Performance Fysiotherapie Twente.",
-    "title": "Dry needling in Enschede",
-    "subtitle": "Gerichte behandeling van gespannen spieren en triggerpoints",
-    "sections": [
-      {
-        "heading": "Wat is dry needling in Enschede?",
-        "paragraphs": [
-          "Zoek je dry needling in Enschede bij gespannen of gevoelige spieren? Bij deze behandelmethode gebruikt de fysiotherapeut een dunne, steriele naald om gevoelige plekken in een spier te behandelen. Deze plekken worden vaak myofasciale triggerpoints genoemd en kunnen samengaan met lokale of uitstralende pijn.",
-          "Bij Performance Fysiotherapie Twente in Enschede onderzoeken we eerst je klachten en bewegingsmogelijkheden. Onze fysiotherapeut in Enschede bespreekt daarna met je of dry needling een passende aanvulling kan zijn op je behandelplan."
-        ]
-      },
-      {
-        "heading": "Wat kun je van dry needling in onze praktijk verwachten?",
-        "paragraphs": [
-          "Tijdens je behandeling aan de Rigtersbleek-Aalten kan de spier kort aanspannen wanneer de naald een gevoelige plek bereikt. Daarna kan de spier tijdelijk minder gespannen aanvoelen en kan bewegen gemakkelijker worden. Er wordt geen vloeistof of medicatie ingespoten. Het effect verschilt per persoon.",
-          "Ook na een dry needlingbehandeling in Enschede kun je tijdelijk spierpijn, gevoeligheid of een blauwe plek ervaren. Vooraf bespreken we de mogelijke bijwerkingen en risico’s. Vertel welke medicijnen je gebruikt en of je relevante aandoeningen hebt."
-        ]
-      },
-      {
-        "heading": "Dry needling en fysiotherapie in Enschede combineren",
-        "paragraphs": [
-          "Dry needling in Enschede wordt binnen onze praktijk gecombineerd met oefeningen, bewegingsadvies en het geleidelijk opbouwen van belasting. Zo werken we aan wat je in het dagelijks leven of tijdens sport weer wilt kunnen.",
-          "Woon je in Twente en wil je weten of deze aanpak bij je past? Neem contact op met Performance Fysiotherapie Twente in Enschede, aan de Rigtersbleek-Aalten 35, voor een intake."
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "fysiotherapie-na-een-operatie-enschede",
+    "slug": "fysiotherapie-knieprothese-enschede",
     "treatmentSlug": "post-op-revalidatie",
+    "navTitle": "Knieprothese",
     "datePublished": "2026-11-06",
-    "metaTitle": "Fysiotherapie na een operatie in Enschede | Performance Fysiotherapie Twente",
-    "metaDescription": "Fysiotherapie na een operatie in Enschede: veilig en verantwoord werken aan je herstel. Lees hoe postoperatieve revalidatie bij ons verloopt.",
-    "title": "Fysiotherapie na een operatie in Enschede",
-    "subtitle": "Veilig en verantwoord werken aan je herstel",
+    "metaTitle": "Revalidatie knieprothese Enschede | Performance Fysio Twente",
+    "metaDescription": "Herstellen na een nieuwe knie? Lees hoe fysiotherapie na een totale knieprothese in Enschede helpt bij lopen, kracht en dagelijkse activiteiten.",
+    "title": "Fysiotherapie na een totale knieprothese in Enschede",
+    "intro": [
+      "Een nieuwe knie kan een belangrijke stap zijn als je door knieartrose veel pijn hebt en dagelijkse activiteiten moeilijk blijven. Na de operatie begint de periode waarin je het been weer leert gebruiken. Opstaan, lopen en traplopen vragen dan tijdelijk extra aandacht. Je nieuwe knie en de spieren eromheen hebben tijd nodig om aan de belasting te wennen.",
+      "Bij **Performance Fysiotherapie Twente in Enschede** begeleiden we je bij revalidatie na een totale knieprothese. Het programma sluit aan op de instructies van je ziekenhuis, je uitgangsniveau en wat je weer wilt kunnen. Daarbij kijken we naar vooruitgang in je dagelijks leven en naar de reactie van je knie op de training."
+    ],
     "sections": [
       {
-        "heading": "Wat is fysiotherapie na een operatie in Enschede?",
-        "paragraphs": [
-          "Zoek je fysiotherapie na een operatie in Enschede? Bij Performance Fysiotherapie Twente in Enschede begeleiden we je om weer verantwoord te bewegen en dagelijkse activiteiten stap voor stap op te bouwen. Deze begeleiding wordt ook postoperatieve revalidatie genoemd.",
-          "Je fysiotherapeut in Enschede stemt het behandelplan af op de uitgevoerde operatie, de instructies van je behandelend specialist en jouw persoonlijke doelen. Herstellen na een knie- of heupoperatie vraagt bijvoorbeeld om andere aandachtspunten dan revalideren na een schouderoperatie."
+        "heading": "Wat is een totale knieprothese?",
+        "body": [
+          "Bij een totale knieprothese vervangt de orthopedisch chirurg beschadigde gewrichtsoppervlakken door kunstmatige onderdelen. Je krijgt dus niet letterlijk een volledig nieuw beengewricht met nieuwe spieren. Spierkracht, conditie en vertrouwen moeten na de ingreep weer worden opgebouwd.",
+          "Hoe het herstel verloopt, verschilt per persoon. Lang bestaande beperkingen, je algemene gezondheid en eventuele andere aandoeningen kunnen daarbij een rol spelen."
         ]
       },
       {
-        "heading": "Postoperatieve revalidatie bij onze praktijk in Enschede",
-        "paragraphs": [
-          "Tijdens de revalidatie aan de Rigtersbleek-Aalten werken we, afhankelijk van de herstelfase, aan mobiliteit, spierkracht, stabiliteit en lopen. Ook oefenen we bewegingen die je thuis nodig hebt, zoals opstaan, traplopen en veilig verplaatsen. Later kan de begeleiding zich richten op het hervatten van werk, sport of hobby’s.",
-          "Kies je voor fysiotherapie na je operatie in Enschede, dan evalueren we regelmatig hoe je herstel verloopt. We passen de belasting aan op de reactie van je lichaam en de geldende instructies of het revalidatieprotocol van het ziekenhuis. Zo blijft het programma afgestemd op jouw situatie."
+        "heading": "Voorbereiden op een knieoperatie in Enschede",
+        "body": [
+          "Ook vóór de operatie kun je aan je belastbaarheid werken. Als bewegen mogelijk is, kan gerichte begeleiding helpen om je kracht en conditie zo goed mogelijk te onderhouden. Daarnaast kun je alvast oefenen met krukken, opstaan en de manier waarop je thuis activiteiten verdeelt.",
+          "Onze [voorbereiding op een operatie in Enschede](/behandelingen/pre-op-revalidatie) sluit aan op jouw mogelijkheden. Het doel is een bruikbare uitgangssituatie en meer duidelijkheid over het herstel, zonder een sneller of probleemloos verloop te beloven."
         ]
       },
       {
-        "heading": "Revalideren na een operatie in Enschede",
-        "paragraphs": [
-          "Woon je in Enschede of elders in Twente en zoek je begeleiding na een operatie? Neem contact op met Performance Fysiotherapie Twente in Enschede, aan de Rigtersbleek-Aalten 35. Neem bij je eerste afspraak de beschikbare informatie van het ziekenhuis mee, zodat we de behandeling daarop kunnen afstemmen."
+        "heading": "De eerste periode na de operatie",
+        "body": [
+          "In het ziekenhuis krijg je instructies over bewegen, hulpmiddelen, wondzorg en medicijnen. Die instructies blijven leidend. Tijdens de fysiotherapie bespreken we wat je hebt meegekregen en hoe je daarmee thuis uit de voeten kunt.",
+          "In het begin kunnen pijn, zwelling en vermoeidheid je activiteiten beperken. De begeleiding richt zich bijvoorbeeld op:",
+          [
+            "Veilig lopen met de afgesproken ondersteuning.",
+            "Het buigen en strekken van je knie binnen een passende opbouw.",
+            "Het weer activeren van je bovenbeenspieren.",
+            "Opstaan, gaan zitten en traplopen.",
+            "Een haalbare verdeling van oefenen, lopen en rust."
+          ],
+          "Meer oefenen is niet automatisch beter. We kijken ook hoe je knie later op de dag en de volgende ochtend reageert."
+        ]
+      },
+      {
+        "heading": "Kracht en dagelijkse activiteiten opbouwen",
+        "body": [
+          "Zodra je herstel het toelaat, breiden we de training uit. Denk aan gecontroleerd opstaan uit een stoel, functionele beenoefeningen en het vergroten van je loopafstand. De oefenzaal bij **Performance Fysiotherapie Twente in Enschede** biedt mogelijkheden om die belasting geleidelijk op te bouwen.",
+          "We verbinden de training aan jouw doelen. Misschien wil je zelfstandig boodschappen doen, weer fietsen of langere wandelingen maken. De eisen van je werk of hobby bespreken we afzonderlijk. Terugkeer naar activiteiten hangt niet alleen af van het aantal weken sinds de operatie, maar ook van kracht, loopkwaliteit, zwelling en controle."
+        ]
+      },
+      {
+        "heading": "Hoe lang duurt revalidatie na een nieuwe knie?",
+        "body": [
+          "Herstellen na een knieprothese duurt doorgaans maanden. Ook wanneer dagelijkse handelingen alweer lukken, kunnen kracht en vertrouwen verder verbeteren. Bij sommige mensen blijft het herstel tot ongeveer een jaar veranderen. Een vast aantal behandelingen of een vaste einddatum past daarom niet bij iedereen.",
+          "We evalueren regelmatig of je opbouw aansluit bij het herstel en hoeveel begeleiding nog nodig is. Je krijgt ook uitleg over wat je zelfstandig kunt doen."
+        ]
+      },
+      {
+        "heading": "Wanneer moet je het ziekenhuis bellen?",
+        "body": [
+          "Neem bij koorts met een toenemend rode of pijnlijke wond, wondlekkage of een plotselinge duidelijke verslechtering contact op met je ziekenhuis of arts. Een nieuw pijnlijk en gezwollen onderbeen vraagt eveneens om snelle beoordeling. Bel bij plotselinge ernstige benauwdheid of pijn op de borst direct 112. Wacht bij zulke klachten niet op je volgende fysiotherapieafspraak."
+        ]
+      },
+      {
+        "heading": "Revalideren in Enschede na een knieprothese",
+        "body": [
+          "Wil je jouw [revalidatie na een operatie in Enschede](/behandelingen/post-op-revalidatie) voorbereiden? Neem contact op met **Performance Fysiotherapie Twente in Enschede**. Neem je overdracht en instructies van het ziekenhuis mee, zodat we jouw herstel gericht kunnen begeleiden."
         ]
       }
     ]
   },
   {
-    "slug": "pre-op-revalidatie-enschede",
-    "treatmentSlug": "pre-op-revalidatie",
+    "slug": "fysiotherapie-heupprothese-enschede",
+    "treatmentSlug": "post-op-revalidatie",
+    "navTitle": "Heupprothese",
     "datePublished": "2026-11-06",
-    "metaTitle": "Pre-op revalidatie in Enschede | Performance Fysiotherapie Twente",
-    "metaDescription": "Pre-op revalidatie (prehabilitatie) in Enschede: goed voorbereid je operatie in. Lees hoe fysiotherapie vóór een operatie bij ons werkt.",
-    "title": "Pre-op revalidatie in Enschede",
-    "subtitle": "Goed voorbereid je operatie in met prehabilitatie",
+    "metaTitle": "Revalidatie heupprothese Enschede | Performance Fysio Twente",
+    "metaDescription": "Een nieuwe heup gekregen? Ontdek hoe fysiotherapie na een heupprothese in Enschede helpt bij veilig lopen, spierkracht en het opbouwen van activiteiten.",
+    "title": "Fysiotherapie na een totale heupprothese in Enschede",
+    "intro": [
+      "Na een heupoperatie wil je weer zelfstandig lopen, gemakkelijk opstaan en vertrouwen krijgen in je been. Een nieuwe heup kan pijn door een beschadigd heupgewricht verminderen, maar de operatie vraagt ook herstel. Spieren moeten weer sterker worden en dagelijkse handelingen voelen in het begin soms onwennig.",
+      "Bij **Performance Fysiotherapie Twente in Enschede** begeleiden we je bij het opbouwen van beweging na een totale heupprothese. Vanuit onze praktijk aan de Rigtersbleek-Aalten werken we aan een persoonlijk plan, afgestemd op de instructies van je orthopedisch chirurg en de activiteiten die voor jou belangrijk zijn."
+    ],
     "sections": [
       {
-        "heading": "Wat is pre-op revalidatie in Enschede?",
-        "paragraphs": [
-          "Pre-op revalidatie in Enschede is fysiotherapie voorafgaand aan een geplande operatie. Deze voorbereiding wordt ook prehabilitatie genoemd. Bij Performance Fysiotherapie Twente in Enschede helpen we je om binnen jouw mogelijkheden aan je lichamelijke voorbereiding te werken.",
-          "Tijdens de intake bij onze fysiotherapiepraktijk in Enschede bespreken we welke beperkingen je nu ervaart, welke operatie gepland staat en welke activiteiten belangrijk zijn voor je herstel daarna. Het doel is om met een zo goed mogelijke uitgangssituatie aan je operatie te beginnen."
+        "heading": "Wat is een totale heupprothese?",
+        "body": [
+          "Bij een totale heupprothese worden de heupkop en de gewrichtskom vervangen door kunstmatige onderdelen. Vaak gebeurt dit vanwege ernstige artrose, wanneer andere behandelingen onvoldoende helpen. Het doel is dat je minder pijn hebt en beter kunt functioneren.",
+          "De ingreep verandert het gewricht, maar herstelt niet vanzelf alle spierkracht en conditie die je misschien bent kwijtgeraakt. Daarom kan begeleiding bij lopen, oefenen en het hervatten van activiteiten waardevol zijn."
         ]
       },
       {
-        "heading": "Je voorbereiden met prehabilitatie in Enschede",
-        "paragraphs": [
-          "Bij prehabilitatie aan de Rigtersbleek-Aalten kunnen we werken aan spierkracht, conditie, mobiliteit en stabiliteit. Je fysiotherapeut stemt de training af op je klachten, belastbaarheid, de beschikbare voorbereidingstijd en de aanwijzingen van je behandelend specialist.",
-          "Als dat voor jouw operatie relevant is, oefenen we alvast met krukken, opstaan uit bed of van een stoel en veilig traplopen. Ook bespreken we wat je na de operatie kunt verwachten en welke afspraken met het ziekenhuis belangrijk zijn.",
-          "Met fysiotherapie vóór je operatie in Enschede werk je aan je voorbereiding en vertrouwen. Het verloop van je herstel blijft afhankelijk van onder andere de ingreep en je gezondheid."
+        "heading": "Voor de operatie aan je belastbaarheid werken",
+        "body": [
+          "Als je nog op de wachtlijst staat, kun je bespreken hoe je actief blijft binnen je mogelijkheden. Bij pijn is het soms lastig om voldoende te bewegen. Een aangepast programma kan houvast geven bij het onderhouden van kracht en conditie.",
+          "Met [fysiotherapie vóór een operatie in Enschede](/behandelingen/pre-op-revalidatie) kunnen we ook praktische handelingen voorbereiden, zoals lopen met een hulpmiddel of opstaan. Wat zinvol is, hangt af van je klachten, de beschikbare tijd en het advies van het ziekenhuis."
         ]
       },
       {
-        "heading": "Fysiotherapie vóór een operatie in Enschede",
-        "paragraphs": [
-          "Zoek je pre-op revalidatie in Twente? Neem contact op met Performance Fysiotherapie Twente in Enschede, aan de Rigtersbleek-Aalten 35. Samen bekijken we welke voorbereiding past bij jouw situatie en je geplande operatie."
+        "heading": "Veilig bewegen na een heupoperatie",
+        "body": [
+          "Na de operatie krijg je informatie over wat je mag doen en waar je op moet letten. Bewegingsadviezen kunnen verschillen door de operatietechniek, de stevigheid van het bot, de prothese en jouw persoonlijke situatie. Neem daarom de instructies van je eigen ziekenhuis als uitgangspunt. Een algemeen advies van iemand anders met een nieuwe heup hoeft niet voor jou te gelden.",
+          "Tijdens de fysiotherapie besteden we onder meer aandacht aan veilig lopen, opstaan en de afgesproken manier van traplopen. Ook bekijken we of je hulpmiddel goed wordt gebruikt. We bouwen dat pas af wanneer je voldoende veilig en gecontroleerd loopt en het medische advies dit toelaat."
+        ]
+      },
+      {
+        "heading": "Wat trainen we bij revalidatie in Enschede?",
+        "body": [
+          "Bij **Performance Fysiotherapie Twente in Enschede** verbinden we oefeningen aan wat je thuis weer wilt doen. Het programma kan zich richten op:",
+          [
+            "De kracht van je heup- en beenspieren.",
+            "Een rustiger en meer gecontroleerd looppatroon.",
+            "Balans en vertrouwen bij staan en lopen.",
+            "Het vergroten van je loopafstand.",
+            "Opstaan, draaien en andere dagelijkse handelingen.",
+            "Een verantwoorde terugkeer naar fietsen, werk of hobby’s."
+          ],
+          "Je hoeft niet alles tegelijk op te bouwen. We kiezen prioriteiten en volgen hoe je lichaam reageert. Soms is het nuttiger een korte wandeling goed uit te voeren dan een lange afstand met toenemend manken."
+        ]
+      },
+      {
+        "heading": "Hoe lang duurt het herstel van een nieuwe heup?",
+        "body": [
+          "Het herstel verloopt meestal over meerdere maanden. Je kunt dagelijkse activiteiten al eerder hervatten, terwijl kracht en uithoudingsvermogen nog verder verbeteren. De benodigde begeleiding verschilt. We bespreken daarom je voortgang en zelfstandigheid, in plaats van iedereen hetzelfde schema te geven.",
+          "Heb je een sportieve hulpvraag, dan stemmen we de opbouw ook af op de belasting die bij die sport hoort en het advies van de orthopedisch chirurg."
+        ]
+      },
+      {
+        "heading": "Wanneer is extra medische beoordeling nodig?",
+        "body": [
+          "Neem contact op met je arts of ziekenhuis bij koorts met wondproblemen, toenemende roodheid of vocht uit de wond. Ook een nieuw pijnlijk en gezwollen onderbeen moet snel worden beoordeeld. Plotselinge hevige heuppijn of niet meer op het been kunnen staan vraagt om direct contact met het ziekenhuis. Bel bij ernstige plotselinge benauwdheid of pijn op de borst 112."
+        ]
+      },
+      {
+        "heading": "Fysiotherapie na een heupprothese in Enschede",
+        "body": [
+          "Zoek je begeleiding bij [herstel na een heupoperatie in Enschede](/behandelingen/post-op-revalidatie)? Bij **Performance Fysiotherapie Twente in Enschede** werken we samen aan jouw volgende stap. Maak een afspraak en neem de overdracht en leefregels van het ziekenhuis mee."
         ]
       }
     ]
   },
   {
-    "slug": "medical-taping-enschede",
-    "treatmentSlug": "medical-taping",
+    "slug": "frozen-shoulder-fysiotherapie-enschede",
+    "treatmentSlug": "manuele-therapie",
+    "navTitle": "Frozen shoulder",
     "datePublished": "2026-11-06",
-    "metaTitle": "Medical taping in Enschede | Performance Fysiotherapie Twente",
-    "metaDescription": "Medical taping in Enschede als aanvulling op fysiotherapie: tijdelijke ondersteuning van spieren en gewrichten met elastische tape.",
-    "title": "Medical taping in Enschede",
-    "subtitle": "Tijdelijke ondersteuning van spieren en gewrichten met elastische tape",
+    "metaTitle": "Frozen shoulder Enschede | Fysiotherapie en herstel",
+    "metaDescription": "Een pijnlijke, stijve schouder? Lees wat een frozen shoulder is en hoe fysiotherapie in Enschede helpt bij bewegen, belasting en herstel.",
+    "title": "Fysiotherapie bij een frozen shoulder in Enschede",
+    "intro": [
+      "Je jas aantrekken, je haar verzorgen of iets uit een hoge kast pakken: bij een frozen shoulder kunnen gewone bewegingen ineens lastig worden. Vaak begint het met pijn en merk je daarna dat je arm steeds minder ver beweegt. Ook slapen op de schouder kan vervelend zijn.",
+      "Bij **Performance Fysiotherapie Twente in Enschede** onderzoeken we je schouderklachten en bespreken we wat je nodig hebt om in beweging te blijven. Een frozen shoulder vraagt om een aanpak die past bij de gevoeligheid en beweeglijkheid van je schouder. Harder oefenen of de arm met veel kracht laten bewegen is niet vanzelfsprekend de beste route."
+    ],
     "sections": [
       {
-        "heading": "Wat is medical taping in Enschede?",
-        "paragraphs": [
-          "Medical taping in Enschede is een mogelijke aanvulling op fysiotherapie waarbij elastische tape op de huid wordt aangebracht. De tape beweegt mee met het lichaam en kan een tijdelijk gevoel van ondersteuning geven, zonder de beweging volledig te beperken.",
-          "Bij Performance Fysiotherapie Twente in Enschede bekijken we eerst je klachten, hoe je beweegt en welke activiteiten problemen geven. Onze fysiotherapeut in Enschede bespreekt daarna met je of elastische tape een zinvolle aanvulling kan zijn op je behandeling."
+        "heading": "Wat is een frozen shoulder?",
+        "body": [
+          "Een frozen shoulder wordt ook wel een bevroren schouder of adhesieve capsulitis genoemd. Het gewrichtskapsel rond de schouder wordt dikker en strakker, waardoor bewegen pijnlijk en beperkt kan zijn. Kenmerkend is dat de arm niet alleen moeilijk beweegt wanneer je dit zelf probeert, maar ook wanneer iemand anders de beweging voorzichtig begeleidt.",
+          "Niet elke stijve schouder is een frozen shoulder. Ook andere schouderproblemen kunnen pijn en bewegingsbeperking geven. Een zorgvuldig onderzoek helpt om de klachten beter te begrijpen en te bepalen welke begeleiding passend is."
         ]
       },
       {
-        "heading": "Wat kun je verwachten van taping in onze praktijk in Enschede?",
-        "paragraphs": [
-          "Tijdens je afspraak aan de Rigtersbleek-Aalten brengen we de elastische tape aan op het te behandelen gebied. De tape geeft prikkels aan de huid. Sommige mensen ervaren hierdoor tijdelijk minder pijn, meer bewegingscontrole of een groter gevoel van ondersteuning tijdens dagelijkse activiteiten of sport. Het effect verschilt per persoon en per klacht.",
-          "Medical taping in Enschede wordt binnen onze praktijk doorgaans gecombineerd met oefeningen, advies en het opbouwen van belastbaarheid. Taping neemt de oorzaak van klachten niet automatisch weg. Je krijgt uitleg over het dragen en verwijderen van de tape. Ontstaan jeuk, huidirritatie of andere klachten, verwijder de tape dan en overleg met je fysiotherapeut."
+        "heading": "Hoe ontstaat een frozen shoulder?",
+        "body": [
+          "De precieze oorzaak is niet altijd duidelijk. Soms ontstaan de klachten na een blessure of operatie, maar een frozen shoulder kan zich ook zonder duidelijke aanleiding ontwikkelen. Bij onder meer diabetes komt de aandoening vaker voor.",
+          "Het is daarom te eenvoudig om te zeggen dat je schouder vastzit omdat je verkeerd hebt gezeten of niet genoeg hebt bewogen. Je hoeft jezelf de klachten niet te verwijten. Belangrijker is wat op dit moment haalbaar is en hoe je de dagelijkse belasting kunt aanpassen."
         ]
       },
       {
-        "heading": "Medical taping bij jouw fysiotherapeut in Enschede",
-        "paragraphs": [
-          "Zoek je in Twente een fysiotherapeut die medical taping aanbiedt? Neem contact op met Performance Fysiotherapie Twente in Enschede. In onze praktijk aan de Rigtersbleek-Aalten 35 bekijken we welke behandeling past bij jouw klachten en bewegingsdoelen."
+        "heading": "Pijn en stijfheid veranderen tijdens het herstel",
+        "body": [
+          "Een frozen shoulder kent vaak een periode waarin de pijn toeneemt en het bewegen moeilijker wordt. Daarna kan de pijn afnemen terwijl de stijfheid nog duidelijk aanwezig is. Later komt de beweging doorgaans geleidelijk terug. Die perioden overlappen en verlopen niet bij iedereen volgens een vast schema.",
+          "Herstel kan lang duren: maanden tot jaren. Sommige mensen houden restklachten. We kunnen daarom geen snelle oplossing of vaste hersteldatum beloven. Wel kunnen we helpen om het verloop te volgen en je aanpak daarop af te stemmen."
+        ]
+      },
+      {
+        "heading": "Wat doet fysiotherapie bij een frozen shoulder in Enschede?",
+        "body": [
+          "Bij **Performance Fysiotherapie Twente in Enschede** bespreken we welke bewegingen het meeste moeite kosten. Misschien is dat aankleden, werken boven schouderhoogte of een training uitvoeren. Op basis van het onderzoek kiezen we passende doelen.",
+          "De begeleiding kan bestaan uit uitleg, aanpassingen in dagelijkse activiteiten en rustige oefeningen. Als de schouder minder prikkelbaar wordt, kunnen beweeglijkheid, kracht en controle verder worden opgebouwd. Handmatige behandeling wordt alleen overwogen wanneer die past bij de fase en reactie van je schouder.",
+          "Je hoeft de schouder niet koste wat kost los te laten maken. Een behandeling die veel pijn uitlokt en langdurige napijn geeft, kan juist te zwaar zijn."
+        ]
+      },
+      {
+        "heading": "Wat kun je zelf doen?",
+        "body": [
+          "Blijf je arm binnen je mogelijkheden gebruiken en verdeel zwaardere taken over de dag. Oefen de bewegingen die je met je behandelaar hebt afgesproken. Let daarbij niet alleen op hoe het tijdens het oefenen voelt, maar ook op de reactie later en in de nacht.",
+          "Wordt slapen duidelijk moeilijker of blijft de schouder na oefeningen veel pijnlijker, bespreek dan of de belasting moet worden aangepast. Bij veel pijn kan de huisarts met je meedenken over pijnbehandeling en eventueel een injectie. Dat is een medische afweging en geen standaardonderdeel van fysiotherapie."
+        ]
+      },
+      {
+        "heading": "Wanneer laat je schouderpijn beoordelen?",
+        "body": [
+          "Laat klachten onderzoeken als je arm steeds minder beweegt of je dagelijkse activiteiten duidelijk worden beperkt. Neem na een flinke val, bij een afwijkende stand of bij plotseling veel krachtsverlies contact op met je huisarts. Schouderpijn met pijn op de borst, zweten of ernstige benauwdheid vraagt om directe medische hulp.",
+          "Zoek je fysiotherapie voor een frozen shoulder in Enschede? Neem contact op met **Performance Fysiotherapie Twente in Enschede**. We bespreken wat onderzoek en begeleiding voor jouw schouder kunnen betekenen."
         ]
       }
     ]
   },
   {
-    "slug": "fysiotraining-enschede",
+    "slug": "bppd-bppv-positieduizeligheid-enschede",
+    "treatmentSlug": null,
+    "navTitle": "BPPD en BPPV",
+    "datePublished": "2026-11-06",
+    "metaTitle": "BPPD en BPPV Enschede | Uitleg over positieduizeligheid",
+    "metaDescription": "Duizelig bij omdraaien in bed of omhoogkijken? Lees over BPPD en BPPV, onderzoek, de Epley manoeuvre en wanneer je medische hulp nodig hebt.",
+    "title": "BPPD en BPPV uitgelegd bij positieduizeligheid in Enschede",
+    "intro": [
+      "Je draait je om in bed en ineens lijkt de kamer te draaien. Of je wordt kort duizelig wanneer je omhoogkijkt of vooroverbuigt. Dat kan passen bij positieduizeligheid, ook bekend als BPPD of BPPV. Het kan behoorlijk schrikken zijn, zeker wanneer je niet weet waar de aanvallen vandaan komen.",
+      "Zoek je informatie over BPPD in Enschede? In dit artikel legt **Performance Fysiotherapie Twente in Enschede** uit wat positieduizeligheid is, hoe onderzoek en behandeling kunnen verlopen en wanneer je eerst medische hulp nodig hebt. Want duizeligheid kan verschillende oorzaken hebben en vraagt om een zorgvuldige beoordeling."
+    ],
+    "sections": [
+      {
+        "heading": "Wat betekenen BPPD en BPPV?",
+        "body": [
+          "BPPD staat voor benigne paroxismale positieduizeligheid. BPPV is de Engelse afkorting voor dezelfde aandoening. De termen beschrijven korte aanvallen van draaiduizeligheid die worden uitgelokt door een verandering van de stand van je hoofd ten opzichte van de zwaartekracht.",
+          "Bij BPPD spelen kleine kalkkristalletjes in het evenwichtsorgaan een rol. Als die in een halfcirkelvormig kanaal terechtkomen, kunnen hoofdbewegingen een onjuist bewegingssignaal geven. Daardoor kan het voelen alsof jij of je omgeving draait, terwijl je eigenlijk al stil ligt of zit."
+        ]
+      },
+      {
+        "heading": "Welke klachten passen bij positieduizeligheid?",
+        "body": [
+          "Veel mensen herkennen aanvallen bij omdraaien in bed, gaan liggen, overeind komen of omhoogkijken. De draaisensatie is meestal kort en kan gepaard gaan met misselijkheid. Tussen aanvallen kun je je nog onzeker of uit balans voelen.",
+          "Niet elke vorm van duizeligheid is BPPD. Een licht gevoel in je hoofd bij opstaan, langdurig aanhoudende duizeligheid of klachten met gehoorverlies kunnen een andere verklaring hebben. Ook andere ziekten en medicijnen kunnen duizeligheid veroorzaken. Alleen het feit dat je duizelig wordt bij bewegen is onvoldoende om zelf de diagnose te stellen."
+        ]
+      },
+      {
+        "heading": "Hoe wordt BPPD onderzocht?",
+        "body": [
+          "Een arts of specifiek geschoolde behandelaar vraagt naar het patroon van je klachten en beoordeelt of verder onderzoek veilig en passend is. Met positietesten wordt gekeken of bepaalde hoofdbewegingen de typische duizeligheid en oogbewegingen oproepen.",
+          "Voor een veelvoorkomende vorm wordt de Dix-Hallpike-test gebruikt. Bij andere vermoedelijke vormen kan een andere test nodig zijn. Het onderzoek helpt bepalen welke kant en welk kanaal betrokken zijn. Dat is belangrijk voor de keuze van de behandeling."
+        ]
+      },
+      {
+        "heading": "Hoe werkt de behandeling met een manoeuvre?",
+        "body": [
+          "Bij bepaalde vormen van BPPD kan een repositiemanoeuvre helpen. Daarbij beweegt een geschoolde behandelaar je hoofd en lichaam door een gerichte reeks houdingen. Een bekende techniek is de Epley-manoeuvre. Het doel is de kristalletjes uit het betrokken kanaal te verplaatsen.",
+          "De manoeuvre kan kort duizeligheid en misselijkheid uitlokken. Soms nemen de aanvallen daarna snel af, maar herhaling of herbeoordeling kan nodig zijn. BPPD kan ook terugkomen. De Epley-manoeuvre is niet voor iedere vorm of iedere patiënt geschikt. Bespreek vooraf onder meer nekproblemen en andere gezondheidsbeperkingen."
+        ]
+      },
+      {
+        "heading": "Wat kun je zelf doen bij BPPD?",
+        "body": [
+          "Probeer dagelijkse bewegingen rustig te hervatten zodra dat veilig lukt. Word je erg duizelig, wacht dan tot de aanval afneemt voordat je verdergaat. Houd rekening met valgevaar bij traplopen, douchen of opstaan in het donker.",
+          "Ga niet autorijden, fietsen of op hoogte werken zolang onverwachte aanvallen dat onveilig maken. Begin ook niet willekeurig met een manoeuvre van internet: laat eerst beoordelen of de klachten daadwerkelijk bij BPPD passen en welke aanpak geschikt is."
+        ]
+      },
+      {
+        "heading": "Wanneer moet je direct medische hulp zoeken?",
+        "body": [
+          "Word je plotseling duizelig met dubbelzien, moeilijk praten, minder kracht in een arm of been of niet goed kunnen lopen? Zoek direct medische hulp. Bel 112 bij mogelijke beroerteverschijnselen. Ook plotselinge hevige hoofd- of nekpijn of nieuw gehoorverlies bij duizeligheid vraagt om directe beoordeling door een arts."
+        ]
+      },
+      {
+        "heading": "Je klachten bespreken in Enschede",
+        "body": [
+          "Wil je overleggen welke vervolgstap past bij jouw duizeligheidsklachten? Neem contact op met **Performance Fysiotherapie Twente in Enschede** aan Rigtersbleek-Aalten 35. We bespreken of beoordeling binnen de praktijk passend is of dat je eerst bij de huisarts of een specifiek geschoolde behandelaar moet zijn."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fysiotherapie-meniscectomie-enschede",
+    "treatmentSlug": "post-op-revalidatie",
+    "navTitle": "Meniscectomie",
+    "datePublished": "2026-11-06",
+    "metaTitle": "Fysiotherapie meniscectomie Enschede | Herstel van je knie",
+    "metaDescription": "Een deel van je meniscus verwijderd? Lees over fysiotherapie na een meniscectomie in Enschede en de opbouw naar lopen, werken en sporten.",
+    "title": "Fysiotherapie na een meniscectomie in Enschede",
+    "intro": [
+      "Een kijkoperatie aan de meniscus is achter de rug, maar je knie voelt nog dik, stijf of minder sterk. Misschien lukt lopen alweer aardig, terwijl hurken, traplopen of sporten nog moeilijk gaat. Na het verwijderen van een deel van de meniscus is het belangrijk om je activiteiten passend op te bouwen.",
+      "Bij **Performance Fysiotherapie Twente in Enschede** begeleiden we je bij herstel na een meniscectomie. We stemmen de revalidatie af op de uitgevoerde ingreep, de reactie van je knie en jouw doelen. De instructies en overdracht van het ziekenhuis vormen daarbij het uitgangspunt."
+    ],
+    "sections": [
+      {
+        "heading": "Wat is een meniscectomie?",
+        "body": [
+          "In de knie liggen twee menisci: structuren die bijdragen aan de verdeling van belasting tussen het boven- en onderbeen. Bij een meniscectomie verwijdert de chirurg beschadigd meniscusweefsel. Vaak gaat het om een gedeelte van de meniscus; dat wordt een partiële meniscectomie genoemd.",
+          "Een meniscectomie is iets anders dan een meniscushechting. Bij een hechting wordt het weefsel hersteld en kunnen langere beperkingen gelden voor belasten en buigen. Ook bijkomende ingrepen kunnen het herstelbeleid veranderen. Het algemene schema van iemand anders met een ‘meniscusoperatie’ hoeft dus niet bij jouw knie te passen."
+        ]
+      },
+      {
+        "heading": "Heeft iedereen fysiotherapie nodig na een meniscusoperatie?",
+        "body": [
+          "Niet iedereen heeft een langdurig behandeltraject nodig. Sommige mensen herstellen goed met de instructies van het ziekenhuis en zelfstandig oefenen. Begeleiding kan zinvol zijn als zwelling, bewegingsbeperking, krachtsverlies of onzekerheid het herstel bemoeilijkt.",
+          "Ook de eisen van je werk of sport kunnen aanleiding zijn om gerichter te trainen. Een knie die voldoende hersteld is voor korte wandelingen, is niet automatisch klaar voor een volledige voetbaltraining of fysiek zwaar werk."
+        ]
+      },
+      {
+        "heading": "De eerste stap bij revalidatie in Enschede",
+        "body": [
+          "We bespreken wat er tijdens de operatie is gedaan en hoe de knie sindsdien reageert. Daarna beoordelen we onder meer het lopen, buigen en strekken, spierkracht en dagelijkse bewegingen. Samen bepalen we wat op dat moment de belangrijkste belemmering is.",
+          "In de beginperiode kan de begeleiding zich richten op het afwisselen van belasting en herstel, het verbeteren van de beweging en het weer activeren van de bovenbeenspieren. Als krukken zijn geadviseerd, helpen we bij het gebruik en het op een passend moment afbouwen daarvan."
+        ]
+      },
+      {
+        "heading": "Van gewone activiteiten naar sterker bewegen",
+        "body": [
+          "Wanneer de knie de eerste belasting goed verdraagt, breiden we het programma uit. Denk aan beenoefeningen, fietsen op een passend niveau, balans en gecontroleerd op- en afstappen. Bij **Performance Fysiotherapie Twente in Enschede** koppelen we die training aan je eigen hulpvraag.",
+          "Wil je weer een werkdag staan? Dan vraagt dat om een andere opbouw dan terugkeren naar een sport met sprinten en draaien. We kijken daarom ook naar de hoeveelheid belasting en hoe de knie later reageert. Duidelijk meer zwelling na een activiteit kan aanleiding zijn om de stapgrootte aan te passen."
+        ]
+      },
+      {
+        "heading": "Wanneer kun je weer sporten na een meniscectomie?",
+        "body": [
+          "Daar is geen vaste datum voor die voor iedereen geldt. De ingreep, eventuele kraakbeenschade, je sport en de voortgang bepalen de opbouw. Voor sporten met springen, wenden en keren is meer nodig dan pijnvrij rechtuit kunnen lopen.",
+          "We beoordelen onder meer beweeglijkheid, kracht, controle en de reactie op herhaalde belasting. Vervolgens kun je stappen maken van individuele oefeningen naar sportspecifieke training. Een rustige opbouw geeft beter zicht op wat je knie aankan dan direct de oude trainingsweek hervatten."
+        ]
+      },
+      {
+        "heading": "Wanneer neem je contact op met het ziekenhuis?",
+        "body": [
+          "Bel bij koorts met een toenemend rode of pijnlijke knie, vocht uit de wond of een plotselinge duidelijke verslechtering je ziekenhuis of arts. Ook een nieuw pijnlijk en gezwollen onderbeen moet snel worden beoordeeld. Bij plotselinge ernstige benauwdheid of pijn op de borst bel je 112."
+        ]
+      },
+      {
+        "heading": "Begeleiding na een meniscusoperatie in Enschede",
+        "body": [
+          "Wil je weten of begeleiding bij jouw herstel zinvol is? Bekijk onze [fysiotherapie na een operatie in Enschede](/behandelingen/post-op-revalidatie) of neem contact op met **Performance Fysiotherapie Twente in Enschede**. Neem de informatie over je operatie mee, zodat de opbouw bij jouw knie past."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fysiotherapie-enkeltrauma-enschede",
     "treatmentSlug": "fysio-training",
+    "navTitle": "Enkeltrauma",
     "datePublished": "2026-11-06",
-    "metaTitle": "Fysiotraining in Enschede | Performance Fysiotherapie Twente",
-    "metaDescription": "Fysiotraining in Enschede: doelgerichte oefentherapie onder begeleiding van een fysiotherapeut, afgestemd op jouw klachten en doelen.",
-    "title": "Fysiotraining in Enschede",
-    "subtitle": "Doelgerichte oefentherapie onder begeleiding van een fysiotherapeut",
+    "metaTitle": "Enkel verzwikt Enschede | Fysiotherapie na enkeltrauma",
+    "metaDescription": "Enkel verzwikt of last na een enkeltrauma? Lees over onderzoek en fysiotherapie in Enschede, van lopen en balans tot terugkeer naar sport.",
+    "title": "Fysiotherapie na een enkeltrauma in Enschede",
+    "intro": [
+      "Je stapt verkeerd van een stoeprand, landt ongelukkig na een sprong of klapt door je enkel tijdens het sporten. Een enkeltrauma kan ineens veel pijn en zwelling geven. Soms kun je snel weer lopen, maar voelt de enkel daarna nog onzeker. Soms is eerst onderzoek door een arts nodig.",
+      "Bij **Performance Fysiotherapie Twente in Enschede** helpen we je om na een enkelblessure weer gecontroleerd te bewegen. We kijken naar het letsel, je belastbaarheid en wat je weer wilt kunnen. In dit artikel lees je wanneer fysiotherapie na een enkeltrauma kan helpen en hoe de opbouw naar werk of sport eruit kan zien."
+    ],
     "sections": [
       {
-        "heading": "Wat is fysiotraining in Enschede?",
-        "paragraphs": [
-          "Fysiotraining in Enschede is doelgerichte oefentherapie onder begeleiding van een fysiotherapeut. Bij Performance Fysiotherapie Twente in Enschede stemmen we de training af op je klachten, belastbaarheid en persoonlijke doelen. Daarbij kunnen kracht, conditie, mobiliteit, stabiliteit en bewegingscontrole centraal staan.",
-          "Zoek je begeleid trainen in Enschede omdat je gemakkelijker wilt traplopen, je werk wilt opbouwen of wilt terugkeren naar je sport? We bespreken wat je wilt bereiken en welke oefeningen en trainingsbelasting daarbij passen."
+        "heading": "Wat gebeurt er bij een verzwikte enkel?",
+        "body": [
+          "Bij een verzwikking kantelt je voet plotseling naar binnen of buiten. Daarbij kunnen de enkelbanden uitrekken of inscheuren. Vaak ontstaat pijn aan de buitenkant, maar ook andere structuren rond de enkel kunnen betrokken zijn.",
+          "De hoeveelheid zwelling of de kleur van een blauwe plek vertelt niet precies hoe ernstig het letsel is. Een breuk of ander letsel moet soms worden uitgesloten. Ga er daarom niet automatisch van uit dat elke pijnlijke enkel ‘alleen een bandje’ is."
         ]
       },
       {
-        "heading": "Oefentherapie bij onze fysiotherapeut in Enschede",
-        "paragraphs": [
-          "Tijdens de fysiotraining aan de Rigtersbleek-Aalten leer je hoe je bewegingen uitvoert en de belasting stap voor stap verhoogt. We kijken naar de reactie van je lichaam en passen de oefeningen aan wanneer dat nodig is. Zo werk je gericht aan de activiteiten die voor jou belangrijk zijn.",
-          "Oefentherapie in Enschede kan onderdeel zijn van je behandeltraject. Ook kan fysiotraining een vervolg zijn wanneer je na de reguliere behandeling verder wilt werken aan je herstel en belastbaarheid. De begeleiding helpt je om vervolgens met meer kennis en vertrouwen zelfstandig te oefenen."
+        "heading": "Wanneer moet je eerst naar de huisarts?",
+        "body": [
+          "Kun je na de verzwikking niet meer dan vier stappen zetten zonder hulp, neem dan contact op met je huisarts of huisartsenpost. Een arts kan beoordelen of onderzoek naar een breuk nodig is. Ook een afwijkende stand, gevoelsverlies of een koude voet vraagt om snelle medische beoordeling.",
+          "Worden pijn en zwelling na enkele dagen niet minder of worden de klachten erger, laat de enkel dan opnieuw beoordelen. Hetzelfde geldt als je ondanks hersteladvies niet verder komt met lopen."
         ]
       },
       {
-        "heading": "Oefentherapie en begeleid trainen in Enschede",
-        "paragraphs": [
-          "Wil je in Twente trainen onder begeleiding van een fysiotherapeut? Neem contact op met Performance Fysiotherapie Twente in Enschede, aan de Rigtersbleek-Aalten 35. Tijdens een intake bespreken we of fysiotraining past bij jouw hulpvraag en doelen."
+        "heading": "Wat kun je in de eerste dagen doen?",
+        "body": [
+          "Verminder activiteiten die duidelijk te zwaar zijn en leg de voet zo nodig omhoog. Koelen kan tijdelijk verlichting geven; bescherm daarbij je huid. Probeer voorzichtig of staan en lopen lukt en bouw dit op binnen de mogelijkheden van je enkel en de gegeven adviezen.",
+          "Langdurig helemaal niet bewegen is bij een gewone verzwikking meestal niet nodig. Tegelijk hoef je pijnlijke sportbewegingen niet direct te hervatten. Bij een breuk, operatie of ander vastgesteld letsel gelden de instructies van je arts."
+        ]
+      },
+      {
+        "heading": "Onderzoek bij een enkeltrauma in Enschede",
+        "body": [
+          "Bij **Performance Fysiotherapie Twente in Enschede** bespreken we het ongeval, eerdere enkelblessures en je herstel tot nu toe. We onderzoeken bijvoorbeeld het lopen, de beweeglijkheid, spierkracht en stabiliteit. Ook vragen we of je enkel wegzakt en welke bewegingen je nog niet vertrouwt.",
+          "Dat onderzoek helpt bepalen wat je nodig hebt. Niet iedereen heeft veel behandelingen nodig. Soms geven enkele gerichte adviezen en een oefenopbouw voldoende houvast; bij aanhoudende beperkingen kan meer begeleiding passend zijn."
+        ]
+      },
+      {
+        "heading": "Welke oefeningen helpen tijdens het herstel?",
+        "body": [
+          "De opbouw kan beginnen met beter afwikkelen tijdens het lopen en rustige bewegingen van de enkel. Daarna kunnen kuitoefeningen, balans en controle op één been worden toegevoegd. De moeilijkheid wordt aangepast aan je herstel.",
+          "Wil je weer sporten, dan kijken we ook naar landen, afzetten, versnellen en van richting veranderen. De stap naar een sportveld vraagt iets anders dan wandelen op een vlakke ondergrond. Met [fysiotraining in Enschede](/behandelingen/fysio-training) kun je gericht werken aan de belasting die bij jouw activiteit hoort."
+        ]
+      },
+      {
+        "heading": "Wanneer kun je weer sporten na enkelbandletsel?",
+        "body": [
+          "Wacht niet alleen op het verdwijnen van de blauwe plek. Belangrijk zijn onder meer pijn, beweeglijkheid, kracht, balans en vertrouwen. Ook de reactie na een zwaardere oefensessie telt mee.",
+          "Een brace of tape kan in bepaalde situaties ondersteuning geven. Dat vervangt het trainen van kracht en controle niet. Bespreek welke ondersteuning passend is, vooral als je eerder vaker door dezelfde enkel bent gegaan."
+        ]
+      },
+      {
+        "heading": "Herstel van je enkel in Enschede",
+        "body": [
+          "Blijf je onzeker lopen of lukt het niet je sport op te bouwen? Maak een afspraak bij **Performance Fysiotherapie Twente in Enschede** aan Rigtersbleek-Aalten 35. Samen bekijken we welke stap jouw enkel nu nodig heeft."
         ]
       }
     ]
   },
   {
-    "slug": "shockwave-therapie-enschede",
-    "treatmentSlug": "shockwave-therapie",
+    "slug": "bijwerkingen-dry-needling-enschede",
+    "treatmentSlug": "dry-needling",
+    "navTitle": "Bijwerkingen dry needling",
     "datePublished": "2026-11-06",
-    "metaTitle": "Shockwave therapie in Enschede | Performance Fysiotherapie Twente",
-    "metaDescription": "Shockwave therapie in Enschede bij aanhoudende peesklachten. Lees hoe de behandeling verloopt en wat je kunt verwachten.",
-    "title": "Shockwave therapie in Enschede",
-    "subtitle": "Een mogelijke aanvulling bij bepaalde langdurige peesklachten",
+    "metaTitle": "Bijwerkingen dry needling | Fysiotherapie Enschede",
+    "metaDescription": "Spierpijn of een blauwe plek na dry needling? Lees over mogelijke bijwerkingen, nazorg en wanneer je medische hulp moet zoeken.",
+    "title": "Bijwerkingen van dry needling en nazorg in Enschede",
+    "intro": [
+      "Na dry needling kan een spier tijdelijk gevoelig zijn. Misschien voelt het behandelde gebied beurs of merk je een kleine blauwe plek. Het is prettig om vooraf te weten welke reacties kunnen voorkomen en wanneer je contact moet opnemen.",
+      "Bij **Performance Fysiotherapie Twente in Enschede** gebruiken we dry needling alleen wanneer het past bij je klachten en behandelplan. We bespreken de mogelijke voordelen, reacties en risico’s voordat je beslist of je de behandeling wilt. In dit artikel lees je wat dry needling inhoudt en waar je na afloop op kunt letten."
+    ],
     "sections": [
       {
-        "heading": "Wat is shockwave therapie in Enschede?",
-        "paragraphs": [
-          "Zoek je shockwave therapie in Enschede bij aanhoudende peesklachten? Bij Performance Fysiotherapie Twente in Enschede onderzoeken we eerst of deze behandelmethode bij jouw klachten past. Een apparaat geeft hierbij korte drukgolven via de huid af aan het te behandelen gebied.",
-          "Je fysiotherapeut in Enschede bespreekt met je wat je van de behandeling kunt verwachten. Het doel is om pijn te verminderen en het functioneren te verbeteren. De resultaten verschillen per aandoening en per persoon. Shockwave is niet bij iedere klacht geschikt en biedt geen garantie op herstel."
+        "heading": "Wat is dry needling?",
+        "body": [
+          "Bij dry needling wordt een dunne, steriele naald gebruikt om een gevoelige plek in een spier te behandelen. Er wordt geen medicijn of vloeistof ingespoten. Soms trekt de spier tijdens de behandeling kort samen. Hoe de behandeling aanvoelt en wat het effect is, verschilt per persoon.",
+          "Dry needling kan onderdeel zijn van een breder traject met uitleg, oefeningen en het opbouwen van belasting. Het is geen noodzakelijke behandeling voor iedere pijnlijke spier en ook geen garantie dat klachten verdwijnen. Op onze [pagina over dry needling in Enschede](/behandelingen/dry-needling) lees je meer over de plaats van de behandeling binnen fysiotherapie."
         ]
       },
       {
-        "heading": "Hoe verloopt shockwave therapie bij onze praktijk in Enschede?",
-        "paragraphs": [
-          "Tijdens je shockwavebehandeling aan de Rigtersbleek-Aalten plaatsen we het apparaat op het te behandelen gebied. De drukgolven voelen meestal tikkend of pulserend aan en kunnen gevoelig of pijnlijk zijn. We stemmen de intensiteit met je af. Het behandelen zelf duurt doorgaans enkele minuten; er worden geen naalden of medicijnen gebruikt.",
-          "Na een shockwavebehandeling in Enschede kan het gebied tijdelijk gevoelig zijn. Soms ontstaat roodheid of een blauwe plek. Vooraf bespreken we de mogelijke bijwerkingen en beoordelen we of er redenen zijn om de behandeling niet uit te voeren."
+        "heading": "Welke bijwerkingen kunnen voorkomen?",
+        "body": [
+          "Milde reacties die tijdens of na dry needling kunnen optreden zijn:",
+          [
+            "Gevoeligheid of spierpijn rond de behandelde plek.",
+            "Een klein bloedinkje op de prikplaats.",
+            "Een blauwe plek.",
+            "Tijdelijk meer stijfheid of een toename van de bestaande klacht.",
+            "Een licht gevoel in je hoofd, misselijkheid of een flauwtereactie."
+          ],
+          "Milde spiergevoeligheid kan nog enige tijd merkbaar zijn en neemt doorgaans weer af. Meld het direct als je tijdens de behandeling duizelig of onwel wordt. Blijf niet proberen een reactie te verdragen omdat je denkt dat dit bij de behandeling hoort."
         ]
       },
       {
-        "heading": "Shockwave als onderdeel van je behandeling in Enschede",
-        "paragraphs": [
-          "Binnen onze fysiotherapiepraktijk in Twente combineren we shockwave doorgaans met oefeningen, advies en het opbouwen van belasting. Wil je weten of deze aanpak bij jouw klachten past? Neem contact op met Performance Fysiotherapie Twente in Enschede, aan de Rigtersbleek-Aalten 35, voor een intake."
+        "heading": "Is napijn een teken dat de behandeling werkt?",
+        "body": [
+          "Nee. Napijn zegt op zichzelf niet dat de behandeling succesvol is. Ook zonder napijn kan je een verandering merken. Andersom betekent een gevoelige spier niet automatisch dat er iets mis is gegaan.",
+          "We beoordelen het resultaat aan de hand van jouw hulpvraag. Kun je een beweging gemakkelijker uitvoeren? Lukt het om oefeningen op te bouwen? En blijft eventuele verlichting bruikbaar in je dagelijkse activiteiten? Als de behandeling weinig toevoegt, is dat een reden om de aanpak opnieuw te bespreken."
+        ]
+      },
+      {
+        "heading": "Welke risico’s moet je kennen?",
+        "body": [
+          "Naast milde reacties zijn ernstigere complicaties mogelijk. Denk aan een infectie, zenuwletsel of een grotere bloeding. Bij behandeling in de buurt van de borstkas bestaat ook risico op een klaplong, bijvoorbeeld bij bepaalde spieren rond de schouder en bovenrug. Zorgvuldige uitvoering vermindert risico’s, maar maakt een behandeling niet volledig risicovrij.",
+          "Krijg je na dry needling pijn op de borst, benauwdheid of pijn bij ademhalen, laat dit dan direct medisch beoordelen. Vertel dat je dry needling hebt gehad en waar. Bel bij ernstige benauwdheid of snelle verslechtering 112. Wacht hiermee niet tot je volgende afspraak."
+        ]
+      },
+      {
+        "heading": "Wat bespreek je vooraf?",
+        "body": [
+          "Vertel je behandelaar over je gezondheid, medicatie en eerdere reacties op naalden. Bloedverdunners, een stollingsstoornis, zwangerschap, huidproblemen of een verminderde afweer kunnen relevant zijn voor de afweging. Stop nooit zelf met voorgeschreven medicijnen om een behandeling mogelijk te maken.",
+          "Je mag vragen stellen, bedenktijd nemen of voor een andere aanpak kiezen. Bij **Performance Fysiotherapie Twente in Enschede** bespreken we welke mogelijkheden passen bij jouw situatie."
+        ]
+      },
+      {
+        "heading": "Wat kun je na dry needling doen?",
+        "body": [
+          "Blijf rustig bewegen als dat prettig gaat en stem zwaardere inspanning af op de reactie van de behandelde spier. Je hoeft niet standaard volledig stil te zitten. Een training die duidelijk meer klachten uitlokt, kun je beter aanpassen. Volg de afspraken die je met je behandelaar hebt gemaakt.",
+          "Volg voor drinken je gebruikelijke adviezen, inclusief een eventuele vochtbeperking van je arts. Neem contact op bij toenemende of aanhoudende klachten, een groter wordende rode en warme plek, koorts of twijfel over het herstel."
+        ]
+      },
+      {
+        "heading": "Vragen over dry needling in Enschede",
+        "body": [
+          "Wil je weten of dry needling een passende aanvulling is op jouw herstel? Neem contact op met **Performance Fysiotherapie Twente in Enschede** aan Rigtersbleek-Aalten 35. We bespreken de mogelijkheden en alternatieven, zodat je een weloverwogen keuze kunt maken."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "bijwerkingen-manipulatie-manuele-therapie-enschede",
+    "treatmentSlug": "manuele-therapie",
+    "navTitle": "Bijwerkingen manipulatie",
+    "datePublished": "2026-11-06",
+    "metaTitle": "Bijwerkingen manipulatie | Manuele therapie Enschede",
+    "metaDescription": "Wat kun je merken na een manipulatie? Lees over napijn, mogelijke risico’s en wanneer je contact moet opnemen na manuele therapie.",
+    "title": "Bijwerkingen na een manipulatie en manuele therapie in Enschede",
+    "intro": [
+      "Heb je manuele therapie gehad en voelt je nek of rug daarna tijdelijk gevoeliger? Dan wil je weten of die reactie kan voorkomen en wat je ermee moet doen. Soms ontstaat na een behandeling wat napijn of stijfheid. Toch is het belangrijk nieuwe of toenemende klachten niet automatisch als een normale reactie af te doen.",
+      "Bij **Performance Fysiotherapie Twente in Enschede** bespreken we vooraf wat een behandeling inhoudt, welke alternatieven er zijn en op welke reacties je moet letten. In dit artikel lees je meer over manipulaties, mogelijke bijwerkingen en wanneer je medische hulp nodig hebt."
+    ],
+    "sections": [
+      {
+        "heading": "Wat is een manipulatie?",
+        "body": [
+          "Een manipulatie is een korte, gerichte beweging van een gewricht. Daarbij kan een knappend geluid hoorbaar zijn. Het doel kan zijn om bewegen gemakkelijker te maken en klachten te verminderen. Het geluid is geen bewijs dat een wervel is rechtgezet of dat de behandeling geslaagd is.",
+          "Een manipulatie is één techniek binnen manuele therapie. Ook mobilisaties, oefeningen en advies kunnen onderdeel zijn van de behandeling. Je kunt dus [manuele therapie in Enschede](/behandelingen/manuele-therapie) krijgen zonder dat er een manipulatie wordt uitgevoerd."
+        ]
+      },
+      {
+        "heading": "Welke reacties kunnen na manuele therapie voorkomen?",
+        "body": [
+          "Na een behandeling kunnen onder andere lokale gevoeligheid, stijfheid, vermoeidheid of een tijdelijke toename van bestaande klachten optreden. Zulke milde reacties ontstaan vaak kort na de behandeling en nemen meestal binnen één of enkele dagen af.",
+          "De reactie verschilt per persoon, behandelde regio en techniek. Bespreek bij twijfel wat je merkt: waar de klacht zit, wanneer die begon en of ze afneemt of juist erger wordt. Dat helpt om te bepalen of je moet worden beoordeeld of dat aanpassing van de belasting voldoende is."
+        ]
+      },
+      {
+        "heading": "Moet het eerst erger worden voordat het beter wordt?",
+        "body": [
+          "Nee. Meer pijn is geen voorwaarde voor herstel en geen bewijs dat een behandeling goed werkt. Een lichte, tijdelijke reactie kan voorkomen, maar hevige pijn of nieuwe klachten hoef je niet te accepteren als noodzakelijk onderdeel van de behandeling.",
+          "We bekijken of de behandeling iets oplevert voor wat jij weer wilt kunnen. Soms is dat een gemakkelijker beweging; soms blijkt juist dat oefenen, andere uitleg of een andere aanpak beter past. Die afweging maken we tijdens het traject opnieuw."
+        ]
+      },
+      {
+        "heading": "Zijn er ook ernstige risico’s?",
+        "body": [
+          "Ernstige complicaties zijn mogelijk, al komen ze veel minder vaak voor dan milde reacties. Vooral bij behandeling van de nek vraagt de afweging aandacht voor bloedvatproblemen en neurologische aandoeningen. Die kunnen soms aanvankelijk op gewone hoofd- of nekpijn lijken.",
+          "In de beroepsinformatie over manuele therapie worden onder meer bloedvatbeschadiging en een beroerte als ernstige mogelijke complicaties besproken. Het precieze individuele risico is niet eenvoudig in één betrouwbaar getal uit te drukken. Een zorgvuldig gesprek en onderzoek zijn belangrijk, maar bieden geen garantie dat ieder risico vooraf wordt herkend."
+        ]
+      },
+      {
+        "heading": "Wanneer moet je direct hulp zoeken?",
+        "body": [
+          "Zoek onmiddellijk medische hulp bij nieuwe verschijnselen zoals een scheve mond, moeilijk praten, dubbelzien, problemen met lopen of duidelijk krachtsverlies. Bel 112 bij mogelijke beroerteverschijnselen. Ook plotselinge, ongewoon heftige hoofd- of nekpijn moet direct door een arts worden beoordeeld.",
+          "Vertel welke behandeling je hebt gehad en wanneer de klachten zijn begonnen. Wacht bij zulke signalen niet af of het na een nacht slapen beter wordt en boek niet eerst een gewone vervolgafspraak."
+        ]
+      },
+      {
+        "heading": "Samen kiezen voor een behandeling",
+        "body": [
+          "Bij **Performance Fysiotherapie Twente in Enschede** bespreken we het doel van een voorgestelde techniek, mogelijke bijwerkingen, risico’s en alternatieven. Je kunt een manipulatie weigeren of je toestemming later intrekken. Dan bekijken we welke andere mogelijkheden geschikt zijn.",
+          "Vertel vooraf over eerdere onverwachte reacties, relevante aandoeningen, medicijnen en eventuele zorgen. Na de behandeling kun je rustige dagelijkse bewegingen doorgaans voortzetten als dat goed gaat. Stem zwaardere belasting af op je klachten en de gemaakte afspraken. Neem contact op als de reactie duidelijk toeneemt of niet afneemt."
+        ]
+      },
+      {
+        "heading": "Vragen over manuele therapie in Enschede",
+        "body": [
+          "Wil je weten of manuele therapie bij jouw hulpvraag past? Maak een afspraak bij **Performance Fysiotherapie Twente in Enschede** aan Rigtersbleek-Aalten 35. We onderzoeken je klachten en kiezen samen een aanpak waarin behandeling en actief herstel op elkaar aansluiten."
         ]
       }
     ]

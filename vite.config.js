@@ -13,7 +13,7 @@ const slugs = JSON.parse(
 ).behandelingen.map((b) => b.slug)
 
 const postSlugs = JSON.parse(
-    readFileSync(new URL('./src/blog/posts.json', import.meta.url), 'utf8')
+    readFileSync(new URL('./src/locales/nl/posts.json', import.meta.url), 'utf8')
 ).map((p) => p.slug)
 
 export default defineConfig(({ command }) => ({

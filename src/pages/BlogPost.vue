@@ -3,6 +3,7 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import NotFound from '@/pages/NotFound.vue'
+import RichText from '@/pages/RichText.vue'
 import { posts, getPost } from '@/index.js'
 
 const route = useRoute()
@@ -29,11 +30,10 @@ const date = computed(() =>
           <ol class="breadcrumb">
             <li class="breadcrumb-item"><RouterLink to="/">Home</RouterLink></li>
             <li class="breadcrumb-item"><RouterLink to="/blog">{{ t('blog.name') }}</RouterLink></li>
-            <li class="breadcrumb-item active" aria-current="page">{{ post.title }}</li>
+            <li class="breadcrumb-item active" aria-current="page">{{ post.navTitle ?? post.title }}</li>
           </ol>
         </nav>
-        <h1>{{ post.title }}</h1>
-        <p class="lead" lang="nl" style="max-width: 640px;">{{ post.subtitle }}</p>
+        <h1 lang="nl">{{ post.title }}</h1>
         <p class="blog-date">{{ t('blog.published') }} <time :datetime="post.datePublished">{{ date }}</time></p>
       </div>
     </header>
@@ -41,12 +41,21 @@ const date = computed(() =>
     <article class="py-5" lang="nl">
       <div class="container">
         <div style="max-width: 800px;">
-          <section v-for="(section, i) in post.sections" :key="i" class="mb-4">
+          <p class="fs-5" v-for="(text, i) in post.intro" :key="`intro-${i}`">
+            <RichText :text="text" />
+          </p>
+
+          <section v-for="(section, i) in post.sections" :key="i" class="mt-5">
             <h2 class="blog-h2">{{ section.heading }}</h2>
-            <p class="fs-5" v-for="(p, j) in section.paragraphs" :key="j">{{ p }}</p>
+            <template v-for="(block, j) in section.body" :key="j">
+              <ul v-if="Array.isArray(block)" class="blog-list fs-5">
+                <li v-for="(item, k) in block" :key="k"><RichText :text="item" /></li>
+              </ul>
+              <p v-else class="fs-5"><RichText :text="block" /></p>
+            </template>
           </section>
 
-          <div class="blog-callout">
+          <div v-if="post.treatmentSlug" class="blog-callout">
             <RouterLink :to="`/behandelingen/${post.treatmentSlug}`">
               {{ t('blog.relatedTreatment') }}: {{ t(`${post.treatmentSlug}.hero.title`) }}
               <i class="bi bi-arrow-right"></i>
@@ -61,7 +70,7 @@ const date = computed(() =>
         <h2 class="blog-h2 mb-4">{{ t('blog.moreArticles') }}</h2>
         <ul class="list-unstyled d-flex flex-wrap gap-2 gap-md-3 mb-0">
           <li v-for="p in others" :key="p.slug">
-            <RouterLink :to="`/blog/${p.slug}`" class="blog-link">{{ p.title }}</RouterLink>
+            <RouterLink :to="`/blog/${p.slug}`" class="blog-link" lang="nl">{{ p.title }}</RouterLink>
           </li>
         </ul>
       </div>
@@ -74,7 +83,6 @@ const date = computed(() =>
 <style scoped>
 .blog-hero { background-color: var(--brand-dark); color: white; }
 .blog-hero h1 { color: white; }
-.blog-hero .lead { color: #cbd5e1; }
 .blog-hero .breadcrumb { --bs-breadcrumb-divider-color: #64748b; margin-bottom: 1.5rem; }
 .blog-hero .breadcrumb-item a { color: #cbd5e1; text-decoration: none; }
 .blog-hero .breadcrumb-item a:hover { color: var(--main); }
@@ -83,8 +91,11 @@ const date = computed(() =>
 
 .blog-h2 { font-size: 1.6rem; }
 
+.blog-list { padding-left: 1.25rem; margin-bottom: 1rem; }
+.blog-list li { margin-bottom: 0.35rem; }
+
 .blog-callout {
-  margin-top: 2rem;
+  margin-top: 3rem;
   padding: 1.25rem 1.5rem;
   border-left: 4px solid var(--main);
   background-color: #faf9f7;

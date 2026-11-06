@@ -8,7 +8,7 @@ const route = useRoute()
 
 const blogPosts = computed(() =>
     posts.map(post => ({
-      title: post.title.replace(/\s+in Enschede$/i, ''),
+      title: post.navTitle ?? post.title,
       slug: post.slug
     }))
 )
