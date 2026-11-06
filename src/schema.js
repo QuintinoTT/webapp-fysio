@@ -1,3 +1,5 @@
+import { getPost } from './index.js'
+
 const DAY_LOOKUP = {
     maandag: 'Monday', dinsdag: 'Tuesday', woensdag: 'Wednesday', donderdag: 'Thursday',
     vrijdag: 'Friday', zaterdag: 'Saturday', zondag: 'Sunday',
@@ -117,6 +119,33 @@ export function buildSchema({ t, tm, rt, route, locale, origin, url }) {
                 }
             ]
         })
+    }
+
+    if (route.params.postSlug) {
+        const post = getPost(route.params.postSlug)
+        if (post) {
+            graph.push({
+                '@type': 'BlogPosting',
+                '@id': `${url}#article`,
+                mainEntityOfPage: url,
+                headline: post.title,
+                description: post.metaDescription,
+                inLanguage: 'nl',
+                datePublished: post.datePublished,
+                dateModified: post.dateModified ?? post.datePublished,
+                image: `${origin}/og-image.jpg`,
+                author: { '@id': practiceId },
+                publisher: { '@id': practiceId }
+            })
+            graph.push({
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                    { '@type': 'ListItem', position: 1, name: 'Home', item: `${origin}/` },
+                    { '@type': 'ListItem', position: 2, name: 'Blog', item: `${origin}/blog` },
+                    { '@type': 'ListItem', position: 3, name: post.title, item: url }
+                ]
+            })
+        }
     }
 
     return { '@context': 'https://schema.org', '@graph': graph }

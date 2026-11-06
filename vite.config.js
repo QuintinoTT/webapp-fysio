@@ -12,6 +12,10 @@ const slugs = JSON.parse(
     readFileSync(new URL('./src/locales/nl/treatments.json', import.meta.url), 'utf8')
 ).behandelingen.map((b) => b.slug)
 
+const postSlugs = JSON.parse(
+    readFileSync(new URL('./src/blog/posts.json', import.meta.url), 'utf8')
+).map((p) => p.slug)
+
 export default defineConfig(({ command }) => ({
     plugins: [
         vue(),
@@ -43,6 +47,7 @@ export default defineConfig(({ command }) => ({
             return [
                 ...paths.filter((p) => !p.includes(':') && !p.includes('*')),
                 ...slugs.map((s) => `/behandelingen/${s}`),
+                ...postSlugs.map((s) => `/blog/${s}`),
                 '/404'
             ]
         }

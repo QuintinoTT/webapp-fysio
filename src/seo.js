@@ -4,6 +4,8 @@ import { useI18n } from 'vue-i18n'
 import { useHead } from '@unhead/vue'
 import { buildSchema } from './schema.js'
 
+import { getPost } from './index.js'
+
 export const SITE_ORIGIN = 'https://www.performancefysiotwente.com'
 const OG_IMAGE = `${SITE_ORIGIN}/og-image.jpg`
 const OG_LOCALES = { nl: 'nl_NL', en: 'en_GB' }
@@ -21,7 +23,19 @@ export function useRouteSeo() {
         const slug = route.params.slug
         let title, description, robots = 'index, follow'
 
-        if (slug) {
+        const postSlug = route.params.postSlug
+
+        if (postSlug) {
+            const post = getPost(postSlug)
+            if (post) {
+                title = post.metaTitle
+                description = post.metaDescription
+            } else {
+                title = raw('seo.notFound.title')
+                description = raw('seo.notFound.description')
+                robots = 'noindex, follow'
+            }
+        } else if (slug) {
             if (te(`${slug}.meta.title`)) {
                 title = raw(`${slug}.meta.title`)
                 description = raw(`${slug}.meta.description`)

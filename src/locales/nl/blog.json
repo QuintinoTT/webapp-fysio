@@ -1,0 +1,15 @@
+{
+  "name": "Blog",
+  "title": "Blog",
+  "navbar": "Overview",
+  "subtitle": "Artikelen over fysiotherapie en behandelingen bij Performance Fysiotherapie Twente in Enschede.",
+  "readMore": "Lees artikel",
+  "published": "Gepubliceerd op",
+  "relatedTreatment": "Meer over deze behandeling",
+  "moreArticles": "Meer artikelen",
+  "cta": {
+    "title": "Vragen over jouw klachten?",
+    "text": "Neem contact met ons op voor een intake bij Performance Fysiotherapie Twente.",
+    "button": "Maak een afspraak"
+  }
+}

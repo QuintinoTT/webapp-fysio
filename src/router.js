@@ -10,6 +10,8 @@ export const routes = [
     { path: '/informatie', component: () => import( '@/pages/Informatie.vue'), meta: { seo: 'informatie' } },
     { path: '/privacy', component: () => import('@/pages/Privacy.vue'), meta: { seo: 'privacy' } },
     { path: '/behandelingen/:slug', component: BehandelingDetail },
+    { path: '/blog', component: () => import('@/pages/BlogIndex.vue'), meta: { seo: 'blog' } },
+    { path: '/blog/:postSlug', component: () => import('@/pages/BlogPost.vue') },
     { path: '/:pathMatch(.*)*', component: NotFound }
 ]
 

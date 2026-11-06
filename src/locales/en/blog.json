@@ -1,0 +1,15 @@
+{
+  "name": "Blog",
+  "title": "Blog",
+  "navbar": "Overview",
+  "subtitle": "Articles about physiotherapy and treatments at Performance Fysiotherapie Twente in Enschede (articles are in Dutch).",
+  "readMore": "Read article",
+  "published": "Published on",
+  "relatedTreatment": "More about this treatment",
+  "moreArticles": "More articles",
+  "cta": {
+    "title": "Questions about your complaints?",
+    "text": "Get in touch to book an intake at Performance Fysiotherapie Twente.",
+    "button": "Book an appointment"
+  }
+}

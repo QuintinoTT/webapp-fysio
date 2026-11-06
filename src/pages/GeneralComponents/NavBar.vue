@@ -2,9 +2,16 @@
 import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
-
+import { posts } from '@/index.js'
 const { t, tm } = useI18n()
 const route = useRoute()
+
+const blogPosts = computed(() =>
+    posts.map(post => ({
+      title: post.title.replace(/\s+in Enschede$/i, ''),
+      slug: post.slug
+    }))
+)
 
 const netwerken = computed(() =>
     tm('common.netwerken.netwerken').map(item => ({
@@ -124,6 +131,33 @@ onBeforeUnmount(() => {
                 <RouterLink class="nav-dropdown-item"
                     :to="`/behandelingen/${item.slug}`">
                   {{ item.behandeling }}
+                </RouterLink>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item nav-dropdown">
+            <button
+                type="button"
+                class="nav-link nav-dropdown-toggle"
+                aria-haspopup="true"
+                aria-controls="blog-dropdown"
+                :aria-expanded="activeDropdown === 'blog'"
+                @click="toggleDropdown('blog')"
+            >
+              {{ t('blog.name') }}
+
+              <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'blog' }"></i>
+            </button>
+
+            <ul id="blog-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'blog' }">
+              <li>
+                <RouterLink class="nav-dropdown-item" to="/blog">
+                  {{ t('blog.navbar') }}
+                </RouterLink>
+              </li>
+              <li v-for="item in blogPosts" :key="item.slug">
+                <RouterLink class="nav-dropdown-item" :to="`/blog/${item.slug}`">
+                  {{ item.title }}
                 </RouterLink>
               </li>
             </ul>
