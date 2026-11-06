@@ -156,7 +156,14 @@ onBeforeUnmount(() => {
             <RouterLink class="nav-link" to="/overmij">{{ t('common.navbar.links.overMij') }}</RouterLink>
           </li>
         </ul>
-        <RouterLink class="btn btn-brand nav-cta ms-lg-auto" to="/contact">{{ t('common.navbar.cta') }}</RouterLink>
+        <a
+          class="btn btn-brand nav-cta ms-lg-auto"
+          href="https://www.google.com/maps/dir/?api=1&destination=Performance+Fysiotherapie+Twente,+Enschede&travelmode=driving"
+          target="_blank"
+        >
+          plan route
+        </a>
+        <RouterLink class="btn btn-brand nav-cta" to="/contact">{{ t('common.navbar.cta') }}</RouterLink>
       </div>
     </div>
   </nav>
