@@ -17,17 +17,11 @@ const openingstijden = computed(() =>
       <div class="row gy-4">
         <div class="col-lg-4">
           <h2>{{ t('common.footer.pages.title') }}</h2>
-          <p class="nav-item">
-            <RouterLink class="nav-link" to="/">Home</RouterLink>
-          </p>
-          <p class="nav-item">
-            <RouterLink class="nav-link" to="/#behandelingen">{{ t('common.navbar.links.behandelingen') }}</RouterLink>
-          </p><p class="nav-item">
-          <RouterLink class="nav-link" to="/informatie">{{ t('common.navbar.links.informatie') }}</RouterLink>
-        </p>
-          <p class="nav-item">
-            <RouterLink class="nav-link" to="/overmij">{{ t('common.navbar.links.overMij') }}</RouterLink>
-          </p>
+          <RouterLink class="footer-link" to="/">Home</RouterLink>
+          <RouterLink class="footer-link" to="/#behandelingen">{{ t('common.navbar.links.behandelingen') }}</RouterLink>
+          <RouterLink class="footer-link" to="/informatie">{{ t('common.navbar.links.informatie') }}</RouterLink>
+          <RouterLink class="footer-link" to="/overmij">{{ t('common.navbar.links.overMij') }}</RouterLink>
+          <RouterLink class="footer-link" to="/blog">{{ t('common.navbar.links.blog') }}</RouterLink>
         </div>
 
         <div class="col-lg-4">
@@ -44,6 +38,11 @@ const openingstijden = computed(() =>
           <p class="mb-2"><i class="bi bi-telephone-fill text-main me-2"></i>06 27500183</p>
           <p class="mb-2"><i class="bi bi-envelope-fill text-main me-2"></i>info@performancefysiotwente.com</p>
         </div>
+      </div>
+      <hr>
+      <div class="d-flex justify-content-between align-items-center">
+        <p class="footer-bottom">{{ t(`common.footer.bottom.copyright`) }}</p>
+        <RouterLink class="footer-bottom" to="/privacy">{{ t(`common.footer.bottom.privacyLink`) }}</RouterLink>
       </div>
     </div>
   </footer>
@@ -73,5 +72,12 @@ footer h2 {
   display: block;
   margin-bottom: 0.5rem;
   transition: color 0.2s;
+}
+
+.footer-bottom {
+  opacity: 0.5;
+  color: var(--footer-main);
+  text-decoration: none;
+  margin-bottom: 1rem;
 }
 </style>
