@@ -71,15 +71,23 @@ onBeforeUnmount(() => {
 
       </div>
       <div class="d-flex gap-4">
-        <a href="https://www.google.com/maps/place/?q=place_id:ChIJCy7aEgK4uEcRzmmYsMHBjnM" target="_blank"><i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ t('common.siteData.address.street') }}, {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}</a>
-        <a href="tel:0627500183"><i class="bi bi-telephone-fill me-2 text-main"></i>06 27500183</a>
-        <a href="mailto:info@performancefysiotwente.com"><i class="bi bi-envelope-fill me-2 text-main"></i>info@performancefysiotwente.com</a>
+        <a href="https://www.google.com/maps/place/?q=place_id:ChIJCy7aEgK4uEcRzmmYsMHBjnM" class="topbar-link" target="_blank"><i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ t('common.siteData.address.street') }}, {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}</a>
+        <a href="tel:0627500183" class="topbar-link"><i class="bi bi-telephone-fill me-2 text-main"></i>06 27500183</a>
+        <a href="mailto:info@performancefysiotwente.com" class="topbar-link"><i class="bi bi-envelope-fill me-2 text-main"></i>info@performancefysiotwente.com</a>
       </div>
     </div>
   </div>
 
   <nav class="navbar navbar-expand-lg sticky-top">
     <div class="container">
+      <RouterLink to="/" class="nav-logo d-lg-none">
+        <img
+            src="../../assets/img/logoPFT-trimmed.webp"
+            height="44"
+            alt="Logo Performance Fysio Twente"
+        >
+      </RouterLink>
+
       <button
           class="nav-toggler d-lg-none ms-auto"
           type="button"
@@ -178,21 +186,22 @@ onBeforeUnmount(() => {
 .top-bar {
   background-color: var(--brand-light);
   color: var(--brand-dark);
-  font-size: 0.85rem;
   padding: 0.5rem 0;
   position: relative;
   z-index: 1040;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
-.top-bar a {
+
+.topbar-link {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
   color: var(--brand-dark);
   text-decoration: none;
   transition: color 0.2s;
 }
-.top-bar a:hover {
+.topbar-link:hover {
   color: var(--main);
 }
-
 .navbar {
   background-color: var(--brand-light);
   padding: 1rem 0;
@@ -349,4 +358,11 @@ onBeforeUnmount(() => {
     margin-top: 0;
   }
 }
+
+.nav-logo img {
+  display: block;
+  height: 44px;
+  width: auto;
+}
+
 </style>
