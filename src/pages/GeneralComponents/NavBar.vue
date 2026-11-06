@@ -135,33 +135,6 @@ onBeforeUnmount(() => {
               </li>
             </ul>
           </li>
-          <li class="nav-item nav-dropdown">
-            <button
-                type="button"
-                class="nav-link nav-dropdown-toggle"
-                aria-haspopup="true"
-                aria-controls="blog-dropdown"
-                :aria-expanded="activeDropdown === 'blog'"
-                @click="toggleDropdown('blog')"
-            >
-              {{ t('blog.name') }}
-
-              <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'blog' }"></i>
-            </button>
-
-            <ul id="blog-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'blog' }">
-              <li>
-                <RouterLink class="nav-dropdown-item" to="/blog">
-                  {{ t('blog.navbar') }}
-                </RouterLink>
-              </li>
-              <li v-for="item in blogPosts" :key="item.slug">
-                <RouterLink class="nav-dropdown-item" :to="`/blog/${item.slug}`">
-                  {{ item.title }}
-                </RouterLink>
-              </li>
-            </ul>
-          </li>
           <li class="nav-item">
             <RouterLink class="nav-link" to="/#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
           </li>
@@ -192,8 +165,32 @@ onBeforeUnmount(() => {
               </li>
             </ul>
           </li>
-          <li class="nav-item">
-            <RouterLink class="nav-link" to="/informatie">{{ t('common.navbar.links.informatie') }}</RouterLink>
+          <li class="nav-item nav-dropdown">
+            <button
+                type="button"
+                class="nav-link nav-dropdown-toggle"
+                aria-haspopup="true"
+                aria-controls="blog-dropdown"
+                :aria-expanded="activeDropdown === 'blog'"
+                @click="toggleDropdown('blog')"
+            >
+              {{ t('blog.name') }}
+
+              <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'blog' }"></i>
+            </button>
+
+            <ul id="blog-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'blog' }">
+              <li>
+                <RouterLink class="nav-dropdown-item" to="/blog">
+                  {{ t('blog.navbar') }}
+                </RouterLink>
+              </li>
+              <li v-for="item in blogPosts" :key="item.slug">
+                <RouterLink class="nav-dropdown-item" :to="`/blog/${item.slug}`">
+                  {{ item.title }}
+                </RouterLink>
+              </li>
+            </ul>
           </li>
           <li class="nav-item">
             <RouterLink class="nav-link" to="/overmij">{{ t('common.navbar.links.overMij') }}</RouterLink>

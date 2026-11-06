@@ -23,7 +23,7 @@ const openingstijden = computed(() =>
           <p class="nav-item">
             <RouterLink class="nav-link" to="/#behandelingen">{{ t('common.navbar.links.behandelingen') }}</RouterLink>
           </p><p class="nav-item">
-          <RouterLink class="nav-link" to="/informate">{{ t('common.navbar.links.informatie') }}</RouterLink>
+          <RouterLink class="nav-link" to="/informatie">{{ t('common.navbar.links.informatie') }}</RouterLink>
         </p>
           <p class="nav-item">
             <RouterLink class="nav-link" to="/overmij">{{ t('common.navbar.links.overMij') }}</RouterLink>
