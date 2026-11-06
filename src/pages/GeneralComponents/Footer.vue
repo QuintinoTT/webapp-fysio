@@ -39,10 +39,10 @@ const openingstijden = computed(() =>
 
         <div class="col-lg-4">
           <h2>{{ t('common.footer.contactFooter.title') }}</h2>
+          <p class="mb-2"><i class="bi bi-clock-history text-main me-2"></i>Binnen 1 minuut een afspraak geregeld</p>
           <p class="mb-2"><i class="bi bi-geo-alt-fill text-main me-2"></i>Rigtersbleek-Aalten 35, 7521 RA Enschede</p>
           <p class="mb-2"><i class="bi bi-telephone-fill text-main me-2"></i>06 27500183</p>
           <p class="mb-2"><i class="bi bi-envelope-fill text-main me-2"></i>info@performancefysiotwente.com</p>
-          <p class="mb-2"><i class="bi bi-clock-history text-main me-2"></i>Binnen 1 minuut een afspraak geregeld</p>
         </div>
       </div>
     </div>

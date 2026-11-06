@@ -156,14 +156,19 @@ onBeforeUnmount(() => {
             <RouterLink class="nav-link" to="/overmij">{{ t('common.navbar.links.overMij') }}</RouterLink>
           </li>
         </ul>
-        <a
-          class="btn btn-brand nav-cta ms-lg-auto"
-          href="https://www.google.com/maps/dir/?api=1&destination=Performance+Fysiotherapie+Twente,+Enschede&travelmode=driving"
-          target="_blank"
-        >
-          plan route
-        </a>
-        <RouterLink class="btn btn-brand nav-cta" to="/contact">{{ t('common.navbar.cta') }}</RouterLink>
+        <div class="nav-actions ms-lg-auto">
+          <a
+              class="btn btn-brand"
+              href="https://www.google.com/maps/dir/?api=1&destination=Performance+Fysiotherapie+Twente,+Enschede&travelmode=driving"
+              target="_blank"
+              rel="noopener noreferrer"
+          >
+            {{ t('common.navbar.route') }}
+          </a>
+          <RouterLink class="btn btn-brand" to="/contact">
+            {{ t('common.navbar.cta') }}
+          </RouterLink>
+        </div>
       </div>
     </div>
   </nav>
@@ -259,7 +264,26 @@ onBeforeUnmount(() => {
     margin: 0 0.5rem;
     padding: 0.5rem 0;
   }
-  .nav-menu .nav-cta {
+}
+
+.nav-actions {
+  display: grid;
+  grid-auto-flow: row;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.nav-actions .btn {
+  text-align: center;
+  white-space: nowrap;
+  margin: 0;
+}
+
+@media (min-width: 992px) {
+  .nav-actions {
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 0.75rem;
     margin-top: 0;
     margin-left: 1rem;
   }
