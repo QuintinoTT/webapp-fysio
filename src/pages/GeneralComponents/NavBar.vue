@@ -67,7 +67,7 @@ onBeforeUnmount(() => {
   <div class="top-bar d-none d-lg-block">
     <div class="container d-flex justify-content-between align-items-center">
       <div>
-        <RouterLink to="/"><img src="../../assets/img/logoPFT-trimmed.webp" height="60" alt="logo"></RouterLink>
+        <RouterLink to="/"><img src="../../assets/img/logoPFT-trimmed.webp" height="60" width="181" alt="logo"></RouterLink>
 
       </div>
       <div class="d-flex gap-4">
