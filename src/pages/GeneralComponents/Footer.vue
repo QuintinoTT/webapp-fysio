@@ -71,7 +71,7 @@ const openingstijden = computed(() =>
         </div>
 
         <div class="footer-bottom-center">
-          kvk: {{ t('common.siteData.kvk') }}
+          KVK: {{ t('common.siteData.kvk') }}
         </div>
 
         <div class="footer-bottom-right">
