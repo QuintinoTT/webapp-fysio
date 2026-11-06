@@ -41,10 +41,6 @@ export default defineComponent({
             <p class="highlight-text">
               {{ t("zorgverzekeraars.highlight") }}
             </p>
-
-            <p class="description">
-              {{ t("zorgverzekeraars.text") }}
-            </p>
           </div>
         </div>
       </div>
