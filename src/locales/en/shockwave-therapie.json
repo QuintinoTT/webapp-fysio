@@ -1,46 +1,41 @@
 {
   "meta": {
-    "title": "Shockwave therapy | Performance Fysiotherapie Twente",
-    "description": "Shockwave therapy at Performance Fysiotherapie Twente: treatment of persistent tendon and muscle complaints with pressure waves as part of a personal treatment plan."
+    "title": "Shockwave Therapy in Enschede | Performance Fysiotherapie Twente",
+    "description": "Shockwave therapy in Enschede at Performance Fysiotherapie Twente: a potential complementary treatment for certain persistent tendon conditions, aimed at reducing pain and improving function."
   },
   "card": {
-    "title": "Shockwave therapy",
-    "description": "Treatment of persistent tendon and muscle complaints with pressure waves, combined with exercise therapy."
+    "title": "Shockwave Therapy in Enschede",
+    "description": "A potential complementary treatment for certain persistent tendon conditions, combined with exercises and advice."
   },
   "image": {
-    "alt": "Physiotherapist applying shockwave therapy to a patient"
+    "alt": "Physiotherapist applying shockwave therapy to a patient in Enschede"
   },
   "hero": {
-    "title": "Shockwave therapy",
-    "subtitle": "Targeted treatment of persistent tendon and muscle complaints with pressure waves"
+    "title": "Shockwave Therapy in Enschede",
+    "subtitle": "A potential complementary treatment for certain persistent tendon conditions"
   },
   "intro": {
-    "title": "What is shockwave therapy?",
+    "title": "What Is Shockwave Therapy in Enschede?",
     "paragraphs": [
-      "Shockwave therapy is a treatment method in which a special device delivers short, powerful pressure waves through the skin to the tissue being treated. These waves can stimulate blood flow and the tissue's ability to heal, and they are often used for complaints that have lasted for a long time.",
-      "During the treatment, the device is placed on the painful area. You may feel the pressure waves as a tapping or pulsing sensation, which can be slightly uncomfortable at times. A session usually lasts only a few minutes, and no needles or medication are used.",
-      "Shockwave therapy is usually not used as a stand-alone treatment. It is combined with exercises, advice, and the gradual build-up of load to support lasting recovery."
+      "Are you looking for shockwave therapy in Enschede for persistent tendon problems? At Performance Fysiotherapie Twente in Enschede, we first assess whether this treatment method is suitable for your symptoms. A device delivers short pressure waves through the skin to the area being treated.",
+      "Your physiotherapist in Enschede will discuss what you can expect from the treatment. The aim is to reduce pain and improve function. Results vary depending on the condition and the individual. Shockwave therapy is not suitable for every condition and does not guarantee recovery.",
+      "During your shockwave treatment at Rigtersbleek-Aalten, we place the device on the area being treated. The pressure waves usually feel like tapping or pulsing and may cause some sensitivity or pain. We adjust the intensity in consultation with you. The treatment itself generally takes a few minutes; no needles or medication are used."
     ]
   },
   "indications": {
-    "title": "Which complaints can you come with?",
+    "title": "When Can Shockwave Therapy Be Used?",
     "items": [
-      "Tennis elbow or golfer's elbow",
-      "Heel spurs and pain under the sole of the foot",
-      "Achilles tendon complaints",
-      "Shoulder complaints, such as calcific deposits or tendon irritation",
-      "Knee complaints, such as jumper's knee",
-      "Hip and buttock complaints, such as pain on the outside of the hip",
-      "Persistent muscle pain and trigger points",
-      "Overuse complaints and sports injuries that do not heal well"
+      "Certain persistent tendon conditions",
+      "Ongoing symptoms for which shockwave therapy may be a suitable addition to the treatment",
+      "Tendon conditions for which a combination of exercises and advice is being considered"
     ]
   },
   "approach": {
-    "text": "At Performance Fysiotherapie Twente, we first assess whether shockwave therapy suits the cause of your complaints. When the treatment is suitable, we use it in a targeted way as part of a personal treatment plan, combined with active exercise and tailored advice."
+    "text": "At our physiotherapy practice in Twente, we generally combine shockwave therapy with exercises, advice, and a gradual increase in physical activity. After shockwave treatment in Enschede, the treated area may be temporarily sensitive. Redness or bruising may sometimes occur. Before treatment, we discuss the possible side effects and assess whether there are any reasons why the treatment should not be performed. We first determine whether this approach is suitable for your symptoms."
   },
   "cta": {
-    "title": "Want to know more about shockwave therapy?",
-    "text": "Curious whether shockwave therapy is suitable for your complaints? Feel free to contact us.",
-    "button": "Book an appointment"
+    "title": "Shockwave Therapy as Part of Your Treatment in Enschede",
+    "text": "Would you like to know whether this approach is suitable for your symptoms? Contact Performance Fysiotherapie Twente in Enschede, at Rigtersbleek-Aalten 35, to schedule an initial consultation.",
+    "button": "Book an Appointment"
   }
 }

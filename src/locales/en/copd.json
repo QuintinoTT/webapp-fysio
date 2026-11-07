@@ -1,46 +1,43 @@
 {
   "meta": {
-    "title": "Cardiopulmonary & Vascular Physiotherapy | Performance Fysiotherapie Twente",
-    "description": "Cardiopulmonary and vascular physiotherapy at Performance Fysiotherapie Twente: safely building fitness and recovery for heart, vascular, and lung conditions."
+    "title": "Dry Needling in Enschede | Performance Fysiotherapie Twente",
+    "description": "Dry needling in Enschede at Performance Fysiotherapie Twente: targeted treatment of tense muscles and trigger points as a complement to physiotherapy."
   },
   "card": {
-    "title": "Cardiopulmonary & Vascular Physiotherapy",
-    "description": "Guidance for heart, vascular, and lung conditions, focused on fitness, breathing, and independence."
+    "title": "Dry Needling in Enschede",
+    "description": "Targeted treatment of tense muscles and trigger points using a thin, sterile needle."
   },
   "image": {
-    "alt": "Physiotherapist guiding a patient through fitness training for heart, vascular, and lung conditions"
+    "alt": "Physiotherapist performing dry needling on a patient in Enschede"
   },
   "hero": {
-    "title": "Cardiopulmonary & Vascular Physiotherapy",
-    "subtitle": "Specialized guidance for heart, vascular, and lung conditions"
+    "title": "Dry Needling in Enschede",
+    "subtitle": "Targeted treatment of tense muscles and trigger points"
   },
   "intro": {
-    "title": "What is cardiopulmonary and vascular physiotherapy?",
+    "title": "What Is Dry Needling in Enschede?",
     "paragraphs": [
-      "Cardiopulmonary and vascular physiotherapy is a specialized form of physiotherapy for people with conditions affecting the heart, blood vessels, or lungs. The guidance focuses on improving fitness, reducing breathlessness and fatigue, and increasing independence in daily life.",
-      "Treatment may include fitness and strength training, breathing exercises, advice on managing energy levels, and support in safely building up activity. The exercises are tailored to your health, physical capacity, and personal goals.",
-      "Where needed, treatment is coordinated with your GP, pulmonologist, cardiologist, or other healthcare providers involved in your care."
+      "Are you looking for dry needling in Enschede for tense or sensitive muscles? This treatment method involves the physiotherapist using a thin, sterile needle to treat sensitive areas within a muscle. These areas are often referred to as myofascial trigger points and may be associated with localised or referred pain.",
+      "At Performance Fysiotherapie Twente in Enschede, we first assess your symptoms and range of movement. Our physiotherapist in Enschede will then discuss with you whether dry needling could be a suitable addition to your treatment plan.",
+      "When the needle reaches a sensitive area, the muscle may briefly contract. Afterwards, the muscle may temporarily feel less tense, and movement may become easier. No fluids or medication are injected. The effects vary from person to person."
     ]
   },
   "indications": {
-    "title": "What complaints can we help with?",
+    "title": "When Can Dry Needling Be Used?",
     "items": [
-      "COPD and other chronic lung conditions",
-      "Asthma or recurring breathlessness",
-      "Reduced fitness due to a heart or lung condition",
-      "Recovery after a heart attack, heart surgery, or hospital stay",
-      "Heart failure or coronary artery disease",
-      "Intermittent claudication (leg pain from narrowed blood vessels)",
-      "Shortness of breath and difficulty with everyday exertion",
-      "Uncertainty about resuming exercise or sports"
+      "Tense or sensitive muscles",
+      "Myofascial trigger points",
+      "Localised muscle pain",
+      "Referred pain originating from sensitive areas within muscles",
+      "Muscle problems that affect your ability to move"
     ]
   },
   "approach": {
-    "text": "At Performance Fysiotherapie Twente, we guide you in safely and purposefully building up your fitness and physical capacity. Together, we work toward greater confidence in movement and the most independent daily functioning possible."
+    "text": "During your treatment at Rigtersbleek-Aalten in Enschede, the muscle may briefly contract when the needle reaches a sensitive area. You may also experience temporary muscle soreness, sensitivity, or bruising after a dry needling treatment. We discuss the possible side effects and risks beforehand. Please tell us which medications you take and whether you have any relevant medical conditions. At our practice, dry needling in Enschede is combined with exercises, movement advice, and a gradual increase in physical activity. This allows us to work towards helping you regain the abilities you need in everyday life or during sports."
   },
   "cta": {
-    "title": "Want to know more about cardiopulmonary and vascular physiotherapy?",
-    "text": "Get in touch to discuss how we can safely support your fitness and recovery.",
+    "title": "Combining Dry Needling and Physiotherapy in Enschede",
+    "text": "Do you live in Twente and would you like to know whether this approach is suitable for you? Contact Performance Fysiotherapie Twente in Enschede, at Rigtersbleek-Aalten 35, to schedule an initial consultation.",
     "button": "Book an Appointment"
   }
 }

@@ -1,46 +1,44 @@
 {
   "meta": {
-    "title": "Manual Therapy | Performance Fysiotherapie Twente",
-    "description": "Manual therapy at Performance Fysiotherapie Twente: targeted treatment of neck, back, and joint complaints by a specialized manual therapist."
+    "title": "Manual Therapy in Enschede | Performance Fysiotherapie Twente",
+    "description": "Manual therapy in Enschede at Performance Fysiotherapie Twente: assessment and treatment of neck, back, and joint problems by a specialised manual therapist."
   },
   "card": {
-    "title": "Manual Therapy",
-    "description": "Targeted treatment of spinal and joint complaints through mobilizations and exercise therapy."
+    "title": "Manual Therapy in Enschede",
+    "description": "Assessment and treatment of problems affecting the spine and joints."
   },
   "image": {
-    "alt": "Physiotherapist performing manual therapy on a patient"
+    "alt": "Manual therapist assessing and treating a patient at Performance Fysiotherapie Twente in Enschede"
   },
   "hero": {
-    "title": "Manual Therapy",
-    "subtitle": "Assessment and treatment of spinal and joint complaints"
+    "title": "Manual Therapy in Enschede",
+    "subtitle": "Assessment and treatment of problems affecting the spine and joints"
   },
   "intro": {
-    "title": "What is manual therapy?",
+    "title": "What Is Manual Therapy in Enschede?",
     "paragraphs": [
-      "Manual therapy focuses on assessing and treating complaints of the spine and the joints of the arms and legs. A manual therapist looks not only at the spot where you feel pain, but also examines how you move and which factors might be contributing to the onset or persistence of your complaints.",
-      "Treatment can include targeted mobilizations, exercises, advice, and guidance in building back up to daily activities or sports. The goal is to improve your freedom of movement, reduce pain, and help you move with confidence again.",
-      "A manual therapist has completed a specialized Master's degree in manual therapy following their physiotherapy training."
+      "Are you looking for manual therapy in Enschede for neck pain, back pain, or a joint that feels stiff or moves less freely? At Performance Fysiotherapie Twente in Enschede, we assess and treat problems affecting the spine and the joints in your arms and legs.",
+      "Our manual therapist in Enschede looks beyond the area where you experience pain. During the assessment, we discuss your symptoms and examine how you move. We also consider factors that may contribute to the development or persistence of your symptoms, such as physical demands at work, during sports, and in daily activities.",
+      "You will be treated by a manual therapist who, after completing a degree in physiotherapy, has also completed a specialised master's degree."
     ]
   },
   "indications": {
-    "title": "What complaints can we help with?",
+    "title": "Which Conditions Can We Help You With?",
     "items": [
-      "Headaches and neck pain, sometimes combined with a stiff upper back",
-      "Neck pain, with or without radiating pain into the arm",
-      "Complaints of the upper back, ribs, or chest",
-      "Lower back pain, possibly radiating into the leg",
-      "Shoulder complaints, sometimes combined with neck complaints",
-      "Pain and stiffness from a frozen shoulder",
-      "Hip or elbow complaints",
-      "Certain types of dizziness related to neck movement"
+      "Neck pain and a stiff neck",
+      "Back pain and pain affecting the spine",
+      "Joints that do not move as freely as they should",
+      "Problems affecting the joints in your arms and legs",
+      "Movement limitations during daily activities",
+      "Symptoms that affect movement at work or during sports"
     ]
   },
   "approach": {
-    "text": "At Performance Fysiotherapie Twente, you can turn to us for manual therapy in Twente. We carefully investigate the possible source of your complaints and work with you to create a treatment plan that fits your situation and goals."
+    "text": "At our physiotherapy practice at Rigtersbleek-Aalten in Enschede, treatment is tailored to your symptoms and goals. This may involve a combination of targeted joint mobilisation techniques, exercises, advice, and guidance on gradually increasing your activities. If manipulation is appropriate, we will discuss its purpose, possible side effects, and alternatives beforehand. Together with your therapist, you decide which approach is right for you. Through manual therapy, we aim to improve your range of motion, reduce pain, and restore your confidence in movement."
   },
   "cta": {
-    "title": "Want to know more about manual therapy?",
-    "text": "Feel free to get in touch to discuss whether manual therapy is a good fit for your complaints.",
+    "title": "Book an Appointment for Manual Therapy in Enschede",
+    "text": "Do you live in Enschede or elsewhere in Twente and are you looking for a manual therapist? Contact Performance Fysiotherapie Twente in Enschede, at Rigtersbleek-Aalten 35. During an initial consultation, we will assess which treatment and guidance are suitable for you.",
     "button": "Book an Appointment"
   }
 }

@@ -1,46 +1,46 @@
 {
   "meta": {
-    "title": "Pre-op rehabilitation | Performance Fysiotherapie Twente",
-    "description": "Pre-op rehabilitation at Performance Fysiotherapie Twente: a personal training program to prepare you optimally for your surgery and build up more effectively afterwards."
+    "title": "Preoperative Rehabilitation in Enschede | Performance Fysiotherapie Twente",
+    "description": "Preoperative rehabilitation in Enschede at Performance Fysiotherapie Twente: physiotherapy before a planned surgery, focused on strength, fitness, mobility, and proper preparation."
   },
   "card": {
-    "title": "Pre-op rehabilitation",
-    "description": "Personal training and guidance before your surgery, focused on strength, fitness, and a good start to your recovery."
+    "title": "Preoperative Rehabilitation in Enschede",
+    "description": "Physiotherapy and personal guidance before your surgery, focused on preparing your body as effectively as possible."
   },
   "image": {
-    "alt": "Physiotherapist guiding a patient during training in preparation for surgery"
+    "alt": "Physiotherapist guiding a patient through prehabilitation exercises in preparation for surgery in Enschede"
   },
   "hero": {
-    "title": "Pre-op rehabilitation",
-    "subtitle": "Go into your surgery well prepared"
+    "title": "Preoperative Rehabilitation in Enschede",
+    "subtitle": "Prepare for your surgery with prehabilitation"
   },
   "intro": {
-    "title": "What is pre-op rehabilitation?",
+    "title": "What Is Preoperative Rehabilitation in Enschede?",
     "paragraphs": [
-      "Pre-op rehabilitation, also known as prehabilitation, is physiotherapy in the period leading up to a planned surgery. The goal is to prepare your body as well as possible, so you start your surgery from a better position.",
-      "During the sessions, we work on muscle strength, fitness, mobility, and stability. We also often practice things that become important after the surgery, such as using crutches, getting out of bed or a chair, and climbing stairs safely. You will also receive an explanation of what to expect after the surgery.",
-      "Good preparation can help you approach the surgery with more confidence and build up your recovery afterwards in a more targeted way. The training is tailored to your complaints, your capacity, and the instructions of the treating specialist."
+      "Preoperative rehabilitation in Enschede is physiotherapy provided before a planned surgery. This preparation is also known as prehabilitation. At Performance Fysiotherapie Twente in Enschede, we help you work on your physical preparation within your individual capabilities.",
+      "During the initial consultation at our physiotherapy practice in Enschede, we discuss the limitations you currently experience, the surgery you have scheduled, and which activities will be important for your recovery afterwards. The aim is to help you start your surgery in the best possible physical condition.",
+      "Your recovery will still depend on factors such as the procedure and your overall health. Therefore, the guidance is tailored to your personal situation and the recommendations of your treating specialist."
     ]
   },
   "indications": {
-    "title": "Who is it suitable for?",
+    "title": "Who Is Preoperative Rehabilitation Suitable For?",
     "items": [
-      "A planned knee or hip operation, such as a knee or hip replacement",
-      "A planned shoulder operation",
-      "A planned cruciate ligament reconstruction",
-      "A planned back operation",
-      "Reduced muscle strength or fitness due to long-term pain or complaints",
-      "Stiffness or limited mobility of the joint",
-      "Uncertainty or tension about the surgery and recovery",
-      "The wish to actively contribute to a smooth recovery"
+      "People with a scheduled surgery",
+      "People who want to improve their muscle strength before surgery",
+      "People who want to build up their fitness in preparation for a procedure",
+      "People with limited mobility or stability",
+      "People who want to prepare for moving around after surgery",
+      "People who want to practise using crutches in advance",
+      "People who want to practise getting out of bed or standing up from a chair",
+      "People who want to learn how to use stairs safely after surgery"
     ]
   },
   "approach": {
-    "text": "At Performance Fysiotherapie Twente, we create a personal program that fits your surgery, your starting level, and the time you have left before the procedure. After the surgery, we can seamlessly continue with rehabilitation, so you are guided by a therapist who already knows you and your situation."
+    "text": "During prehabilitation at Rigtersbleek-Aalten 35 in Enschede, we can work on muscle strength, fitness, mobility, and stability. Your physiotherapist tailors the training to your symptoms, physical capacity, available preparation time, and the recommendations of your treating specialist. If relevant to your surgery, we will practise using crutches, getting out of bed or standing up from a chair, and using stairs safely. We will also discuss what to expect after surgery and which arrangements with the hospital are important. Physiotherapy before your surgery helps you work on your preparation and confidence."
   },
   "cta": {
-    "title": "Want to know more about pre-op rehabilitation?",
-    "text": "Are you on the waiting list or is your surgery scheduled? Contact us to discuss how you can prepare as well as possible.",
-    "button": "Book an appointment"
+    "title": "Physiotherapy Before Surgery in Enschede",
+    "text": "Are you looking for preoperative rehabilitation in Twente? Contact Performance Fysiotherapie Twente in Enschede, at Rigtersbleek-Aalten 35. Together, we will determine which preparation is suitable for your situation and planned surgery.",
+    "button": "Book an Appointment"
   }
 }
