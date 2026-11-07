@@ -18,19 +18,19 @@ const links = computed(() => [
     key: 'whatsapp',
     href: whatsappLink.value,
     icon: 'bi-whatsapp',
-    label: 'Chat op WhatsApp',
+    label: 'WhatsApp Chat',
   },
   {
     key: 'instagram',
     href: t('common.siteData.instagram'),
     icon: 'bi-instagram',
-    label: 'Volg ons op Instagram',
+    label: 'Follow us Instagram',
   },
   {
     key: 'facebook',
     href: t('common.siteData.facebook'),
     icon: 'bi-facebook',
-    label: 'Volg ons op Facebook',
+    label: 'Follow us Facebook',
   },
 ])
 

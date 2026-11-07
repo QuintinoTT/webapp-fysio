@@ -1,11 +1,12 @@
 <script setup>
 import { useI18n } from "vue-i18n";
 import { useFlyInAnimation } from "@/scripts.js";
+import {computed} from "vue";
 
 useFlyInAnimation()
 
 const { t, tm } = useI18n();
-const stats = tm("aboutme.stats")
+const stats = computed(() => tm("aboutme.stats"))
 </script>
 <template>
     <section class="overmij-hero">
@@ -53,7 +54,7 @@ const stats = tm("aboutme.stats")
             </div>
           </div>
           <div class="col-lg-6 offset-lg-1">
-            <h2 class="section-title">{{ t('aboutme.story.title') }}<span>{{ t('aboutme.story.highlight') }}</span></h2>
+            <h2 class="section-title">{{ t('aboutme.story.title') }}<span style="color: var(--main)">{{ t('aboutme.story.highlight') }}</span></h2>
             <p class="verhaal-body">
               {{ t('aboutme.story.paragraph1') }}
             </p>

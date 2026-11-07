@@ -121,12 +121,12 @@ onBeforeUnmount(() => {
                 :aria-expanded="activeDropdown === 'behandelingen'"
                 @click="toggleDropdown('behandelingen')"
             >
-              {{ t('treatments.name') }}
+              {{ t('common.navbar.links.behandelingen') }}
 
               <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'behandelingen' }"></i>
             </button>
 
-            <ul id="netwerken-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'behandelingen' }">
+            <ul class="nav-dropdown-menu" :class="{ show: activeDropdown === 'behandelingen' }">
               <li v-for="item in behandelingen" :key="item.behandeling">
                 <RouterLink class="nav-dropdown-item"
                     :to="`/behandelingen/${item.slug}`">
@@ -152,7 +152,7 @@ onBeforeUnmount(() => {
               <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'netwerken' }"></i>
             </button>
 
-            <ul id="netwerken-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'netwerken' }">
+            <ul class="nav-dropdown-menu" :class="{ show: activeDropdown === 'netwerken' }">
               <li v-for="item in netwerken" :key="item.link">
                 <a
                     class="nav-dropdown-item"
@@ -179,7 +179,7 @@ onBeforeUnmount(() => {
               <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'blog' }"></i>
             </button>
 
-            <ul id="blog-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'blog' }">
+            <ul class="nav-dropdown-menu" :class="{ show: activeDropdown === 'blog' }">
               <li>
                 <RouterLink class="nav-dropdown-item" to="/blog">
                   {{ t('blog.navbar') }}

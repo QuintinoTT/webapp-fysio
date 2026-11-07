@@ -135,11 +135,9 @@ export default {
             </div>
           </div>
 
-          <hr style="border-color:var(--light-line)" />
+          <hr>
 
-          <p
-              style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-bottom:.8rem"
-          >
+          <p style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.8rem">
             {{ t('common.openingstijden.title') }}
           </p>
 
@@ -343,13 +341,36 @@ export default {
   background: var(--brand-dark);
 }
 .btn-submit-blk:disabled {
-  background: var(--mid);
   cursor: not-allowed;
 }
-.info-row { display: flex; gap: .9rem; margin-bottom: 1.1rem; align-items: flex-start; }
-.info-icon { font-size: 1.1rem; color: var(--main); flex-shrink: 0; margin-top: .1rem; }
-.info-lbl { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--mid); }
-.info-val { font-size: .9rem; font-weight: 700; color: var(--background); }
-.info-val a { color: var(--background); text-decoration: none; }
-.info-val a:hover { color: var(--main); }
+.info-row {
+  display: flex; gap: .9rem;
+  margin-bottom: 1.1rem;
+  align-items: flex-start;
+}
+.info-icon {
+  font-size: 1.1rem;
+  color: var(--main);
+  flex-shrink: 0;
+  margin-top: .1rem;
+}
+.info-lbl {
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.info-val {
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.info-val a {
+  text-decoration: none;
+  color: var(--brand-dark);
+}
+
+.info-val a:hover {
+  color: var(--main);
+}
 </style>

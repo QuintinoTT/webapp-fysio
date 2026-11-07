@@ -46,7 +46,7 @@ const openingstijden = computed(() =>
           <h2>{{ t('common.footer.contactFooter.title') }}</h2>
           <p class="mb-2">
             <i class="bi bi-clock-history text-main me-2"></i>
-            Binnen 1 minuut een afspraak geregeld
+            {{ t('common.footer.appointment') }}
           </p>
           <p class="mb-2">
             <i class="bi bi-geo-alt-fill text-main me-2"></i>

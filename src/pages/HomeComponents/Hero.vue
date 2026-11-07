@@ -1,4 +1,3 @@
-```vue
 <script setup>
 import { useI18n } from 'vue-i18n'
 import heroImg from '@/assets/img/background-TST_2.webp'
@@ -158,4 +157,3 @@ const { t } = useI18n()
   }
 }
 </style>
-```
