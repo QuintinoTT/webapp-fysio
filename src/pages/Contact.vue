@@ -260,7 +260,7 @@ export default {
                 <label
                     class="form-check-label"
                     for="p3"
-                    style="font-size:.8rem;color:var(--mid)"
+                    style="font-size:.8rem;"
                 >
                   {{ t('contact.form.agree') }}
                   <router-link
