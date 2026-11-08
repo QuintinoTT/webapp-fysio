@@ -1,7 +1,6 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
 import { posts } from '@/index.js'
-
 const { t } = useI18n()
 </script>
 
