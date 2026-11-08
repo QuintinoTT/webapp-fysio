@@ -5,7 +5,7 @@ const { t, tm } = useI18n();
 </script>
 <template>
   <div class="pf-wrap">
-    <h1>{{ t("privacy.title") }}</h1>
+    <h1 class="heading-caps">{{ t("privacy.title") }}</h1>
     <div class="pf-hero-bar"></div>
 
     <div class="pf-intro">
@@ -169,7 +169,7 @@ const { t, tm } = useI18n();
   text-transform: uppercase;
   font-size: 0.85rem;
   letter-spacing: 0.1em;
-  color: var(--main);
+  color: var(--main-ink);
   margin: 0 0 0.6rem;
 }
 

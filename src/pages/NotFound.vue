@@ -16,7 +16,7 @@ const behandelingen = computed(() =>
   <section class="not-found py-5">
     <div class="container text-center py-lg-5">
       <p class="not-found-code" aria-hidden="true">404</p>
-      <h1>{{ t('notFound.title') }}</h1>
+      <h1 class="heading-caps">{{ t('notFound.title') }}</h1>
       <p class="mx-auto mb-4 fs-5" style="max-width: 560px;">{{ t('notFound.text') }}</p>
 
       <div class="d-flex flex-wrap justify-content-center gap-3 mb-5">
@@ -45,10 +45,11 @@ const behandelingen = computed(() =>
   font-weight: 900;
   font-size: clamp(5rem, 18vw, 10rem);
   line-height: 1;
-  color: var(--main);
+  color: var(--main-ink);
   margin-bottom: 1rem;
 }
 .not-found-subtitle {
+  text-transform: uppercase;
   font-size: 1.1rem;
   letter-spacing: 1px;
 }
@@ -63,6 +64,6 @@ const behandelingen = computed(() =>
 }
 .not-found-link:hover {
   border-color: var(--main);
-  color: var(--main);
+  color: var(--main-ink);
 }
 </style>

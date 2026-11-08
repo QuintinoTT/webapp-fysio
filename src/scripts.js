@@ -1,24 +1,48 @@
-import { onMounted } from 'vue'
+import { onMounted, onBeforeUnmount, unref } from 'vue'
 
-export function useFlyInAnimation() {
+const SELECTOR = '.anim-fly-left, .anim-fly-right'
+
+/**
+ * Fly-in animation for `.anim-fly-left` / `.anim-fly-right` elements.
+ *
+ * Call it once per page, optionally scoped to a root element (ref or element).
+ * Elements that are already in view on mount stay visible without animating, so the
+ * pre-rendered content is never hidden. Only elements below the fold are hidden and
+ * revealed when they scroll into view.
+ */
+export function useFlyInAnimation(root = null) {
+    let observer = null
+
     onMounted(() => {
-        const observer = new IntersectionObserver(
+        const scope = unref(root) ?? document
+        const elements = scope.querySelectorAll(SELECTOR)
+
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+        if (reduce || !('IntersectionObserver' in window)) return
+
+        observer = new IntersectionObserver(
             (entries) => {
                 entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('is-visible')
-                        observer.unobserve(entry.target)
-                    }
+                    if (!entry.isIntersecting) return
+                    const el = entry.target
+                    // Re-enable the transition before revealing.
+                    requestAnimationFrame(() => el.classList.remove('anim-pending'))
+                    observer.unobserve(el)
                 })
             },
-            {
-                threshold: 0.15,
-                rootMargin: '0px 0px -100px 0px'
-            }
+            { threshold: 0.15, rootMargin: '0px 0px -60px 0px' }
         )
 
-        document.querySelectorAll('.anim-fly-left, .anim-stagger-item, .anim-fly-right').forEach((el) => {
+        const fold = window.innerHeight
+        elements.forEach((el) => {
+            if (el.getBoundingClientRect().top < fold) return
+            el.classList.add('anim-pending')
             observer.observe(el)
-        }, 500)
+        })
+    })
+
+    onBeforeUnmount(() => {
+        observer?.disconnect()
+        observer = null
     })
 }

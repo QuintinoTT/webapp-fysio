@@ -54,7 +54,7 @@ const stats = computed(() => tm("aboutme.stats"))
             </div>
           </div>
           <div class="col-lg-6 offset-lg-1">
-            <h2 class="section-title">{{ t('aboutme.story.title') }}<span style="color: var(--main)">{{ t('aboutme.story.highlight') }}</span></h2>
+            <h2 class="section-title">{{ t('aboutme.story.title') }} <span class="text-main">{{ t('aboutme.story.highlight') }}</span></h2>
             <p class="verhaal-body">
               {{ t('aboutme.story.paragraph1') }}
             </p>
@@ -81,11 +81,13 @@ const stats = computed(() => tm("aboutme.stats"))
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: var(--main);
+  color: var(--main-ink);
   margin-bottom: 1rem;
 }
 
 .overmij-hero-title {
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
   font-size: clamp(2rem, 5vw, 3.2rem);
   font-weight: 800;
   line-height: 1.1;
@@ -126,7 +128,7 @@ const stats = computed(() => tm("aboutme.stats"))
   position: absolute;
   bottom: -1.5rem;
   right: -1rem;
-  background-color: var(--main);
+  background-color: var(--main-deep);
   color: white;
   padding: 1rem 1.4rem;
   z-index: 3;
@@ -167,7 +169,7 @@ const stats = computed(() => tm("aboutme.stats"))
   font-family: 'Montserrat', sans-serif;
   font-size: 2.2rem;
   font-weight: 800;
-  color: var(--main);
+  color: var(--main-ink);
   line-height: 1;
   margin-bottom: 0.3rem;
 }

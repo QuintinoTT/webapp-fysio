@@ -21,7 +21,7 @@ watch(slug, () => { imageError.value = false })
 
 <template>
   <div v-if="exists">
-    <section class="treatment-hero anim-fly-left is-visible">
+    <section class="treatment-hero">
       <div class="container py-5">
         <nav aria-label="breadcrumb">
           <ol class="breadcrumb">
@@ -65,6 +65,10 @@ watch(slug, () => { imageError.value = false })
                   v-if="!imageError"
                   :src="imageSrc"
                   :alt="t(`${slug}.image.alt`)"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
                   class="section-image"
                   @error="imageError = true"
               />
@@ -80,7 +84,7 @@ watch(slug, () => { imageError.value = false })
                 v-for="(item, i) in tm(`${slug}.indications.items`)"
                 :key="i"
             >
-              <i class="bi bi-check2"></i>
+              <i class="bi bi-check2" aria-hidden="true"></i>
               <span>{{ item }}</span>
             </div>
           </div>
@@ -112,7 +116,7 @@ watch(slug, () => { imageError.value = false })
         -- {{ t(`behandelingenOverzicht.detailText.of`) }} --
           </span>
           <a href="tel:0627500183" class="btn btn-brand flex-fill py-3">
-            <i class="bi bi-telephone-fill me-2"></i>
+            <i class="bi bi-telephone-fill me-2" aria-hidden="true"></i>
             {{ t(`behandelingenOverzicht.detailText.bel`) }}
             {{ t(`common.siteData.phone`) }}
           </a>
@@ -146,10 +150,10 @@ watch(slug, () => { imageError.value = false })
   text-decoration: none;
 }
 .treatment-hero .breadcrumb-item a:hover {
-  color: var(--main);
+  color: var(--main-ink);
 }
 .treatment-hero .breadcrumb-item.active {
-  color: var(--main);
+  color: var(--main-ink);
 }
 
 .section-title {
@@ -172,7 +176,7 @@ watch(slug, () => { imageError.value = false })
   font-size: 1.1rem;
 }
 .check-item i {
-  color: var(--main);
+  color: var(--main-ink);
   font-size: 1.5rem;
   margin-right: 1rem;
   flex-shrink: 0;
@@ -227,7 +231,7 @@ watch(slug, () => { imageError.value = false })
 }
 .image-fallback i {
   font-size: 4rem;
-  color: var(--main);
+  color: var(--main-ink);
 }
 
 .approach-callout {

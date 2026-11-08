@@ -12,8 +12,8 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
 <template>
   <section class="container my-5">
     <div class="text-center mb-5">
-      <h1>Praktijk<span class="text-main">informatie</span></h1>
-      <p class="text-muted">Klachtenregeling & Huisregels</p>
+      <h1 class="heading-caps">{{ t('informatie.title') }}<span class="text-main">{{ t('informatie.highlight') }}</span></h1>
+      <p class="text-muted">{{ t('informatie.subtitle') }}</p>
     </div>
 
     <ul class="nav nav-tabs" role="tablist">
@@ -97,14 +97,20 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
   transition: width 0.3s ease;
 }
 
-.nav-link:hover::after {
+@media (hover: hover) {
+  .nav-link:hover::after {
+    width: 100%;
+  }
+}
+.nav-link.active::after {
   width: 100%;
 }
 
 h3 {
+  text-transform: uppercase;
   font-size: 1rem;
   letter-spacing: 0.1em;
-  color: var(--main);
+  color: var(--main-ink);
 }
 
 

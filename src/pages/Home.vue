@@ -1,19 +1,25 @@
 <script>
-import { defineComponent } from "vue";
+import { defineComponent, ref } from "vue";
+import { useFlyInAnimation } from "@/scripts.js";
 import Behandelingen from "@/pages/HomeComponents/Behandelingen.vue";
-import NavBar from "@/pages/GeneralComponents/NavBar.vue";
 import Hero from "@/pages/HomeComponents/Hero.vue";
 import Info from "@/pages/HomeComponents/Info.vue";
 import Tarieven from "@/pages/HomeComponents/Tarieven.vue";
 import FAQ from "@/pages/HomeComponents/FAQ.vue";
 import Zorgverzekeraars from "@/pages/HomeComponents/Zorgverzekeraars.vue";
-import Footer from "@/pages/GeneralComponents/Footer.vue";
 
 export default defineComponent({
-  components: { Zorgverzekeraars, FAQ, Info, Hero, NavBar, Behandelingen, Footer, Tarieven }
+  components: { Zorgverzekeraars, FAQ, Info, Hero, Behandelingen, Tarieven },
+  setup() {
+    // One observer for the whole home page, scoped to its own root.
+    const root = ref(null)
+    useFlyInAnimation(root)
+    return { root }
+  }
 })
 </script>
 <template>
+  <div ref="root">
   <Hero></Hero>
   <behandelingen></behandelingen>
   <Info></Info>
@@ -21,4 +27,5 @@ export default defineComponent({
   <div style="width: 100%; height: 10px; background-color: var(--main);"></div>
   <Tarieven></Tarieven>
   <FAQ></FAQ>
+  </div>
 </template>

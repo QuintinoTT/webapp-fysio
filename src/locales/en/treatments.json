@@ -7,25 +7,25 @@
     {
       "icon": "bi bi-person-arms-up",
       "behandeling": "Manual Therapy",
-      "omschrijving": "Effective treatment for complex joint and spinal complaints. Immediate improvement in mobility and pain reduction.",
+      "omschrijving": "Assessment and treatment of joint and spinal complaints, aimed at more freedom of movement and less pain.",
       "slug": "manuele-therapie"
     },
     {
       "icon": "bi bi-lungs",
       "behandeling": "COPD",
-      "omschrijving": "Effective support for shortness of breath and reduced physical capacity. Through targeted training, we work on fitness, strength, and better functioning in daily life.",
+      "omschrijving": "Support for shortness of breath and reduced physical capacity. Through targeted training, we work on fitness, strength, and better functioning in daily life.",
       "slug": "copd"
     },
     {
       "icon": "bi bi-lightning-charge",
       "behandeling": "Dry Needling",
-      "omschrijving": "Fast and highly effective method for releasing muscle tightness (trigger points) that causes referred pain.",
+      "omschrijving": "Targeted treatment of muscle knots (trigger points) that can cause referred pain, as a complement to physiotherapy.",
       "slug": "dry-needling"
     },
     {
       "icon": "bi bi-heart-pulse",
       "behandeling": "Post-op Rehabilitation",
-      "omschrijving": "Intensive guidance after surgeries such as knee or hip replacement or ACL reconstruction, for maximum results.",
+      "omschrijving": "Intensive guidance after surgeries such as knee or hip replacement or ACL reconstruction, tailored to your recovery.",
       "slug": "post-op-revalidatie"
     },
     {
@@ -37,7 +37,7 @@
     {
       "icon": "bi bi-bandaid",
       "behandeling": "Medical Taping",
-      "omschrijving": "Supports muscles and joints without restricting freedom of movement. Ideal for use during sports competitions.",
+      "omschrijving": "Temporary support for muscles and joints without restricting your freedom of movement, for example during sports.",
       "slug": "medical-taping"
     },
     {
@@ -49,7 +49,7 @@
     {
       "icon": "bi bi-soundwave",
       "behandeling": "Shockwave Therapy",
-      "omschrijving": "Powerful pressure waves for stubborn tendon complaints and muscle pain, such as tennis elbow, heel spurs, and shoulder complaints. Stimulates recovery where other treatments fall short.",
+      "omschrijving": "Pressure waves as a possible complement for persistent tendon complaints, such as tennis elbow, heel spurs, and shoulder complaints.",
       "slug": "shockwave-therapie"
     }
   ]

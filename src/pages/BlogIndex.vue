@@ -8,7 +8,7 @@ const { t } = useI18n()
 <template>
   <section class="py-5">
     <div class="container">
-      <h1 class="mb-3">{{ t('blog.title') }}</h1>
+      <h1 class="mb-3 heading-caps">{{ t('blog.title') }}</h1>
       <p class="mb-5 fs-5" style="max-width: 700px;">{{ t('blog.subtitle') }}</p>
 
       <div class="row g-4">
@@ -17,7 +17,7 @@ const { t } = useI18n()
             <article class="blog-card h-100" lang="nl">
               <h2 class="blog-card-title">{{ post.title }}</h2>
               <p class="mb-3">{{ post.metaDescription }}</p>
-              <span class="read-more">{{ t('blog.readMore') }} <i class="bi bi-arrow-right"></i></span>
+              <span class="read-more">{{ t('blog.readMore') }} <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
             </article>
           </RouterLink>
         </div>
@@ -34,7 +34,7 @@ const { t } = useI18n()
   color: var(--brand-dark);
   position: relative;
   overflow: hidden;
-  transition: transform 0.3s, box-shadow 0.3s;
+  transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
 }
 .blog-card::before {
   content: '';
@@ -46,14 +46,21 @@ const { t } = useI18n()
   transform-origin: bottom;
   transition: transform 0.3s ease;
 }
-.blog-card:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
-.blog-card:hover::before { transform: scaleY(1); }
+@media (hover: hover) {
+  .blog-card:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+  .blog-card:hover::before { transform: scaleY(1); }
+  .blog-card:hover:active { transform: translateY(-5px) scale(0.97); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .blog-card, .blog-card::before { transition: none; }
+  .blog-card:hover, .blog-card:hover:active, .blog-card:active { transform: none; }
+}
 .blog-card-title { font-size: 1.2rem; }
 .read-more {
   font-weight: 700;
   font-size: 0.85rem;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: var(--main);
+  color: var(--main-ink);
 }
 </style>

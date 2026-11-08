@@ -32,7 +32,7 @@ export default defineComponent({
               {{ t("zorgverzekeraars.label") }}
             </span>
 
-            <h2>
+            <h2 class="heading-caps">
               {{ t("zorgverzekeraars.title") }}
             </h2>
 
@@ -85,7 +85,7 @@ export default defineComponent({
 .section-label {
   display: inline-block;
   margin-bottom: 0.8rem;
-  color: var(--main);
+  color: var(--main-ink);
   font-family: "Montserrat", sans-serif;
   font-size: 0.8rem;
   font-weight: 700;
@@ -138,8 +138,12 @@ export default defineComponent({
         );
   }
 
+  /* Never stack light translucent layers: the card is solid on top of the light overlay. */
   .zorgverzekeraars-content {
     max-width: 560px;
+    background: white;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
   }
 }
 

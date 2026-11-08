@@ -18,19 +18,19 @@ const links = computed(() => [
     key: 'whatsapp',
     href: whatsappLink.value,
     icon: 'bi-whatsapp',
-    label: 'WhatsApp Chat',
+    label: t('common.socials.whatsapp'),
   },
   {
     key: 'instagram',
     href: t('common.siteData.instagram'),
     icon: 'bi-instagram',
-    label: 'Follow us Instagram',
+    label: t('common.socials.instagram'),
   },
   {
     key: 'facebook',
     href: t('common.siteData.facebook'),
     icon: 'bi-facebook',
-    label: 'Follow us Facebook',
+    label: t('common.socials.facebook'),
   },
 ])
 
@@ -53,7 +53,7 @@ onBeforeUnmount(() => {
 
 <template>
   <div ref="root" class="social-widget" :class="{ open }">
-    <ul class="social-list" :id="'social-list'">
+    <ul class="social-list" id="social-list" :inert="!open">
       <li
           v-for="(link, i) in links"
           :key="link.key"
@@ -67,7 +67,7 @@ onBeforeUnmount(() => {
             :class="link.key"
             :aria-label="link.label"
         >
-          <i class="bi" :class="link.icon"></i>
+          <i class="bi" :class="link.icon" aria-hidden="true"></i>
         </a>
       </li>
     </ul>
@@ -75,12 +75,12 @@ onBeforeUnmount(() => {
     <button
         type="button"
         class="social-icon social-toggle"
-        aria-label="Social media"
+        :aria-label="open ? t('common.socials.close') : t('common.socials.toggle')"
         aria-controls="social-list"
         :aria-expanded="open"
         @click="open = !open"
     >
-      <i class="bi" :class="open ? 'bi-x-lg' : 'bi-chat-dots-fill'"></i>
+      <i class="bi" :class="open ? 'bi-x-lg' : 'bi-chat-dots-fill'" aria-hidden="true"></i>
     </button>
   </div>
 </template>
@@ -119,19 +119,16 @@ onBeforeUnmount(() => {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
   cursor: pointer;
   text-decoration: none;
-  transition: transform 0.2s ease, background-color 0.2s ease;
+  transition: transform 0.1s ease-out, background-color 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
 }
-.social-icon:hover {
-  transform: scale(1.08);
-  color: white;
+.social-icon:active {
+  transform: scale(0.94);
 }
 
+/* Darker brand fill so the white icon meets 3:1. */
 .social-toggle {
-  background-color: var(--main);
-}
-.social-toggle:hover {
-  background-color: transparent;
-  color: var(--main);
+  background-color: var(--main-deep);
 }
 
 .social-list li {
@@ -152,7 +149,6 @@ onBeforeUnmount(() => {
 }
 
 .whatsapp  { background-color: #25d366; }
-.whatsapp:hover { background-color: #1ebe5b; }
 
 .instagram {
   background: radial-gradient(
@@ -162,7 +158,18 @@ onBeforeUnmount(() => {
 }
 
 .facebook  { background-color: #1877f2; }
-.facebook:hover { background-color: #0a5ecb; }
+
+@media (hover: hover) {
+  .social-icon:hover {
+    transform: scale(1.08);
+    color: white;
+  }
+  .social-icon:active {
+    transform: scale(0.94);
+  }
+  .whatsapp:hover { background-color: #1ebe5b; }
+  .facebook:hover { background-color: #0a5ecb; }
+}
 
 @media (max-width: 576px) {
   .social-widget { bottom: 16px; left: 16px; }
@@ -176,5 +183,7 @@ onBeforeUnmount(() => {
 @media (prefers-reduced-motion: reduce) {
   .social-list li,
   .social-icon { transition: none; }
+  .social-icon:hover,
+  .social-icon:active { transform: none; }
 }
 </style>

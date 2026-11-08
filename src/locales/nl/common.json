@@ -23,11 +23,25 @@
     "contactFooter": {
       "title": "Contactgegevens"
     },
-    "appointment": "Binnen 1 minuut een afspraak geregeld",
+    "appointment": "Meestal binnen 48 uur een afspraak",
     "bottom": {
       "copyright": "© 2026 Performance Fysio Twente. Alle rechten voorbehouden.",
       "privacyLink": "Privacybeleid"
     }
+  },
+
+  "socials": {
+    "toggle": "Open social media en WhatsApp",
+    "close": "Sluit social media",
+    "whatsapp": "Chat via WhatsApp",
+    "instagram": "Volg ons op Instagram",
+    "facebook": "Volg ons op Facebook"
+  },
+
+  "language": {
+    "label": "Taal",
+    "current": "Huidige taal: Nederlands",
+    "switchTo": "Switch to English"
   },
 
   "netwerken": {

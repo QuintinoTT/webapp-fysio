@@ -4,7 +4,6 @@
   "phoneLabel": "phone",
   "phonePlaceholder": "06 12345678",
   "adresLabel": "address",
-
   "form": {
     "firstName": "First Name",
     "firstNamePlaceholder": "First Name",
@@ -18,5 +17,17 @@
     "privacyPolicy": "privacy policy",
     "sending": "Sending...",
     "submit": "Request Appointment →"
+  },
+  "emailLabel": "email",
+  "status": {
+    "success": "Your request has been sent. We usually get back to you within 48 hours.",
+    "error": "Something went wrong while sending. Please try again later or give us a call.",
+    "privacy": "Please agree to the privacy policy to send your request.",
+    "invalid": "Please check the highlighted fields."
+  },
+  "validation": {
+    "required": "This field is required.",
+    "phone": "Enter a valid phone number of 10 to 15 digits, for example 06 12345678.",
+    "email": "Enter a valid email address, for example name{'@'}email.com."
   }
 }

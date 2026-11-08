@@ -8,6 +8,11 @@ import { getPost } from './index.js'
 
 export const SITE_ORIGIN = 'https://www.performancefysiotwente.com'
 const OG_IMAGE = `${SITE_ORIGIN}/og-image.jpg`
+const SITE_NAME = 'Performance Fysiotherapie Twente'
+const OG_IMAGE_ALT = {
+    nl: 'Performance Fysiotherapie Twente, fysiotherapiepraktijk in Enschede',
+    en: 'Performance Fysiotherapie Twente, physiotherapy practice in Enschede'
+}
 const OG_LOCALES = { nl: 'nl_NL', en: 'en_GB' }
 
 export function useRouteSeo() {
@@ -21,7 +26,7 @@ export function useRouteSeo() {
 
     const seo = computed(() => {
         const slug = route.params.slug
-        let title, description, robots = 'index, follow'
+        let title, description, robots = 'index, follow', ogType = 'website', published = null
 
         const postSlug = route.params.postSlug
 
@@ -30,6 +35,8 @@ export function useRouteSeo() {
             if (post) {
                 title = post.metaTitle
                 description = post.metaDescription
+                ogType = 'article'
+                published = post.datePublished ?? null
             } else {
                 title = raw('seo.notFound.title')
                 description = raw('seo.notFound.description')
@@ -64,6 +71,8 @@ export function useRouteSeo() {
             title,
             description,
             robots,
+            ogType,
+            published,
             url,
             indexable,
             schema: indexable
@@ -74,6 +83,7 @@ export function useRouteSeo() {
 
     useHead(() => {
         const s = seo.value
+        const imageAlt = OG_IMAGE_ALT[locale.value] ?? OG_IMAGE_ALT.nl
         return {
             title: s.title,
             htmlAttrs: { lang: locale.value },
@@ -84,7 +94,16 @@ export function useRouteSeo() {
                 { property: 'og:description', content: s.description },
                 { property: 'og:url', content: s.url },
                 { property: 'og:locale', content: OG_LOCALES[locale.value] ?? 'nl_NL' },
-                { property: 'og:image', content: OG_IMAGE }
+                { property: 'og:type', content: s.ogType },
+                { property: 'og:site_name', content: SITE_NAME },
+                { property: 'og:image', content: OG_IMAGE },
+                { property: 'og:image:alt', content: imageAlt },
+                { name: 'twitter:card', content: 'summary_large_image' },
+                { name: 'twitter:title', content: s.title },
+                { name: 'twitter:description', content: s.description },
+                { name: 'twitter:image', content: OG_IMAGE },
+                { name: 'twitter:image:alt', content: imageAlt },
+                ...(s.published ? [{ property: 'article:published_time', content: s.published }] : [])
             ],
             link: s.indexable ? [{ rel: 'canonical', href: s.url }] : [],
             script: s.schema

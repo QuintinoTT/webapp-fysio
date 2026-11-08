@@ -1,22 +1,33 @@
 {
-    "title": "PLAN UW",
-    "highlight": "AFSPRAAK",
-    "phoneLabel": "telefoon",
-    "phonePlaceholder": "06 12345678",
-    "adresLabel": "adres",
-
-    "form": {
-      "firstName": "Voornaam",
-      "firstNamePlaceholder": "Voornaam",
-      "lastName": "Achternaam",
-      "lastNamePlaceholder": "Achternaam",
-      "email": "E-mail",
-      "emailPlaceholder": "naam{'@'}email.nl",
-      "complaint": "Klacht",
-      "complaintPlaceholder": "Beschrijf uw klacht in het kort...",
-      "agree": "Akkoord met",
-      "privacyPolicy": "privacyverklaring",
-      "sending": "Verzenden...",
-      "submit": "Afspraak aanvragen →"
-    }
+  "title": "PLAN UW",
+  "highlight": "AFSPRAAK",
+  "phoneLabel": "telefoon",
+  "phonePlaceholder": "06 12345678",
+  "adresLabel": "adres",
+  "form": {
+    "firstName": "Voornaam",
+    "firstNamePlaceholder": "Voornaam",
+    "lastName": "Achternaam",
+    "lastNamePlaceholder": "Achternaam",
+    "email": "E-mail",
+    "emailPlaceholder": "naam{'@'}email.nl",
+    "complaint": "Klacht",
+    "complaintPlaceholder": "Beschrijf uw klacht in het kort...",
+    "agree": "Akkoord met",
+    "privacyPolicy": "privacyverklaring",
+    "sending": "Verzenden...",
+    "submit": "Afspraak aanvragen →"
+  },
+  "emailLabel": "e-mail",
+  "status": {
+    "success": "Uw aanvraag is verzonden. We nemen meestal binnen 48 uur contact met u op.",
+    "error": "Er is iets misgegaan bij het verzenden. Probeer het later opnieuw of bel ons.",
+    "privacy": "Ga akkoord met de privacyverklaring om uw aanvraag te versturen.",
+    "invalid": "Controleer de gemarkeerde velden."
+  },
+  "validation": {
+    "required": "Dit veld is verplicht.",
+    "phone": "Vul een geldig telefoonnummer in van 10 tot 15 cijfers, bijvoorbeeld 06 12345678.",
+    "email": "Vul een geldig e-mailadres in, bijvoorbeeld naam{'@'}email.nl."
+  }
 }

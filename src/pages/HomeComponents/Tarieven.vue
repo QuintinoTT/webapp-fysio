@@ -24,7 +24,7 @@ function formatTarief(bedrag) {
   <section id="tarieven" class="tarieven-section">
     <div class="container">
       <h2 class="section-title">
-        {{ t('pricing.titlePre') }}<span style="color: var(--main)">{{ t('pricing.titleHighlight') }}</span>
+        {{ t('pricing.titlePre') }} <span class="text-main">{{ t('pricing.titleHighlight') }}</span>
       </h2>
       <div class="tarieven-card mt-4">
         <table class="table tarieven-table">
@@ -66,6 +66,7 @@ function formatTarief(bedrag) {
 
 .tarieven-table thead th {
   background: var(--main);
+  color: var(--brand-dark);
   letter-spacing: .12em;
   text-transform: uppercase;
   padding: 1rem 1.4rem;
@@ -87,13 +88,13 @@ function formatTarief(bedrag) {
 }
 
 .tarieven-table td.tarief-col {
-  color: var(--main);
+  color: var(--main-ink);
+  font-weight: 700;
   white-space: nowrap;
   text-align: right;
 }
+/* Light tint zebra rows: dark text stays readable, no opacity fade. */
 .tarieven-table tbody tr:nth-child(even) td {
-  background: var(--main);
-  color: var(--brand-light);
-  opacity: 80%;
+  background: var(--main-tint);
 }
 </style>

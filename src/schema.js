@@ -108,12 +108,6 @@ export function buildSchema({ t, tm, rt, route, locale, origin, url }) {
                 {
                     '@type': 'ListItem',
                     position: 2,
-                    name: t('behandelingenOverzicht.title'),
-                    item: `${origin}/#behandelingen`
-                },
-                {
-                    '@type': 'ListItem',
-                    position: 3,
                     name: t(`${route.params.slug}.hero.title`),
                     item: url
                 }

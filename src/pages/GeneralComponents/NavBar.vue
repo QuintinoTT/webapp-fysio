@@ -3,14 +3,21 @@ import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { posts } from '@/index.js'
+import LanguageSwitcher from '@/Widgets/LanguageSwitcher.vue'
 const { t, tm } = useI18n()
+
+const RECENT_POSTS = 3
 const route = useRoute()
 
+// Keep the nav short: "Overview" plus the most recent posts.
 const blogPosts = computed(() =>
-    posts.map(post => ({
-      title: post.navTitle ?? post.title,
-      slug: post.slug
-    }))
+    [...posts]
+        .sort((a, b) => String(b.datePublished).localeCompare(String(a.datePublished)))
+        .slice(0, RECENT_POSTS)
+        .map(post => ({
+          title: post.navTitle ?? post.title,
+          slug: post.slug
+        }))
 )
 
 const netwerken = computed(() =>
@@ -30,6 +37,11 @@ const behandelingen = computed(() =>
 )
 
 const menuOpen = ref(false)
+const scrolled = ref(false)
+
+function onScroll() {
+  scrolled.value = window.scrollY > 4
+}
 const activeDropdown = ref(null)
 
 function toggleDropdown(name) {
@@ -62,20 +74,23 @@ watch(() => route.fullPath, () => {
 onMounted(() => {
   document.addEventListener('click', onDocumentClick)
   document.addEventListener('keydown', onKeydown)
+  window.addEventListener('scroll', onScroll, { passive: true })
+  onScroll()
 })
 
 onBeforeUnmount(() => {
+  window.removeEventListener('scroll', onScroll)
   document.removeEventListener('click', onDocumentClick)
   document.removeEventListener('keydown', onKeydown)
 })
 </script>
 
 <template>
-<header class="site-header sticky-top">
+<header class="site-header sticky-top" :class="{ scrolled }">
   <div class="top-bar d-none d-lg-block ">
     <div class="container d-flex justify-content-between align-items-center">
       <div>
-        <RouterLink to="/"><img src="../../assets/img/logoPFT-trimmed.webp" height="60" width="181" alt="logo"></RouterLink>
+        <RouterLink to="/"><img src="../../assets/img/logoPFT-trimmed.webp" height="60" width="181" alt="Logo Performance Fysio Twente"></RouterLink>
 
       </div>
       <div class="d-flex gap-4">
@@ -96,8 +111,10 @@ onBeforeUnmount(() => {
         >
       </RouterLink>
 
+      <LanguageSwitcher class="d-lg-none ms-auto me-2" />
+
       <button
-          class="nav-toggler d-lg-none ms-auto"
+          class="nav-toggler d-lg-none"
           type="button"
           aria-label="Menu"
           aria-controls="main-nav"
@@ -117,7 +134,7 @@ onBeforeUnmount(() => {
                 type="button"
                 class="nav-link nav-dropdown-toggle"
                 aria-haspopup="true"
-                aria-controls="netwerken-dropdown"
+                aria-controls="behandelingen-dropdown"
                 :aria-expanded="activeDropdown === 'behandelingen'"
                 @click="toggleDropdown('behandelingen')"
             >
@@ -126,7 +143,7 @@ onBeforeUnmount(() => {
               <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'behandelingen' }"></i>
             </button>
 
-            <ul class="nav-dropdown-menu" :class="{ show: activeDropdown === 'behandelingen' }">
+            <ul id="behandelingen-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'behandelingen' }">
               <li v-for="item in behandelingen" :key="item.behandeling">
                 <RouterLink class="nav-dropdown-item"
                     :to="`/behandelingen/${item.slug}`">
@@ -152,7 +169,7 @@ onBeforeUnmount(() => {
               <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'netwerken' }"></i>
             </button>
 
-            <ul class="nav-dropdown-menu" :class="{ show: activeDropdown === 'netwerken' }">
+            <ul id="netwerken-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'netwerken' }">
               <li v-for="item in netwerken" :key="item.link">
                 <a
                     class="nav-dropdown-item"
@@ -179,7 +196,7 @@ onBeforeUnmount(() => {
               <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'blog' }"></i>
             </button>
 
-            <ul class="nav-dropdown-menu" :class="{ show: activeDropdown === 'blog' }">
+            <ul id="blog-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'blog' }">
               <li>
                 <RouterLink class="nav-dropdown-item" to="/blog">
                   {{ t('blog.navbar') }}
@@ -197,8 +214,9 @@ onBeforeUnmount(() => {
           </li>
         </ul>
         <div class="nav-actions ms-lg-auto">
+          <LanguageSwitcher class="d-none d-lg-inline-flex nav-lang" />
           <a
-              class="btn btn-brand"
+              class="btn btn-outline-brand"
               href="https://www.google.com/maps/dir/?api=1&destination=Performance+Fysiotherapie+Twente,+Enschede&travelmode=driving"
               target="_blank"
               rel="noopener noreferrer"
@@ -215,14 +233,35 @@ onBeforeUnmount(() => {
 </header>
 </template>
 
+
 <style scoped>
+/* Translucent material: content blurs underneath; the shadow only appears once content scrolls under it. */
+.site-header {
+  background-color: rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0);
+  transition: box-shadow 0.2s ease-out;
+}
+.site-header.scrolled {
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06), 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .site-header { background-color: var(--brand-light); }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .site-header {
+    background-color: var(--brand-light);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
 .top-bar {
-  background-color: var(--brand-light);
   color: var(--brand-dark);
   padding: 0.5rem 0;
-  position: relative;
-  z-index: 1040;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 .topbar-link {
@@ -232,13 +271,10 @@ onBeforeUnmount(() => {
   text-decoration: none;
   transition: color 0.2s;
 }
-.topbar-link:hover {
-  color: var(--main);
-}
-.navbar {
-  background-color: var(--brand-light);
-  padding: 1rem 0;
 
+.navbar {
+  background-color: transparent;
+  padding: 1rem 0;
 }
 
 .nav-link {
@@ -248,6 +284,7 @@ onBeforeUnmount(() => {
   font-size: 0.9rem;
   margin: 0 0.5rem;
   position: relative;
+  white-space: nowrap;
 }
 
 .nav-link::after {
@@ -258,39 +295,65 @@ onBeforeUnmount(() => {
   background-color: var(--main);
   transition: width 0.3s ease;
 }
-.nav-link:hover::after {
-  width: 100%;
+
+@media (hover: hover) {
+  .topbar-link:hover {
+    color: var(--main-ink);
+  }
+  .nav-link:hover::after {
+    width: 100%;
+  }
+  .nav-dropdown-item:hover {
+    color: var(--main-ink);
+    background-color: #faf9f7;
+  }
 }
 
 .nav-toggler {
   background: transparent;
   border: 1px solid var(--main);
-  color: var(--main);
+  color: var(--main-ink);
   font-size: 1.6rem;
   line-height: 1;
   padding: 0.3rem 0.6rem;
   border-radius: 0;
   cursor: pointer;
+  transition: transform 0.1s ease-out;
+}
+.nav-toggler:active {
+  transform: scale(0.94);
 }
 
+/* Mobile menu: same short fade + 4px slide on open and on close. */
 .nav-menu {
   display: none;
   flex-basis: 100%;
   width: 100%;
   padding-top: 1rem;
+  opacity: 0;
+  transform: translateY(-4px);
+  transform-origin: top right;
+  transition:
+      opacity 0.15s ease-out,
+      transform 0.15s ease-out,
+      display 0.15s allow-discrete;
 }
 .nav-menu.open {
   display: block;
+  opacity: 1;
+  transform: none;
 }
+@starting-style {
+  .nav-menu.open {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
 .nav-menu .nav-link {
   margin: 0;
   padding: 0.75rem 0;
   display: inline-block;
-}
-.nav-menu .nav-cta {
-  display: block;
-  text-align: center;
-  margin-top: 0.5rem;
 }
 
 @media (min-width: 992px) {
@@ -301,10 +364,39 @@ onBeforeUnmount(() => {
     flex-grow: 1;
     align-items: center;
     padding-top: 0;
+    opacity: 1;
+    transform: none;
+    transition: none;
   }
   .nav-menu .nav-link {
-    margin: 0 0.5rem;
+    margin: 0 0.4rem;
     padding: 0.5rem 0;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1399.98px) {
+  .nav-menu .nav-link {
+    margin: 0 0.3rem;
+  }
+  .nav-actions .btn {
+    padding: 0.7rem 1.1rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .nav-menu .nav-link {
+    margin: 0 0.2rem;
+    font-size: 0.82rem;
+  }
+  .nav-actions {
+    gap: 0.5rem;
+    margin-left: 0.5rem;
+  }
+  .nav-actions .btn {
+    padding: 0.6rem 0.75rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
   }
 }
 
@@ -313,6 +405,10 @@ onBeforeUnmount(() => {
   grid-auto-flow: row;
   gap: 0.5rem;
   margin-top: 0.5rem;
+}
+
+.nav-lang {
+  align-self: center;
 }
 
 .nav-actions .btn {
@@ -324,7 +420,7 @@ onBeforeUnmount(() => {
 @media (min-width: 992px) {
   .nav-actions {
     grid-auto-flow: column;
-    grid-auto-columns: 1fr;
+    grid-auto-columns: auto;
     gap: 0.75rem;
     margin-top: 0;
     margin-left: 1rem;
@@ -345,12 +441,13 @@ onBeforeUnmount(() => {
   font-size: 0.7rem;
   margin-left: 0.25rem;
   display: inline-block;
-  transition: transform 0.2s ease;
+  transition: transform 0.15s ease-out;
 }
 .nav-chevron.open {
   transform: rotate(180deg);
 }
 
+/* Dropdowns grow from their trigger: 150ms fade + 4px slide, same motion on close. */
 .nav-dropdown-menu {
   display: none;
   position: absolute;
@@ -364,9 +461,24 @@ onBeforeUnmount(() => {
   border-top: 3px solid var(--main);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
   z-index: 1030;
+  opacity: 0;
+  transform: translateY(-4px);
+  transform-origin: top left;
+  transition:
+      opacity 0.15s ease-out,
+      transform 0.15s ease-out,
+      display 0.15s allow-discrete;
 }
 .nav-dropdown-menu.show {
   display: block;
+  opacity: 1;
+  transform: none;
+}
+@starting-style {
+  .nav-dropdown-menu.show {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
 }
 
 .nav-dropdown-item {
@@ -379,12 +491,11 @@ onBeforeUnmount(() => {
   text-decoration: none;
   transition: color 0.2s, background-color 0.2s;
 }
-.nav-dropdown-item:hover {
-  color: var(--main);
-  background-color: #faf9f7;
+.nav-dropdown-item:active {
+  background-color: var(--main-tint);
 }
 
-@media (max-width: 992px) {
+@media (max-width: 991.98px) {
   .nav-dropdown-menu {
     position: static;
     box-shadow: none;
@@ -396,5 +507,23 @@ onBeforeUnmount(() => {
   display: block;
   height: 44px;
   width: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .nav-menu,
+  .nav-dropdown-menu,
+  .nav-chevron,
+  .nav-toggler,
+  .nav-link::after {
+    transition: none;
+  }
+  .nav-menu,
+  .nav-dropdown-menu {
+    transform: none;
+  }
+  .nav-toggler:active {
+    transform: none;
+  }
 }
 </style>

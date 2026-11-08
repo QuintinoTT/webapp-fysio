@@ -1,9 +1,5 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
-import { useFlyInAnimation } from "@/scripts.js"
-
-useFlyInAnimation()
-
 const { t, tm } = useI18n()
 </script>
 
@@ -20,7 +16,7 @@ const { t, tm } = useI18n()
           </p>
 
           <div v-for="(text, i) in tm('home.info.items')" :key="i" class="check-item anim-fly-right" :style="{ '--delay': `${i * 0.25}s` }">
-            <i class="bi bi-check2-square"></i>
+            <i class="bi bi-check2-square" aria-hidden="true"></i>
             <span>{{ text }}</span>
           </div>
           <RouterLink to="/contact" class="btn btn-brand mt-4">{{ t('home.info.cta') }}</RouterLink>
@@ -94,7 +90,7 @@ const { t, tm } = useI18n()
 }
 
 .check-item i {
-  color: var(--main);
+  color: var(--main-ink);
   font-size: 1.5rem;
   margin-right: 1rem;
 }

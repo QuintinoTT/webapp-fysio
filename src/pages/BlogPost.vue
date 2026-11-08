@@ -85,8 +85,8 @@ const date = computed(() =>
 .blog-hero h1 { color: white; }
 .blog-hero .breadcrumb { --bs-breadcrumb-divider-color: #64748b; margin-bottom: 1.5rem; }
 .blog-hero .breadcrumb-item a { color: #cbd5e1; text-decoration: none; }
-.blog-hero .breadcrumb-item a:hover { color: var(--main); }
-.blog-hero .breadcrumb-item.active { color: var(--main); }
+.blog-hero .breadcrumb-item a:hover { color: var(--main-ink); }
+.blog-hero .breadcrumb-item.active { color: var(--main-ink); }
 .blog-date { color: #94a3b8; font-size: 0.85rem; margin: 1rem 0 0; }
 
 .blog-h2 { font-size: 1.6rem; }
@@ -101,7 +101,7 @@ const date = computed(() =>
   background-color: #faf9f7;
 }
 .blog-callout a { color: var(--brand-dark); font-weight: 700; text-decoration: none; }
-.blog-callout a:hover { color: var(--main); }
+.blog-callout a:hover { color: var(--main-ink); }
 
 .blog-cta { background-color: #f8f8f7; }
 
@@ -114,5 +114,5 @@ const date = computed(() =>
   font-size: 0.9rem;
   transition: border-color 0.2s, color 0.2s;
 }
-.blog-link:hover { border-color: var(--main); color: var(--main); }
+.blog-link:hover { border-color: var(--main); color: var(--main-ink); }
 </style>

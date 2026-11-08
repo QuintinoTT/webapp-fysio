@@ -44,8 +44,7 @@ const { t } = useI18n()
 
             <RouterLink
                 to="#behandelingen"
-                class="btn btn-outline-brand"
-                style="border-color: white; color: white;"
+                class="btn btn-outline-brand btn-outline-light-brand"
             >
               {{ t('home.hero.ctaSecondary') }}
             </RouterLink>
@@ -107,16 +106,17 @@ const { t } = useI18n()
   z-index: 3;
 }
 
+/* The eyebrow is the real <h1> for SEO, but visually a small label above the display title. */
 .hero-section .hero-eyebrow {
   display: block;
   font-family: 'Montserrat', sans-serif;
-  font-size: 2rem;
+  font-size: clamp(0.95rem, 1.6vw, 1.15rem);
   font-weight: 700;
-  letter-spacing: 2px;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   line-height: 1.3;
   margin-bottom: 1.25rem;
-  color: var(--main);
+  color: var(--main-ink);
 }
 
 .hero-section .hero-title {
@@ -125,6 +125,7 @@ const { t } = useI18n()
   font-size: clamp(3rem, 6vw, 4.5rem);
   font-weight: 900;
   line-height: 0.9;
+  letter-spacing: -0.02em;
   text-transform: uppercase;
   margin-bottom: 1.5rem;
 }
@@ -134,7 +135,23 @@ const { t } = useI18n()
   font-size: 1.1rem;
   max-width: 500px;
   margin-bottom: 2rem;
-  font-weight: 300;
+  font-weight: 400;
+}
+
+.hero-section .btn-outline-light-brand {
+  border-color: white;
+  color: white;
+}
+.hero-section .btn-outline-light-brand:active {
+  background-color: white;
+  color: var(--brand-dark);
+}
+@media (hover: hover) {
+  .hero-section .btn-outline-light-brand:hover {
+    background-color: white;
+    border-color: white;
+    color: var(--brand-dark);
+  }
 }
 
 @media (max-width: 992px) {
@@ -146,14 +163,6 @@ const { t } = useI18n()
 @media (max-width: 576px) {
   .hero-section {
     min-height: 75vh;
-  }
-
-  .hero-section .hero-eyebrow {
-    font-size: 1.75rem;
-  }
-
-  .hero-section .hero-title {
-    font-size: 1.5rem;
   }
 }
 </style>

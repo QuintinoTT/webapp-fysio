@@ -7,25 +7,25 @@
         {
           "icon": "bi bi-person-arms-up",
           "behandeling": "Manuele Therapie",
-          "omschrijving": "Effectieve behandeling voor complexe gewricht- en wervelkolomklachten. Direct meer bewegingsvrijheid en minder pijn.",
+          "omschrijving": "Onderzoek en behandeling van gewrichts- en wervelkolomklachten, gericht op meer bewegingsvrijheid en minder pijn.",
           "slug": "manuele-therapie"
         },
         {
           "icon": "bi bi-lungs",
           "behandeling": "COPD",
-          "omschrijving": "Effectieve begeleiding bij kortademigheid en verminderde belastbaarheid. Met gerichte training werken we aan conditie, kracht en beter functioneren in het dagelijks leven.",
+          "omschrijving": "Begeleiding bij kortademigheid en verminderde belastbaarheid. Met gerichte training werken we aan conditie, kracht en beter functioneren in het dagelijks leven.",
           "slug": "copd"
         },
         {
           "icon": "bi bi-lightning-charge",
           "behandeling": "Dry Needling",
-          "omschrijving": "Snelle en uiterst effectieve methode voor het uitschakelen van spierverhardingen (trigger points) die pijn uitstralen.",
+          "omschrijving": "Gerichte behandeling van spierverhardingen (triggerpoints) die pijn kunnen uitstralen, als aanvulling op fysiotherapie.",
           "slug": "dry-needling"
         },
         {
           "icon": "bi bi-heart-pulse",
           "behandeling": "Post-op Revalidatie",
-          "omschrijving": "Intensieve begeleiding na operaties zoals een nieuwe knie, heup of kruisbandreconstructie voor maximaal resultaat.",
+          "omschrijving": "Intensieve begeleiding na operaties zoals een nieuwe knie, heup of kruisbandreconstructie, afgestemd op jouw herstel.",
           "slug": "post-op-revalidatie"
         },
         {
@@ -37,7 +37,7 @@
         {
           "icon": "bi bi-bandaid",
           "behandeling": "Medical Taping",
-          "omschrijving": "Ondersteuning van spieren en gewrichten zonder bewegingsvrijheid te beperken. Ideaal tijdens sportwedstrijden.",
+          "omschrijving": "Tijdelijke ondersteuning van spieren en gewrichten zonder je bewegingsvrijheid te beperken, bijvoorbeeld tijdens het sporten.",
           "slug": "medical-taping"
         },
         {
@@ -49,7 +49,7 @@
         {
           "icon": "bi bi-soundwave",
           "behandeling": "Shockwave Therapie",
-          "omschrijving": "Krachtige drukgolven voor hardnekkige peesklachten en spierpijn, zoals tennisarm, hielspoor en schouderklachten. Stimuleert het herstel waar andere behandelingen stoppen.",
+          "omschrijving": "Drukgolven als mogelijke aanvulling bij langdurige peesklachten, zoals tennisarm, hielspoor en schouderklachten.",
           "slug": "shockwave-therapie"
         }
     ]

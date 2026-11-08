@@ -1,133 +1,93 @@
 <script setup>
+import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 
-const { locale } = useI18n()
+const { locale, t } = useI18n()
 
-function toggleLocale() {
-  const next = locale.value === 'nl' ? 'en' : 'nl'
-  locale.value = next
-  localStorage.setItem('locale', next)
+const languages = [
+  { code: 'nl', label: 'NL' },
+  { code: 'en', label: 'EN' },
+]
+
+const target = computed(() => (locale.value === 'nl' ? 'en' : 'nl'))
+
+function setLocale(code) {
+  if (code === locale.value) return
+  locale.value = code
+  try {
+    localStorage.setItem('locale', code)
+  } catch { /* storage unavailable */ }
 }
 </script>
 
 <template>
-  <div class="lang-switcher">
-    <button
-        class="btn glass-btn"
-        type="button"
-        @click="toggleLocale"
-    >
-      <span class="flag-icon">
-        <span :class="['fi', locale === 'nl' ? 'fi-nl' : 'fi-gb']"></span>
-          {{ locale === 'nl' ? 'NL' : 'EN' }}
-      </span>
-    </button>
+  <!-- Shows both languages; the current one is marked, the other is the switch target. -->
+  <div class="lang-switch" role="group" :aria-label="t('common.language.label')">
+    <template v-for="(lang, i) in languages" :key="lang.code">
+      <span v-if="i > 0" class="lang-sep" aria-hidden="true">|</span>
+      <button
+          type="button"
+          class="lang-option"
+          :class="{ active: locale === lang.code }"
+          :lang="lang.code"
+          :aria-pressed="locale === lang.code"
+          :aria-label="lang.code === target ? t('common.language.switchTo') : t('common.language.current')"
+          @click="setLocale(lang.code)"
+      >
+        {{ lang.label }}
+      </button>
+    </template>
   </div>
 </template>
 
 <style scoped>
-.lang-switcher {
-  position: fixed;
-  bottom: 1.5rem;
-  right: 1.5rem;
-  z-index: 1050;
-}
-
-.glass-btn {
-  position: relative;
-  color: #1a1a1a;
-  background: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  border-radius: 999px;
-  padding: 0.55rem 1.1rem;
-  font-weight: 500;
-  min-width: 4.5rem;
-  box-shadow:
-      0 4px 16px rgba(0, 0, 0, 0.12),
-      inset 0 1px 1px rgba(255, 255, 255, 0.6),
-      inset 0 -1px 1px rgba(0, 0, 0, 0.05);
-  transition: box-shadow 0.25s ease, transform 0.25s ease;
-  cursor: pointer;
-  isolation: isolate;
-}
-
-.glass-btn::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background: linear-gradient(
-      135deg,
-      rgba(255, 255, 255, 0.55) 0%,
-      rgba(255, 255, 255, 0.25) 100%
-  );
-  backdrop-filter: blur(16px) saturate(180%);
-  -webkit-backdrop-filter: blur(16px) saturate(180%);
-  z-index: -2;
-}
-
-.glass-btn::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background: radial-gradient(
-      circle at 30% 30%,
-      rgba(255, 255, 255, 0.5),
-      transparent 60%
-  );
-  opacity: 0.6;
-  transition: opacity 0.3s ease;
-  z-index: -1;
-}
-
-.glass-btn:hover {
-  box-shadow:
-      0 6px 20px rgba(0, 0, 0, 0.15),
-      inset 0 1px 1px rgba(255, 255, 255, 0.7),
-      inset 0 -1px 1px rgba(0, 0, 0, 0.05);
-  transform: translateY(-1px);
-}
-
-.glass-btn:hover::before {
-  background: linear-gradient(
-      135deg,
-      rgba(255, 255, 255, 0.65) 0%,
-      rgba(255, 255, 255, 0.3) 100%
-  );
-}
-
-.glass-btn:hover::after {
-  opacity: 0.9;
-}
-
-.glass-btn:active {
-  transform: translateY(0) scale(0.97);
-}
-
-.flag-icon {
+.lang-switch {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 0.15rem;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
 }
 
-.fi {
-  display: inline-block;
-  width: 1.333333em;
-  height: 1em;
-  line-height: 1em;
-  background-size: contain;
-  background-position: 50%;
-  background-repeat: no-repeat;
-  border-radius: 2px;
-  overflow: hidden;
+.lang-option {
+  background: transparent;
+  border: 0;
+  padding: 0.35rem 0.4rem;
+  min-width: 2.25rem;
+  min-height: 2.25rem;
+  color: #64748b;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  transition: color 0.15s, transform 0.1s ease-out;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.fi-nl {
-  background-image: url('@/assets/nl.svg');
+.lang-option.active {
+  color: var(--brand-dark);
+  text-decoration: underline;
+  text-decoration-color: var(--main);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  cursor: default;
 }
 
-.fi-gb {
-  background-image: url('@/assets/gb.svg');
+.lang-option:not(.active):active {
+  transform: scale(0.94);
+}
+
+@media (hover: hover) {
+  .lang-option:not(.active):hover {
+    color: var(--main-ink);
+  }
+}
+
+.lang-sep {
+  color: #cbd5e1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lang-option { transition: none; }
+  .lang-option:not(.active):active { transform: none; }
 }
 </style>

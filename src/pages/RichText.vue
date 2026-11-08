@@ -33,5 +33,5 @@ const parts = computed(() =>
   text-underline-offset: 3px;
   transition: color 0.2s;
 }
-.rich-link:hover { color: var(--main); }
+.rich-link:hover { color: var(--main-ink); }
 </style>

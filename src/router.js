@@ -15,53 +15,14 @@ export const routes = [
     { path: '/:pathMatch(.*)*', component: NotFound }
 ]
 
-
-
-function smoothScrollTo(element, offset = 80, duration = 800) {
-    const targetY = element.getBoundingClientRect().top + window.scrollY - offset
-    const startY = window.scrollY
-    const distance = targetY - startY
-    let startTime = null
-
-    function step(timestamp) {
-        if (!startTime) startTime = timestamp
-        const elapsed = timestamp - startTime
-        const progress = Math.min(elapsed / duration, 1)
-
-        const ease = progress < 0.5
-            ? 2 * progress * progress
-            : 1 - Math.pow(-2 * progress + 2, 2) / 2
-
-        window.scrollTo(0, startY + distance * ease)
-
-        if (progress < 1) requestAnimationFrame(step)
-    }
-
-    requestAnimationFrame(step)
-}
-
-export function scrollBehavior(to, from) {
-    if (to.path !== from.path) {
-        window.scrollTo({ top: 0, behavior: 'smooth' })
-
-        if (to.hash) {
-            return new Promise(resolve => {
-                setTimeout(() => {
-                    const el = document.querySelector(to.hash)
-                    if (el) smoothScrollTo(el, 80, 800)
-                    resolve(false)
-                }, 100)
-            })
-        }
-
-        return { top: 0, behavior: 'smooth' }
-    }
-
+export function scrollBehavior(to, from, saved) {
+    if (saved) return saved
+    const reduce = typeof window !== 'undefined'
+        && window.matchMedia('(prefers-reduced-motion: reduce)').matches
     if (to.hash) {
-        const el = document.querySelector(to.hash)
-        if (el) smoothScrollTo(el, 80, 800)
-        return false
+        const header = typeof document !== 'undefined' && document.querySelector('.site-header')
+        const top = header ? header.offsetHeight + 16 : 80
+        return { el: to.hash, top, behavior: reduce ? 'auto' : 'smooth' }
     }
-
-    return { top: 0, behavior: 'smooth' }
+    return { top: 0 }
 }

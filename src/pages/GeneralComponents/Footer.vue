@@ -17,7 +17,7 @@ const openingstijden = computed(() =>
     <div class="container">
       <div class="row gy-4">
         <div class="col-lg-4">
-          <h2>{{ t('common.footer.pages.title') }}</h2>
+          <h2 class="heading-caps">{{ t('common.footer.pages.title') }}</h2>
           <RouterLink class="footer-link" to="/">Home</RouterLink>
           <RouterLink class="footer-link" to="/#behandelingen">
             {{ t('common.navbar.links.behandelingen') }}
@@ -34,7 +34,7 @@ const openingstijden = computed(() =>
         </div>
 
         <div class="col-lg-4">
-          <h2>{{ t('common.openingstijden.title') }}</h2>
+          <h2 class="heading-caps">{{ t('common.openingstijden.title') }}</h2>
           <div v-for="(tijd, i) in openingstijden" :key="i">
             <p class="footer-link">
               {{ tijd.dag }}: {{ tijd.openingstijd }}
@@ -43,22 +43,22 @@ const openingstijden = computed(() =>
         </div>
 
         <div class="col-lg-4">
-          <h2>{{ t('common.footer.contactFooter.title') }}</h2>
+          <h2 class="heading-caps">{{ t('common.footer.contactFooter.title') }}</h2>
           <p class="mb-2">
-            <i class="bi bi-clock-history text-main me-2"></i>
+            <i class="bi bi-clock-history text-main me-2" aria-hidden="true"></i>
             {{ t('common.footer.appointment') }}
           </p>
           <p class="mb-2">
-            <i class="bi bi-geo-alt-fill text-main me-2"></i>
-            Rigtersbleek-Aalten 35, 7521 RA Enschede
+            <i class="bi bi-geo-alt-fill text-main me-2" aria-hidden="true"></i>
+            {{ t('common.siteData.address.street') }}, {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}
           </p>
           <p class="mb-2">
-            <i class="bi bi-telephone-fill text-main me-2"></i>
-            06 27500183
+            <i class="bi bi-telephone-fill text-main me-2" aria-hidden="true"></i>
+            <a class="footer-inline-link" href="tel:0627500183">{{ t('common.siteData.phone') }}</a>
           </p>
           <p class="mb-2">
-            <i class="bi bi-envelope-fill text-main me-2"></i>
-            info@performancefysiotwente.com
+            <i class="bi bi-envelope-fill text-main me-2" aria-hidden="true"></i>
+            <a class="footer-inline-link" href="mailto:info@performancefysiotwente.com">{{ t('common.siteData.email') }}</a>
           </p>
         </div>
       </div>
@@ -105,6 +105,19 @@ footer h2 {
   transition: color 0.2s;
 }
 
+.footer-inline-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (hover: hover) {
+  a.footer-link:hover,
+  .footer-inline-link:hover,
+  .footer-bottom-right a:hover {
+    color: white;
+  }
+}
+
 .footer-bottom-row {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -135,6 +148,11 @@ footer h2 {
 @media (max-width: 767px) {
   footer {
     padding: 3rem 1.5rem 0;
+  }
+
+  /* Leave room so the floating socials button never covers the last footer links. */
+  footer {
+    padding-bottom: 5rem;
   }
 
   .footer-bottom-row {

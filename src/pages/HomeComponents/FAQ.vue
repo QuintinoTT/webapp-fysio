@@ -58,7 +58,7 @@ export default defineComponent({
               >
                 <span>{{ item.question }}</span>
 
-                <span class="faq-icon">
+                <span class="faq-icon" aria-hidden="true">
                   <i
                       class="bi"
                       :class="
@@ -74,9 +74,13 @@ export default defineComponent({
                   :id="`faq-answer-${index}`"
                   class="faq-answer"
                   :class="{ open: activeIndex === index }"
+                  role="region"
+                  :aria-label="item.question"
+                  :inert="activeIndex !== index"
               >
+                <!-- The collapsing element has no padding, so opening doesn't snap. -->
                 <div class="faq-answer-inner">
-                  {{ item.answer }}
+                  <div class="faq-answer-text">{{ item.answer }}</div>
                 </div>
               </div>
             </div>
@@ -127,13 +131,26 @@ export default defineComponent({
   font-size: 1rem;
   font-weight: 600;
   text-align: left;
-  transition: color 0.25s ease, background-color 0.25s ease;
+  transition: color 0.2s ease, background-color 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.faq-question:hover,
 .faq-question.open {
-  color: var(--main);
+  color: var(--main-ink);
   background-color: #fcfcfb;
+}
+.faq-question:active {
+  background-color: var(--main-tint);
+}
+@media (hover: hover) {
+  .faq-question:hover {
+    color: var(--main-ink);
+    background-color: #fcfcfb;
+  }
+}
+.faq-question:focus-visible {
+  outline: 3px solid var(--main-ink);
+  outline-offset: -3px;
 }
 
 .faq-icon {
@@ -145,14 +162,14 @@ export default defineComponent({
   height: 32px;
   margin-left: 1rem;
   border: 1px solid var(--main);
-  color: var(--main);
+  color: var(--main-ink);
   font-size: 1.1rem;
-  transition: all 0.25s ease;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .faq-question.open .faq-icon {
   background-color: var(--main);
-  color: white;
+  color: var(--brand-dark);
 }
 
 .faq-answer {
@@ -168,13 +185,12 @@ export default defineComponent({
 .faq-answer-inner {
   min-height: 0;
   overflow: hidden;
-  padding: 0 1.5rem;
-  color: #64748b;
-  line-height: 1.8;
 }
 
-.faq-answer.open .faq-answer-inner {
-  padding-bottom: 1.5rem;
+.faq-answer-text {
+  padding: 0 1.5rem 1.5rem;
+  color: #64748b;
+  line-height: 1.8;
 }
 
 @media (max-width: 767.98px) {
@@ -187,9 +203,15 @@ export default defineComponent({
     font-size: 0.95rem;
   }
 
-  .faq-answer-inner {
+  .faq-answer-text {
     padding-left: 1.2rem;
     padding-right: 1.2rem;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-answer,
+  .faq-question,
+  .faq-icon { transition: none; }
 }
 </style>

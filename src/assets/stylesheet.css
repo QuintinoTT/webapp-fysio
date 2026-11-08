@@ -1,8 +1,40 @@
 :root {
+    /* Brand fill / accent colour. Too light for text on white (~2.3:1). */
     --main: rgb(190, 166, 142);
+    /* Brand text colour: ~4.7:1 on white. Reset to --main on dark surfaces below. */
+    --main-ink: #8a6f54;
+    /* Fixed dark brand fill (white text on it passes AA), used for hover / pressed fills. */
+    --main-deep: #8a6f54;
+    /* Light brand tint for zebra rows and soft backgrounds. */
+    --main-tint: #f5f0ea;
     --brand-dark: rgba(0, 0, 0, 0.9);
     --brand-light: white;
+    --line: #e2e8f0;
+    --success: #1e6b3a;
+    --success-bg: #ecf7ef;
+    --danger: #a12a2a;
+    --danger-bg: #fbeeee;
+    --focus-ring: 0 0 0 3px rgba(138, 111, 84, 0.45);
     --delay: 0.25s;
+}
+
+/* On dark surfaces the light brand tone has the better contrast. */
+.hero-section,
+.dark-info-section,
+.treatment-hero,
+.blog-hero,
+.stat-bar,
+.verhaal-quote-block,
+footer {
+    --main-ink: var(--main);
+}
+
+/* Native hash jumps (first page load) also clear the sticky header. */
+html {
+    scroll-padding-top: 92px;
+}
+@media (min-width: 992px) {
+    html { scroll-padding-top: 176px; }
 }
 
 body {
@@ -15,19 +47,27 @@ h1, h2, h3, h4, h5, h6 {
     font-family: 'Montserrat', sans-serif;
     font-weight: 700;
     color: var(--brand-dark);
+}
+
+/* Uppercase only for short labels and section titles, with slight positive tracking. */
+.heading-caps,
+.section-title,
+.section-h {
     text-transform: uppercase;
+    letter-spacing: 0.02em;
 }
 
 .text-main {
-    color: var(--main) !important;
+    color: var(--main-ink) !important;
 }
 .bg-main {
     background-color: var(--main) !important;
 }
 
-.btn-brand {
-    background-color: var(--main);
-    color: white;
+/* ---------- Buttons ---------- */
+
+.btn-brand,
+.btn-outline-brand {
     font-family: 'Montserrat', sans-serif;
     font-weight: 700;
     text-transform: uppercase;
@@ -35,49 +75,104 @@ h1, h2, h3, h4, h5, h6 {
     padding: 0.8rem 2rem;
     border-radius: 0;
     border: 2px solid var(--main);
-    transition: all 0.3s ease;
+    transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.1s ease-out;
+    -webkit-tap-highlight-color: transparent;
 }
 
-.btn-brand:hover {
-    background-color: transparent;
-    color: var(--main);
+/* Dark text on the light brand fill keeps the label readable (~8:1). */
+.btn-brand {
+    background-color: var(--main);
+    color: var(--brand-dark);
 }
 
 .btn-outline-brand {
     background-color: transparent;
-    color: var(--main);
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    padding: 0.8rem 2rem;
-    border-radius: 0;
-    border: 2px solid var(--main);
-    transition: all 0.3s ease;
+    color: var(--main-ink);
 }
 
-.btn-outline-brand:hover {
-    background-color: var(--main);
+/* Respond on press, not on release. */
+.btn-brand:active,
+.btn-outline-brand:active,
+.service-card:active,
+.blog-card:active {
+    transform: scale(0.97);
+}
+
+.btn-brand:active {
+    background-color: var(--main-deep);
+    border-color: var(--main-deep);
     color: white;
 }
 
+.btn-outline-brand:active {
+    background-color: var(--main);
+    color: var(--brand-dark);
+}
+
+/* Hover styles only where a real pointer can hover, so they don't stick after a tap on iOS. */
+@media (hover: hover) {
+    .btn-brand:hover {
+        background-color: var(--main-deep);
+        border-color: var(--main-deep);
+        color: white;
+    }
+
+    .btn-outline-brand:hover {
+        background-color: var(--main);
+        color: var(--brand-dark);
+    }
+}
+
+/* ---------- Focus ---------- */
+
+:focus-visible {
+    outline: 3px solid var(--main-ink);
+    outline-offset: 2px;
+}
+
+.btn:focus-visible,
+.btn-brand:focus-visible,
+.btn-outline-brand:focus-visible {
+    outline: 3px solid var(--main-ink);
+    outline-offset: 2px;
+    box-shadow: none;
+}
+
+/* ---------- Fly-in motion ----------
+   Content is visible by default (also in the pre-rendered HTML and without JS).
+   useFlyInAnimation() only adds .anim-pending to elements that are still below the fold. */
+
 .anim-fly-left,
 .anim-fly-right {
-    opacity: 0;
-    transition: opacity 1.6s ease var(--delay, 0s),
-    transform 1.6s ease var(--delay, 0s);
+    transition: opacity 0.5s ease-out var(--delay, 0s),
+    transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) var(--delay, 0s);
 }
 
-.anim-fly-left  { transform: translateX(0px); }
-.anim-fly-right { transform: translateX(0px); }
+.anim-fly-left.anim-pending,
+.anim-fly-right.anim-pending {
+    opacity: 0;
+    transition: none;
+}
 
 @media (min-width: 992px) {
-    .anim-fly-left  { transform: translateX(-200px); }
-    .anim-fly-right { transform: translateX(200px); }
+    .anim-fly-left.anim-pending  { transform: translateX(-24px); }
+    .anim-fly-right.anim-pending { transform: translateX(24px); }
 }
 
-.anim-fly-left.is-visible,
-.anim-fly-right.is-visible {
-    opacity: 1;
-    transform: translateX(0);
+@media (prefers-reduced-motion: reduce) {
+    .anim-fly-left,
+    .anim-fly-right,
+    .anim-fly-left.anim-pending,
+    .anim-fly-right.anim-pending {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .btn-brand:active,
+    .btn-outline-brand:active,
+    .service-card:active,
+    .blog-card:active {
+        transform: none;
+    }
 }
