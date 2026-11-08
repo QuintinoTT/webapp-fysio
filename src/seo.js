@@ -26,7 +26,7 @@ export function useRouteSeo() {
 
     const seo = computed(() => {
         const slug = route.params.slug
-        let title, description, robots = 'index, follow', ogType = 'website', published = null
+        let title, description, image = OG_IMAGE, postImageAlt = null, robots = 'index, follow', ogType = 'website', published = null
 
         const postSlug = route.params.postSlug
 
@@ -37,6 +37,10 @@ export function useRouteSeo() {
                 description = post.metaDescription
                 ogType = 'article'
                 published = post.datePublished ?? null
+                if (post.image) {
+                    image = new URL(post.image, SITE_ORIGIN).href
+                    postImageAlt = post.imageAlt
+                }
             } else {
                 title = raw('seo.notFound.title')
                 description = raw('seo.notFound.description')
@@ -70,6 +74,8 @@ export function useRouteSeo() {
         return {
             title,
             description,
+            image,
+            postImageAlt,
             robots,
             ogType,
             published,
@@ -83,7 +89,7 @@ export function useRouteSeo() {
 
     useHead(() => {
         const s = seo.value
-        const imageAlt = OG_IMAGE_ALT[locale.value] ?? OG_IMAGE_ALT.nl
+        const imageAlt = s.postImageAlt ?? OG_IMAGE_ALT[locale.value] ?? OG_IMAGE_ALT.nl
         return {
             title: s.title,
             htmlAttrs: { lang: locale.value },
@@ -96,12 +102,12 @@ export function useRouteSeo() {
                 { property: 'og:locale', content: OG_LOCALES[locale.value] ?? 'nl_NL' },
                 { property: 'og:type', content: s.ogType },
                 { property: 'og:site_name', content: SITE_NAME },
-                { property: 'og:image', content: OG_IMAGE },
+                { property: 'og:image', content: s.image },
                 { property: 'og:image:alt', content: imageAlt },
                 { name: 'twitter:card', content: 'summary_large_image' },
                 { name: 'twitter:title', content: s.title },
                 { name: 'twitter:description', content: s.description },
-                { name: 'twitter:image', content: OG_IMAGE },
+                { name: 'twitter:image', content: s.image },
                 { name: 'twitter:image:alt', content: imageAlt },
                 ...(s.published ? [{ property: 'article:published_time', content: s.published }] : [])
             ],
