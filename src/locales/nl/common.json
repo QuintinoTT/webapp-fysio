@@ -13,7 +13,8 @@
     "email": "info{'@'}performancefysiotwente.com",
     "kvk": "42064201",
     "instagram": "https://instagram.com/performancefysiotwente",
-    "facebook": "https://www.facebook.com/people/Performancefysiotwente/61591061873372/"
+    "facebook": "https://www.facebook.com/people/Performancefysiotwente/61591061873372/",
+    "googleReviews": "https://search.google.com/local/reviews?placeid=ChIJCy7aEgK4uEcRzmmYsMHBjnM"
   },
 
   "footer": {
@@ -36,6 +37,11 @@
     "whatsapp": "Chat via WhatsApp",
     "instagram": "Volg ons op Instagram",
     "facebook": "Volg ons op Facebook"
+  },
+
+  "reviews": {
+    "label": "Google reviews",
+    "ariaLabel": "Bekijk onze Google reviews (opent in een nieuw venster)"
   },
 
   "language": {

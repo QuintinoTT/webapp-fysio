@@ -27,7 +27,7 @@ footer {
 
 /* Native hash jumps (first page load) also clear the sticky header. */
 html {
-    scroll-padding-top: 92px;
+    scroll-padding-top: 131px;
 }
 @media (min-width: 992px) {
     html { scroll-padding-top: 176px; }

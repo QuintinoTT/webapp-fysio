@@ -87,13 +87,13 @@ onBeforeUnmount(() => {
 
 <template>
 <header class="site-header sticky-top" :class="{ scrolled }">
-  <div class="top-bar d-none d-lg-block ">
+  <!-- On mobile the top bar holds only the logo; the contact links show from lg up. -->
+  <div class="top-bar">
     <div class="container d-flex justify-content-between align-items-center">
-      <div>
-        <RouterLink to="/"><img src="../../assets/img/logo_vector.svg" height="60"  alt="Logo Performance Fysio Twente"></RouterLink>
-
-      </div>
-      <div class="d-flex gap-4">
+      <RouterLink to="/" class="topbar-logo">
+        <img src="../../assets/img/logo_vector.svg" height="60" alt="Logo Performance Fysio Twente">
+      </RouterLink>
+      <div class="d-none d-lg-flex gap-4">
         <a href="https://www.google.com/maps/place/?q=place_id:ChIJCy7aEgK4uEcRzmmYsMHBjnM" class="topbar-link" target="_blank"><i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ t('common.siteData.address.street') }}, {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}</a>
         <a href="tel:0627500183" class="topbar-link"><i class="bi bi-telephone-fill me-2 text-main"></i>06 27500183</a>
         <a href="mailto:info@performancefysiotwente.com" class="topbar-link"><i class="bi bi-envelope-fill me-2 text-main"></i>info@performancefysiotwente.com</a>
@@ -103,18 +103,10 @@ onBeforeUnmount(() => {
 
   <nav class="navbar navbar-expand-lg ">
     <div class="container">
-      <RouterLink to="/" class="nav-logo d-lg-none">
-        <img
-            src="../../assets/img/logo_vector.svg"
-            height="44"
-            alt="Logo Performance Fysio Twente"
-        >
-      </RouterLink>
-
-      <LanguageSwitcher class="d-lg-none ms-auto me-2" />
+      <LanguageSwitcher class="d-lg-none" />
 
       <button
-          class="nav-toggler d-lg-none"
+          class="nav-toggler d-lg-none ms-auto"
           type="button"
           aria-label="Menu"
           aria-controls="main-nav"
@@ -503,10 +495,25 @@ onBeforeUnmount(() => {
   }
 }
 
-.nav-logo img {
+.topbar-logo {
   display: block;
-  height: 44px;
+}
+.topbar-logo img {
+  display: block;
+  height: 60px;
   width: auto;
+}
+
+@media (max-width: 991.98px) {
+  .top-bar {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  }
+  .topbar-logo img {
+    height: 44px;
+  }
+  .navbar {
+    padding: 0.5rem 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

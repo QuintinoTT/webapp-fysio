@@ -1,0 +1,117 @@
+<script setup>
+import { useI18n } from 'vue-i18n'
+
+const { t } = useI18n()
+</script>
+
+<template>
+  <a
+      class="reviews-widget"
+      :href="t('common.siteData.googleReviews')"
+      target="_blank"
+      rel="noopener noreferrer"
+      :aria-label="t('common.reviews.ariaLabel')"
+  >
+    <svg class="reviews-g" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+      <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+      <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+      <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+      <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+    </svg>
+    <span class="reviews-text">
+      <span class="reviews-stars" aria-hidden="true">
+        <i v-for="n in 5" :key="n" class="bi bi-star-fill"></i>
+      </span>
+      <span class="reviews-label">{{ t('common.reviews.label') }}</span>
+    </span>
+  </a>
+</template>
+
+<style scoped>
+.reviews-widget {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  height: 55px;
+  padding: 0 1.1rem 0 0.9rem;
+  border-radius: 999px;
+  background: white;
+  color: var(--brand-dark);
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.1s ease-out, box-shadow 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.reviews-g {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+}
+
+.reviews-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.reviews-stars {
+  display: flex;
+  gap: 1px;
+  color: #b06000; /* dark amber: meets 3:1 on white */
+  font-size: 0.7rem;
+}
+
+.reviews-label {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.reviews-widget:active {
+  transform: scale(0.96);
+}
+
+@media (hover: hover) {
+  .reviews-widget:hover {
+    color: var(--brand-dark);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+    transform: translateY(-2px);
+  }
+  .reviews-widget:hover:active {
+    transform: translateY(-2px) scale(0.96);
+  }
+}
+
+.reviews-widget:focus-visible {
+  outline: 3px solid var(--main-ink);
+  outline-offset: 3px;
+}
+
+/* Same size and inset as the socials button on small screens. */
+@media (max-width: 576px) {
+  .reviews-widget {
+    right: 16px;
+    bottom: 16px;
+    height: 48px;
+    padding: 0 0.9rem 0 0.75rem;
+    gap: 0.5rem;
+  }
+  .reviews-g {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reviews-widget { transition: none; }
+  .reviews-widget:active,
+  .reviews-widget:hover,
+  .reviews-widget:hover:active { transform: none; }
+}
+</style>
