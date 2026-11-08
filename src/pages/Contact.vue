@@ -26,7 +26,6 @@ const emptyForm = () => ({
 const formData = reactive(emptyForm())
 const touched = reactive({})
 const isSending = ref(false)
-// status: { type: 'success' | 'error' | 'warning', key: string } | null
 const status = ref(null)
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
@@ -59,8 +58,6 @@ const errors = computed(() => {
 })
 
 function onBlur(name) {
-  // Validate on blur only once the visitor has actually typed something,
-  // so tabbing through an empty form doesn't flood it with errors.
   if (String(formData[name] ?? '').trim() || touched[name]) touched[name] = true
 }
 
@@ -451,7 +448,6 @@ async function sendEmail() {
   color: var(--main-ink);
 }
 .btn-brand:disabled {
-  /* Keep the label readable while sending. */
   background-color: var(--main);
   border-color: var(--main);
   color: var(--brand-dark);

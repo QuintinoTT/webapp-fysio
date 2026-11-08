@@ -105,7 +105,6 @@ const behandelingen = computed(() =>
   transform-origin: bottom;
   transition: transform 0.3s ease;
 }
-/* Press feedback (.service-card:active) lives in the global stylesheet. */
 @media (hover: hover) {
   .service-card:hover {
     transform: translateY(-5px);

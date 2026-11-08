@@ -106,7 +106,6 @@ const { t } = useI18n()
   z-index: 3;
 }
 
-/* The eyebrow is the real <h1> for SEO, but visually a small label above the display title. */
 .hero-section .hero-eyebrow {
   display: block;
   font-family: 'Montserrat', sans-serif;

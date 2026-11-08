@@ -62,7 +62,7 @@ const { t } = useI18n()
 .reviews-stars {
   display: flex;
   gap: 1px;
-  color: #b06000; /* dark amber: meets 3:1 on white */
+  color: #b06000;
   font-size: 0.7rem;
 }
 
@@ -93,7 +93,6 @@ const { t } = useI18n()
   outline-offset: 3px;
 }
 
-/* Same size and inset as the socials button on small screens. */
 @media (max-width: 576px) {
   .reviews-widget {
     right: 16px;

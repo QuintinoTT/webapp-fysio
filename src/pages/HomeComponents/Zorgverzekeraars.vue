@@ -138,7 +138,6 @@ export default defineComponent({
         );
   }
 
-  /* Never stack light translucent layers: the card is solid on top of the light overlay. */
   .zorgverzekeraars-content {
     max-width: 560px;
     background: white;

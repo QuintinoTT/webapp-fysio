@@ -150,7 +150,6 @@ footer h2 {
     padding: 3rem 1.5rem 0;
   }
 
-  /* Leave room so the floating socials button never covers the last footer links. */
   footer {
     padding-bottom: 5rem;
   }

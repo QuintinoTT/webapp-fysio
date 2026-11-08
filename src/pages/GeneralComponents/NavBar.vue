@@ -9,7 +9,6 @@ const { t, tm } = useI18n()
 const RECENT_POSTS = 3
 const route = useRoute()
 
-// Keep the nav short: "Overview" plus the most recent posts.
 const blogPosts = computed(() =>
     [...posts]
         .sort((a, b) => String(b.datePublished).localeCompare(String(a.datePublished)))
@@ -87,7 +86,6 @@ onBeforeUnmount(() => {
 
 <template>
 <header class="site-header sticky-top" :class="{ scrolled }">
-  <!-- On mobile the top bar holds only the logo; the contact links show from lg up. -->
   <div class="top-bar">
     <div class="container d-flex justify-content-between align-items-center">
       <RouterLink to="/" class="topbar-logo">
@@ -227,7 +225,6 @@ onBeforeUnmount(() => {
 
 
 <style scoped>
-/* Translucent material: content blurs underneath; the shadow only appears once content scrolls under it. */
 .site-header {
   background-color: rgba(255, 255, 255, 0.8);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
@@ -316,7 +313,6 @@ onBeforeUnmount(() => {
   transform: scale(0.94);
 }
 
-/* Mobile menu: same short fade + 4px slide on open and on close. */
 .nav-menu {
   display: none;
   flex-basis: 100%;
@@ -439,7 +435,6 @@ onBeforeUnmount(() => {
   transform: rotate(180deg);
 }
 
-/* Dropdowns grow from their trigger: 150ms fade + 4px slide, same motion on close. */
 .nav-dropdown-menu {
   display: none;
   position: absolute;

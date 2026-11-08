@@ -16,12 +16,11 @@ function setLocale(code) {
   locale.value = code
   try {
     localStorage.setItem('locale', code)
-  } catch { /* storage unavailable */ }
+  } catch {}
 }
 </script>
 
 <template>
-  <!-- Shows both languages; the current one is marked, the other is the switch target. -->
   <div class="lang-switch" role="group" :aria-label="t('common.language.label')">
     <template v-for="(lang, i) in languages" :key="lang.code">
       <span v-if="i > 0" class="lang-sep" aria-hidden="true">|</span>

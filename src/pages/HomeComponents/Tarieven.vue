@@ -93,7 +93,6 @@ function formatTarief(bedrag) {
   white-space: nowrap;
   text-align: right;
 }
-/* Light tint zebra rows: dark text stays readable, no opacity fade. */
 .tarieven-table tbody tr:nth-child(even) td {
   background: var(--main-tint);
 }

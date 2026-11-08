@@ -11,7 +11,6 @@ import Zorgverzekeraars from "@/pages/HomeComponents/Zorgverzekeraars.vue";
 export default defineComponent({
   components: { Zorgverzekeraars, FAQ, Info, Hero, Behandelingen, Tarieven },
   setup() {
-    // One observer for the whole home page, scoped to its own root.
     const root = ref(null)
     useFlyInAnimation(root)
     return { root }

@@ -78,7 +78,6 @@ export default defineComponent({
                   :aria-label="item.question"
                   :inert="activeIndex !== index"
               >
-                <!-- The collapsing element has no padding, so opening doesn't snap. -->
                 <div class="faq-answer-inner">
                   <div class="faq-answer-text">{{ item.answer }}</div>
                 </div>
