@@ -4,30 +4,40 @@ import GoogleReviewsWidget from '@/Widgets/GoogleReviewsWidget.vue'
 </script>
 
 <template>
-  <div class="floating-dock">
-    <LanguageSwitcher />
+  <div class="floating-dock floating-dock--center">
     <GoogleReviewsWidget />
+  </div>
+  <div class="floating-dock floating-dock--right">
+    <LanguageSwitcher />
   </div>
 </template>
 
 <style scoped>
 .floating-dock {
   position: fixed;
-  right: 24px;
-  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
   z-index: 1000;
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 10px;
   transition: opacity 0.15s ease-out, visibility 0s linear 0s;
 }
 
+.floating-dock--center {
+  left: 50%;
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+}
+
+.floating-dock--right {
+  right: 24px;
+  bottom: calc(29.5px + env(safe-area-inset-bottom, 0px));
+}
+
 @media (max-width: 576px) {
-  .floating-dock {
-    right: 16px;
+  .floating-dock--center {
     bottom: calc(16px + env(safe-area-inset-bottom, 0px));
-    gap: 8px;
+  }
+  .floating-dock--right {
+    right: 16px;
+    bottom: calc(18px + env(safe-area-inset-bottom, 0px));
   }
 }
 

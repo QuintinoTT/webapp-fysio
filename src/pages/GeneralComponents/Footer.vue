@@ -88,7 +88,7 @@ const openingstijden = computed(() =>
 footer {
   background-color: #020617;
   color: #94a3b8;
-  padding: 4rem 4rem 9rem;
+  padding: 4rem 4rem 6rem;
 }
 
 footer h2 {
@@ -151,7 +151,7 @@ footer h2 {
   }
 
   footer {
-    padding-bottom: 8rem;
+    padding-bottom: 5.5rem;
   }
 
   .footer-bottom-row {
