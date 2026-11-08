@@ -126,9 +126,8 @@ onBeforeUnmount(() => {
   transform: scale(0.94);
 }
 
-/* Darker brand fill so the white icon meets 3:1. */
 .social-toggle {
-  background-color: var(--main-deep);
+  background-color: var(--main);
 }
 
 .social-list li {

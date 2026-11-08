@@ -1,11 +1,7 @@
 :root {
-    /* Brand fill / accent colour. Too light for text on white (~2.3:1). */
     --main: rgb(190, 166, 142);
-    /* Brand text colour: ~4.7:1 on white. Reset to --main on dark surfaces below. */
-    --main-ink: #8a6f54;
-    /* Fixed dark brand fill (white text on it passes AA), used for hover / pressed fills. */
-    --main-deep: #8a6f54;
-    /* Light brand tint for zebra rows and soft backgrounds. */
+    --main-ink: #b1906e;
+    --main-deep: #b18f6d;
     --main-tint: #f5f0ea;
     --brand-dark: rgba(0, 0, 0, 0.9);
     --brand-light: white;

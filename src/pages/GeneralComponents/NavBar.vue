@@ -90,7 +90,7 @@ onBeforeUnmount(() => {
   <div class="top-bar d-none d-lg-block ">
     <div class="container d-flex justify-content-between align-items-center">
       <div>
-        <RouterLink to="/"><img src="../../assets/img/logoPFT-trimmed.webp" height="60" width="181" alt="Logo Performance Fysio Twente"></RouterLink>
+        <RouterLink to="/"><img src="../../assets/img/logo_vector.svg" height="60"  alt="Logo Performance Fysio Twente"></RouterLink>
 
       </div>
       <div class="d-flex gap-4">
@@ -105,7 +105,7 @@ onBeforeUnmount(() => {
     <div class="container">
       <RouterLink to="/" class="nav-logo d-lg-none">
         <img
-            src="../../assets/img/logoPFT-trimmed.webp"
+            src="../../assets/img/logo_vector.svg"
             height="44"
             alt="Logo Performance Fysio Twente"
         >
