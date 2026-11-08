@@ -64,7 +64,7 @@
   },
   "thirdParties": {
     "title": "Sharing Data with Third Parties",
-    "text": "We never sell your personal data to third parties. We only share personal data when necessary to provide our services or when legally required to do so. This may include hosting and website providers, email providers, analytics and statistics services, and software providers for scheduling or communication."
+    "text": "We never sell your personal data to third parties. We only share personal data when necessary to provide our services or when legally required to do so. This may include hosting and website providers, email providers, analytics and statistics services, and software providers for scheduling or communication. Our website shows the average Google rating and the number of Google reviews of our practice. Our server fetches these two numbers from Google itself; your browser does not connect to Google for this and none of your data is passed on to Google. Messages you send through the contact form are forwarded to us via the EmailJS service."
   },
   "cameras": {
     "title": "Video Surveillance",
