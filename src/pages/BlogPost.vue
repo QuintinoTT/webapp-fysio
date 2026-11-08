@@ -42,7 +42,7 @@ const date = computed(() =>
       <div class="container">
         <div style="max-width: 800px;">
           <figure v-if="post.image" class="blog-figure blog-figure-hero">
-            <img :src="post.image" :alt="post.imageAlt" width="1200" height="675" fetchpriority="high" />
+            <img :src="post.image" :alt="post.imageAlt" fetchpriority="high" />
           </figure>
 
           <p class="fs-5" v-for="(text, i) in post.intro" :key="`intro-${i}`">
@@ -52,7 +52,7 @@ const date = computed(() =>
           <section v-for="(section, i) in post.sections" :key="i" class="mt-5">
             <h2 class="blog-h2">{{ section.heading }}</h2>
             <figure v-if="section.image" class="blog-figure">
-              <img :src="section.image" :alt="section.imageAlt" width="1200" height="675" loading="lazy" />
+              <img :src="section.image" :alt="section.imageAlt" loading="lazy" />
               <figcaption v-if="section.imageCaption">{{ section.imageCaption }}</figcaption>
             </figure>
             <template v-for="(block, j) in section.body" :key="j">
@@ -103,10 +103,10 @@ const date = computed(() =>
 .blog-figure-hero { margin-bottom: 2rem; }
 .blog-figure img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  max-height: 480px;
 }
 .blog-figure figcaption { font-size: 0.85rem; color: #64748b; margin-top: 0.5rem; }
 
