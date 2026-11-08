@@ -41,7 +41,9 @@
 
   "reviews": {
     "label": "Google reviews",
-    "ariaLabel": "Bekijk onze Google reviews (opent in een nieuw venster)"
+    "ariaLabel": "Bekijk onze Google reviews (opent in een nieuw venster)",
+    "count": "{n} Google review | {n} Google reviews",
+    "ariaLabelRating": "Beoordeeld met {rating} van 5 sterren op Google, op basis van {count} reviews (opent in een nieuw venster)"
   },
 
   "language": {
