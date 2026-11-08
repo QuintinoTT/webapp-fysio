@@ -88,7 +88,7 @@ onBeforeUnmount(() => {
 <style scoped>
 .social-widget {
   position: fixed;
-  bottom: 24px;
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
   left: 24px;
   z-index: 1000;
   display: flex;
@@ -171,7 +171,7 @@ onBeforeUnmount(() => {
 }
 
 @media (max-width: 576px) {
-  .social-widget { bottom: 16px; left: 16px; }
+  .social-widget { bottom: calc(16px + env(safe-area-inset-bottom, 0px)); left: 16px; }
   .social-icon {
     width: 48px;
     height: 48px;

@@ -29,10 +29,6 @@ const { t } = useI18n()
 
 <style scoped>
 .reviews-widget {
-  position: fixed;
-  right: 24px;
-  bottom: 24px;
-  z-index: 1000;
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
@@ -95,8 +91,6 @@ const { t } = useI18n()
 
 @media (max-width: 576px) {
   .reviews-widget {
-    right: 16px;
-    bottom: 16px;
     height: 48px;
     padding: 0 0.9rem 0 0.75rem;
     gap: 0.5rem;
