@@ -1,7 +1,36 @@
 <script setup>
+import { computed, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 
-const { t } = useI18n()
+const { t, locale } = useI18n()
+
+const data = ref(null)
+
+const score = computed(() =>
+    data.value
+        ? new Intl.NumberFormat(locale.value === 'en' ? 'en-GB' : 'nl-NL', {
+          minimumFractionDigits: 1,
+          maximumFractionDigits: 1
+        }).format(data.value.rating)
+        : ''
+)
+
+const fill = computed(() => (data.value ? `${Math.min(100, Math.max(0, (data.value.rating / 5) * 100))}%` : '100%'))
+
+const ariaLabel = computed(() =>
+    data.value
+        ? t('common.reviews.ariaLabelRating', { rating: score.value, count: data.value.count })
+        : t('common.reviews.ariaLabel')
+)
+
+onMounted(async () => {
+  try {
+    const response = await fetch('/api/rating', { signal: AbortSignal.timeout(6000) })
+    if (!response.ok) return
+    const json = await response.json()
+    if (Number.isFinite(json.rating) && Number.isFinite(json.count) && json.count > 0) data.value = json
+  } catch {}
+})
 </script>
 
 <template>
@@ -10,7 +39,7 @@ const { t } = useI18n()
       href="https://www.google.com/maps/search/?api=1&query=Location&query_place_id=ChIJCy7aEgK4uEcRzmmYsMHBjnM"
       target="_blank"
       rel="noopener noreferrer"
-      :aria-label="t('common.reviews.ariaLabel')"
+      :aria-label="ariaLabel"
   >
     <svg class="reviews-g" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
       <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
@@ -19,20 +48,26 @@ const { t } = useI18n()
       <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
     </svg>
     <span class="reviews-text">
-      <span class="reviews-stars" aria-hidden="true">
-        <i v-for="n in 5" :key="n" class="bi bi-star-fill"></i>
+      <span class="reviews-top">
+        <strong v-if="data" class="reviews-score">{{ score }}</strong>
+        <span class="reviews-stars" aria-hidden="true">
+          <span class="reviews-stars-bg">
+            <i v-for="n in 5" :key="n" class="bi bi-star-fill"></i>
+          </span>
+          <span class="reviews-stars-fg" :style="{ width: fill }">
+            <i v-for="n in 5" :key="n" class="bi bi-star-fill"></i>
+          </span>
+        </span>
       </span>
-      <span class="reviews-label">{{ t('common.reviews.label') }}</span>
+      <span class="reviews-label">
+        {{ data ? t('common.reviews.count', data.count) : t('common.reviews.label') }}
+      </span>
     </span>
   </a>
 </template>
 
 <style scoped>
 .reviews-widget {
-  position: fixed;
-  right: 24px;
-  bottom: 24px;
-  z-index: 1000;
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
@@ -56,14 +91,45 @@ const { t } = useI18n()
 .reviews-text {
   display: flex;
   flex-direction: column;
+  min-width: 8.25rem;
   line-height: 1.15;
 }
 
+.reviews-top {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.reviews-score {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
 .reviews-stars {
+  position: relative;
+  display: inline-block;
+  font-size: 0.7rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.reviews-stars-bg,
+.reviews-stars-fg {
   display: flex;
   gap: 1px;
+}
+
+.reviews-stars-bg {
+  color: #d5d9de;
+}
+
+.reviews-stars-fg {
+  position: absolute;
+  inset: 0 auto 0 0;
+  overflow: hidden;
   color: #b06000;
-  font-size: 0.7rem;
 }
 
 .reviews-label {
@@ -95,8 +161,6 @@ const { t } = useI18n()
 
 @media (max-width: 576px) {
   .reviews-widget {
-    right: 16px;
-    bottom: 16px;
     height: 48px;
     padding: 0 0.9rem 0 0.75rem;
     gap: 0.5rem;
@@ -104,6 +168,20 @@ const { t } = useI18n()
   .reviews-g {
     width: 22px;
     height: 22px;
+  }
+}
+
+@media (max-width: 400px) {
+  .reviews-widget {
+    padding: 0 0.8rem 0 0.7rem;
+    gap: 0.45rem;
+  }
+  .reviews-text {
+    min-width: 7.25rem;
+  }
+  .reviews-label,
+  .reviews-score {
+    font-size: 0.72rem;
   }
 }
 

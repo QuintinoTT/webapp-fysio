@@ -1,5 +1,5 @@
 <script setup>
-import { computed, reactive, ref } from 'vue'
+import { computed, reactive, ref, onMounted, onBeforeUnmount } from 'vue'
 import { useI18n } from 'vue-i18n'
 import emailjs from '@emailjs/browser'
 import DOMPurify from 'dompurify'
@@ -24,6 +24,36 @@ const emptyForm = () => ({
 })
 
 const formData = reactive(emptyForm())
+const formEl = ref(null)
+const submitEl = ref(null)
+let submitObserver = null
+
+function setRootClass(name, on) {
+  document.documentElement.classList.toggle(name, on)
+}
+
+function onFormFocusIn() {
+  setRootClass('form-active', true)
+}
+
+function onFormFocusOut(e) {
+  if (!formEl.value?.contains(e.relatedTarget)) setRootClass('form-active', false)
+}
+
+onMounted(() => {
+  if ('IntersectionObserver' in window && submitEl.value) {
+    submitObserver = new IntersectionObserver(([entry]) => {
+      setRootClass('submit-visible', entry.isIntersecting)
+    })
+    submitObserver.observe(submitEl.value)
+  }
+})
+
+onBeforeUnmount(() => {
+  submitObserver?.disconnect()
+  setRootClass('submit-visible', false)
+  setRootClass('form-active', false)
+})
 const touched = reactive({})
 const isSending = ref(false)
 const status = ref(null)
@@ -187,7 +217,10 @@ async function sendEmail() {
         <div class="col-lg-8 d-flex flex-column">
 
           <form
+              ref="formEl"
               @submit.prevent="sendEmail"
+              @focusin="onFormFocusIn"
+              @focusout="onFormFocusOut"
               class="d-flex flex-column h-100 gap-3"
               novalidate
           >
@@ -359,6 +392,7 @@ async function sendEmail() {
               </div>
 
               <button
+                  ref="submitEl"
                   type="submit"
                   class="btn btn-brand w-100"
                   :disabled="isSending"

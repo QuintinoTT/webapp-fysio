@@ -41,12 +41,20 @@ const date = computed(() =>
     <article class="py-5" lang="nl">
       <div class="container">
         <div style="max-width: 800px;">
+          <figure v-if="post.image" class="blog-figure blog-figure-hero">
+            <img :src="post.image" :alt="post.imageAlt" fetchpriority="high" />
+          </figure>
+
           <p class="fs-5" v-for="(text, i) in post.intro" :key="`intro-${i}`">
             <RichText :text="text" />
           </p>
 
           <section v-for="(section, i) in post.sections" :key="i" class="mt-5">
             <h2 class="blog-h2">{{ section.heading }}</h2>
+            <figure v-if="section.image" class="blog-figure">
+              <img :src="section.image" :alt="section.imageAlt" loading="lazy" />
+              <figcaption v-if="section.imageCaption">{{ section.imageCaption }}</figcaption>
+            </figure>
             <template v-for="(block, j) in section.body" :key="j">
               <ul v-if="Array.isArray(block)" class="blog-list fs-5">
                 <li v-for="(item, k) in block" :key="k"><RichText :text="item" /></li>
@@ -90,6 +98,17 @@ const date = computed(() =>
 .blog-date { color: #94a3b8; font-size: 0.85rem; margin: 1rem 0 0; }
 
 .blog-h2 { font-size: 1.6rem; }
+
+.blog-figure { margin: 0 0 1.5rem; }
+.blog-figure-hero { margin-bottom: 2rem; }
+.blog-figure img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 480px;
+}
+.blog-figure figcaption { font-size: 0.85rem; color: #64748b; margin-top: 0.5rem; }
 
 .blog-list { padding-left: 1.25rem; margin-bottom: 1rem; }
 .blog-list li { margin-bottom: 0.35rem; }

@@ -25,10 +25,10 @@ footer {
 }
 
 html {
-    scroll-padding-top: 131px;
+    scroll-padding-top: 84px;
 }
 @media (min-width: 992px) {
-    html { scroll-padding-top: 176px; }
+    html { scroll-padding-top: 188px; }
 }
 
 body {

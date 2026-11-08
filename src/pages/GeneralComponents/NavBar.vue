@@ -3,7 +3,6 @@ import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { posts } from '@/index.js'
-import LanguageSwitcher from '@/Widgets/LanguageSwitcher.vue'
 const { t, tm } = useI18n()
 
 const RECENT_POSTS = 3
@@ -65,6 +64,10 @@ function onKeydown(e) {
   }
 }
 
+watch(menuOpen, (open) => {
+  document.documentElement.classList.toggle('menu-open', open)
+})
+
 watch(() => route.fullPath, () => {
   closeDropdowns()
   menuOpen.value = false
@@ -79,6 +82,7 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   window.removeEventListener('scroll', onScroll)
+  document.documentElement.classList.remove('menu-open')
   document.removeEventListener('click', onDocumentClick)
   document.removeEventListener('keydown', onKeydown)
 })
@@ -89,31 +93,29 @@ onBeforeUnmount(() => {
   <div class="top-bar">
     <div class="container d-flex justify-content-between align-items-center">
       <RouterLink to="/" class="topbar-logo">
-        <img src="../../assets/img/logo_vector.svg" height="60" alt="Logo Performance Fysio Twente">
+        <img src="../../assets/img/logo_vector.svg" width="240" height="72" alt="Logo Performance Fysio Twente">
       </RouterLink>
       <div class="d-none d-lg-flex gap-4">
         <a href="https://www.google.com/maps/search/?api=1&query=Location&query_place_id=ChIJCy7aEgK4uEcRzmmYsMHBjnM" class="topbar-link" target="_blank"><i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ t('common.siteData.address.street') }}, {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}</a>
         <a href="tel:0627500183" class="topbar-link"><i class="bi bi-telephone-fill me-2 text-main"></i>06 27500183</a>
         <a href="mailto:info@performancefysiotwente.com" class="topbar-link"><i class="bi bi-envelope-fill me-2 text-main"></i>info@performancefysiotwente.com</a>
       </div>
-    </div>
-  </div>
-
-  <nav class="navbar navbar-expand-lg ">
-    <div class="container">
-      <LanguageSwitcher class="d-lg-none" />
 
       <button
-          class="nav-toggler d-lg-none ms-auto"
+          class="nav-toggler d-lg-none"
           type="button"
           aria-label="Menu"
           aria-controls="main-nav"
           :aria-expanded="menuOpen"
           @click="menuOpen = !menuOpen"
       >
-        <i class="bi" :class="menuOpen ? 'bi-x' : 'bi-list'"></i>
+        <i class="bi" :class="menuOpen ? 'bi-x' : 'bi-list'" aria-hidden="true"></i>
       </button>
+    </div>
+  </div>
 
+  <nav class="navbar navbar-expand-lg" :class="{ 'menu-open': menuOpen }">
+    <div class="container">
       <div id="main-nav" class="nav-menu" :class="{ open: menuOpen }">
         <ul class="navbar-nav mb-2 mb-lg-0">
           <li class="nav-item">
@@ -204,7 +206,6 @@ onBeforeUnmount(() => {
           </li>
         </ul>
         <div class="nav-actions ms-lg-auto">
-          <LanguageSwitcher class="d-none d-lg-inline-flex nav-lang" />
           <a
               class="btn btn-outline-brand"
               href="https://www.google.com/maps/dir/?api=1&destination=Performance+Fysiotherapie+Twente,+Enschede&travelmode=driving"
@@ -395,10 +396,6 @@ onBeforeUnmount(() => {
   margin-top: 0.5rem;
 }
 
-.nav-lang {
-  align-self: center;
-}
-
 .nav-actions .btn {
   text-align: center;
   white-space: nowrap;
@@ -495,19 +492,34 @@ onBeforeUnmount(() => {
 }
 .topbar-logo img {
   display: block;
-  height: 60px;
+  height: 72px;
   width: auto;
+  max-width: 100%;
 }
 
 @media (max-width: 991.98px) {
-  .top-bar {
-    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  .topbar-logo {
+    min-width: 0;
+    margin-right: 12px;
   }
   .topbar-logo img {
-    height: 44px;
+    height: 52px;
+    max-width: calc(100vw - 32px - 44px - 12px);
   }
   .navbar {
-    padding: 0.5rem 0;
+    padding: 0;
+  }
+  .navbar.menu-open {
+    padding: 0 0 0.75rem;
+  }
+  .nav-toggler {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
 }
 

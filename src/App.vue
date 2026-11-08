@@ -3,12 +3,12 @@ import { defineComponent } from "vue";
 import NavBar from "@/pages/GeneralComponents/NavBar.vue";
 import Footer from "@/pages/GeneralComponents/Footer.vue";
 import SocialsWidget from "@/Widgets/SocialsWidget.vue";
-import GoogleReviewsWidget from "@/Widgets/GoogleReviewsWidget.vue";
+import FloatingDock from "@/Widgets/FloatingDock.vue";
 import { useRouteSeo } from "@/seo.js";
 
 export default defineComponent({
   components: {
-    SocialsWidget, GoogleReviewsWidget, Footer, NavBar },
+    SocialsWidget, FloatingDock, Footer, NavBar },
   setup() {
     useRouteSeo()
   }
@@ -20,6 +20,6 @@ export default defineComponent({
     <RouterView />
   </main>
   <SocialsWidget></SocialsWidget>
-  <GoogleReviewsWidget></GoogleReviewsWidget>
+  <FloatingDock></FloatingDock>
   <Footer></Footer>
 </template>

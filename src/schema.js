@@ -127,7 +127,7 @@ export function buildSchema({ t, tm, rt, route, locale, origin, url }) {
                 inLanguage: 'nl',
                 datePublished: post.datePublished,
                 dateModified: post.dateModified ?? post.datePublished,
-                image: `${origin}/og-image.jpg`,
+                image: post.image ? new URL(post.image, origin).href : `${origin}/og-image.jpg`,
                 author: { '@id': practiceId },
                 publisher: { '@id': practiceId }
             })
