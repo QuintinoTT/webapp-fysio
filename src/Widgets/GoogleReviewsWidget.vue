@@ -7,7 +7,7 @@ const { t } = useI18n()
 <template>
   <a
       class="reviews-widget"
-      href="https://www.google.com/maps/place/?q=place_id:ChIJCy7aEgK4uEcRzmmYsMHBjnM"
+      href="https://www.google.com/maps/search/?api=1&query=Location&query_place_id=ChIJCy7aEgK4uEcRzmmYsMHBjnM"
       target="_blank"
       rel="noopener noreferrer"
       :aria-label="t('common.reviews.ariaLabel')"
