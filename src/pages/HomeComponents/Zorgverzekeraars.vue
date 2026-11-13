@@ -29,17 +29,17 @@ export default defineComponent({
         <div class="col-lg-7">
           <div class="zorgverzekeraars-content">
             <span class="section-label">
-              {{ t("zorgverzekeraars.label") }}
+              {{ t("zorgverzekeraars.json.label") }}
             </span>
 
             <h2 class="heading-caps">
-              {{ t("zorgverzekeraars.title") }}
+              {{ t("zorgverzekeraars.json.title") }}
             </h2>
 
             <div class="accent-line"></div>
 
             <p class="highlight-text">
-              {{ t("zorgverzekeraars.highlight") }}
+              {{ t("zorgverzekeraars.json.highlight") }}
             </p>
           </div>
         </div>

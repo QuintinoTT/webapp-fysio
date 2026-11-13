@@ -1,0 +1,235 @@
+{
+  "checkedOn": "2026-11-13",
+  "insurers": [
+    {
+      "name": "DSW",
+      "status": "referentie",
+      "url": "https://www.dsw.nl",
+      "packages": [
+        {
+          "name": "AV-Compact",
+          "count": 9
+        },
+        {
+          "name": "AV-Standaard",
+          "count": 12,
+          "manual": 9
+        },
+        {
+          "name": "AV-Top",
+          "count": 27,
+          "manual": 18
+        }
+      ],
+      "note": {
+        "nl": "Fysiotherapie en manuele therapie tellen samen voor het maximum.",
+        "en": "Physiotherapy and manual therapy share one maximum."
+      }
+    },
+    {
+      "name": "Stad Holland",
+      "status": "referentie",
+      "url": "https://www.stadholland.nl",
+      "packages": [
+        {
+          "name": "Standaard AV",
+          "count": 12,
+          "manual": 9
+        },
+        {
+          "name": "Uitgebreide AV",
+          "count": 27
+        },
+        {
+          "name": "Extra Uitgebreide AV",
+          "count": 36,
+          "manual": 18
+        }
+      ]
+    },
+    {
+      "name": "Salland",
+      "status": "referentie",
+      "url": "https://www.salland.nl",
+      "packages": [
+        {
+          "name": "Start",
+          "count": 6
+        },
+        {
+          "name": "Extra",
+          "count": 9
+        },
+        {
+          "name": "Plus",
+          "count": 15
+        },
+        {
+          "name": "Top",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "name": "De Friesland",
+      "status": "referentie",
+      "url": "https://www.defriesland.nl",
+      "packages": [
+        {
+          "name": "AV Opstap",
+          "count": 6
+        },
+        {
+          "name": "AV Budget",
+          "count": 9
+        },
+        {
+          "name": "AV Doorstap",
+          "count": 9
+        },
+        {
+          "name": "AV Standaard",
+          "count": 12
+        },
+        {
+          "name": "AV Extra",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "name": "a.s.r.",
+      "status": "referentie",
+      "url": "https://www.asr.nl",
+      "packages": [
+        {
+          "name": "ZorgBasis",
+          "count": 3
+        },
+        {
+          "name": "ZorgBewust",
+          "count": 6
+        },
+        {
+          "name": "ZorgGoed",
+          "count": 9
+        },
+        {
+          "name": "ZorgBeter",
+          "count": 12
+        },
+        {
+          "name": "ZorgBest",
+          "count": 18
+        }
+      ],
+      "note": {
+        "nl": "Bij ZorgBeter en ZorgBest betaal je vanaf de 10e behandeling een eigen bijdrage per behandeling.",
+        "en": "With ZorgBeter and ZorgBest you pay a contribution per treatment from the 10th treatment."
+      }
+    },
+    {
+      "name": "OHRA",
+      "status": "referentie",
+      "url": "https://www.ohra.nl",
+      "packages": [
+        {
+          "name": "Aanvullend",
+          "count": 9
+        },
+        {
+          "name": "Extra Aanvullend",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "name": "Zorg en Zekerheid",
+      "status": "referentie",
+      "url": "https://www.zorgenzekerheid.nl",
+      "packages": [
+        {
+          "name": "AV-Gemak",
+          "count": 9
+        },
+        {
+          "name": "AV-Basis",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "name": "VvAA",
+      "status": "referentie",
+      "url": "https://www.vvaa.nl",
+      "packages": [
+        {
+          "name": "Start",
+          "count": 10
+        },
+        {
+          "name": "Plus",
+          "count": 16
+        },
+        {
+          "name": "Optimaal",
+          "count": 30,
+          "manual": 9
+        },
+        {
+          "name": "Top",
+          "count": 50,
+          "manual": 9
+        }
+      ]
+    },
+    {
+      "name": "Menzis",
+      "status": "controleren",
+      "url": "https://www.menzis.nl",
+      "packages": []
+    },
+    {
+      "name": "Zilveren Kruis",
+      "status": "controleren",
+      "url": "https://www.zilverenkruis.nl",
+      "packages": []
+    },
+    {
+      "name": "CZ",
+      "status": "controleren",
+      "url": "https://www.cz.nl",
+      "packages": []
+    },
+    {
+      "name": "VGZ",
+      "status": "controleren",
+      "url": "https://www.vgz.nl",
+      "packages": []
+    },
+    {
+      "name": "Univé",
+      "status": "controleren",
+      "url": "https://www.unive.nl",
+      "packages": []
+    },
+    {
+      "name": "ONVZ",
+      "status": "controleren",
+      "url": "https://www.onvz.nl",
+      "packages": []
+    },
+    {
+      "name": "Nationale-Nederlanden",
+      "status": "controleren",
+      "url": "https://www.nn.nl",
+      "packages": []
+    },
+    {
+      "name": "FBTO",
+      "status": "controleren",
+      "url": "https://www.fbto.nl",
+      "packages": []
+    }
+  ]
+}

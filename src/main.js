@@ -11,15 +11,8 @@ import '@fontsource/montserrat/latin-700.css'
 import '@fontsource/montserrat/latin-900.css'
 import '@fontsource/roboto/latin-400.css'
 
-export const createApp = ViteSSG(App, { routes, scrollBehavior }, ({ app, isClient }) => {
+export const createApp = ViteSSG(App, { routes, scrollBehavior }, ({ app }) => {
     const i18n = createAppI18n()
-
-    if (isClient) {
-        try {
-            const saved = localStorage.getItem('locale')
-            if (saved === 'nl' || saved === 'en') i18n.global.locale.value = saved
-        } catch {}
-    }
 
     app.use(i18n)
 })

@@ -26,5 +26,9 @@
   "notFound": {
     "title": "Page Not Found | Performance Fysiotherapie Twente",
     "description": "This page does not exist (anymore). View our treatments or contact Performance Fysiotherapie Twente in Enschede."
+  },
+  "vergoeding": {
+    "title": "Physiotherapy Reimbursement 2027 per Insurer | Performance Fysiotherapie Twente",
+    "description": "How much physiotherapy is covered in 2027? Basic insurance, supplementary packages per insurer and the deductible explained. Physiotherapy in Enschede."
   }
 }

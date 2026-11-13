@@ -1,8 +1,5 @@
 import rawPosts from '@/locales/nl/posts.json'
 
-// Blog photos: drop a file in src/assets/img/blog/ named after the post slug,
-// e.g. src/assets/img/blog/frozen-shoulder-fysiotherapie-enschede.webp
-// Section photos: set "image": "<filename>" on a section in posts.json.
 const images = import.meta.glob('/src/assets/img/blog/*.{webp,jpg,jpeg,png,avif}', {
     eager: true,
     import: 'default'

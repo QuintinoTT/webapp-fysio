@@ -19,13 +19,12 @@ function toggleLocale() {
   <button
       type="button"
       class="lang-btn"
-      :lang="target"
       :aria-label="t('common.language.switchTo')"
       :title="t('common.language.switchTo')"
       @click="toggleLocale"
   >
     <span :class="['fi', target === 'nl' ? 'fi-nl' : 'fi-gb']" aria-hidden="true"></span>
-    <span class="lang-code">{{ target.toUpperCase() }}</span>
+    <span class="lang-code" :lang="target">{{ target.toUpperCase() }}</span>
   </button>
 </template>
 

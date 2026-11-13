@@ -12,6 +12,7 @@ export const routes = [
     { path: '/behandelingen/:slug', component: BehandelingDetail },
     { path: '/blog', component: () => import('@/pages/BlogIndex.vue'), meta: { seo: 'blog' } },
     { path: '/blog/:postSlug', component: () => import('@/pages/BlogPost.vue') },
+    { path: '/vergoeding-fysiotherapie-2027', component: () => import('@/pages/Vergoeding.vue'), meta: { seo: 'vergoeding' } },
     { path: '/:pathMatch(.*)*', component: NotFound }
 ]
 
