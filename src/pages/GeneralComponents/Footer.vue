@@ -10,13 +10,20 @@ const openingstijden = computed(() =>
       openingstijd: item.tijd,
     }))
 )
+
+const netwerken = computed(() =>
+    tm('common.netwerken.netwerken').map(item => ({
+      netwerk: item.netwerk,
+      link: item.link
+    }))
+)
 </script>
 
 <template>
   <footer id="footer">
     <div class="container">
       <div class="row gy-4">
-        <div class="col-lg-4">
+        <div class="col-lg-3">
           <h2 class="heading-caps">{{ t('common.footer.pages.title') }}</h2>
           <RouterLink class="footer-link" to="/">Home</RouterLink>
           <RouterLink class="footer-link" to="/#behandelingen">
@@ -33,7 +40,21 @@ const openingstijden = computed(() =>
           </RouterLink>
         </div>
 
-        <div class="col-lg-4">
+        <div class="col-lg-3">
+          <h2 class="heading-caps">{{ t('common.netwerken.title') }}</h2>
+          <div v-for="netwerk in netwerken" :key="netwerk">
+            <a
+                class="footer-link"
+                :href="netwerk.link"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+              {{ netwerk.netwerk}}
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-3">
           <h2 class="heading-caps">{{ t('common.openingstijden.title') }}</h2>
           <div v-for="(tijd, i) in openingstijden" :key="i">
             <p class="footer-link">
@@ -42,7 +63,8 @@ const openingstijden = computed(() =>
           </div>
         </div>
 
-        <div class="col-lg-4">
+
+        <div class="col-lg-3">
           <h2 class="heading-caps">{{ t('common.footer.contactFooter.title') }}</h2>
           <p class="mb-2">
             <i class="bi bi-clock-history text-main me-2" aria-hidden="true"></i>

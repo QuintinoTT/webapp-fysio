@@ -152,33 +152,6 @@ onBeforeUnmount(() => {
                 type="button"
                 class="nav-link nav-dropdown-toggle"
                 aria-haspopup="true"
-                aria-controls="netwerken-dropdown"
-                :aria-expanded="activeDropdown === 'netwerken'"
-                @click="toggleDropdown('netwerken')"
-            >
-              {{ t('common.netwerken.title') }}
-
-              <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'netwerken' }"></i>
-            </button>
-
-            <ul id="netwerken-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'netwerken' }">
-              <li v-for="item in netwerken" :key="item.link">
-                <a
-                    class="nav-dropdown-item"
-                    :href="item.link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                  {{ item.netwerk }}
-                </a>
-              </li>
-            </ul>
-          </li>
-          <li class="nav-item nav-dropdown">
-            <button
-                type="button"
-                class="nav-link nav-dropdown-toggle"
-                aria-haspopup="true"
                 aria-controls="blog-dropdown"
                 :aria-expanded="activeDropdown === 'blog'"
                 @click="toggleDropdown('blog')"
