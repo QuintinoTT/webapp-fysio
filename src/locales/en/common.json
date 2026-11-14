@@ -42,8 +42,6 @@
   "reviews": {
     "label": "Google reviews",
     "ariaLabel": "See our Google reviews",
-    "count": "{n} Google review | {n} Google reviews",
-    "ariaLabelRating": "Rated {rating} out of 5 stars on Google, based on {count} reviews",
     "close": "Close"
   },
 

@@ -42,8 +42,6 @@
   "reviews": {
     "label": "Google reviews",
     "ariaLabel": "Bekijk onze Google reviews",
-    "count": "{n} Google review | {n} Google reviews",
-    "ariaLabelRating": "Beoordeeld met {rating} van 5 sterren op Google, op basis van {count} reviews",
     "close": "Sluiten"
   },
 

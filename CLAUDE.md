@@ -8,7 +8,7 @@ Marketing site for a physiotherapy practice in Enschede. Live at https://www.per
 - vite-ssg: every route is pre-rendered to static HTML at build time, then hydrated
 - A hand-trimmed Bootstrap 5.3 build plus bootstrap-icons
 - `@unhead/vue` for head tags, EmailJS for the contact form
-- One Vercel serverless function: `api/rating.js`
+- Trustindex reviews widget, loaded from cdn.trustindex.io into a dialog
 
 ## Commands
 
@@ -24,7 +24,6 @@ There are no tests and no linter. Verify changes with `npm run build` and by loo
 ## Layout
 
 ```
-api/rating.js            Google rating proxy (Vercel only)
 public/                  sitemap.xml, llms.txt, robots.txt, og-image.jpg
 src/
   main.js                ViteSSG entry
@@ -36,7 +35,7 @@ src/
   assets/                bootstrap.scss, stylesheet.css, images
   data/                  zorgverzekeraars.json (insurer table)
   locales/{nl,en}/       one JSON file per namespace
-  Widgets/               FloatingDock (socials, Google reviews, language switcher)
+  Widgets/               FloatingDock (socials, reviews popup, language switcher)
   pages/<Name>Components/  one folder per page
 ```
 
@@ -72,8 +71,8 @@ Update all of: `router.js`, `locales/{nl,en}/seo.json`, `public/sitemap.xml`, `p
 - The rates table (`#tarieven`) is on `/vergoeding-fysiotherapie-2027`, not on the home page.
 - Phone links use `tel:+31627500183`; the visible number stays `06 27500183`.
 
-### Google rating
-`/api/rating` only exists on Vercel and needs `GOOGLE_PLACES_API_KEY` (optional `GOOGLE_PLACE_ID`). On the plain dev server the request fails and the reviews pill shows its fallback text; that is expected. The response is `no-store` on purpose.
+### Reviews
+The reviews pill in `GoogleReviewsWidget.vue` is static. Clicking it opens a dialog and loads the Trustindex script into it on first open; the widget itself is configured in the Trustindex dashboard.
 
 ### Contact form
 EmailJS is configured through `VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID_BUSINESS`, `VITE_EMAILJS_TEMPLATE_ID_CUSTOMER` and `VITE_EMAILJS_PUBLIC_KEY` in `.env` (not committed). Never submit the form with valid data while testing; it sends real e-mails.

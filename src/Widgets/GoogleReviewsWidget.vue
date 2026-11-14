@@ -1,12 +1,11 @@
 <script setup>
-import { computed, nextTick, onMounted, ref } from 'vue'
+import { nextTick, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 
-const { t, locale } = useI18n()
+const { t } = useI18n()
 
 const TRUSTINDEX_SRC = 'https://cdn.trustindex.io/loader.js?4fa2002851c076542066e551a23'
 
-const data = ref(null)
 const dialog = ref(null)
 const slot = ref(null)
 let loaded = false
@@ -30,32 +29,6 @@ function close() {
 function onBackdrop(event) {
   if (event.target === dialog.value) close()
 }
-
-const score = computed(() =>
-    data.value
-        ? new Intl.NumberFormat(locale.value === 'en' ? 'en-GB' : 'nl-NL', {
-          minimumFractionDigits: 1,
-          maximumFractionDigits: 1
-        }).format(data.value.rating)
-        : ''
-)
-
-const fill = computed(() => (data.value ? `${Math.min(100, Math.max(0, (data.value.rating / 5) * 100))}%` : '100%'))
-
-const ariaLabel = computed(() =>
-    data.value
-        ? t('common.reviews.ariaLabelRating', { rating: score.value, count: data.value.count })
-        : t('common.reviews.ariaLabel')
-)
-
-onMounted(async () => {
-  try {
-    const response = await fetch('/api/rating', { signal: AbortSignal.timeout(6000) })
-    if (!response.ok) return
-    const json = await response.json()
-    if (Number.isFinite(json.rating) && Number.isFinite(json.count) && json.count > 0) data.value = json
-  } catch {}
-})
 </script>
 
 <template>
@@ -63,7 +36,7 @@ onMounted(async () => {
       type="button"
       class="reviews-widget"
       aria-haspopup="dialog"
-      :aria-label="ariaLabel"
+      :aria-label="t('common.reviews.ariaLabel')"
       @click="open"
   >
     <svg class="reviews-g" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
@@ -72,22 +45,7 @@ onMounted(async () => {
       <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
       <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
     </svg>
-    <span class="reviews-text">
-      <span class="reviews-top">
-        <strong v-if="data" class="reviews-score">{{ score }}</strong>
-        <span class="reviews-stars" aria-hidden="true">
-          <span class="reviews-stars-bg">
-            <i v-for="n in 5" :key="n" class="bi bi-star-fill"></i>
-          </span>
-          <span class="reviews-stars-fg" :style="{ width: fill }">
-            <i v-for="n in 5" :key="n" class="bi bi-star-fill"></i>
-          </span>
-        </span>
-      </span>
-      <span class="reviews-label">
-        {{ data ? t('common.reviews.count', data.count) : t('common.reviews.label') }}
-      </span>
-    </span>
+    <span class="reviews-label">{{ t('common.reviews.label') }}</span>
   </button>
   <dialog ref="dialog" class="reviews-dialog" :aria-label="t('common.reviews.label')" @click="onBackdrop">
     <div class="reviews-dialog-body">
@@ -124,56 +82,9 @@ onMounted(async () => {
   flex-shrink: 0;
 }
 
-.reviews-text {
-  display: flex;
-  flex-direction: column;
-  min-width: 8.25rem;
-  line-height: 1.15;
-}
 
-.reviews-top {
-  display: flex;
-  align-items: center;
-  gap: 0.3rem;
-}
 
-.reviews-score {
-  font-family: 'Montserrat', sans-serif;
-  font-weight: 700;
-  font-size: 0.8rem;
-}
 
-.reviews-stars {
-  position: relative;
-  display: inline-block;
-  font-size: 0.7rem;
-  line-height: 1;
-  white-space: nowrap;
-}
-
-.reviews-stars-bg,
-.reviews-stars-fg {
-  display: flex;
-  gap: 1px;
-}
-
-.reviews-stars-bg {
-  color: #d5d9de;
-}
-
-.reviews-stars-fg {
-  position: absolute;
-  inset: 0 auto 0 0;
-  overflow: hidden;
-  color: #b06000;
-}
-
-.reviews-label {
-  font-family: 'Montserrat', sans-serif;
-  font-weight: 700;
-  font-size: 0.8rem;
-  white-space: nowrap;
-}
 
 .reviews-widget:active {
   transform: scale(0.96);
@@ -255,11 +166,7 @@ onMounted(async () => {
     padding: 0 0.8rem 0 0.7rem;
     gap: 0.45rem;
   }
-  .reviews-text {
-    min-width: 7.25rem;
-  }
-  .reviews-label,
-  .reviews-score {
+  .reviews-label {
     font-size: 0.72rem;
   }
 }
