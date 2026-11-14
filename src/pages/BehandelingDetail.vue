@@ -62,7 +62,7 @@ watch(slug, () => { imageError.value = false })
           <div class="col-lg-6 order-lg-2">
             <div class="image-frame">
               <img
-                  v-if="!imageError"
+                  v-if="imageSrc && !imageError"
                   :src="imageSrc"
                   :alt="t(`${slug}.image.alt`)"
                   width="800"
