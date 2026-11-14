@@ -68,7 +68,7 @@ Update all of: `router.js`, `locales/{nl,en}/seo.json`, `public/sitemap.xml`, `p
 
 ### Navigation and scrolling
 - The header is sticky. `scrollBehavior` offsets hash links by the header height and waits for the mobile menu to finish closing first.
-- The rates table (`#tarieven`) is on `/vergoeding-fysiotherapie-2027`, not on the home page.
+- The rates table (`#tarieven`) is on `/vergoedingen`, not on the home page.
 - Phone links use `tel:+31627500183`; the visible number stays `06 27500183`.
 
 ### Reviews
