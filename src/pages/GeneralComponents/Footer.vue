@@ -26,7 +26,7 @@ const netwerken = computed(() =>
         <div class="col-lg-3">
           <h2 class="heading-caps">{{ t('common.footer.pages.title') }}</h2>
           <RouterLink class="footer-link" to="/">Home</RouterLink>
-          <RouterLink class="footer-link" to="/#behandelingen">
+          <RouterLink class="footer-link" to="/behandelingen">
             {{ t('common.navbar.links.behandelingen') }}
           </RouterLink>
           <RouterLink class="footer-link" to="/informatie">

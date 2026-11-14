@@ -14,6 +14,7 @@ Performance Fysio Twente (Performance Fysiotherapie Twente) is gevestigd aan Rig
 
 ## Behandelingen
 
+- [Alle behandelingen](https://www.performancefysiotwente.com/behandelingen): Overzicht van alle behandelingen van de praktijk.
 - [Manuele Therapie](https://www.performancefysiotwente.com/behandelingen/manuele-therapie): Effectieve behandeling voor complexe gewricht- en wervelkolomklachten, gericht op meer bewegingsvrijheid en minder pijn.
 - [COPD](https://www.performancefysiotwente.com/behandelingen/copd): Begeleiding bij kortademigheid en verminderde belastbaarheid door gerichte training van conditie en kracht.
 - [Dry Needling](https://www.performancefysiotwente.com/behandelingen/dry-needling): Methode voor het uitschakelen van spierverhardingen (trigger points) die uitstralende pijn veroorzaken.

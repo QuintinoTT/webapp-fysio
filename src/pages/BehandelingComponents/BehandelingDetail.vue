@@ -29,7 +29,7 @@ watch(slug, () => { imageError.value = false })
               <RouterLink to="/">Home</RouterLink>
             </li>
             <li class="breadcrumb-item">
-              <RouterLink to="/#behandelingen">{{ t('behandelingenOverzicht.title') }}</RouterLink>
+              <RouterLink to="/behandelingen">{{ t('behandelingenOverzicht.title') }}</RouterLink>
             </li>
             <li class="breadcrumb-item active" aria-current="page">
               {{ t(`${slug}.hero.title`) }}

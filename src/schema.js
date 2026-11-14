@@ -100,14 +100,25 @@ export function buildSchema({ t, tm, rt, route, locale, origin, url }) {
         }
     }
 
+    if (route.meta.seo === 'behandelingen') {
+        graph.push({
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: `${origin}/` },
+                { '@type': 'ListItem', position: 2, name: t('behandelingenOverzicht.title'), item: url }
+            ]
+        })
+    }
+
     if (route.params.slug) {
         graph.push({
             '@type': 'BreadcrumbList',
             itemListElement: [
                 { '@type': 'ListItem', position: 1, name: 'Home', item: `${origin}/` },
+                { '@type': 'ListItem', position: 2, name: t('behandelingenOverzicht.title'), item: `${origin}/behandelingen` },
                 {
                     '@type': 'ListItem',
-                    position: 2,
+                    position: 3,
                     name: t(`${route.params.slug}.hero.title`),
                     item: url
                 }

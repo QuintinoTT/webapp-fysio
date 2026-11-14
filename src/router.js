@@ -9,6 +9,7 @@ export const routes = [
     { path: '/overmij', component: OverMij, meta: { seo: 'overmij' } },
     { path: '/informatie', component: () => import( '@/pages/InformatieComponents/Informatie.vue'), meta: { seo: 'informatie' } },
     { path: '/privacy', component: () => import('@/pages/PrivacyComponents/Privacy.vue'), meta: { seo: 'privacy' } },
+    { path: '/behandelingen', component: () => import('@/pages/BehandelingComponents/BehandelingenOverzicht.vue'), meta: { seo: 'behandelingen' } },
     { path: '/behandelingen/:slug', component: BehandelingDetail },
     { path: '/blog', component: () => import('@/pages/BlogComponents/BlogIndex.vue'), meta: { seo: 'blog' } },
     { path: '/blog/:postSlug', component: () => import('@/pages/BlogComponents/BlogPost.vue') },

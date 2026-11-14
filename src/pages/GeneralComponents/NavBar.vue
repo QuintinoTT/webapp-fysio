@@ -137,6 +137,11 @@ onBeforeUnmount(() => {
             </button>
 
             <ul id="behandelingen-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'behandelingen' }">
+              <li>
+                <RouterLink class="nav-dropdown-item" to="/behandelingen">
+                  {{ t('behandelingenOverzicht.navbar') }}
+                </RouterLink>
+              </li>
               <li v-for="item in behandelingen" :key="item.behandeling">
                 <RouterLink class="nav-dropdown-item"
                     :to="`/behandelingen/${item.slug}`">
