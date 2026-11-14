@@ -39,7 +39,10 @@ const netwerken = computed(() =>
             {{ t('common.navbar.links.blog') }}
           </RouterLink>
           <RouterLink class="footer-link" to="/vergoeding-fysiotherapie-2027">
-            {{ t('vergoeding.breadcrumb') }}
+            {{ t('common.navbar.links.vergoedingen') }}
+          </RouterLink>
+          <RouterLink class="footer-link" to="/Contact">
+            {{ t('common.navbar.links.contact') }}
           </RouterLink>
         </div>
 
