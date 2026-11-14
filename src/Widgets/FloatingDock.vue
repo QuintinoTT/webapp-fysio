@@ -1,9 +1,11 @@
 <script setup>
+import SocialsWidget from '@/Widgets/SocialsWidget.vue'
 import LanguageSwitcher from '@/Widgets/LanguageSwitcher.vue'
 import GoogleReviewsWidget from '@/Widgets/GoogleReviewsWidget.vue'
 </script>
 
 <template>
+  <SocialsWidget />
   <div class="floating-dock floating-dock--center">
     <GoogleReviewsWidget />
   </div>
