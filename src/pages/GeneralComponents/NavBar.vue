@@ -18,13 +18,6 @@ const blogPosts = computed(() =>
         }))
 )
 
-const netwerken = computed(() =>
-    tm('common.netwerken.netwerken').map(item => ({
-      netwerk: item.netwerk,
-      link: item.link
-    }))
-)
-
 const behandelingen = computed(() =>
     tm('treatments.behandelingen').map(item => ({
       icon: item.icon,
@@ -64,7 +57,6 @@ function onKeydown(e) {
   }
 }
 
-// links to the current route don't change fullPath, so the route watcher alone misses them
 function onNavClick(e) {
   if (e.target.closest('a')) {
     closeDropdowns()
@@ -151,6 +143,9 @@ onBeforeUnmount(() => {
                 </RouterLink>
               </li>
             </ul>
+          </li>
+          <li class="nav-item">
+            <RouterLink class="nav-link" to="/vergoeding-fysiotherapie-2027">{{ t('common.navbar.links.vergoedingen') }}</RouterLink>
           </li>
           <li class="nav-item">
             <RouterLink class="nav-link" to="/vergoeding-fysiotherapie-2027#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
