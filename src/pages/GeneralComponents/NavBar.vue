@@ -485,6 +485,12 @@ onBeforeUnmount(() => {
   .navbar.menu-open {
     padding: 0 0 0.75rem;
   }
+  /* header is sticky, so the open menu must scroll itself; 52px logo + 1rem top-bar padding + 0.75rem navbar padding */
+  .nav-menu.open {
+    max-height: calc(100vh - 52px - 1.75rem);
+    max-height: calc(100dvh - 52px - 1.75rem);
+    overflow-y: auto;
+  }
   .nav-toggler {
     width: 44px;
     height: 44px;
