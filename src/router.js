@@ -1,18 +1,18 @@
-import Home from "@/pages/Home.vue";
-import OverMij from "@/pages/OverMij.vue";
-import BehandelingDetail from "@/pages/BehandelingDetail.vue";
-import NotFound from "@/pages/NotFound.vue";
+import Home from "@/pages/HomeComponents/Home.vue";
+import OverMij from "@/pages/OverMijComponents/OverMij.vue";
+import BehandelingDetail from "@/pages/BehandelingComponents/BehandelingDetail.vue";
+import NotFound from "@/pages/GeneralComponents/NotFound.vue";
 
 export const routes = [
     { path: '/', component: Home, meta: { seo: 'home' } },
-    { path: '/contact', component: () => import('@/pages/Contact.vue'), meta: { seo: 'contact' } },
+    { path: '/contact', component: () => import('@/pages/ContactComponents/Contact.vue'), meta: { seo: 'contact' } },
     { path: '/overmij', component: OverMij, meta: { seo: 'overmij' } },
-    { path: '/informatie', component: () => import( '@/pages/Informatie.vue'), meta: { seo: 'informatie' } },
-    { path: '/privacy', component: () => import('@/pages/Privacy.vue'), meta: { seo: 'privacy' } },
+    { path: '/informatie', component: () => import( '@/pages/InformatieComponents/Informatie.vue'), meta: { seo: 'informatie' } },
+    { path: '/privacy', component: () => import('@/pages/PrivacyComponents/Privacy.vue'), meta: { seo: 'privacy' } },
     { path: '/behandelingen/:slug', component: BehandelingDetail },
-    { path: '/blog', component: () => import('@/pages/BlogIndex.vue'), meta: { seo: 'blog' } },
-    { path: '/blog/:postSlug', component: () => import('@/pages/BlogPost.vue') },
-    { path: '/vergoeding-fysiotherapie-2027', component: () => import('@/pages/Vergoeding.vue'), meta: { seo: 'vergoeding' } },
+    { path: '/blog', component: () => import('@/pages/BlogComponents/BlogIndex.vue'), meta: { seo: 'blog' } },
+    { path: '/blog/:postSlug', component: () => import('@/pages/BlogComponents/BlogPost.vue') },
+    { path: '/vergoeding-fysiotherapie-2027', component: () => import('@/pages/VergoedingComponents/Vergoeding.vue'), meta: { seo: 'vergoeding' } },
     { path: '/:pathMatch(.*)*', component: NotFound }
 ]
 

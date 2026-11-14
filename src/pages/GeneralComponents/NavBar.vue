@@ -18,13 +18,6 @@ const blogPosts = computed(() =>
         }))
 )
 
-const netwerken = computed(() =>
-    tm('common.netwerken.netwerken').map(item => ({
-      netwerk: item.netwerk,
-      link: item.link
-    }))
-)
-
 const behandelingen = computed(() =>
     tm('treatments.behandelingen').map(item => ({
       icon: item.icon,
@@ -153,7 +146,7 @@ onBeforeUnmount(() => {
             </ul>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/vergoeding-fysiotherapie-2027">{{ t('common.navbar.links.tarieven') }}</RouterLink>
+            <RouterLink class="nav-link" to="/#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
           </li>
           <li class="nav-item nav-dropdown">
             <button
@@ -244,6 +237,7 @@ onBeforeUnmount(() => {
   white-space: nowrap;
 }
 
+/* 960px container is too narrow for logo + links at 1rem */
 @media (min-width: 992px) and (max-width: 1199.98px) {
   .topbar-link {
     font-size: 0.875rem;
@@ -500,6 +494,7 @@ onBeforeUnmount(() => {
   .navbar.menu-open {
     padding: 0 0 0.75rem;
   }
+  /* header is sticky, so the open menu must scroll itself; 52px logo + 1rem top-bar padding + 0.75rem navbar padding */
   .nav-menu.open {
     max-height: calc(100vh - 52px - 1.75rem);
     max-height: calc(100dvh - 52px - 1.75rem);
