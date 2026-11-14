@@ -22,7 +22,7 @@ const stats = computed(() => tm("aboutme.stats"))
           </div>
           <div class="col-lg-5 offset-lg-1">
             <div class="image-frame">
-              <img class="img-fluid" src="../assets/img/fysio_3.webp" width="1200" height="1200" :alt="t('aboutme.imageAlt')">
+              <img class="img-fluid" src="../../assets/img/fysio_3.webp" width="1200" height="1200" :alt="t('aboutme.imageAlt')">
               <div class="hero-stat-badge">
                 <span class="hero-stat-number">{{stats[0].number}}</span>
                 <span class="hero-stat-label">{{stats[0].label}}</span>

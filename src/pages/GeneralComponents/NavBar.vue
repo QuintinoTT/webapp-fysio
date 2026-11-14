@@ -153,7 +153,7 @@ onBeforeUnmount(() => {
             </ul>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
+            <RouterLink class="nav-link" to="/vergoeding-fysiotherapie-2027#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
           </li>
           <li class="nav-item nav-dropdown">
             <button

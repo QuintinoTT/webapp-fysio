@@ -2,8 +2,8 @@
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
-import NotFound from '@/pages/NotFound.vue'
-import RichText from '@/pages/RichText.vue'
+import NotFound from '@/pages/GeneralComponents/NotFound.vue'
+import RichText from '@/pages/BlogComponents/RichText.vue'
 import { posts, getPost } from '@/index.js'
 
 const route = useRoute()
