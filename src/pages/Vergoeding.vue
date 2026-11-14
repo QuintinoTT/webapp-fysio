@@ -5,14 +5,12 @@ import data from '@/data/zorgverzekeraars.json'
 
 const { t, tm, locale } = useI18n()
 
-// Only offer filters that actually have insurers behind them.
 const statuses = ['bevestigd', 'referentie', 'controleren']
     .filter((s) => data.insurers.some((ins) => ins.status === s))
 
 const query = ref('')
 const status = ref('alle')
 
-// "asr" finds "a.s.r.", "zorgen" finds "Zorg en Zekerheid".
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '')
 
 const insurers = computed(() => {
@@ -281,7 +279,6 @@ function reset() {
   max-width: 68ch;
 }
 
-/* Hero: same look as the treatment pages */
 .vg-hero {
   --main-ink: var(--main);
   background-color: var(--brand-dark);
@@ -328,7 +325,6 @@ function reset() {
   background-color: #faf9f7;
 }
 
-/* Key figures */
 .vg-figures {
   border-left: 4px solid var(--main);
   padding-left: 1.5rem;
@@ -348,7 +344,6 @@ function reset() {
   color: #475569;
 }
 
-/* Cases */
 .vg-case {
   background: white;
   border: 1px solid var(--line);
@@ -373,7 +368,6 @@ function reset() {
   margin-bottom: 0.5rem;
 }
 
-/* Basic insurance table */
 .vg-table {
   margin-bottom: 0;
   caption-side: bottom;
@@ -407,7 +401,6 @@ function reset() {
   min-width: 12rem;
 }
 
-/* Insurer finder */
 .vg-notice {
   background: white;
   border: 1px solid var(--line);
@@ -546,7 +539,6 @@ function reset() {
   color: #64748b;
 }
 
-/* Rules */
 .vg-rule {
   display: flex;
   gap: 1rem;
@@ -557,7 +549,6 @@ function reset() {
   line-height: 1;
 }
 
-/* Steps (a real sequence, so numbered) */
 .vg-dark {
   --main-ink: var(--main);
   background-color: var(--brand-dark);
@@ -588,7 +579,6 @@ function reset() {
   margin-bottom: 0.75rem;
 }
 
-/* FAQ */
 .vg-faq {
   max-width: 820px;
   border-top: 1px solid var(--line);
@@ -625,7 +615,7 @@ function reset() {
   max-width: 68ch;
 }
 
-/* Sources */
+/*  */
 .vg-sources ul {
   padding-left: 1.1rem;
 }
