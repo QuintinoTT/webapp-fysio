@@ -43,7 +43,7 @@ const { t } = useI18n()
             </RouterLink>
 
             <RouterLink
-                to="#behandelingen"
+                to="/behandelingen"
                 class="btn btn-outline-brand btn-outline-light-brand"
             >
               {{ t('home.hero.ctaSecondary') }}

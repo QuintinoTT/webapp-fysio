@@ -122,39 +122,14 @@ onBeforeUnmount(() => {
           <li class="nav-item">
             <RouterLink class="nav-link" to="/">Home</RouterLink>
           </li>
-          <li class="nav-item nav-dropdown">
-            <button
-                type="button"
-                class="nav-link nav-dropdown-toggle"
-                aria-haspopup="true"
-                aria-controls="behandelingen-dropdown"
-                :aria-expanded="activeDropdown === 'behandelingen'"
-                @click="toggleDropdown('behandelingen')"
-            >
-              {{ t('common.navbar.links.behandelingen') }}
-
-              <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'behandelingen' }"></i>
-            </button>
-
-            <ul id="behandelingen-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'behandelingen' }">
-              <li>
-                <RouterLink class="nav-dropdown-item" to="/behandelingen">
-                  {{ t('behandelingenOverzicht.navbar') }}
-                </RouterLink>
-              </li>
-              <li v-for="item in behandelingen" :key="item.behandeling">
-                <RouterLink class="nav-dropdown-item"
-                    :to="`/behandelingen/${item.slug}`">
-                  {{ item.behandeling }}
-                </RouterLink>
-              </li>
-            </ul>
+          <li class="nav-item">
+            <RouterLink class="nav-link" to="/behandelingen">{{t('common.navbar.links.behandelingen')}}</RouterLink>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/vergoeding-fysiotherapie-2027">{{ t('common.navbar.links.vergoedingen') }}</RouterLink>
+            <RouterLink class="nav-link" to="/vergoeding">{{ t('common.navbar.links.vergoedingen') }}</RouterLink>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/vergoeding-fysiotherapie-2027#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
+            <RouterLink class="nav-link" to="/vergoeding#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
           </li>
           <li class="nav-item nav-dropdown">
             <button

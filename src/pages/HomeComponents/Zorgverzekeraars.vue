@@ -41,6 +41,7 @@ export default defineComponent({
             <p class="highlight-text">
               {{ t("zorgverzekeraars.highlight") }}
             </p>
+            <RouterLink to="/vergoedingen" class="btn-brand">test</RouterLink>
           </div>
         </div>
       </div>
