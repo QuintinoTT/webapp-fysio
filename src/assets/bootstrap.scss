@@ -37,6 +37,9 @@ $utilities: (
 
         "text-align": map-get($utilities, "text-align"),
         "font-size": map-get($utilities, "font-size"),
+        "font-weight": map-get($utilities, "font-weight"),
+        "text-transform": map-get($utilities, "text-transform"),
+        "white-space": map-get($utilities, "white-space"),
         "color": map-get($utilities, "color"),
         "background-color": map-get($utilities, "background-color"),
 
