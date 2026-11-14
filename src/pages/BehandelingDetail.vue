@@ -107,7 +107,7 @@ watch(slug, () => { imageError.value = false })
           {{ t(`${slug}.cta.text`) }}
         </p>
 
-        <div class="d-flex align-items-center justify-content-center gap-3 mx-auto"
+        <div class="d-flex flex-column flex-sm-row align-items-center justify-content-center gap-3 mx-auto"
              style="max-width: 750px;">
           <RouterLink to="/contact" class="btn btn-brand flex-fill py-3">
             {{ t(`${slug}.cta.button`) }}
