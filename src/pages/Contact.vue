@@ -180,7 +180,7 @@ async function sendEmail() {
             <div>
               <div class="info-lbl">{{ t('contact.phoneLabel') }}</div>
               <div class="info-val">
-                <a href="tel:0627500183">
+                <a href="tel:+31627500183">
                   {{ t('common.siteData.phone') }}
                 </a>
               </div>
@@ -238,7 +238,7 @@ async function sendEmail() {
                     v-model="formData.voornaam"
                     class="contact-input"
                     :class="{ invalid: errors.voornaam }"
-                    maxlength="20"
+                    maxlength="100"
                     autocomplete="given-name"
                     :placeholder="t('contact.form.firstNamePlaceholder')"
                     :aria-invalid="!!errors.voornaam"
@@ -263,7 +263,7 @@ async function sendEmail() {
                     v-model="formData.achternaam"
                     class="contact-input"
                     :class="{ invalid: errors.achternaam }"
-                    maxlength="20"
+                    maxlength="100"
                     autocomplete="family-name"
                     :placeholder="t('contact.form.lastNamePlaceholder')"
                     :aria-invalid="!!errors.achternaam"
@@ -314,7 +314,7 @@ async function sendEmail() {
                     v-model="formData.email"
                     class="contact-input"
                     :class="{ invalid: errors.email }"
-                    maxlength="50"
+                    maxlength="254"
                     autocomplete="email"
                     :placeholder="t('contact.form.emailPlaceholder')"
                     :aria-invalid="!!errors.email"

@@ -38,11 +38,14 @@ const netwerken = computed(() =>
           <RouterLink class="footer-link" to="/blog">
             {{ t('common.navbar.links.blog') }}
           </RouterLink>
+          <RouterLink class="footer-link" to="/vergoeding-fysiotherapie-2027">
+            {{ t('vergoeding.breadcrumb') }}
+          </RouterLink>
         </div>
 
         <div class="col-lg-3">
           <h2 class="heading-caps">{{ t('common.netwerken.title') }}</h2>
-          <div v-for="netwerk in netwerken" :key="netwerk">
+          <div v-for="netwerk in netwerken" :key="netwerk.link">
             <a
                 class="footer-link"
                 :href="netwerk.link"
@@ -76,7 +79,7 @@ const netwerken = computed(() =>
           </p>
           <p class="mb-2">
             <i class="bi bi-telephone-fill text-main me-2" aria-hidden="true"></i>
-            <a class="footer-inline-link" href="tel:0627500183">{{ t('common.siteData.phone') }}</a>
+            <a class="footer-inline-link" href="tel:+31627500183">{{ t('common.siteData.phone') }}</a>
           </p>
           <p class="mb-2">
             <i class="bi bi-envelope-fill text-main me-2" aria-hidden="true"></i>

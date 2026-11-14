@@ -62,7 +62,7 @@ watch(slug, () => { imageError.value = false })
           <div class="col-lg-6 order-lg-2">
             <div class="image-frame">
               <img
-                  v-if="!imageError"
+                  v-if="imageSrc && !imageError"
                   :src="imageSrc"
                   :alt="t(`${slug}.image.alt`)"
                   width="800"
@@ -107,7 +107,7 @@ watch(slug, () => { imageError.value = false })
           {{ t(`${slug}.cta.text`) }}
         </p>
 
-        <div class="d-flex align-items-center justify-content-center gap-3 mx-auto"
+        <div class="d-flex flex-column flex-sm-row align-items-center justify-content-center gap-3 mx-auto"
              style="max-width: 750px;">
           <RouterLink to="/contact" class="btn btn-brand flex-fill py-3">
             {{ t(`${slug}.cta.button`) }}
@@ -115,7 +115,7 @@ watch(slug, () => { imageError.value = false })
           <span class="fw-semibold text-nowrap" style="text-transform: uppercase; font-weight: bold;">
         -- {{ t(`behandelingenOverzicht.detailText.of`) }} --
           </span>
-          <a href="tel:0627500183" class="btn btn-brand flex-fill py-3">
+          <a href="tel:+31627500183" class="btn btn-brand flex-fill py-3">
             <i class="bi bi-telephone-fill me-2" aria-hidden="true"></i>
             {{ t(`behandelingenOverzicht.detailText.bel`) }}
             {{ t(`common.siteData.phone`) }}

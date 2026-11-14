@@ -253,7 +253,7 @@ function reset() {
         <div class="d-flex flex-column flex-sm-row align-items-center justify-content-center gap-3">
           <RouterLink to="/contact" class="btn btn-brand py-3">{{ t('vergoeding.cta.button') }}</RouterLink>
           <span class="fw-bold text-uppercase">-- {{ t('vergoeding.cta.or') }} --</span>
-          <a href="tel:0627500183" class="btn btn-brand py-3">
+          <a href="tel:+31627500183" class="btn btn-brand py-3">
             <i class="bi bi-telephone-fill me-2" aria-hidden="true"></i>
             {{ t('vergoeding.cta.call') }} {{ t('common.siteData.phone') }}
           </a>

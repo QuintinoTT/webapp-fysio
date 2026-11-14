@@ -64,6 +64,14 @@ function onKeydown(e) {
   }
 }
 
+// links to the current route don't change fullPath, so the route watcher alone misses them
+function onNavClick(e) {
+  if (e.target.closest('a')) {
+    closeDropdowns()
+    menuOpen.value = false
+  }
+}
+
 watch(menuOpen, (open) => {
   document.documentElement.classList.toggle('menu-open', open)
 })
@@ -97,7 +105,7 @@ onBeforeUnmount(() => {
       </RouterLink>
       <div class="d-none d-lg-flex gap-4">
         <a href="https://www.google.com/maps/search/?api=1&query=Location&query_place_id=ChIJCy7aEgK4uEcRzmmYsMHBjnM" class="topbar-link" target="_blank"><i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ t('common.siteData.address.street') }}, {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}</a>
-        <a href="tel:0627500183" class="topbar-link"><i class="bi bi-telephone-fill me-2 text-main"></i>06 27500183</a>
+        <a href="tel:+31627500183" class="topbar-link"><i class="bi bi-telephone-fill me-2 text-main"></i>06 27500183</a>
         <a href="mailto:info@performancefysiotwente.com" class="topbar-link"><i class="bi bi-envelope-fill me-2 text-main"></i>info@performancefysiotwente.com</a>
       </div>
 
@@ -116,7 +124,7 @@ onBeforeUnmount(() => {
 
   <nav class="navbar navbar-expand-lg" :class="{ 'menu-open': menuOpen }">
     <div class="container">
-      <div id="main-nav" class="nav-menu" :class="{ open: menuOpen }">
+      <div id="main-nav" class="nav-menu" :class="{ open: menuOpen }" @click="onNavClick">
         <ul class="navbar-nav mb-2 mb-lg-0">
           <li class="nav-item">
             <RouterLink class="nav-link" to="/">Home</RouterLink>
@@ -233,6 +241,14 @@ onBeforeUnmount(() => {
   color: var(--brand-dark);
   text-decoration: none;
   transition: color 0.2s;
+  white-space: nowrap;
+}
+
+/* 960px container is too narrow for logo + links at 1rem */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .topbar-link {
+    font-size: 0.875rem;
+  }
 }
 
 .navbar {
@@ -484,6 +500,12 @@ onBeforeUnmount(() => {
   }
   .navbar.menu-open {
     padding: 0 0 0.75rem;
+  }
+  /* header is sticky, so the open menu must scroll itself; 52px logo + 1rem top-bar padding + 0.75rem navbar padding */
+  .nav-menu.open {
+    max-height: calc(100vh - 52px - 1.75rem);
+    max-height: calc(100dvh - 52px - 1.75rem);
+    overflow-y: auto;
   }
   .nav-toggler {
     width: 44px;

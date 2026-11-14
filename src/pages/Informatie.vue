@@ -22,6 +22,10 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
             class="nav-link"
             :class="{ active: activeTab === 'klachten' }"
             type="button"
+            role="tab"
+            id="tab-klachten"
+            aria-controls="panel-klachten"
+            :aria-selected="activeTab === 'klachten'"
             @click="activeTab = 'klachten'"
         >
           {{ t('informatie.tabs.klachten') }}
@@ -32,6 +36,10 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
             class="nav-link"
             :class="{ active: activeTab === 'huisregels' }"
             type="button"
+            role="tab"
+            id="tab-huisregels"
+            aria-controls="panel-huisregels"
+            :aria-selected="activeTab === 'huisregels'"
             @click="activeTab = 'huisregels'"
         >
           {{ t('informatie.tabs.huisregels') }}
@@ -40,7 +48,7 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
     </ul>
 
     <div class="p-4 bg-white">
-      <div v-if="activeTab === 'klachten'">
+      <div v-if="activeTab === 'klachten'" id="panel-klachten" role="tabpanel" aria-labelledby="tab-klachten">
         <h2>{{ t('informatie.klachten.title') }}</h2>
 
         <template v-for="key in klachtenSections" :key="key">
@@ -57,7 +65,7 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
         </template>
       </div>
 
-      <div v-if="activeTab === 'huisregels'">
+      <div v-if="activeTab === 'huisregels'" id="panel-huisregels" role="tabpanel" aria-labelledby="tab-huisregels">
         <h2>{{ t('informatie.huisregels.title') }}</h2>
 
         <template v-for="key in huisregelsSections" :key="key">

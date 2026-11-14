@@ -103,6 +103,8 @@ export function useRouteSeo() {
                 { property: 'og:type', content: s.ogType },
                 { property: 'og:site_name', content: SITE_NAME },
                 { property: 'og:image', content: s.image },
+                // dimensions of public/og-image.jpg; post images vary, so omit them there
+                ...(s.image === OG_IMAGE ? [{ property: 'og:image:width', content: '2560' }, { property: 'og:image:height', content: '1703' }] : []),
                 { property: 'og:image:alt', content: imageAlt },
                 { name: 'twitter:card', content: 'summary_large_image' },
                 { name: 'twitter:title', content: s.title },

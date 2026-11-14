@@ -21,9 +21,14 @@ export function scrollBehavior(to, from, saved) {
     const reduce = typeof window !== 'undefined'
         && window.matchMedia('(prefers-reduced-motion: reduce)').matches
     if (to.hash) {
-        const header = typeof document !== 'undefined' && document.querySelector('.site-header')
-        const top = header ? header.offsetHeight + 16 : 80
-        return { el: to.hash, top, behavior: reduce ? 'auto' : 'smooth' }
+        // the closing mobile menu stays in the header's layout during its exit transition, so measure after it ends
+        const menu = typeof document !== 'undefined' && document.querySelector('.nav-menu')
+        const closing = menu ? menu.getAnimations().map(a => a.finished.catch(() => {})) : []
+        return Promise.all(closing).then(() => {
+            const header = typeof document !== 'undefined' && document.querySelector('.site-header')
+            const top = header ? header.offsetHeight + 16 : 80
+            return { el: to.hash, top, behavior: reduce ? 'auto' : 'smooth' }
+        })
     }
     return { top: 0 }
 }
