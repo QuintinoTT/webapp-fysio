@@ -81,5 +81,6 @@ EmailJS is configured through `VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_
 ## Conventions
 
 - Keep changes small and in the existing style; no new dependencies without asking.
+- Do not add code comments; the owner removes them.
 - Dutch copy addresses the reader informally (`je`/`jouw`) except on the contact and information pages (`u`).
 - Commit messages are short, imperative English sentences.
