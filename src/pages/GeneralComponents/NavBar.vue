@@ -64,6 +64,14 @@ function onKeydown(e) {
   }
 }
 
+// links to the current route don't change fullPath, so the route watcher alone misses them
+function onNavClick(e) {
+  if (e.target.closest('a')) {
+    closeDropdowns()
+    menuOpen.value = false
+  }
+}
+
 watch(menuOpen, (open) => {
   document.documentElement.classList.toggle('menu-open', open)
 })
@@ -116,7 +124,7 @@ onBeforeUnmount(() => {
 
   <nav class="navbar navbar-expand-lg" :class="{ 'menu-open': menuOpen }">
     <div class="container">
-      <div id="main-nav" class="nav-menu" :class="{ open: menuOpen }">
+      <div id="main-nav" class="nav-menu" :class="{ open: menuOpen }" @click="onNavClick">
         <ul class="navbar-nav mb-2 mb-lg-0">
           <li class="nav-item">
             <RouterLink class="nav-link" to="/">Home</RouterLink>
