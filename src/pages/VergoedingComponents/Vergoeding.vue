@@ -51,7 +51,8 @@ function reset() {
         <p class="lead">{{ t('vergoeding.hero.subtitle') }}</p>
         <div class="d-flex flex-wrap gap-3 mt-4">
           <RouterLink to="#verzekeraars" class="btn btn-brand">{{ t('vergoeding.hero.ctaInsurers') }}</RouterLink>
-          <RouterLink to="#basisverzekering" class="btn btn-outline-brand vg-btn-light">{{ t('vergoeding.hero.ctaBasis') }}</RouterLink>
+          <RouterLink to="#tarieven" class="btn btn-outline-brand vg-btn-light">{{ t('vergoeding.rules.pricingLink') }}</RouterLink>
+
         </div>
       </div>
     </section>
@@ -217,9 +218,10 @@ function reset() {
             </div>
           </div>
         </div>
-        <RouterLink to="/#tarieven" class="btn btn-outline-brand mt-4">{{ t('vergoeding.rules.pricingLink') }}</RouterLink>
       </div>
     </section>
+
+    <Tarieven />
 
     <section class="vg-dark">
       <div class="container">
@@ -280,7 +282,6 @@ function reset() {
   max-width: 68ch;
 }
 
-/* Hero: same look as the treatment pages */
 .vg-hero {
   --main-ink: var(--main);
   background-color: var(--brand-dark);
@@ -327,7 +328,6 @@ function reset() {
   background-color: #faf9f7;
 }
 
-/* Key figures */
 .vg-figures {
   border-left: 4px solid var(--main);
   padding-left: 1.5rem;
@@ -347,7 +347,6 @@ function reset() {
   color: #475569;
 }
 
-/* Cases */
 .vg-case {
   background: white;
   border: 1px solid var(--line);
@@ -372,7 +371,6 @@ function reset() {
   margin-bottom: 0.5rem;
 }
 
-/* Basic insurance table */
 .vg-table {
   margin-bottom: 0;
   caption-side: bottom;
@@ -406,7 +404,6 @@ function reset() {
   min-width: 12rem;
 }
 
-/* Insurer finder */
 .vg-notice {
   background: white;
   border: 1px solid var(--line);
@@ -556,7 +553,6 @@ function reset() {
   line-height: 1;
 }
 
-/* Steps (a real sequence, so numbered) */
 .vg-dark {
   --main-ink: var(--main);
   background-color: var(--brand-dark);
@@ -587,7 +583,6 @@ function reset() {
   margin-bottom: 0.75rem;
 }
 
-/* FAQ */
 .vg-faq {
   max-width: 820px;
   border-top: 1px solid var(--line);
@@ -624,7 +619,6 @@ function reset() {
   max-width: 68ch;
 }
 
-/* Sources */
 .vg-sources ul {
   padding-left: 1.1rem;
 }
