@@ -42,7 +42,7 @@ const netwerken = computed(() =>
 
         <div class="col-lg-3">
           <h2 class="heading-caps">{{ t('common.netwerken.title') }}</h2>
-          <div v-for="netwerk in netwerken" :key="netwerk">
+          <div v-for="netwerk in netwerken" :key="netwerk.link">
             <a
                 class="footer-link"
                 :href="netwerk.link"
