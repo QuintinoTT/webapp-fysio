@@ -79,7 +79,7 @@ const netwerken = computed(() =>
           </p>
           <p class="mb-2">
             <i class="bi bi-telephone-fill text-main me-2" aria-hidden="true"></i>
-            <a class="footer-inline-link" href="tel:0627500183">{{ t('common.siteData.phone') }}</a>
+            <a class="footer-inline-link" href="tel:+31627500183">{{ t('common.siteData.phone') }}</a>
           </p>
           <p class="mb-2">
             <i class="bi bi-envelope-fill text-main me-2" aria-hidden="true"></i>

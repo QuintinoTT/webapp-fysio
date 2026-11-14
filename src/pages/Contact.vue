@@ -180,7 +180,7 @@ async function sendEmail() {
             <div>
               <div class="info-lbl">{{ t('contact.phoneLabel') }}</div>
               <div class="info-val">
-                <a href="tel:0627500183">
+                <a href="tel:+31627500183">
                   {{ t('common.siteData.phone') }}
                 </a>
               </div>
