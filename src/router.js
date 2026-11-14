@@ -4,17 +4,17 @@ import BehandelingDetail from "@/pages/BehandelingComponents/BehandelingDetail.v
 import NotFound from "@/pages/GeneralComponents/NotFound.vue";
 
 export const routes = [
-    { path: '/', component: Home, meta: { seo: 'home' } },
-    { path: '/contact', component: () => import('@/pages/ContactComponents/Contact.vue'), meta: { seo: 'contact' } },
-    { path: '/overmij', component: OverMij, meta: { seo: 'overmij' } },
-    { path: '/informatie', component: () => import( '@/pages/InformatieComponents/Informatie.vue'), meta: { seo: 'informatie' } },
-    { path: '/privacy', component: () => import('@/pages/PrivacyComponents/Privacy.vue'), meta: { seo: 'privacy' } },
-    { path: '/behandelingen', component: () => import('@/pages/BehandelingComponents/BehandelingenOverzicht.vue'), meta: { seo: 'behandelingen' } },
-    { path: '/behandelingen/:slug', component: BehandelingDetail },
-    { path: '/blog', component: () => import('@/pages/BlogComponents/BlogIndex.vue'), meta: { seo: 'blog' } },
-    { path: '/blog/:postSlug', component: () => import('@/pages/BlogComponents/BlogPost.vue') },
-    { path: '/vergoedingen', component: () => import('@/pages/VergoedingComponents/Vergoeding.vue'), meta: { seo: 'vergoeding' } },
-    { path: '/:pathMatch(.*)*', component: NotFound }
+    { path: '/', name: 'home', component: Home, meta: { footer: true } },
+    { path: '/behandelingen', name: 'behandelingen', component: () => import('@/pages/BehandelingComponents/BehandelingenOverzicht.vue'), meta: { footer: true } },
+    { path: '/behandelingen/:slug', name: 'behandeling', component: BehandelingDetail },
+    { path: '/informatie', name: 'informatie', component: () => import('@/pages/InformatieComponents/Informatie.vue'), meta: { footer: true } },
+    { path: '/overmij', name: 'overmij', component: OverMij, meta: { footer: true } },
+    { path: '/blog', name: 'blog', component: () => import('@/pages/BlogComponents/BlogIndex.vue'), meta: { footer: true } },
+    { path: '/blog/:slug', name: 'blogpost', component: () => import('@/pages/BlogComponents/BlogPost.vue') },
+    { path: '/vergoedingen', name: 'vergoedingen', component: () => import('@/pages/VergoedingComponents/Vergoeding.vue'), meta: { footer: true } },
+    { path: '/contact', name: 'contact', component: () => import('@/pages/ContactComponents/Contact.vue'), meta: { footer: true } },
+    { path: '/privacy', name: 'privacy', component: () => import('@/pages/PrivacyComponents/Privacy.vue') },
+    { path: '/:pathMatch(.*)*', name: 'notfound', component: NotFound }
 ]
 
 export function scrollBehavior(to, from, saved) {

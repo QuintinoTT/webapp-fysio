@@ -1,22 +1,9 @@
 {
-  "siteData": {
-    "businessName": "Performance Fysio Twente",
-    "owner": "Wouter Smoors",
-    "ownerTitle": "Manual Therapist, MSc.",
-    "address": {
-      "street": "Rigtersbleek-Aalten 35",
-      "postalCode": "7521 RA",
-      "city": "Enschede",
-      "country": "Netherlands"
-    },
-    "phone": "06 27500183",
-    "email": "info{'@'}performancefysiotwente.com",
-    "kvk": "42064201",
-    "instagram": "https://instagram.com/performancefysiotwente",
-    "facebook": "https://www.facebook.com/people/Performancefysiotwente/61591061873372/",
-    "googleReviews": "https://search.google.com/local/reviews?placeid=ChIJCy7aEgK4uEcRzmmYsMHBjnM"
+  "ogImageAlt": "Performance Fysiotherapie Twente, physiotherapy practice in Enschede",
+  "navbar": {
+    "cta": "Book Appointment",
+    "route": "Plan route"
   },
-
   "footer": {
     "pages": {
       "title": "Pages"
@@ -26,11 +13,23 @@
     },
     "appointment": "Appointment usually within 48 hours",
     "bottom": {
-      "copyright": "© 2026 Performance Fysio Twente. All rights reserved.",
-      "privacyLink": "Privacy Policy"
+      "copyright": "© 2026 Performance Fysio Twente. All rights reserved."
     }
   },
-
+  "netwerken": {
+    "title": "Networks"
+  },
+  "openingstijden": {
+    "title": "opening hours",
+    "days": {
+      "Monday": "Monday",
+      "Tuesday": "Tuesday",
+      "Wednesday": "Wednesday",
+      "Thursday": "Thursday",
+      "Friday": "Friday",
+      "Saturday": "Saturday"
+    }
+  },
   "socials": {
     "toggle": "Open social media and WhatsApp",
     "close": "Close social media",
@@ -38,74 +37,25 @@
     "instagram": "Follow us on Instagram",
     "facebook": "Follow us on Facebook"
   },
-
   "reviews": {
     "label": "Google reviews",
     "ariaLabel": "See our Google reviews",
     "close": "Close"
   },
-
   "language": {
     "label": "Language",
     "current": "Current language: English",
     "switchTo": "Schakel naar Nederlands"
   },
-
-  "netwerken": {
-    "title": "Networks",
-    "netwerken": [
-      {
-        "netwerk": "AdviesBijKlachten",
-        "link": "https://www.adviesbijklachten.nl/"
-      },
-      {
-        "netwerk": "ChronischZorgNet",
-        "link": "https://www.chronischzorgnet.nl/"
-      }
-    ]
-  },
-
-  "navbar": {
-    "links": {
-      "behandelingen": "Treatments",
-      "tarieven": "Rates",
-      "informatie": "Information",
-      "vergoedingen": "Reimbursements",
-      "overMij": "About Me",
-      "blog": "Blog",
-      "contact": "Contact"
+  "notFound": {
+    "meta": {
+      "title": "Page Not Found | Performance Fysiotherapie Twente",
+      "description": "This page does not exist (anymore). View our treatments or contact Performance Fysiotherapie Twente in Enschede."
     },
-    "cta": "Book Appointment",
-    "route": "Plan route"
-  },
-
-  "openingstijden": {
-    "title": "opening hours",
-    "items": [
-      {
-        "dag": "Monday",
-        "tijd": "09:00 - 21:00"
-      },
-      {
-        "dag": "Tuesday",
-        "tijd": "09:00 - 21:00"
-      },
-      {
-        "dag": "Wednesday",
-        "tijd": "09:00 - 21:00"
-      },
-      {
-        "dag": "Thursday",
-        "tijd": "09:00 - 21:00"
-      },
-      {
-        "dag": "Friday",
-        "tijd": "09:00 - 21:00"
-      },
-      {
-        "dag": "Saturday",
-        "tijd": "09:00 - 21:00"
-      }
-    ]
+    "title": "Page not found",
+    "text": "This page no longer exists or the address is not quite right. Head back to the homepage or take a look at one of our treatments.",
+    "home": "Back to homepage",
+    "contact": "Book an appointment",
+    "treatments": "Our treatments"
   }
 }

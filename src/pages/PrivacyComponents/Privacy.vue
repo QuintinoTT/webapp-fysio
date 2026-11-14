@@ -1,5 +1,6 @@
 <script setup>
 import { useI18n } from "vue-i18n";
+import site from '@/data/site.json'
 
 const { t, tm } = useI18n();
 </script>
@@ -114,9 +115,9 @@ const { t, tm } = useI18n();
         </p>
         <hr/>
         <p>
-          Rigtersbleek-Aalten 35<br>
-          7521 RA Enschede<br>
-          info@performancefysiotwente.com
+          {{ site.address.street }}<br>
+          {{ site.address.postalCode }} {{ site.address.city }}<br>
+          {{ site.email }}
         </p>
       </div>
     </div>

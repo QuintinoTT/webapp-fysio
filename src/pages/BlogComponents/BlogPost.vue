@@ -4,13 +4,14 @@ import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import NotFound from '@/pages/GeneralComponents/NotFound.vue'
 import RichText from '@/pages/BlogComponents/RichText.vue'
-import { posts, getPost } from '@/index.js'
+import { posts, getPost, getTreatment } from '@/content.js'
 
 const route = useRoute()
 const { t, locale } = useI18n()
 
-const post = computed(() => getPost(route.params.postSlug))
-const others = computed(() => posts.filter((p) => p.slug !== route.params.postSlug).slice(0, 3))
+const post = computed(() => getPost(route.params.slug))
+const others = computed(() => posts.filter((p) => p.slug !== route.params.slug).slice(0, 3))
+const treatment = computed(() => getTreatment(post.value?.treatmentSlug, locale.value))
 
 const date = computed(() =>
     post.value
@@ -29,8 +30,8 @@ const date = computed(() =>
         <nav aria-label="breadcrumb">
           <ol class="breadcrumb">
             <li class="breadcrumb-item"><RouterLink to="/">Home</RouterLink></li>
-            <li class="breadcrumb-item"><RouterLink to="/blog">{{ t('blog.name') }}</RouterLink></li>
-            <li class="breadcrumb-item active" aria-current="page">{{ post.navTitle ?? post.title }}</li>
+            <li class="breadcrumb-item"><RouterLink :to="{ name: 'blog' }">{{ t('blog.name') }}</RouterLink></li>
+            <li class="breadcrumb-item active" aria-current="page">{{ post.meta.nav ?? post.title }}</li>
           </ol>
         </nav>
         <h1 lang="nl">{{ post.title }}</h1>
@@ -63,9 +64,9 @@ const date = computed(() =>
             </template>
           </section>
 
-          <div v-if="post.treatmentSlug" class="blog-callout">
-            <RouterLink :to="`/behandelingen/${post.treatmentSlug}`">
-              {{ t('blog.relatedTreatment') }}: {{ t(`${post.treatmentSlug}.hero.title`) }}
+          <div v-if="treatment" class="blog-callout">
+            <RouterLink :to="{ name: 'behandeling', params: { slug: treatment.slug } }">
+              {{ t('blog.relatedTreatment') }}: {{ treatment.hero.title }}
               <i class="bi bi-arrow-right"></i>
             </RouterLink>
           </div>
@@ -78,7 +79,7 @@ const date = computed(() =>
         <h2 class="blog-h2 mb-4">{{ t('blog.moreArticles') }}</h2>
         <ul class="list-unstyled d-flex flex-wrap gap-2 gap-md-3 mb-0">
           <li v-for="p in others" :key="p.slug">
-            <RouterLink :to="`/blog/${p.slug}`" class="blog-link" lang="nl">{{ p.title }}</RouterLink>
+            <RouterLink :to="{ name: 'blogpost', params: { slug: p.slug } }" class="blog-link" lang="nl">{{ p.title }}</RouterLink>
           </li>
         </ul>
       </div>

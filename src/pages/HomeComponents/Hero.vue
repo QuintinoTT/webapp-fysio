@@ -38,12 +38,12 @@ const { t } = useI18n()
           <p>{{ t('home.hero.intro') }}</p>
 
           <div class="d-flex gap-3 flex-wrap mt-4">
-            <RouterLink to="/contact" class="btn btn-brand">
+            <RouterLink :to="{ name: 'contact' }" class="btn btn-brand">
               {{ t('home.hero.ctaPrimary') }}
             </RouterLink>
 
             <RouterLink
-                to="/behandelingen"
+                :to="{ name: 'behandelingen' }"
                 class="btn btn-outline-brand btn-outline-light-brand"
             >
               {{ t('home.hero.ctaSecondary') }}

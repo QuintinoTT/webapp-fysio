@@ -1,16 +1,10 @@
 <script setup>
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-const { t, tm } = useI18n()
+import { getTreatments } from '@/content.js'
+const { t, locale } = useI18n()
 
-const behandelingen = computed(() =>
-    tm('treatments.behandelingen').map(item => ({
-      icon: item.icon,
-      behandeling: item.behandeling,
-      omschrijving: item.omschrijving,
-      slug: item.slug
-    }))
-)
+const behandelingen = computed(() => getTreatments(locale.value))
 
 </script>
 
@@ -29,15 +23,15 @@ const behandelingen = computed(() =>
         <div
             class="col-md-6 col-lg-3"
             v-for="item in behandelingen"
-            :key="item.behandeling"
+            :key="item.slug"
         >
-          <RouterLink :to="`/behandelingen/${item.slug}`" class="service-link">
+          <RouterLink :to="{ name: 'behandeling', params: { slug: item.slug } }" class="service-link">
             <div class="service-card h-100">
               <i :class="['bi', item.icon, 'service-icon']" aria-hidden="true"></i>
-              <h3 class="service-title">{{ item.behandeling }}</h3>
-              <p class="mb-3">{{ item.omschrijving }}</p>
+              <h3 class="service-title">{{ item.card.title }}</h3>
+              <p class="mb-3">{{ item.card.description }}</p>
               <span class="read-more">
-                {{ t('treatments.readMore') }}
+                {{ t('home.behandelingen.readMore') }}
                 <i class="bi bi-arrow-right" aria-hidden="true"></i>
               </span>
             </div>

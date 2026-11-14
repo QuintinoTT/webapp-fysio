@@ -31,11 +31,11 @@ export default defineComponent({
         <div class="col-lg-8 text-center">
 
           <h2 class="section-title">
-            {{ t("faq.title") }}
+            {{ t("home.faq.title") }}
           </h2>
 
           <p class="faq-subtitle">
-            {{ t("faq.subtitle") }}
+            {{ t("home.faq.subtitle") }}
           </p>
         </div>
       </div>
@@ -44,7 +44,7 @@ export default defineComponent({
         <div class="col-lg-9">
           <div class="faq-list">
             <div
-                v-for="(item, index) in tm('faq.questions')"
+                v-for="(item, index) in tm('home.faq.questions')"
                 :key="index"
                 class="faq-item"
             >

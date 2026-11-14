@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "title": "Vergoeding fysiotherapie 2027 per zorgverzekeraar | Performance Fysiotherapie Twente",
+    "description": "Hoeveel fysiotherapie krijg je in 2027 vergoed? Basisverzekering, aanvullende pakketten per verzekeraar en het eigen risico op een rij. Fysiotherapie in Enschede.",
+    "nav": "Vergoedingen"
+  },
+  "breadcrumb": "Vergoeding fysiotherapie 2027",
+  "hero": {
+    "title": "Vergoeding fysiotherapie in 2027",
+    "subtitle": "Wat betaalt je basisverzekering, wanneer heb je een aanvullende verzekering nodig en hoeveel behandelingen krijg je bij jouw zorgverzekeraar? De regels voor 2027 op één pagina.",
+    "ctaInsurers": "Zoek je verzekeraar",
+    "ctaBasis": "Wat zit in de basis?"
+  },
+  "summary": {
+    "title": "In het kort",
+    "text": "Ben je 18 jaar of ouder, dan betaal je fysiotherapie meestal vanuit je aanvullende verzekering. Hoeveel behandelingen je krijgt, hangt af van je pakket. Staat je aandoening op de wettelijke lijst van chronische aandoeningen, dan vergoedt de basisverzekering vanaf de 21e behandeling. Voor kinderen en een aantal specifieke aandoeningen gelden eigen regels."
+  },
+  "figures": [
+    {
+      "value": "21e",
+      "label": "behandeling: vanaf hier betaalt de basisverzekering bij een chronische indicatie (18+)"
+    },
+    {
+      "value": "9 + 9",
+      "label": "behandelingen per aandoening per jaar voor kinderen tot 18 jaar, uit de basisverzekering"
+    },
+    {
+      "value": "€ 400",
+      "label": "verplicht eigen risico in 2027 (in 2026 was dat € 385)"
+    }
+  ],
+  "cases": {
+    "title": "Hoe werkt de vergoeding?",
+    "intro": "Drie dingen bepalen wat je vergoed krijgt: je leeftijd, je klacht of aandoening en je polis. De basisverzekering is voor iedereen gelijk. Aanvullende pakketten verschillen per verzekeraar.",
+    "items": [
+      {
+        "title": "Volwassene met een gewone klacht",
+        "text": "Denk aan rugpijn, een stijve nek, schouderklachten of een sportblessure. Dit valt niet onder de basisverzekering. Met een aanvullende verzekering krijg je een vast aantal behandelingen per kalenderjaar vergoed. Zonder aanvullende dekking betaal je zelf."
+      },
+      {
+        "title": "Volwassene met een chronische indicatie",
+        "text": "Staat je aandoening op de wettelijke chronische lijst, dan betaal je de eerste 20 behandelingen zelf of uit je aanvullende verzekering. Vanaf behandeling 21 vergoedt de basisverzekering. Bij sommige aandoeningen geldt een maximale behandelduur."
+      },
+      {
+        "title": "Kinderen tot 18 jaar",
+        "text": "Kinderen krijgen per aandoening per jaar 9 behandelingen uit de basisverzekering. Is dat niet genoeg, dan kunnen er maximaal 9 bij komen. Staat de aandoening op de chronische lijst, dan wordt vergoed vanaf de eerste behandeling. Kinderen betalen geen eigen risico."
+      }
+    ],
+    "note": "Klachten die al lang bestaan, zijn niet automatisch een chronische indicatie. Die indicatie is wettelijk per aandoening vastgelegd. Tijdens je intake bekijken we samen of jouw klacht daaronder valt."
+  },
+  "basis": {
+    "title": "Wat vergoedt de basisverzekering?",
+    "intro": "Naast de chronische lijst vergoedt de basisverzekering fysio- of oefentherapie bij een aantal specifieke aandoeningen. Vaak is daarvoor een verwijzing van je huisarts of specialist nodig.",
+    "headers": {
+      "indication": "Aandoening of situatie",
+      "cover": "Vergoeding uit de basis",
+      "condition": "Let op"
+    },
+    "rows": [
+      {
+        "indication": "Chronische lijst, 18 jaar en ouder",
+        "cover": "Vanaf behandeling 21",
+        "condition": "De eerste 20 behandelingen niet; soms een maximale behandelduur"
+      },
+      {
+        "indication": "Kinderen tot 18 jaar, niet op de chronische lijst",
+        "cover": "9 behandelingen, zo nodig 9 extra",
+        "condition": "Per aandoening per kalenderjaar"
+      },
+      {
+        "indication": "Kinderen tot 18 jaar, op de chronische lijst",
+        "cover": "Vanaf de eerste behandeling",
+        "condition": "Volgens de voorwaarden van de chronische lijst"
+      },
+      {
+        "indication": "Artrose van heup of knie",
+        "cover": "Maximaal 12 behandelingen oefentherapie in 12 maanden",
+        "condition": "Gesuperviseerde oefentherapie"
+      },
+      {
+        "indication": "Etalagebenen (claudicatio intermittens, Fontaine 2)",
+        "cover": "Maximaal 37 behandelingen in 12 maanden",
+        "condition": "Gesuperviseerde looptherapie, vaak via een gespecialiseerd netwerk"
+      },
+      {
+        "indication": "Urine-incontinentie",
+        "cover": "Eenmalig maximaal 9 behandelingen",
+        "condition": "Door een bekkenfysiotherapeut"
+      },
+      {
+        "indication": "COPD (vanaf GOLD-klasse II)",
+        "cover": "Aantal behandelingen afhankelijk van de ernst",
+        "condition": "Volgens de geldende voorwaarden"
+      },
+      {
+        "indication": "Ernstige reumatoïde artritis of axiale spondyloartritis",
+        "cover": "Langdurige actieve oefentherapie",
+        "condition": "Alleen bij ernstige functionele beperkingen"
+      }
+    ],
+    "caption": "Dit is een samenvatting. De precieze voorwaarden staan in je polis en bij het Zorginstituut.",
+    "eigenRisico": {
+      "title": "Eigen risico in 2027",
+      "text": "Het verplicht eigen risico stijgt in 2027 naar € 400. Fysiotherapie uit de basisverzekering gaat van je eigen risico af als je 18 jaar of ouder bent. Fysiotherapie uit je aanvullende verzekering niet. Sommige verzekeraars zonderen bepaalde behandelingen uit, bijvoorbeeld bij gecontracteerde zorg. Kijk daarvoor in je polis."
+    }
+  },
+  "insurers": {
+    "title": "Hoeveel behandelingen vergoedt jouw verzekeraar?",
+    "intro": "Voor gewone klachten bepaalt je aanvullende pakket hoeveel behandelingen je krijgt. Zoek je verzekeraar of pakket en kijk op welk jaar de aantallen betrekking hebben.",
+    "notice": "Verzekeraars publiceren hun voorwaarden voor 2027 rond half november. Aantallen met het label ‘Referentie 2026’ gelden voor dit jaar en zijn geen toezegging voor 2027. Je polis voor 2027 is altijd leidend.",
+    "searchLabel": "Zoek op verzekeraar of pakket",
+    "searchPlaceholder": "Bijvoorbeeld Menzis of AV-Top",
+    "filterLabel": "Toon",
+    "all": "Alle",
+    "status": {
+      "bevestigd": "Bevestigd 2027",
+      "referentie": "Referentie 2026",
+      "controleren": "Controleer 2027"
+    },
+    "count": "{n} verzekeraar | {n} verzekeraars",
+    "treatments": "{n} behandeling | {n} behandelingen",
+    "manual": "waarvan max. {n} manuele therapie",
+    "noNumbers": "Voor deze verzekeraar hebben we nog geen betrouwbare aantallen. Bekijk de vergoedingenwijzer op de website van je verzekeraar.",
+    "policyLink": "Naar de website van {name}",
+    "empty": "Geen verzekeraar gevonden. Controleer de spelling of toon alle verzekeraars.",
+    "reset": "Toon alle verzekeraars",
+    "footnote": "Pakketnamen en aantallen zijn vereenvoudigd. Een collectiviteit, extra module of eigen bijdrage kan de uitkomst veranderen. Laatst bijgewerkt op {date}."
+  },
+  "rules": {
+    "title": "Waar moet je op letten?",
+    "items": [
+      {
+        "icon": "bi-file-earmark-check",
+        "title": "Contracten",
+        "text": "Performance Fysiotherapie Twente heeft contracten met alle Nederlandse zorgverzekeraars. Behandelingen die onder je dekking vallen, declareren we rechtstreeks bij je verzekeraar."
+      },
+      {
+        "icon": "bi-hand-index",
+        "title": "Manuele therapie",
+        "text": "Veel pakketten hebben een apart, lager maximum voor manuele therapie. Twaalf behandelingen fysiotherapie betekent dus niet altijd twaalf behandelingen manuele therapie."
+      },
+      {
+        "icon": "bi-door-open",
+        "title": "Geen verwijzing nodig",
+        "text": "Je kunt zonder verwijzing een afspraak maken. Voor vergoeding uit de basisverzekering bij een specifieke aandoening is een verwijzing soms wel een voorwaarde."
+      },
+      {
+        "icon": "bi-calendar3",
+        "title": "Per kalenderjaar",
+        "text": "Het maximum uit je aanvullende verzekering geldt per kalenderjaar. Fysiotherapie, oefentherapie en bijvoorbeeld bekkenfysiotherapie gaan vaak van hetzelfde maximum af."
+      },
+      {
+        "icon": "bi-arrow-repeat",
+        "title": "Ongebruikte behandelingen",
+        "text": "Een paar verzekeraars laten je ongebruikte behandelingen meenemen naar het volgende jaar. Bij de meeste vervallen ze op 31 december."
+      },
+      {
+        "icon": "bi-wallet2",
+        "title": "Zelf betalen",
+        "text": "Ben je niet aanvullend verzekerd of is je maximum bereikt, dan betaal je de behandelingen zelf tegen het praktijktarief."
+      }
+    ],
+    "pricingLink": "Bekijk de tarieven"
+  },
+  "steps": {
+    "title": "Zo check je je eigen vergoeding",
+    "items": [
+      {
+        "title": "Pak je polisblad erbij",
+        "text": "Kijk welke basisverzekering en welk aanvullend pakket je in 2027 hebt."
+      },
+      {
+        "title": "Zoek fysiotherapie op",
+        "text": "Noteer het maximum per jaar, het maximum voor manuele therapie en eventuele eigen bijdragen."
+      },
+      {
+        "title": "Tel wat je al gebruikt hebt",
+        "text": "Ben je dit jaar al bij een fysiotherapeut geweest? Die behandelingen gaan van hetzelfde maximum af. Twijfel je, vraag het ons."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Veelgestelde vragen",
+    "questions": [
+      {
+        "question": "Wordt fysiotherapie in 2027 vergoed uit de basisverzekering?",
+        "answer": "Voor volwassenen alleen in specifieke situaties: bij een aandoening op de chronische lijst vanaf de 21e behandeling, of bij aandoeningen zoals knie- of heupartrose en etalagebenen. Voor gewone klachten heb je een aanvullende verzekering nodig."
+      },
+      {
+        "question": "Hoeveel behandelingen krijg ik per jaar vergoed?",
+        "answer": "Dat staat in je aanvullende pakket en loopt uiteen van ongeveer 3 tot ruim 50 behandelingen per jaar. Kijk in je polis voor 2027 of zoek je verzekeraar op deze pagina."
+      },
+      {
+        "question": "Betaal ik eigen risico voor fysiotherapie?",
+        "answer": "Alleen voor fysiotherapie uit de basisverzekering, en alleen als je 18 jaar of ouder bent. In 2027 is het verplicht eigen risico € 400. Voor fysiotherapie uit je aanvullende verzekering betaal je geen eigen risico."
+      },
+      {
+        "question": "Wordt manuele therapie vergoed?",
+        "answer": "Ja, vanuit de meeste aanvullende pakketten met fysiotherapie. Let wel op het aparte maximum voor manuele therapie dat veel verzekeraars hanteren."
+      },
+      {
+        "question": "Heb ik een verwijzing nodig?",
+        "answer": "Nee, je kunt direct een afspraak maken. Alleen voor sommige vergoedingen uit de basisverzekering vraagt je verzekeraar om een verwijzing van je huisarts of specialist."
+      },
+      {
+        "question": "Heeft Performance Fysiotherapie Twente contracten met zorgverzekeraars?",
+        "answer": "Ja, met alle Nederlandse zorgverzekeraars. Valt je behandeling onder je dekking, dan sturen we de rekening rechtstreeks naar je verzekeraar."
+      },
+      {
+        "question": "Wat als ik niet of niet genoeg aanvullend verzekerd ben?",
+        "answer": "Dan betaal je de behandelingen zelf tegen het praktijktarief. Je aanvullende verzekering voor 2027 kun je meestal tot en met 31 december aanpassen. Let op eventuele acceptatievoorwaarden bij uitgebreide pakketten."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Vragen over je vergoeding?",
+    "text": "Bel of stuur een bericht. We kijken met je mee naar wat je verzekering dekt en plannen meestal binnen 48 uur een eerste afspraak in Enschede.",
+    "button": "Maak een afspraak",
+    "or": "of",
+    "call": "Bel"
+  },
+  "sources": {
+    "title": "Bronnen",
+    "intro": "Deze pagina is gebaseerd op informatie van de overheid, het Zorginstituut en de verzekeraars zelf.",
+    "items": [
+      {
+        "label": "Zorginstituut Nederland: fysiotherapie en oefentherapie",
+        "url": "https://www.zorginstituutnederland.nl/verzekerde-zorg/f/fysiotherapie-en-oefentherapie-zvw"
+      },
+      {
+        "label": "Zorginstituut Nederland: lijst van chronische aandoeningen",
+        "url": "https://www.zorginstituutnederland.nl/verzekerde-zorg/f/fysiotherapie-en-oefentherapie-zvw/lijst-van-chronische-aandoeningen"
+      },
+      {
+        "label": "Rijksoverheid: veranderingen basispakket",
+        "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/zorgverzekering/veranderingen-basispakket"
+      },
+      {
+        "label": "Consumentenbond: vergoeding fysiotherapie per verzekeraar",
+        "url": "https://www.consumentenbond.nl/zorgverzekering/vergoedingen/fysiotherapie"
+      }
+    ],
+    "disclaimer": "Aan deze pagina kun je geen rechten ontlenen. Je polisvoorwaarden en de beoordeling door je zorgverzekeraar zijn leidend."
+  },
+  "tarieven": {
+    "nav": "Tarieven",
+    "titlePre": "Onze",
+    "titleHighlight": "Tarieven",
+    "tableHeaderBehandeling": "Behandeling",
+    "tableHeaderPrice": "Tarief"
+  }
+}

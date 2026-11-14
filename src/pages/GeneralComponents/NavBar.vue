@@ -1,31 +1,18 @@
 <script setup>
-import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
+import { ref, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
-import { posts } from '@/index.js'
-const { t, tm } = useI18n()
+import site from '@/data/site.json'
+import { posts } from '@/content.js'
+const { t } = useI18n()
 
 const RECENT_POSTS = 3
 const route = useRoute()
 
-const blogPosts = computed(() =>
-    [...posts]
-        .sort((a, b) => String(b.datePublished).localeCompare(String(a.datePublished)))
-        .slice(0, RECENT_POSTS)
-        .map(post => ({
-          title: post.navTitle ?? post.title,
-          slug: post.slug
-        }))
-)
-
-const behandelingen = computed(() =>
-    tm('treatments.behandelingen').map(item => ({
-      icon: item.icon,
-      behandeling: item.behandeling,
-      omschrijving: item.omschrijving,
-      slug: item.slug
-    }))
-)
+const blogPosts = posts.slice(0, RECENT_POSTS).map(post => ({
+  title: post.meta.nav ?? post.title,
+  slug: post.slug
+}))
 
 const menuOpen = ref(false)
 const scrolled = ref(false)
@@ -97,9 +84,9 @@ onBeforeUnmount(() => {
         <img src="../../assets/img/logo_vector.svg" width="240" height="72" alt="Logo Performance Fysio Twente">
       </RouterLink>
       <div class="d-none d-lg-flex gap-4">
-        <a href="https://www.google.com/maps/search/?api=1&query=Location&query_place_id=ChIJCy7aEgK4uEcRzmmYsMHBjnM" class="topbar-link" target="_blank"><i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ t('common.siteData.address.street') }}, {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}</a>
-        <a href="tel:+31627500183" class="topbar-link"><i class="bi bi-telephone-fill me-2 text-main"></i>06 27500183</a>
-        <a href="mailto:info@performancefysiotwente.com" class="topbar-link"><i class="bi bi-envelope-fill me-2 text-main"></i>info@performancefysiotwente.com</a>
+        <a :href="site.maps" class="topbar-link" target="_blank"><i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ site.address.street }}, {{ site.address.postalCode }} {{ site.address.city }}</a>
+        <a :href="`tel:${site.phoneIntl}`" class="topbar-link"><i class="bi bi-telephone-fill me-2 text-main"></i>{{ site.phone }}</a>
+        <a :href="`mailto:${site.email}`" class="topbar-link"><i class="bi bi-envelope-fill me-2 text-main"></i>{{ site.email }}</a>
       </div>
 
       <button
@@ -123,13 +110,13 @@ onBeforeUnmount(() => {
             <RouterLink class="nav-link" to="/">Home</RouterLink>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/behandelingen">{{t('common.navbar.links.behandelingen')}}</RouterLink>
+            <RouterLink class="nav-link" :to="{ name: 'behandelingen' }">{{ t('behandelingen.meta.nav') }}</RouterLink>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/vergoeding">{{ t('common.navbar.links.vergoedingen') }}</RouterLink>
+            <RouterLink class="nav-link" :to="{ name: 'vergoedingen' }">{{ t('vergoedingen.meta.nav') }}</RouterLink>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/vergoeding#tarieven">{{ t('common.navbar.links.tarieven') }}</RouterLink>
+            <RouterLink class="nav-link" :to="{ name: 'vergoedingen', hash: '#tarieven' }">{{ t('vergoedingen.tarieven.nav') }}</RouterLink>
           </li>
           <li class="nav-item nav-dropdown">
             <button
@@ -147,31 +134,31 @@ onBeforeUnmount(() => {
 
             <ul id="blog-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'blog' }">
               <li>
-                <RouterLink class="nav-dropdown-item" to="/blog">
+                <RouterLink class="nav-dropdown-item" :to="{ name: 'blog' }">
                   {{ t('blog.navbar') }}
                 </RouterLink>
               </li>
               <li v-for="item in blogPosts" :key="item.slug">
-                <RouterLink class="nav-dropdown-item" :to="`/blog/${item.slug}`">
+                <RouterLink class="nav-dropdown-item" :to="{ name: 'blogpost', params: { slug: item.slug } }">
                   {{ item.title }}
                 </RouterLink>
               </li>
             </ul>
           </li>
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/overmij">{{ t('common.navbar.links.overMij') }}</RouterLink>
+            <RouterLink class="nav-link" :to="{ name: 'overmij' }">{{ t('overmij.meta.nav') }}</RouterLink>
           </li>
         </ul>
         <div class="nav-actions ms-lg-auto">
           <a
               class="btn btn-outline-brand"
-              href="https://www.google.com/maps/dir/?api=1&destination=Performance+Fysiotherapie+Twente,+Enschede&travelmode=driving"
+              :href="site.route"
               target="_blank"
               rel="noopener noreferrer"
           >
             {{ t('common.navbar.route') }}
           </a>
-          <RouterLink class="btn btn-brand" to="/contact">
+          <RouterLink class="btn btn-brand" :to="{ name: 'contact' }">
             {{ t('common.navbar.cta') }}
           </RouterLink>
         </div>

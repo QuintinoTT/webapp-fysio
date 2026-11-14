@@ -1,0 +1,100 @@
+import { createI18n } from 'vue-i18n'
+import treatmentList from '@/data/behandelingen.json'
+import postList from '@/data/blog.json'
+
+const pages = import.meta.glob('./locales/*/*.json', { eager: true, import: 'default' })
+const entries = import.meta.glob('./locales/*/*/*.json', { eager: true, import: 'default' })
+const images = import.meta.glob('./assets/img/*/*.{webp,jpg,jpeg,png,avif}', { eager: true, import: 'default' })
+
+const EXTENSIONS = ['webp', 'jpg', 'jpeg', 'png', 'avif']
+
+export function createAppI18n() {
+    const messages = {}
+
+    for (const path in pages) {
+        const [, locale, namespace] = path.match(/\.\/locales\/([^/]+)\/([^/]+)\.json$/)
+
+        messages[locale] = messages[locale] || {}
+        messages[locale][namespace] = pages[path]
+    }
+
+    return createI18n({
+        legacy: false,
+        locale: 'nl',
+        fallbackLocale: 'nl',
+        messages
+    })
+}
+
+function checkRegistry(folder, list) {
+    const prefix = `./locales/nl/${folder}/`
+    const files = Object.keys(entries).filter((p) => p.startsWith(prefix)).map((p) => p.slice(prefix.length, -'.json'.length))
+    const slugs = list.map((item) => item.slug)
+
+    const missing = slugs.find((slug) => !files.includes(slug))
+    if (missing) throw new Error(`src/data/${folder}.json lists "${missing}", but src/locales/nl/${folder}/${missing}.json does not exist`)
+
+    const unlisted = files.find((file) => !slugs.includes(file))
+    if (unlisted) throw new Error(`src/locales/nl/${folder}/${unlisted}.json is not listed in src/data/${folder}.json`)
+
+    const double = slugs.find((slug, i) => slugs.indexOf(slug) !== i)
+    if (double) throw new Error(`src/data/${folder}.json lists "${double}" twice`)
+}
+
+if (import.meta.env.DEV || import.meta.env.SSR) {
+    checkRegistry('behandelingen', treatmentList)
+    checkRegistry('blog', postList)
+
+    postList.forEach((post, i) => {
+        if (post.treatmentSlug && !treatmentList.some((t) => t.slug === post.treatmentSlug)) {
+            throw new Error(`src/data/blog.json: "${post.slug}" has treatmentSlug "${post.treatmentSlug}", which is not in src/data/behandelingen.json`)
+        }
+        if (i && post.datePublished > postList[i - 1].datePublished) {
+            throw new Error(`src/data/blog.json: "${post.slug}" is newer than the post above it; move it up so the newest post comes first`)
+        }
+    })
+}
+
+const text = (locale, folder, slug) => entries[`./locales/${locale}/${folder}/${slug}.json`]
+
+function withFallback(nl, translated) {
+    if (translated === undefined) return nl
+    if (!nl || typeof nl !== 'object' || Array.isArray(nl)) return translated
+    return Object.fromEntries(Object.keys(nl).map((key) => [key, withFallback(nl[key], translated[key])]))
+}
+
+function image(folder, name) {
+    if (!name) return null
+    if (/\.[a-z0-9]+$/i.test(name)) return images[`./assets/img/${folder}/${name}`] ?? null
+    for (const ext of EXTENSIONS) {
+        const src = images[`./assets/img/${folder}/${name}.${ext}`]
+        if (src) return src
+    }
+    return null
+}
+
+export const getTreatments = (locale) => treatmentList.map(({ slug, icon }) => ({
+    slug,
+    icon,
+    imageSrc: image('behandelingen', slug),
+    ...withFallback(text('nl', 'behandelingen', slug), text(locale, 'behandelingen', slug))
+}))
+
+export const getTreatment = (slug, locale) => getTreatments(locale).find((t) => t.slug === slug) ?? null
+
+export const posts = postList.map((item) => {
+    const post = text('nl', 'blog', item.slug)
+    return {
+        ...item,
+        ...post,
+        image: image('blog', post.image ?? item.slug),
+        imageAlt: post.imageAlt ?? post.title,
+        sections: post.sections.map((s) => ({
+            ...s,
+            image: image('blog', s.image),
+            imageAlt: s.imageAlt ?? s.heading
+        }))
+    }
+})
+
+export const getPost = (slug) => posts.find((p) => p.slug === slug) ?? null

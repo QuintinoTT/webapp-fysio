@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "manuele-therapie",
+    "icon": "bi-person-arms-up"
+  },
+  {
+    "slug": "copd",
+    "icon": "bi-lungs"
+  },
+  {
+    "slug": "dry-needling",
+    "icon": "bi-lightning-charge"
+  },
+  {
+    "slug": "post-op-revalidatie",
+    "icon": "bi-heart-pulse"
+  },
+  {
+    "slug": "pre-op-revalidatie",
+    "icon": "bi-clipboard-pulse"
+  },
+  {
+    "slug": "medical-taping",
+    "icon": "bi-bandaid"
+  },
+  {
+    "slug": "fysio-training",
+    "icon": "bi-graph-up-arrow"
+  },
+  {
+    "slug": "shockwave-therapie",
+    "icon": "bi-soundwave"
+  }
+]

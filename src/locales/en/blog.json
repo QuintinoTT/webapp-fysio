@@ -1,4 +1,9 @@
 {
+  "meta": {
+    "title": "Blog: Physiotherapy in Enschede | Performance Fysiotherapie Twente",
+    "description": "Articles (in Dutch) about manual therapy, dry needling, rehabilitation and more at Performance Fysiotherapie Twente in Enschede.",
+    "nav": "Blog"
+  },
   "name": "Blog",
   "title": "Blog",
   "navbar": "Overview",

@@ -29,19 +29,19 @@ export default defineComponent({
         <div class="col-lg-7">
           <div class="zorgverzekeraars-content">
             <span class="section-label">
-              {{ t("zorgverzekeraars.label") }}
+              {{ t("home.zorgverzekeraars.label") }}
             </span>
 
             <h2 class="heading-caps">
-              {{ t("zorgverzekeraars.title") }}
+              {{ t("home.zorgverzekeraars.title") }}
             </h2>
 
             <div class="accent-line"></div>
 
             <p class="highlight-text">
-              {{ t("zorgverzekeraars.highlight") }}
+              {{ t("home.zorgverzekeraars.highlight") }}
             </p>
-            <RouterLink to="/vergoedingen" class="btn-brand">test</RouterLink>
+            <RouterLink :to="{ name: 'vergoedingen' }" class="btn-brand">test</RouterLink>
           </div>
         </div>
       </div>

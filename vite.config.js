@@ -1,5 +1,5 @@
 import { fileURLToPath, URL } from 'node:url'
-import { readFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
 
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
@@ -8,13 +8,85 @@ import purgeCSSModule from '@fullhuman/postcss-purgecss'
 
 const purgeCSSPlugin = purgeCSSModule.purgeCSSPlugin ?? purgeCSSModule
 
-const slugs = JSON.parse(
-    readFileSync(new URL('./src/locales/nl/treatments.json', import.meta.url), 'utf8')
-).behandelingen.map((b) => b.slug)
+const file = (path) => new URL(path, import.meta.url)
+const read = (path) => readFileSync(file(path), 'utf8')
+const json = (path) => JSON.parse(read(path))
 
-const postSlugs = JSON.parse(
-    readFileSync(new URL('./src/locales/nl/posts.json', import.meta.url), 'utf8')
-).map((p) => p.slug)
+const site = json('./src/data/site.json')
+let pages
+
+function collectPages(routes) {
+    const path = (name, slug) => routes.find((r) => r.name === name).path.replace(':slug', slug)
+    const posts = json('./src/data/blog.json')
+
+    const found = {
+        static: routes.filter((r) => !/[:*]/.test(r.path)).map((r) => {
+            const { meta } = json(`./src/locales/nl/${r.name}.json`)
+            if (!meta?.title || !meta.description || !meta.nav) {
+                throw new Error(`src/locales/nl/${r.name}.json needs meta.title, meta.description and meta.nav`)
+            }
+            return { path: r.path, title: meta.nav, description: meta.description }
+        }),
+        treatments: json('./src/data/behandelingen.json').map(({ slug }) => {
+            const { card } = json(`./src/locales/nl/behandelingen/${slug}.json`)
+            return { path: path('behandeling', slug), ...card }
+        }),
+        posts: posts.map(({ slug }) => {
+            const post = json(`./src/locales/nl/blog/${slug}.json`)
+            return { path: path('blogpost', slug), title: post.title, description: post.meta.description }
+        })
+    }
+
+    const paths = Object.values(found).flat().map((p) => p.path)
+    for (const { slug } of posts) {
+        for (const [, target] of read(`./src/locales/nl/blog/${slug}.json`).matchAll(/\]\((\/[^)#]*)/g)) {
+            if (!paths.includes(target)) {
+                throw new Error(`src/locales/nl/blog/${slug}.json links to ${target}, which is not a page`)
+            }
+        }
+    }
+    return found
+}
+
+function writeSeoFiles() {
+    const url = (p) => `${site.origin}${p.path}`
+    const link = (p) => `- [${p.title}](${url(p)}): ${p.description}`
+    const days = json('./src/locales/nl/common.json').openingstijden.days
+    const { street, postalCode, city } = site.address
+
+    writeFileSync(file('./dist/sitemap.xml'), [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        ...Object.values(pages).flat().map((p) => `    <url><loc>${url(p)}</loc></url>`),
+        '</urlset>',
+        ''
+    ].join('\n'))
+
+    writeFileSync(file('./dist/llms.txt'), [
+        read('./src/data/llms.md').trim(),
+        '',
+        '## Contact',
+        '',
+        `- Adres: ${street}, ${postalCode} ${city}`,
+        `- Telefoon: ${site.phone}`,
+        `- E-mail: ${site.email}`,
+        `- Openingstijden: ${site.openingHours.map((h) => `${days[h.day]} ${h.opens} - ${h.closes}`).join(', ')}`,
+        `- KvK: ${site.kvk}`,
+        '',
+        '## Behandelingen',
+        '',
+        ...pages.treatments.map(link),
+        '',
+        '## Blog',
+        '',
+        ...pages.posts.map(link),
+        '',
+        '## Praktijkinformatie',
+        '',
+        ...pages.static.map(link),
+        ''
+    ].join('\n'))
+}
 
 export default defineConfig(({ command }) => ({
     plugins: [
@@ -48,13 +120,10 @@ export default defineConfig(({ command }) => ({
         dirStyle: 'flat',
         formatting: 'prettify',
         beastiesOptions: { preload: 'swap' },
-        includedRoutes(paths) {
-            return [
-                ...paths.filter((p) => !p.includes(':') && !p.includes('*')),
-                ...slugs.map((s) => `/behandelingen/${s}`),
-                ...postSlugs.map((s) => `/blog/${s}`),
-                '/404'
-            ]
-        }
+        includedRoutes(paths, routes) {
+            pages = collectPages(routes)
+            return [...Object.values(pages).flat().map((p) => p.path), '/404']
+        },
+        onFinished: writeSeoFiles
     }
 }))

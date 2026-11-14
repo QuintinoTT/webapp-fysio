@@ -1,28 +1,28 @@
 <script setup>
 import { useI18n } from "vue-i18n";
-import { useFlyInAnimation } from "@/scripts.js";
+import { useFlyInAnimation } from "@/animations.js";
 import {computed} from "vue";
 
 useFlyInAnimation()
 
 const { t, tm } = useI18n();
-const stats = computed(() => tm("aboutme.stats"))
+const stats = computed(() => tm("overmij.stats"))
 </script>
 <template>
     <section class="overmij-hero">
       <div class="container">
         <div class="row align-items-center">
           <div class="col-lg-6 mb-5 mb-lg-0">
-            <p class="overmij-eyebrow">{{ t('aboutme.eyebrow') }}</p>
+            <p class="overmij-eyebrow">{{ t('overmij.eyebrow') }}</p>
             <h1 class="overmij-hero-title anim-fly-left">
-              {{ t('aboutme.title') }}
+              {{ t('overmij.title') }}
               <br>
-              <span class="text-main">{{ t('aboutme.name') }}</span>
+              <span class="text-main">{{ t('overmij.name') }}</span>
             </h1>
           </div>
           <div class="col-lg-5 offset-lg-1">
             <div class="image-frame">
-              <img class="img-fluid" src="../../assets/img/fysio_3.webp" width="1200" height="1200" :alt="t('aboutme.imageAlt')">
+              <img class="img-fluid" src="../../assets/img/fysio_3.webp" width="1200" height="1200" :alt="t('overmij.imageAlt')">
               <div class="hero-stat-badge">
                 <span class="hero-stat-number">{{stats[0].number}}</span>
                 <span class="hero-stat-label">{{stats[0].label}}</span>
@@ -49,18 +49,18 @@ const stats = computed(() => tm("aboutme.stats"))
         <div class="row align-items-center gy-5 gx-lg-5">
           <div class="col-lg-5">
             <div class="verhaal-quote-block anim-fly-left">
-              <p class="verhaal-quote">"{{ t('aboutme.quote') }}"</p>
-              <span class="verhaal-quote-attr">{{ t('aboutme.quoteAuthor') }}</span>
+              <p class="verhaal-quote">"{{ t('overmij.quote') }}"</p>
+              <span class="verhaal-quote-attr">{{ t('overmij.quoteAuthor') }}</span>
             </div>
           </div>
           <div class="col-lg-6 offset-lg-1">
-            <h2 class="section-title">{{ t('aboutme.story.title') }} <span class="text-main">{{ t('aboutme.story.highlight') }}</span></h2>
+            <h2 class="section-title">{{ t('overmij.story.title') }} <span class="text-main">{{ t('overmij.story.highlight') }}</span></h2>
             <p class="verhaal-body">
-              {{ t('aboutme.story.paragraph1') }}
+              {{ t('overmij.story.paragraph1') }}
             </p>
 
             <p class="verhaal-body">
-              {{ t('aboutme.story.paragraph2') }}
+              {{ t('overmij.story.paragraph2') }}
             </p>
           </div>
         </div>
