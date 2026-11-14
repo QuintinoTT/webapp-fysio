@@ -59,8 +59,11 @@ function onBackdrop(event) {
 
 <style scoped>
 .reviews-widget {
-  border: 0;
-  font: inherit;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  line-height: 1.15;
+  white-space: nowrap;
   cursor: pointer;
   display: inline-flex;
   align-items: center;

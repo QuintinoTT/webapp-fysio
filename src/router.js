@@ -21,7 +21,6 @@ export function scrollBehavior(to, from, saved) {
     const reduce = typeof window !== 'undefined'
         && window.matchMedia('(prefers-reduced-motion: reduce)').matches
     if (to.hash) {
-        // the closing mobile menu stays in the header's layout during its exit transition, so measure after it ends
         const menu = typeof document !== 'undefined' && document.querySelector('.nav-menu')
         const closing = menu ? menu.getAnimations().map(a => a.finished.catch(() => {})) : []
         return Promise.all(closing).then(() => {

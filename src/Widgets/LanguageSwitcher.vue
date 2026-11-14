@@ -105,9 +105,16 @@ function toggleLocale() {
   background-image: url('@/assets/gb.svg');
 }
 
+@media (max-width: 576px) {
+  .lang-btn {
+    height: 48px;
+  }
+}
+
 @media (max-width: 400px) {
   .lang-btn {
-    width: 44px;
+    height: 55px;
+    width: 48px;
     padding: 0;
     justify-content: center;
   }
