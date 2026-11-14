@@ -241,6 +241,14 @@ onBeforeUnmount(() => {
   color: var(--brand-dark);
   text-decoration: none;
   transition: color 0.2s;
+  white-space: nowrap;
+}
+
+/* 960px container is too narrow for logo + links at 1rem */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .topbar-link {
+    font-size: 0.875rem;
+  }
 }
 
 .navbar {
