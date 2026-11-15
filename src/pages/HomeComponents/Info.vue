@@ -20,7 +20,7 @@ const { t, tm } = useI18n()
             <span>{{ text }}</span>
           </div>
           <div class="d-flex gap-3 flex-wrap mt-4">
-            <RouterLink :to="{ name: 'contact' }" class="btn btn-brand">{{ t('home.info.link1') }}</RouterLink>
+            <RouterLink :to="{ name: 'overmij' }" class="btn btn-brand">{{ t('home.info.link1') }}</RouterLink>
             <RouterLink :to="{ name: 'behandeling', params: { slug: 'manuele-therapie' } }" class="btn btn-outline-brand">{{ t('home.info.link2') }}</RouterLink>
           </div>
         </div>
