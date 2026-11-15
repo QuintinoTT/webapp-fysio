@@ -41,7 +41,7 @@ export default defineComponent({
             <p class="highlight-text">
               {{ t("home.zorgverzekeraars.highlight") }}
             </p>
-            <RouterLink :to="{ name: 'vergoedingen' }" class="btn-brand">test</RouterLink>
+            <RouterLink :to="{ name: 'vergoedingen' }" class="btn btn-brand">{{ t('home.zorgverzekeraars.link') }}</RouterLink>
           </div>
         </div>
       </div>

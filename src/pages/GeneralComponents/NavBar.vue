@@ -44,7 +44,6 @@ function onKeydown(e) {
   }
 }
 
-// links to the current route don't change fullPath, so the route watcher alone misses them
 function onNavClick(e) {
   if (e.target.closest('a')) {
     closeDropdowns()
@@ -107,7 +106,7 @@ onBeforeUnmount(() => {
       <div id="main-nav" class="nav-menu" :class="{ open: menuOpen }" @click="onNavClick">
         <ul class="navbar-nav mb-2 mb-lg-0">
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/">Home</RouterLink>
+            <RouterLink class="nav-link" to="/">{{ t('home.meta.nav') }}</RouterLink>
           </li>
           <li class="nav-item">
             <RouterLink class="nav-link" :to="{ name: 'behandelingen' }">{{ t('behandelingen.meta.nav') }}</RouterLink>
@@ -207,7 +206,6 @@ onBeforeUnmount(() => {
   white-space: nowrap;
 }
 
-/* 960px container is too narrow for logo + links at 1rem */
 @media (min-width: 992px) and (max-width: 1199.98px) {
   .topbar-link {
     font-size: 0.875rem;

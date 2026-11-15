@@ -27,14 +27,16 @@
       "High-end training facility for optimal rehabilitation",
       "Contracts with all Dutch health insurers"
     ],
-    "cta": "Get Fit Again",
+    "link1": "Get Fit Again",
+    "link2": "Look at my expertise",
     "imageAlt": "Physiotherapist at Performance Fysio Twente"
   },
   "zorgverzekeraars": {
     "label": "health insurers",
     "title": "Contracts with all Dutch health insurers",
     "text": "I have contracts with all Dutch health insurers. This means that eligible treatments can be billed directly to your health insurer.",
-    "highlight": "I have contracts with all Dutch health insurers."
+    "highlight": "I have contracts with all Dutch health insurers.",
+    "link": "See reimbursements"
   },
   "faq": {
     "title": "Frequently Asked Questions",
