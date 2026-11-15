@@ -1,21 +1,25 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
 import heroImg from '@/assets/img/background-TST_2.webp'
+import heroImgSmall from '@/assets/img/background-TST_2-800.webp'
 
 const { t } = useI18n()
 </script>
 
 <template>
   <header class="hero-section" id="hero">
-    <img
-        class="hero-bg"
-        :src="heroImg"
-        alt=""
-        width="1920"
-        height="1280"
-        fetchpriority="high"
-        decoding="async"
-    />
+    <picture>
+      <source media="(max-width: 768px)" :srcset="heroImgSmall" />
+      <img
+          class="hero-bg"
+          :src="heroImg"
+          alt=""
+          width="1920"
+          height="1280"
+          fetchpriority="high"
+          decoding="async"
+      />
+    </picture>
 
     <div class="hero-overlay"></div>
 
