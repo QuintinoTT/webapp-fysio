@@ -1,27 +1,75 @@
-  {
-    "hero": {
-      "titleLine1": "START",
-      "titleHighlight": "JOUW",
-      "titleLine2": "HERSTEL.",
-      "intro": "Geen standaard behandelingen. Ik bied resultaatgerichte fysiotherapie en sportrevalidatie voor de actieve mens. Kom sterker terug dan ooit.",
-      "ctaPrimary": "Start Je Herstel",
-      "ctaSecondary": "Bekijk behandelingen",
-      "eyebrow": "Fysiotherapie in Enschede"
-    },
-    "behandelingen": {
-      "titlePre": "MIJN",
-      "titleHighlight": "EXPERTISE"
-    },
-    "info": {
-      "titleLine1": "GEEN PLEISTERS PLAKKEN,",
-      "titleLine2": "MAAR OORZAKEN AANPAKKEN.",
-      "text": "Bij Performance Fysio Twente geloof ik niet in eindeloze massages zonder resultaat. Ik analyseer de oorzaak van uw klacht, maak een strak plan en werk actief aan je herstel. Zodat jij je doelen kunt behalen.",
-      "items": [
-        "Meestal binnen 48 uur een afspraak (ook in de avond)",
-        "High-end oefenzaal voor optimale revalidatie",
-        "Contracten met alle Nederlandse zorgverzekeraars"
-      ],
-      "cta": "Word Weer Fit",
-      "imageAlt": "Fysiotherapeut van Performance fysio Twente"
-    }
+{
+  "meta": {
+    "title": "Fysiotherapie Enschede - Performance Fysiotherapie Twente",
+    "description": "Persoonlijke fysiotherapie en sportrevalidatie in Enschede. Meestal binnen 48 uur een afspraak, contracten met alle zorgverzekeraars. Plan direct een intake.",
+    "nav": "Home"
+  },
+  "hero": {
+    "titleLine1": "START",
+    "titleHighlight": "JOUW",
+    "titleLine2": "HERSTEL.",
+    "intro": "Geen standaard behandelingen. Ik bied resultaatgerichte fysiotherapie en sportrevalidatie voor de actieve mens. Kom sterker terug dan ooit.",
+    "ctaPrimary": "Start Je Herstel",
+    "ctaSecondary": "Bekijk behandelingen",
+    "eyebrow": "Fysiotherapie in Enschede"
+  },
+  "behandelingen": {
+    "titlePre": "MIJN",
+    "titleHighlight": "EXPERTISE",
+    "readMore": "Meer informatie"
+  },
+  "info": {
+    "titleLine1": "GEEN PLEISTERS PLAKKEN,",
+    "titleLine2": "MAAR OORZAKEN AANPAKKEN.",
+    "text": "Bij Performance Fysio Twente geloof ik niet in eindeloze massages zonder resultaat. Ik analyseer de oorzaak van uw klacht, maak een strak plan en werk actief aan je herstel. Zodat jij je doelen kunt behalen.",
+    "items": [
+      "Meestal binnen 48 uur een afspraak (ook in de avond)",
+      "High-end oefenzaal voor optimale revalidatie",
+      "Contracten met alle Nederlandse zorgverzekeraars"
+    ],
+    "link1": "Word Weer Fit",
+    "link2": "Bekijk mijn expertise",
+    "imageAlt": "Fysiotherapeut van Performance fysio Twente"
+  },
+  "zorgverzekeraars": {
+    "label": "zorgverzekeraars",
+    "title": "Contracten met alle Nederlandse zorgverzekeraars",
+    "text": "Ik heb contracten met alle Nederlandse zorgverzekeraars. Hierdoor kunnen behandelingen die hiervoor in aanmerking komen rechtstreeks bij jouw zorgverzekeraar worden gedeclareerd.",
+    "highlight": "Bij Performance Fysiotherapie Twente in Enschede heb ik contracten met alle Nederlandse zorgverzekeraars.",
+    "link": "Bekijk vergoedingen"
+  },
+  "faq": {
+    "title": "Veelgestelde vragen",
+    "subtitle": "Hier vind je de antwoorden op de vragen die het vaakst worden gesteld.",
+    "questions": [
+      {
+        "question": "Hoe kan ik een afspraak maken?",
+        "answer": "Je kunt eenvoudig contact met mij opnemen via het contactformulier, telefonisch of via mail. Samen bekijken we welke afspraak het beste bij je past."
+      },
+      {
+        "question": "Hoe lang duurt een behandeling?",
+        "answer": "De duur van een behandeling verschilt per behandeling en persoonlijke situatie. Bij het maken van de afspraak ontvang je hierover meer informatie."
+      },
+      {
+        "question": "Hoe vaak heb ik een behandeling nodig?",
+        "answer": "Dit is afhankelijk van je persoonlijke situatie en het doel van de behandeling. Tijdens een eerste afspraak bespreken we wat voor jou passend is."
+      },
+      {
+        "question": "Kan ik mijn afspraak nog annuleren of verplaatsen?",
+        "answer": "Ja, in de meeste gevallen is het mogelijk om een afspraak te annuleren of te verplaatsen. Als de behandeling binnen minder dan 24 uur van te voren is geannuleerd of verplaatst wordt deze wel in rekening gebracht."
+      },
+      {
+        "question": "Wat moet ik meenemen naar mijn afspraak?",
+        "answer": "Neem altijd een ID bewijs en een handdoek mee. In de meeste gevallen hoef je niets speciaals mee te nemen. Mocht er toch voor jouw behandeling iets nodig zijn, dan laat ik dit vooraf weten."
+      },
+      {
+        "question": "Kan ik tijdens een behandeling vragen stellen?",
+        "answer": "Natuurlijk. Ik vind het belangrijk dat je je comfortabel voelt en begrijpt wat er tijdens de behandeling gebeurt. Je kunt daarom altijd vragen stellen."
+      },
+      {
+        "question": "Zijn de behandelingen geschikt voor iedereen?",
+        "answer": "Niet iedere behandeling is voor iedereen geschikt. Tijdens een eerste gesprek bespreken we jouw situatie en kijken we welke behandeling verantwoord en passend is."
+      }
+    ]
+  }
 }

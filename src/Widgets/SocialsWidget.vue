@@ -1,34 +1,29 @@
 <script setup>
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useI18n } from 'vue-i18n'
+import site from '@/data/site.json'
 
 const { t } = useI18n()
 
 const open = ref(false)
 const root = ref(null)
 
-const whatsappLink = computed(() => {
-  const clean = t('common.siteData.phone').replace(/[^0-9]/g, '')
-  const international = clean.startsWith('31') ? clean : '31' + clean.replace(/^0/, '')
-  return `https://wa.me/${international}`
-})
-
 const links = computed(() => [
   {
     key: 'whatsapp',
-    href: whatsappLink.value,
+    href: `https://wa.me/${site.phoneIntl.slice(1)}`,
     icon: 'bi-whatsapp',
     label: t('common.socials.whatsapp'),
   },
   {
     key: 'instagram',
-    href: t('common.siteData.instagram'),
+    href: site.instagram,
     icon: 'bi-instagram',
     label: t('common.socials.instagram'),
   },
   {
     key: 'facebook',
-    href: t('common.siteData.facebook'),
+    href: site.facebook,
     icon: 'bi-facebook',
     label: t('common.socials.facebook'),
   },

@@ -2,33 +2,30 @@
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 
-const { t, tm } = useI18n()
+import { getTreatments } from '@/content.js'
 
-const behandelingen = computed(() =>
-    tm('treatments.behandelingen').map(item => ({
-      behandeling: item.behandeling,
-      slug: item.slug
-    }))
-)
+const { t, locale } = useI18n()
+
+const behandelingen = computed(() => getTreatments(locale.value))
 </script>
 
 <template>
   <section class="not-found py-5">
     <div class="container text-center py-lg-5">
       <p class="not-found-code" aria-hidden="true">404</p>
-      <h1 class="heading-caps">{{ t('notFound.title') }}</h1>
-      <p class="mx-auto mb-4 fs-5" style="max-width: 560px;">{{ t('notFound.text') }}</p>
+      <h1 class="heading-caps">{{ t('common.notFound.title') }}</h1>
+      <p class="mx-auto mb-4 fs-5" style="max-width: 560px;">{{ t('common.notFound.text') }}</p>
 
       <div class="d-flex flex-wrap justify-content-center gap-3 mb-5">
-        <RouterLink to="/" class="btn btn-brand">{{ t('notFound.home') }}</RouterLink>
-        <RouterLink to="/contact" class="btn btn-outline-brand">{{ t('notFound.contact') }}</RouterLink>
+        <RouterLink to="/" class="btn btn-brand">{{ t('common.notFound.home') }}</RouterLink>
+        <RouterLink :to="{ name: 'contact' }" class="btn btn-outline-brand">{{ t('common.notFound.contact') }}</RouterLink>
       </div>
 
-      <h2 class="not-found-subtitle">{{ t('notFound.treatments') }}</h2>
+      <h2 class="not-found-subtitle">{{ t('common.notFound.treatments') }}</h2>
       <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-2 gap-md-3 mt-3 mb-0">
         <li v-for="item in behandelingen" :key="item.slug">
-          <RouterLink :to="`/behandelingen/${item.slug}`" class="not-found-link">
-            {{ item.behandeling }}
+          <RouterLink :to="{ name: 'behandeling', params: { slug: item.slug } }" class="not-found-link">
+            {{ item.card.title }}
           </RouterLink>
         </li>
       </ul>

@@ -19,7 +19,10 @@ const { t, tm } = useI18n()
             <i class="bi bi-check2-square" aria-hidden="true"></i>
             <span>{{ text }}</span>
           </div>
-          <RouterLink to="/contact" class="btn btn-brand mt-4">{{ t('home.info.cta') }}</RouterLink>
+          <div class="d-flex gap-3 flex-wrap mt-4">
+            <RouterLink :to="{ name: 'contact' }" class="btn btn-brand">{{ t('home.info.link1') }}</RouterLink>
+            <RouterLink :to="{ name: 'behandeling', params: { slug: 'manuele-therapie' } }" class="btn btn-outline-brand">{{ t('home.info.link2') }}</RouterLink>
+          </div>
         </div>
 
         <div class="col-lg-5 offset-lg-1">

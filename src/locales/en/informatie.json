@@ -1,4 +1,9 @@
 {
+  "meta": {
+    "title": "Practice Information: Complaints Procedure and House Rules | Performance Fysiotherapie Twente",
+    "description": "Practice information for Performance Fysiotherapie Twente in Enschede: the complaints procedure and house rules.",
+    "nav": "Information"
+  },
   "title": "Practice ",
   "highlight": "information",
   "subtitle": "Complaints Procedure & House Rules",
@@ -53,7 +58,8 @@
       "hygiene": {
         "title": "3. Hygiene",
         "items": [
-          "Arrive clean for your treatment.", "Wear suitable clothing."
+          "Arrive clean for your treatment.",
+          "Wear suitable clothing."
         ]
       },
       "privacy": {

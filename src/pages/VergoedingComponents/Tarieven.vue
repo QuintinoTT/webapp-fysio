@@ -1,15 +1,8 @@
 <script setup>
-import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
+import tarieven from '@/data/tarieven.json'
 
-const { t, tm, locale } = useI18n()
-
-const tarieven = computed(() =>
-    tm('pricing.items').map((item) => ({
-      omschrijving: item.omschrijving,
-      tarief: item.price,
-    }))
-)
+const { t, locale } = useI18n()
 
 function formatTarief(bedrag) {
   const localeMap = { nl: 'nl-NL', en: 'en-GB' }
@@ -24,20 +17,20 @@ function formatTarief(bedrag) {
   <section id="tarieven" class="tarieven-section">
     <div class="container">
       <h2 class="section-title">
-        {{ t('pricing.titlePre') }} <span class="text-main">{{ t('pricing.titleHighlight') }}</span>
+        {{ t('vergoedingen.tarieven.titlePre') }} <span class="text-main">{{ t('vergoedingen.tarieven.titleHighlight') }}</span>
       </h2>
       <div class="tarieven-card mt-4">
         <table class="table tarieven-table">
           <thead>
           <tr>
-            <th>{{ t('pricing.tableHeaderBehandeling') }}</th>
-            <th class="text-end">{{ t('pricing.tableHeaderPrice') }}</th>
+            <th>{{ t('vergoedingen.tarieven.tableHeaderBehandeling') }}</th>
+            <th class="text-end">{{ t('vergoedingen.tarieven.tableHeaderPrice') }}</th>
           </tr>
           </thead>
           <tbody>
           <tr v-for="(item, i) in tarieven" :key="i" class="anim-fly-left" :style="{ '--delay': 0.1 * i + 's' }">
-            <td>{{ item.omschrijving }}</td>
-            <td class="tarief-col">{{ formatTarief(item.tarief) }}</td>
+            <td>{{ item.label[locale] ?? item.label.nl }}</td>
+            <td class="tarief-col">{{ formatTarief(item.price) }}</td>
           </tr>
           </tbody>
         </table>

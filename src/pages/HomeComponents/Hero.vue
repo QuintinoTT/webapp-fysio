@@ -1,21 +1,25 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
 import heroImg from '@/assets/img/background-TST_2.webp'
+import heroImgSmall from '@/assets/img/background-TST_2-800.webp'
 
 const { t } = useI18n()
 </script>
 
 <template>
   <header class="hero-section" id="hero">
-    <img
-        class="hero-bg"
-        :src="heroImg"
-        alt=""
-        width="1920"
-        height="1280"
-        fetchpriority="high"
-        decoding="async"
-    />
+    <picture>
+      <source media="(max-width: 768px)" :srcset="heroImgSmall" />
+      <img
+          class="hero-bg"
+          :src="heroImg"
+          alt=""
+          width="1920"
+          height="1280"
+          fetchpriority="high"
+          decoding="async"
+      />
+    </picture>
 
     <div class="hero-overlay"></div>
 
@@ -38,12 +42,12 @@ const { t } = useI18n()
           <p>{{ t('home.hero.intro') }}</p>
 
           <div class="d-flex gap-3 flex-wrap mt-4">
-            <RouterLink to="/contact" class="btn btn-brand">
+            <RouterLink :to="{ name: 'contact' }" class="btn btn-brand">
               {{ t('home.hero.ctaPrimary') }}
             </RouterLink>
 
             <RouterLink
-                to="/behandelingen"
+                :to="{ name: 'behandelingen' }"
                 class="btn btn-outline-brand btn-outline-light-brand"
             >
               {{ t('home.hero.ctaSecondary') }}

@@ -1,4 +1,9 @@
 {
+  "meta": {
+    "title": "Physiotherapy Enschede - Performance Fysiotherapie Twente",
+    "description": "Personal physiotherapy and sports rehabilitation in Enschede. Appointments usually within 48 hours, contracts with all Dutch health insurers. Book your intake today.",
+    "nav": "Home"
+  },
   "hero": {
     "titleLine1": "START",
     "titleHighlight": "YOUR",
@@ -10,7 +15,8 @@
   },
   "behandelingen": {
     "titlePre": "MY",
-    "titleHighlight": "EXPERTISE"
+    "titleHighlight": "EXPERTISE",
+    "readMore": "Read More"
   },
   "info": {
     "titleLine1": "NOT JUST TREATING SYMPTOMS,",
@@ -21,7 +27,49 @@
       "High-end training facility for optimal rehabilitation",
       "Contracts with all Dutch health insurers"
     ],
-    "cta": "Get Fit Again",
+    "link1": "Get Fit Again",
+    "link2": "Look at my expertise",
     "imageAlt": "Physiotherapist at Performance Fysio Twente"
+  },
+  "zorgverzekeraars": {
+    "label": "health insurers",
+    "title": "Contracts with all Dutch health insurers",
+    "text": "I have contracts with all Dutch health insurers. This means that eligible treatments can be billed directly to your health insurer.",
+    "highlight": "I have contracts with all Dutch health insurers.",
+    "link": "See reimbursements"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Here you will find answers to the most frequently asked questions.",
+    "questions": [
+      {
+        "question": "How can I make an appointment?",
+        "answer": "You can easily contact me via the contact form, by phone or by email. Together, we will look at which appointment best suits your needs."
+      },
+      {
+        "question": "How long does a treatment take?",
+        "answer": "The duration of a treatment varies depending on the type of treatment and your personal situation. You will receive more information about this when making your appointment."
+      },
+      {
+        "question": "How often do I need a treatment?",
+        "answer": "This depends on your personal situation and the goal of the treatment. During your first appointment, we will discuss what is most suitable for you."
+      },
+      {
+        "question": "Can I cancel or reschedule my appointment?",
+        "answer": "Yes, in most cases, it is possible to cancel or reschedule an appointment. However, if an appointment is cancelled or rescheduled less than 24 hours in advance, the treatment fee will still be charged."
+      },
+      {
+        "question": "What should I bring to my appointment?",
+        "answer": "Please always bring a valid ID and a towel. In most cases, you do not need to bring anything else. If anything specific is required for your treatment, I will let you know in advance."
+      },
+      {
+        "question": "Can I ask questions during a treatment?",
+        "answer": "Of course! I believe it is important that you feel comfortable and understand what is happening during your treatment. You are always welcome to ask questions."
+      },
+      {
+        "question": "Are the treatments suitable for everyone?",
+        "answer": "Not every treatment is suitable for everyone. During an initial consultation, we will discuss your situation and determine which treatment is appropriate and safe for you."
+      }
+    ]
   }
 }

@@ -1,95 +1,50 @@
 import { computed } from 'vue'
-import { useRoute } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { useHead } from '@unhead/vue'
-import { buildSchema } from './schema.js'
+import site from '@/data/site.json'
+import { getPost, getTreatment } from '@/content.js'
 
-import { getPost } from './index.js'
-
-export const SITE_ORIGIN = 'https://www.performancefysiotwente.com'
-const OG_IMAGE = `${SITE_ORIGIN}/og-image.jpg`
-const SITE_NAME = 'Performance Fysiotherapie Twente'
-const OG_IMAGE_ALT = {
-    nl: 'Performance Fysiotherapie Twente, fysiotherapiepraktijk in Enschede',
-    en: 'Performance Fysiotherapie Twente, physiotherapy practice in Enschede'
-}
+const OG_IMAGE = `${site.origin}/og-image.jpg`
 const OG_LOCALES = { nl: 'nl_NL', en: 'en_GB' }
 
 export function useRouteSeo() {
     const route = useRoute()
+    const router = useRouter()
     const { t, te, tm, rt, locale } = useI18n()
 
     const raw = (key) => {
         const m = tm(key)
         return typeof m === 'string' ? m : rt(m)
     }
+    const pageMeta = (key) => ({ title: raw(`${key}.title`), description: raw(`${key}.description`) })
+    const href = (name) => `${site.origin}${router.resolve({ name }).path}`
 
     const seo = computed(() => {
-        const slug = route.params.slug
-        let title, description, image = OG_IMAGE, postImageAlt = null, robots = 'index, follow', ogType = 'website', published = null
-
-        const postSlug = route.params.postSlug
-
-        if (postSlug) {
-            const post = getPost(postSlug)
-            if (post) {
-                title = post.metaTitle
-                description = post.metaDescription
-                ogType = 'article'
-                published = post.datePublished ?? null
-                if (post.image) {
-                    image = new URL(post.image, SITE_ORIGIN).href
-                    postImageAlt = post.imageAlt
-                }
-            } else {
-                title = raw('seo.notFound.title')
-                description = raw('seo.notFound.description')
-                robots = 'noindex, follow'
-            }
-        } else if (slug) {
-            if (te(`${slug}.meta.title`)) {
-                title = raw(`${slug}.meta.title`)
-                description = raw(`${slug}.meta.description`)
-            } else {
-                title = raw('seo.notFound.title')
-                description = raw('seo.notFound.description')
-                robots = 'noindex, follow'
-            }
-        } else {
-            const key = route.meta.seo
-            if (key && te(`seo.${key}.title`)) {
-                title = raw(`seo.${key}.title`)
-                description = raw(`seo.${key}.description`)
-            } else {
-                title = raw('seo.notFound.title')
-                description = raw('seo.notFound.description')
-                robots = 'noindex, follow'
-            }
-        }
+        const post = route.name === 'blogpost' ? getPost(route.params.slug) : null
+        const treatment = route.name === 'behandeling' ? getTreatment(route.params.slug, locale.value) : null
+        const page = te(`${route.name}.meta.title`) ? pageMeta(`${route.name}.meta`) : null
+        const meta = post?.meta ?? treatment?.meta ?? page
+        const indexable = Boolean(meta)
 
         const path = route.path === '/' ? '/' : route.path.replace(/\/+$/, '')
-        const url = `${SITE_ORIGIN}${path}`
-        const indexable = !robots.startsWith('noindex')
+        const url = `${site.origin}${path}`
 
         return {
-            title,
-            description,
-            image,
-            postImageAlt,
-            robots,
-            ogType,
-            published,
+            ...(meta ?? pageMeta('common.notFound.meta')),
+            image: post?.image ? new URL(post.image, site.origin).href : OG_IMAGE,
+            imageAlt: post?.image ? post.imageAlt : t('common.ogImageAlt'),
+            robots: indexable ? 'index, follow' : 'noindex, follow',
+            ogType: post ? 'article' : 'website',
+            published: post?.datePublished ?? null,
             url,
             indexable,
-            schema: indexable
-                ? buildSchema({ t, tm, rt, route, locale: locale.value, origin: SITE_ORIGIN, url })
-                : null
+            schema: indexable ? buildSchema({ t, tm, rt, href, route, locale: locale.value, url, post, treatment }) : null
         }
     })
 
     useHead(() => {
         const s = seo.value
-        const imageAlt = s.postImageAlt ?? OG_IMAGE_ALT[locale.value] ?? OG_IMAGE_ALT.nl
         return {
             title: s.title,
             htmlAttrs: { lang: locale.value },
@@ -101,16 +56,16 @@ export function useRouteSeo() {
                 { property: 'og:url', content: s.url },
                 { property: 'og:locale', content: OG_LOCALES[locale.value] ?? 'nl_NL' },
                 { property: 'og:type', content: s.ogType },
-                { property: 'og:site_name', content: SITE_NAME },
+                { property: 'og:site_name', content: site.name },
                 { property: 'og:image', content: s.image },
                 // dimensions of public/og-image.jpg; post images vary, so omit them there
                 ...(s.image === OG_IMAGE ? [{ property: 'og:image:width', content: '2560' }, { property: 'og:image:height', content: '1703' }] : []),
-                { property: 'og:image:alt', content: imageAlt },
+                { property: 'og:image:alt', content: s.imageAlt },
                 { name: 'twitter:card', content: 'summary_large_image' },
                 { name: 'twitter:title', content: s.title },
                 { name: 'twitter:description', content: s.description },
                 { name: 'twitter:image', content: s.image },
-                { name: 'twitter:image:alt', content: imageAlt },
+                { name: 'twitter:image:alt', content: s.imageAlt },
                 ...(s.published ? [{ property: 'article:published_time', content: s.published }] : [])
             ],
             link: s.indexable ? [{ rel: 'canonical', href: s.url }] : [],
@@ -119,4 +74,119 @@ export function useRouteSeo() {
                 : []
         }
     })
+}
+
+function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment }) {
+    const str = (v) => (typeof v === 'string' ? v : rt(v))
+    const crumbs = (...items) => ({
+        '@type': 'BreadcrumbList',
+        itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item }))
+    })
+
+    const practiceId = `${site.origin}/#practice`
+    const home = ['Home', `${site.origin}/`]
+
+    const byHours = new Map()
+    for (const { day, opens, closes } of site.openingHours) {
+        const key = `${opens}-${closes}`
+        if (!byHours.has(key)) byHours.set(key, { opens, closes, days: [] })
+        byHours.get(key).days.push(day)
+    }
+
+    const practice = {
+        '@type': 'Physiotherapy',
+        '@id': practiceId,
+        name: site.name,
+        alternateName: site.shortName,
+        url: `${site.origin}/`,
+        description: t('home.meta.description'),
+        logo: `${site.origin}/favicon.png`,
+        image: OG_IMAGE,
+        telephone: site.phoneIntl,
+        email: site.email,
+        address: {
+            '@type': 'PostalAddress',
+            streetAddress: site.address.street,
+            postalCode: site.address.postalCode,
+            addressLocality: site.address.city,
+            addressRegion: site.address.region,
+            addressCountry: site.address.country
+        },
+        areaServed: { '@type': 'City', name: site.address.city },
+        openingHoursSpecification: [...byHours.values()].map(({ opens, closes, days }) => ({
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: days,
+            opens,
+            closes
+        })),
+        identifier: {
+            '@type': 'PropertyValue',
+            propertyID: 'KvK',
+            value: site.kvk
+        },
+        founder: {
+            '@type': 'Person',
+            name: site.owner,
+            jobTitle: t('overmij.eyebrow'),
+            url: href('overmij')
+        },
+        sameAs: [site.instagram, site.facebook]
+    }
+
+    const graph = [practice]
+
+    if (route.name === 'home') {
+        graph.push({
+            '@type': 'WebSite',
+            '@id': `${site.origin}/#website`,
+            url: `${site.origin}/`,
+            name: site.name,
+            inLanguage: locale,
+            publisher: { '@id': practiceId }
+        })
+
+        const faq = tm('home.faq.questions')
+            .map((q) => ({ question: str(q.question), answer: str(q.answer) }))
+            .filter((q) => q.question && q.answer)
+
+        if (faq.length) {
+            graph.push({
+                '@type': 'FAQPage',
+                '@id': `${url}#faq`,
+                inLanguage: locale,
+                mainEntity: faq.map((q) => ({
+                    '@type': 'Question',
+                    name: q.question,
+                    acceptedAnswer: { '@type': 'Answer', text: q.answer }
+                }))
+            })
+        }
+    }
+
+    if (route.name === 'behandelingen') {
+        graph.push(crumbs(home, [t('behandelingen.title'), url]))
+    }
+
+    if (treatment) {
+        graph.push(crumbs(home, [t('behandelingen.title'), href('behandelingen')], [treatment.hero.title, url]))
+    }
+
+    if (post) {
+        graph.push({
+            '@type': 'BlogPosting',
+            '@id': `${url}#article`,
+            mainEntityOfPage: url,
+            headline: post.title,
+            description: post.meta.description,
+            inLanguage: 'nl',
+            datePublished: post.datePublished,
+            dateModified: post.dateModified ?? post.datePublished,
+            image: post.image ? new URL(post.image, site.origin).href : OG_IMAGE,
+            author: { '@id': practiceId },
+            publisher: { '@id': practiceId }
+        })
+        graph.push(crumbs(home, ['Blog', href('blog')], [post.title, url]))
+    }
+
+    return { '@context': 'https://schema.org', '@graph': graph }
 }

@@ -1,6 +1,6 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
-import { posts } from '@/index.js'
+import { posts } from '@/content.js'
 const { t } = useI18n()
 </script>
 
@@ -12,11 +12,11 @@ const { t } = useI18n()
 
       <div class="row g-4">
         <div class="col-md-6 col-lg-4" v-for="post in posts" :key="post.slug">
-          <RouterLink :to="`/blog/${post.slug}`" style="text-decoration: none;">
+          <RouterLink :to="{ name: 'blogpost', params: { slug: post.slug } }" style="text-decoration: none;">
             <article class="blog-card h-100" lang="nl">
               <img v-if="post.image" :src="post.image" :alt="post.imageAlt" class="blog-card-img" loading="lazy" />
               <h2 class="blog-card-title">{{ post.title }}</h2>
-              <p class="mb-3">{{ post.metaDescription }}</p>
+              <p class="mb-3">{{ post.meta.description }}</p>
               <span class="read-more">{{ t('blog.readMore') }} <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
             </article>
           </RouterLink>

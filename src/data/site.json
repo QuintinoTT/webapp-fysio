@@ -1,0 +1,64 @@
+{
+  "name": "Performance Fysiotherapie Twente",
+  "shortName": "Performance Fysio Twente",
+  "origin": "https://www.performancefysiotwente.com",
+  "owner": "Wouter Smoors",
+  "address": {
+    "street": "Rigtersbleek-Aalten 35",
+    "postalCode": "7521 RA",
+    "city": "Enschede",
+    "region": "Overijssel",
+    "country": "NL"
+  },
+  "phone": "06 27500183",
+  "phoneIntl": "+31627500183",
+  "email": "info@performancefysiotwente.com",
+  "kvk": "42064201",
+  "instagram": "https://instagram.com/performancefysiotwente",
+  "facebook": "https://www.facebook.com/people/Performancefysiotwente/61591061873372/",
+  "googleReviews": "https://search.google.com/local/reviews?placeid=ChIJCy7aEgK4uEcRzmmYsMHBjnM",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Location&query_place_id=ChIJCy7aEgK4uEcRzmmYsMHBjnM",
+  "route": "https://www.google.com/maps/dir/?api=1&destination=Performance+Fysiotherapie+Twente,+Enschede&travelmode=driving",
+  "openingHours": [
+    {
+      "day": "Monday",
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    {
+      "day": "Tuesday",
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    {
+      "day": "Wednesday",
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    {
+      "day": "Thursday",
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    {
+      "day": "Friday",
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    {
+      "day": "Saturday",
+      "opens": "09:00",
+      "closes": "21:00"
+    }
+  ],
+  "networks": [
+    {
+      "name": "AdviesBijKlachten",
+      "url": "https://www.adviesbijklachten.nl/"
+    },
+    {
+      "name": "ChronischZorgNet",
+      "url": "https://www.chronischzorgnet.nl/"
+    }
+  ]
+}

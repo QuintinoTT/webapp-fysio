@@ -1,22 +1,11 @@
 <script setup>
-import { computed } from 'vue'
+import { useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
+import site from '@/data/site.json'
 
-const { t, tm } = useI18n()
+const { t } = useI18n()
 
-const openingstijden = computed(() =>
-    tm('common.openingstijden.items').map(item => ({
-      dag: item.dag,
-      openingstijd: item.tijd,
-    }))
-)
-
-const netwerken = computed(() =>
-    tm('common.netwerken.netwerken').map(item => ({
-      netwerk: item.netwerk,
-      link: item.link
-    }))
-)
+const pages = useRouter().options.routes.filter((route) => route.meta?.footer)
 </script>
 
 <template>
@@ -25,46 +14,30 @@ const netwerken = computed(() =>
       <div class="row gy-4">
         <div class="col-lg-3">
           <h2 class="heading-caps">{{ t('common.footer.pages.title') }}</h2>
-          <RouterLink class="footer-link" to="/">Home</RouterLink>
-          <RouterLink class="footer-link" to="/behandelingen">
-            {{ t('common.navbar.links.behandelingen') }}
-          </RouterLink>
-          <RouterLink class="footer-link" to="/informatie">
-            {{ t('common.navbar.links.informatie') }}
-          </RouterLink>
-          <RouterLink class="footer-link" to="/overmij">
-            {{ t('common.navbar.links.overMij') }}
-          </RouterLink>
-          <RouterLink class="footer-link" to="/blog">
-            {{ t('common.navbar.links.blog') }}
-          </RouterLink>
-          <RouterLink class="footer-link" to="/vergoeding-fysiotherapie-2027">
-            {{ t('common.navbar.links.vergoedingen') }}
-          </RouterLink>
-          <RouterLink class="footer-link" to="/Contact">
-            {{ t('common.navbar.links.contact') }}
+          <RouterLink v-for="page in pages" :key="page.name" class="footer-link" :to="{ name: page.name }">
+            {{ t(`${page.name}.meta.nav`) }}
           </RouterLink>
         </div>
 
         <div class="col-lg-3">
           <h2 class="heading-caps">{{ t('common.netwerken.title') }}</h2>
-          <div v-for="netwerk in netwerken" :key="netwerk.link">
+          <div v-for="netwerk in site.networks" :key="netwerk.url">
             <a
                 class="footer-link"
-                :href="netwerk.link"
+                :href="netwerk.url"
                 target="_blank"
                 rel="noopener noreferrer"
             >
-              {{ netwerk.netwerk}}
+              {{ netwerk.name }}
             </a>
           </div>
         </div>
 
         <div class="col-lg-3">
           <h2 class="heading-caps">{{ t('common.openingstijden.title') }}</h2>
-          <div v-for="(tijd, i) in openingstijden" :key="i">
+          <div v-for="tijd in site.openingHours" :key="tijd.day">
             <p class="footer-link">
-              {{ tijd.dag }}: {{ tijd.openingstijd }}
+              {{ t(`common.openingstijden.days.${tijd.day}`) }}: {{ tijd.opens }} - {{ tijd.closes }}
             </p>
           </div>
         </div>
@@ -78,15 +51,15 @@ const netwerken = computed(() =>
           </p>
           <p class="mb-2">
             <i class="bi bi-geo-alt-fill text-main me-2" aria-hidden="true"></i>
-            {{ t('common.siteData.address.street') }}, {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}
+            {{ site.address.street }}, {{ site.address.postalCode }} {{ site.address.city }}
           </p>
           <p class="mb-2">
             <i class="bi bi-telephone-fill text-main me-2" aria-hidden="true"></i>
-            <a class="footer-inline-link" href="tel:+31627500183">{{ t('common.siteData.phone') }}</a>
+            <a class="footer-inline-link" :href="`tel:${site.phoneIntl}`">{{ site.phone }}</a>
           </p>
           <p class="mb-2">
             <i class="bi bi-envelope-fill text-main me-2" aria-hidden="true"></i>
-            <a class="footer-inline-link" href="mailto:info@performancefysiotwente.com">{{ t('common.siteData.email') }}</a>
+            <a class="footer-inline-link" :href="`mailto:${site.email}`">{{ site.email }}</a>
           </p>
         </div>
       </div>
@@ -99,12 +72,12 @@ const netwerken = computed(() =>
         </div>
 
         <div class="footer-bottom-center">
-          KVK: {{ t('common.siteData.kvk') }}
+          KVK: {{ site.kvk }}
         </div>
 
         <div class="footer-bottom-right">
-          <RouterLink to="/privacy">
-            {{ t('common.footer.bottom.privacyLink') }}
+          <RouterLink :to="{ name: 'privacy' }">
+            {{ t('privacy.meta.nav') }}
           </RouterLink>
         </div>
       </div>

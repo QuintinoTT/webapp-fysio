@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Physiotherapy Treatments in Enschede | Performance Fysiotherapie Twente",
+    "description": "All treatments at Performance Fysiotherapie Twente in Enschede: manual therapy, dry needling, shockwave, physio training, COPD and rehabilitation around surgery.",
+    "nav": "Treatments"
+  },
+  "title": "Our Treatments",
+  "subtitle": "Physiotherapy in Enschede, tailored to your complaint and your goals. Below you'll find every treatment we offer.",
+  "navbar": "All treatments",
+  "intro": [
+    "At Performance Fysiotherapie Twente we look beyond the pain itself. During the intake we find out where your complaint comes from and choose the approach that suits you together.",
+    "Where needed we combine treatments, for example manual therapy with physio training. Not sure which treatment you need? We'll discuss it at your first appointment."
+  ],
+  "readMore": "Learn More",
+  "cta": {
+    "title": "Which treatment suits you?",
+    "text": "Book an intake. We'll examine your complaint and draw up a treatment plan together. You can usually get an appointment within 48 hours.",
+    "button": "Book an appointment"
+  },
+  "notFound": {
+    "title": "Treatment Not Found",
+    "text": "This treatment doesn't exist or has been moved.",
+    "back": "View All Treatments"
+  },
+  "detailText": {
+    "of": "or",
+    "bel": "call"
+  }
+}

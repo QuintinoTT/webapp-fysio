@@ -2,6 +2,7 @@
 import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import data from '@/data/zorgverzekeraars.json'
+import site from '@/data/site.json'
 import Tarieven from '@/pages/VergoedingComponents/Tarieven.vue'
 
 const { t, tm, locale } = useI18n()
@@ -44,14 +45,14 @@ function reset() {
         <nav aria-label="breadcrumb">
           <ol class="breadcrumb">
             <li class="breadcrumb-item"><RouterLink to="/">Home</RouterLink></li>
-            <li class="breadcrumb-item active" aria-current="page">{{ t('vergoeding.breadcrumb') }}</li>
+            <li class="breadcrumb-item active" aria-current="page">{{ t('vergoedingen.breadcrumb') }}</li>
           </ol>
         </nav>
-        <h1>{{ t('vergoeding.hero.title') }}</h1>
-        <p class="lead">{{ t('vergoeding.hero.subtitle') }}</p>
+        <h1>{{ t('vergoedingen.hero.title') }}</h1>
+        <p class="lead">{{ t('vergoedingen.hero.subtitle') }}</p>
         <div class="d-flex flex-wrap gap-3 mt-4">
-          <RouterLink to="#verzekeraars" class="btn btn-brand">{{ t('vergoeding.hero.ctaInsurers') }}</RouterLink>
-          <RouterLink to="#tarieven" class="btn btn-outline-brand vg-btn-light">{{ t('vergoeding.rules.pricingLink') }}</RouterLink>
+          <RouterLink to="#verzekeraars" class="btn btn-brand">{{ t('vergoedingen.hero.ctaInsurers') }}</RouterLink>
+          <RouterLink to="#tarieven" class="btn btn-outline-brand vg-btn-light">{{ t('vergoedingen.rules.pricingLink') }}</RouterLink>
 
         </div>
       </div>
@@ -61,12 +62,12 @@ function reset() {
       <div class="container">
         <div class="row gy-4 gx-lg-5">
           <div class="col-lg-7">
-            <h2 class="section-title mb-3">{{ t('vergoeding.summary.title') }}</h2>
-            <p class="fs-5 mb-0 vg-measure">{{ t('vergoeding.summary.text') }}</p>
+            <h2 class="section-title mb-3">{{ t('vergoedingen.summary.title') }}</h2>
+            <p class="fs-5 mb-0 vg-measure">{{ t('vergoedingen.summary.text') }}</p>
           </div>
           <div class="col-lg-5">
             <dl class="vg-figures mb-0">
-              <div v-for="(f, i) in tm('vergoeding.figures')" :key="i" class="vg-figure">
+              <div v-for="(f, i) in tm('vergoedingen.figures')" :key="i" class="vg-figure">
                 <dt>{{ f.value }}</dt>
                 <dd>{{ f.label }}</dd>
               </div>
@@ -78,10 +79,10 @@ function reset() {
 
     <section class="py-5 vg-muted">
       <div class="container">
-        <h2 class="section-title mb-3">{{ t('vergoeding.cases.title') }}</h2>
-        <p class="mb-4 vg-measure">{{ t('vergoeding.cases.intro') }}</p>
+        <h2 class="section-title mb-3">{{ t('vergoedingen.cases.title') }}</h2>
+        <p class="mb-4 vg-measure">{{ t('vergoedingen.cases.intro') }}</p>
         <div class="row g-4">
-          <div v-for="(item, i) in tm('vergoeding.cases.items')" :key="i" class="col-md-4">
+          <div v-for="(item, i) in tm('vergoedingen.cases.items')" :key="i" class="col-md-4">
             <div class="vg-case h-100">
               <h3>{{ item.title }}</h3>
               <p class="mb-0">{{ item.text }}</p>
@@ -89,27 +90,27 @@ function reset() {
           </div>
         </div>
         <div class="vg-callout mt-4">
-          <p class="mb-0">{{ t('vergoeding.cases.note') }}</p>
+          <p class="mb-0">{{ t('vergoedingen.cases.note') }}</p>
         </div>
       </div>
     </section>
 
     <section id="basisverzekering" class="py-5">
       <div class="container">
-        <h2 class="section-title mb-3">{{ t('vergoeding.basis.title') }}</h2>
-        <p class="mb-4 vg-measure">{{ t('vergoeding.basis.intro') }}</p>
+        <h2 class="section-title mb-3">{{ t('vergoedingen.basis.title') }}</h2>
+        <p class="mb-4 vg-measure">{{ t('vergoedingen.basis.intro') }}</p>
         <div class="table-responsive">
           <table class="table vg-table">
-            <caption>{{ t('vergoeding.basis.caption') }}</caption>
+            <caption>{{ t('vergoedingen.basis.caption') }}</caption>
             <thead>
             <tr>
-              <th scope="col">{{ t('vergoeding.basis.headers.indication') }}</th>
-              <th scope="col">{{ t('vergoeding.basis.headers.cover') }}</th>
-              <th scope="col">{{ t('vergoeding.basis.headers.condition') }}</th>
+              <th scope="col">{{ t('vergoedingen.basis.headers.indication') }}</th>
+              <th scope="col">{{ t('vergoedingen.basis.headers.cover') }}</th>
+              <th scope="col">{{ t('vergoedingen.basis.headers.condition') }}</th>
             </tr>
             </thead>
             <tbody>
-            <tr v-for="(row, i) in tm('vergoeding.basis.rows')" :key="i">
+            <tr v-for="(row, i) in tm('vergoedingen.basis.rows')" :key="i">
               <th scope="row">{{ row.indication }}</th>
               <td class="vg-cover">{{ row.cover }}</td>
               <td>{{ row.condition }}</td>
@@ -118,39 +119,39 @@ function reset() {
           </table>
         </div>
         <div class="vg-callout mt-4">
-          <h3 class="vg-callout-title">{{ t('vergoeding.basis.eigenRisico.title') }}</h3>
-          <p class="mb-0">{{ t('vergoeding.basis.eigenRisico.text') }}</p>
+          <h3 class="vg-callout-title">{{ t('vergoedingen.basis.eigenRisico.title') }}</h3>
+          <p class="mb-0">{{ t('vergoedingen.basis.eigenRisico.text') }}</p>
         </div>
       </div>
     </section>
 
     <section id="verzekeraars" class="py-5 vg-muted">
       <div class="container">
-        <h2 class="section-title mb-3">{{ t('vergoeding.insurers.title') }}</h2>
-        <p class="mb-3 vg-measure">{{ t('vergoeding.insurers.intro') }}</p>
+        <h2 class="section-title mb-3">{{ t('vergoedingen.insurers.title') }}</h2>
+        <p class="mb-3 vg-measure">{{ t('vergoedingen.insurers.intro') }}</p>
         <p class="vg-notice vg-measure" role="note">
-          <i class="bi bi-info-circle me-2" aria-hidden="true"></i>{{ t('vergoeding.insurers.notice') }}
+          <i class="bi bi-info-circle me-2" aria-hidden="true"></i>{{ t('vergoedingen.insurers.notice') }}
         </p>
 
         <div class="vg-controls">
           <div class="vg-search">
-            <label for="vg-search" class="vg-label">{{ t('vergoeding.insurers.searchLabel') }}</label>
+            <label for="vg-search" class="vg-label">{{ t('vergoedingen.insurers.searchLabel') }}</label>
             <input
                 id="vg-search"
                 v-model="query"
                 type="search"
                 class="form-control vg-input"
                 autocomplete="off"
-                :placeholder="t('vergoeding.insurers.searchPlaceholder')"
+                :placeholder="t('vergoedingen.insurers.searchPlaceholder')"
             />
           </div>
-          <div role="group" :aria-label="t('vergoeding.insurers.filterLabel')" class="vg-chips">
+          <div role="group" :aria-label="t('vergoedingen.insurers.filterLabel')" class="vg-chips">
             <button
                 type="button"
                 class="vg-chip"
                 :aria-pressed="status === 'alle'"
                 @click="status = 'alle'"
-            >{{ t('vergoeding.insurers.all') }}</button>
+            >{{ t('vergoedingen.insurers.all') }}</button>
             <button
                 v-for="s in statuses"
                 :key="s"
@@ -158,11 +159,11 @@ function reset() {
                 class="vg-chip"
                 :aria-pressed="status === s"
                 @click="status = s"
-            >{{ t(`vergoeding.insurers.status.${s}`) }}</button>
+            >{{ t(`vergoedingen.insurers.status.${s}`) }}</button>
           </div>
         </div>
 
-        <p class="vg-count" aria-live="polite">{{ t('vergoeding.insurers.count', insurers.length) }}</p>
+        <p class="vg-count" aria-live="polite">{{ t('vergoedingen.insurers.count', insurers.length) }}</p>
 
         <div v-if="insurers.length" class="row g-3">
           <div v-for="ins in insurers" :key="ins.name" class="col-md-6 col-xl-4">
@@ -170,7 +171,7 @@ function reset() {
               <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
                 <h3 class="vg-insurer-name">{{ ins.name }}</h3>
                 <span :class="['vg-status', `vg-status-${ins.status}`]">
-                  {{ t(`vergoeding.insurers.status.${ins.status}`) }}
+                  {{ t(`vergoedingen.insurers.status.${ins.status}`) }}
                 </span>
               </div>
 
@@ -178,17 +179,17 @@ function reset() {
                 <li v-for="p in ins.packages" :key="p.name">
                   <span>{{ p.name }}</span>
                   <span class="vg-package-count">
-                    {{ t('vergoeding.insurers.treatments', p.count) }}
-                    <small v-if="p.manual" class="d-block">{{ t('vergoeding.insurers.manual', { n: p.manual }) }}</small>
+                    {{ t('vergoedingen.insurers.treatments', p.count) }}
+                    <small v-if="p.manual" class="d-block">{{ t('vergoedingen.insurers.manual', { n: p.manual }) }}</small>
                   </span>
                 </li>
               </ul>
-              <p v-else class="vg-insurer-note">{{ t('vergoeding.insurers.noNumbers') }}</p>
+              <p v-else class="vg-insurer-note">{{ t('vergoedingen.insurers.noNumbers') }}</p>
 
               <p v-if="note(ins)" class="vg-insurer-note">{{ note(ins) }}</p>
 
               <a :href="ins.url" class="vg-insurer-link" target="_blank" rel="noopener noreferrer">
-                {{ t('vergoeding.insurers.policyLink', { name: ins.name }) }}
+                {{ t('vergoedingen.insurers.policyLink', { name: ins.name }) }}
                 <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i>
               </a>
             </article>
@@ -196,19 +197,19 @@ function reset() {
         </div>
 
         <div v-else class="vg-empty">
-          <p class="mb-3">{{ t('vergoeding.insurers.empty') }}</p>
-          <button type="button" class="btn btn-outline-brand" @click="reset">{{ t('vergoeding.insurers.reset') }}</button>
+          <p class="mb-3">{{ t('vergoedingen.insurers.empty') }}</p>
+          <button type="button" class="btn btn-outline-brand" @click="reset">{{ t('vergoedingen.insurers.reset') }}</button>
         </div>
 
-        <p class="vg-footnote mt-4 mb-0">{{ t('vergoeding.insurers.footnote', { date: checkedOn }) }}</p>
+        <p class="vg-footnote mt-4 mb-0">{{ t('vergoedingen.insurers.footnote', { date: checkedOn }) }}</p>
       </div>
     </section>
 
     <section class="py-5">
       <div class="container">
-        <h2 class="section-title mb-4">{{ t('vergoeding.rules.title') }}</h2>
+        <h2 class="section-title mb-4">{{ t('vergoedingen.rules.title') }}</h2>
         <div class="row g-4">
-          <div v-for="(item, i) in tm('vergoeding.rules.items')" :key="i" class="col-md-6 col-lg-4">
+          <div v-for="(item, i) in tm('vergoedingen.rules.items')" :key="i" class="col-md-6 col-lg-4">
             <div class="vg-rule">
               <i :class="['bi', item.icon]" aria-hidden="true"></i>
               <div>
@@ -225,9 +226,9 @@ function reset() {
 
     <section class="vg-dark">
       <div class="container">
-        <h2 class="section-title mb-4">{{ t('vergoeding.steps.title') }}</h2>
+        <h2 class="section-title mb-4">{{ t('vergoedingen.steps.title') }}</h2>
         <ol class="vg-steps row g-4">
-          <li v-for="(step, i) in tm('vergoeding.steps.items')" :key="i" class="col-md-4">
+          <li v-for="(step, i) in tm('vergoedingen.steps.items')" :key="i" class="col-md-4">
             <h3>{{ step.title }}</h3>
             <p class="mb-0">{{ step.text }}</p>
           </li>
@@ -237,9 +238,9 @@ function reset() {
 
     <section class="py-5">
       <div class="container">
-        <h2 class="section-title mb-4">{{ t('vergoeding.faq.title') }}</h2>
+        <h2 class="section-title mb-4">{{ t('vergoedingen.faq.title') }}</h2>
         <div class="vg-faq">
-          <details v-for="(item, i) in tm('vergoeding.faq.questions')" :key="i">
+          <details v-for="(item, i) in tm('vergoedingen.faq.questions')" :key="i">
             <summary>{{ item.question }}</summary>
             <p>{{ item.answer }}</p>
           </details>
@@ -249,14 +250,14 @@ function reset() {
 
     <section class="py-5 text-center vg-muted">
       <div class="container">
-        <h2>{{ t('vergoeding.cta.title') }}</h2>
-        <p class="mx-auto mb-4" style="max-width: 560px;">{{ t('vergoeding.cta.text') }}</p>
+        <h2>{{ t('vergoedingen.cta.title') }}</h2>
+        <p class="mx-auto mb-4" style="max-width: 560px;">{{ t('vergoedingen.cta.text') }}</p>
         <div class="d-flex flex-column flex-sm-row align-items-center justify-content-center gap-3">
-          <RouterLink to="/contact" class="btn btn-brand py-3">{{ t('vergoeding.cta.button') }}</RouterLink>
-          <span class="fw-bold text-uppercase">-- {{ t('vergoeding.cta.or') }} --</span>
-          <a href="tel:+31627500183" class="btn btn-brand py-3">
+          <RouterLink :to="{ name: 'contact' }" class="btn btn-brand py-3">{{ t('vergoedingen.cta.button') }}</RouterLink>
+          <span class="fw-bold text-uppercase">-- {{ t('vergoedingen.cta.or') }} --</span>
+          <a :href="`tel:${site.phoneIntl}`" class="btn btn-brand py-3">
             <i class="bi bi-telephone-fill me-2" aria-hidden="true"></i>
-            {{ t('vergoeding.cta.call') }} {{ t('common.siteData.phone') }}
+            {{ t('vergoedingen.cta.call') }} {{ site.phone }}
           </a>
         </div>
       </div>
@@ -264,14 +265,14 @@ function reset() {
 
     <section class="py-5">
       <div class="container vg-sources">
-        <h2 class="h5">{{ t('vergoeding.sources.title') }}</h2>
-        <p>{{ t('vergoeding.sources.intro') }}</p>
+        <h2 class="h5">{{ t('vergoedingen.sources.title') }}</h2>
+        <p>{{ t('vergoedingen.sources.intro') }}</p>
         <ul>
-          <li v-for="(s, i) in tm('vergoeding.sources.items')" :key="i">
+          <li v-for="(s, i) in tm('vergoedingen.sources.items')" :key="i">
             <a :href="s.url" target="_blank" rel="noopener noreferrer">{{ s.label }}</a>
           </li>
         </ul>
-        <p class="mb-0 vg-footnote">{{ t('vergoeding.sources.disclaimer') }}</p>
+        <p class="mb-0 vg-footnote">{{ t('vergoedingen.sources.disclaimer') }}</p>
       </div>
     </section>
   </div>

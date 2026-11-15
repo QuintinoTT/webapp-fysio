@@ -1,6 +1,6 @@
 <script>
 import { defineComponent, ref } from "vue";
-import { useFlyInAnimation } from "@/scripts.js";
+import { useFlyInAnimation } from "@/animations.js";
 import Behandelingen from "@/pages/HomeComponents/Behandelingen.vue";
 import Hero from "@/pages/HomeComponents/Hero.vue";
 import Info from "@/pages/HomeComponents/Info.vue";

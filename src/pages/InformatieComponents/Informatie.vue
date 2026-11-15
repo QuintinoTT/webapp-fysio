@@ -1,6 +1,7 @@
 <script setup>
 import { ref } from 'vue'
 import { useI18n } from "vue-i18n";
+import site from '@/data/site.json'
 
 const { t, tm } = useI18n()
 
@@ -59,7 +60,7 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
             </li>
             <li v-else>
               {{ t('informatie.klachten.sections.formeel.text') }}
-              <a class="text-main" href="mailto:info@performancefysiotwente.com">info@performancefysiotwente.com</a>
+              <a class="text-main" :href="`mailto:${site.email}`">{{ site.email }}</a>
             </li>
           </ul>
         </template>

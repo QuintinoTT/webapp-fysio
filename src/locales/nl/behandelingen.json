@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Behandelingen fysiotherapie Enschede | Performance Fysiotherapie Twente",
+    "description": "Alle behandelingen van Performance Fysiotherapie Twente in Enschede: manuele therapie, dry needling, shockwave, fysiotraining, COPD en revalidatie rond een operatie.",
+    "nav": "Behandelingen"
+  },
+  "title": "Onze behandelingen",
+  "subtitle": "Fysiotherapie in Enschede, afgestemd op jouw klacht en jouw doelen. Hieronder vind je alle behandelingen die we bieden.",
+  "navbar": "Alle behandelingen",
+  "intro": [
+    "Bij Performance Fysiotherapie Twente kijken we verder dan de pijn alleen. Tijdens de intake onderzoeken we waar je klacht vandaan komt en kiezen we samen de aanpak die bij je past.",
+    "Waar nodig combineren we behandelingen, bijvoorbeeld manuele therapie met fysiotraining. Twijfel je welke behandeling je nodig hebt? Dat bespreken we bij je eerste afspraak."
+  ],
+  "readMore": "Meer informatie",
+  "cta": {
+    "title": "Welke behandeling past bij jou?",
+    "text": "Plan een intake. We onderzoeken je klacht en stellen samen een behandelplan op. Meestal heb je binnen 48 uur een afspraak.",
+    "button": "Maak een afspraak"
+  },
+  "notFound": {
+    "title": "Behandeling niet gevonden",
+    "text": "Deze behandeling bestaat niet of is verplaatst.",
+    "back": "Bekijk alle behandelingen"
+  },
+  "detailText": {
+    "of": "of",
+    "bel": "bel"
+  }
+}

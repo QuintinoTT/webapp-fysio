@@ -3,15 +3,9 @@ import { computed, reactive, ref, onMounted, onBeforeUnmount } from 'vue'
 import { useI18n } from 'vue-i18n'
 import emailjs from '@emailjs/browser'
 import DOMPurify from 'dompurify'
+import site from '@/data/site.json'
 
-const { t, tm } = useI18n()
-
-const openingstijden = computed(() =>
-    tm('common.openingstijden.items').map(item => ({
-      dag: item.dag,
-      openingstijd: item.tijd,
-    }))
-)
+const { t } = useI18n()
 
 const emptyForm = () => ({
   voornaam: '',
@@ -169,8 +163,8 @@ async function sendEmail() {
             <div>
               <div class="info-lbl">{{ t('contact.adresLabel') }}</div>
               <div class="info-val">
-                {{ t('common.siteData.address.street') }}<br>
-                {{ t('common.siteData.address.postalCode') }} {{ t('common.siteData.address.city') }}
+                {{ site.address.street }}<br>
+                {{ site.address.postalCode }} {{ site.address.city }}
               </div>
             </div>
           </div>
@@ -180,8 +174,8 @@ async function sendEmail() {
             <div>
               <div class="info-lbl">{{ t('contact.phoneLabel') }}</div>
               <div class="info-val">
-                <a href="tel:+31627500183">
-                  {{ t('common.siteData.phone') }}
+                <a :href="`tel:${site.phoneIntl}`">
+                  {{ site.phone }}
                 </a>
               </div>
             </div>
@@ -192,8 +186,8 @@ async function sendEmail() {
             <div>
               <div class="info-lbl">{{ t('contact.emailLabel') }}</div>
               <div class="info-val">
-                <a href="mailto:info@performancefysiotwente.com">
-                  {{ t('common.siteData.email') }}
+                <a :href="`mailto:${site.email}`">
+                  {{ site.email }}
                 </a>
               </div>
             </div>
@@ -206,12 +200,12 @@ async function sendEmail() {
           </h2>
 
           <div
-              v-for="tijd in openingstijden"
-              :key="tijd.dag"
+              v-for="tijd in site.openingHours"
+              :key="tijd.day"
               class="d-flex justify-content-between info-lbl"
           >
-            <span>{{ tijd.dag }}:</span>
-            <span>{{ tijd.openingstijd }}</span>
+            <span>{{ t(`common.openingstijden.days.${tijd.day}`) }}:</span>
+            <span>{{ tijd.opens }} - {{ tijd.closes }}</span>
           </div>
         </div>
         <div class="col-lg-8 d-flex flex-column">
@@ -384,7 +378,7 @@ async function sendEmail() {
                     style="font-size:.8rem;"
                 >
                   {{ t('contact.form.agree') }}
-                  <router-link to="/privacy" class="privacy-link">
+                  <router-link :to="{ name: 'privacy' }" class="privacy-link">
                     {{ t('contact.form.privacyPolicy') }}
                   </router-link>
                 </label>
