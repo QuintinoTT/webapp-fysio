@@ -34,7 +34,7 @@ function toggleLocale() {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  height: 44px;
+  height: 55px;
   padding: 0 1rem;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.5);
@@ -113,7 +113,6 @@ function toggleLocale() {
 
 @media (max-width: 400px) {
   .lang-btn {
-    height: 55px;
     width: 48px;
     padding: 0;
     justify-content: center;

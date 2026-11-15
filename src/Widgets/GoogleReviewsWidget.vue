@@ -1,25 +1,54 @@
 <script setup>
-import { nextTick, ref } from 'vue'
+import { nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
 
 const TRUSTINDEX_SRC = 'https://cdn.trustindex.io/loader.js?4fa2002851c076542066e551a23'
+const TRUSTINDEX_PILL_SRC = 'https://cdn.trustindex.io/loader.js?dfcd1738526480043416615addd'
 
 const dialog = ref(null)
 const slot = ref(null)
+const pill = ref(null)
+const live = ref(false)
 let loaded = false
+let observer = null
+
+function loadScript(src, target) {
+  const script = document.createElement('script')
+  script.src = src
+  script.defer = true
+  script.async = true
+  target?.appendChild(script)
+}
+
+function loadPill() {
+  if (!pill.value) return
+  observer = new MutationObserver(() => {
+    if (!pill.value?.querySelector('.ti-widget')) return
+    live.value = true
+    observer?.disconnect()
+    observer = null
+  })
+  observer.observe(pill.value, { childList: true, subtree: true })
+  loadScript(TRUSTINDEX_PILL_SRC, pill.value)
+}
+
+onMounted(() => {
+  if ('requestIdleCallback' in window) window.requestIdleCallback(loadPill, { timeout: 3000 })
+  else setTimeout(loadPill, 1500)
+})
+
+onBeforeUnmount(() => {
+  observer?.disconnect()
+})
 
 async function open() {
   dialog.value?.showModal()
   if (loaded) return
   loaded = true
   await nextTick()
-  const script = document.createElement('script')
-  script.src = TRUSTINDEX_SRC
-  script.defer = true
-  script.async = true
-  slot.value?.appendChild(script)
+  loadScript(TRUSTINDEX_SRC, slot.value)
 }
 
 function close() {
@@ -39,13 +68,14 @@ function onBackdrop(event) {
       :aria-label="t('common.reviews.ariaLabel')"
       @click="open"
   >
-    <svg class="reviews-g" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+    <span ref="pill" class="reviews-live" :class="{ 'is-live': live }" aria-hidden="true"></span>
+    <svg v-if="!live" class="reviews-g" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
       <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
       <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
       <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
       <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
     </svg>
-    <span class="reviews-label">{{ t('common.reviews.label') }}</span>
+    <span v-if="!live" class="reviews-label">{{ t('common.reviews.label') }}</span>
   </button>
   <dialog ref="dialog" class="reviews-dialog" :aria-label="t('common.reviews.label')" @click="onBackdrop">
     <div class="reviews-dialog-body">
@@ -85,9 +115,18 @@ function onBackdrop(event) {
   flex-shrink: 0;
 }
 
+.reviews-live {
+  display: none;
+  pointer-events: none;
+}
 
+.reviews-live.is-live {
+  display: block;
+}
 
-
+.reviews-live :deep(.ti-widget) {
+  margin: 0 !important;
+}
 
 .reviews-widget:active {
   transform: scale(0.96);
@@ -161,6 +200,18 @@ function onBackdrop(event) {
   .reviews-g {
     width: 22px;
     height: 22px;
+  }
+  .reviews-live :deep(.ti-fade-container) {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 1px;
+  }
+  .reviews-live :deep(.ti-mob-row) {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    margin: 0 !important;
   }
 }
 
