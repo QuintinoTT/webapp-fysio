@@ -2,11 +2,13 @@
 import { useI18n } from "vue-i18n";
 import { useFlyInAnimation } from "@/animations.js";
 import {computed} from "vue";
+import site from "@/data/site.json";
 
 useFlyInAnimation()
 
 const { t, tm } = useI18n();
 const stats = computed(() => tm("overmij.stats"))
+const credentials = computed(() => tm("overmij.credentials.items"))
 </script>
 <template>
     <section class="overmij-hero">
@@ -62,6 +64,21 @@ const stats = computed(() => tm("overmij.stats"))
             <p class="verhaal-body">
               {{ t('overmij.story.paragraph2') }}
             </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="credentials-section py-5">
+      <div class="container">
+        <h2 class="section-title mb-4">{{ t('overmij.credentials.title') }} <span class="text-main">{{ t('overmij.credentials.highlight') }}</span></h2>
+        <div class="row g-4">
+          <div v-for="(item, i) in credentials" :key="i" class="col-md-4">
+            <div class="credential-card h-100">
+              <i class="bi credential-icon" :class="item.icon"></i>
+              <h3 class="credential-title">{{ t(`overmij.credentials.items.${i}.title`) }}</h3>
+              <p class="credential-text mb-0">{{ t(`overmij.credentials.items.${i}.text`, { big: site.big }) }}</p>
+            </div>
           </div>
         </div>
       </div>
@@ -213,5 +230,33 @@ const stats = computed(() => tm("overmij.stats"))
   font-size: 1rem;
   line-height: 1.8;
   margin-bottom: 1.2rem;
+}
+
+.credentials-section {
+  background-color: #f8fafc;
+}
+
+.credential-card {
+  background-color: white;
+  border-top: 3px solid var(--main);
+  padding: 1.75rem 1.5rem;
+}
+
+.credential-icon {
+  font-size: 1.8rem;
+  color: var(--main-ink);
+}
+
+.credential-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--brand-dark);
+  margin: 0.75rem 0 0.5rem;
+}
+
+.credential-text {
+  color: #475569;
+  font-size: 0.95rem;
+  line-height: 1.7;
 }
 </style>

@@ -33,5 +33,26 @@
     "highlight": "Story",
     "paragraph1": "After completing my Physiotherapy degree at Saxion University of Applied Sciences in Enschede, I deepened my expertise with a Master's in Manual Therapy at SOMT University in Amersfoort. There, I learned to look beyond just the site of a patient's pain and focus on identifying the underlying cause of the complaint.",
     "paragraph2": "I also spent many years competing in gymnastics at a high level with Borne '28. That athletic background has strongly shaped how I think about movement, physical strain, and recovery. I understand how important it is to trust your body, especially when pain or injury is holding you back."
+  },
+  "credentials": {
+    "title": "Registrations &",
+    "highlight": "Qualifications",
+    "items": [
+      {
+        "icon": "bi-patch-check",
+        "title": "BIG registered",
+        "text": "As a physiotherapist I am listed in the Dutch BIG register under number {big}."
+      },
+      {
+        "icon": "bi-people",
+        "title": "KNGF member",
+        "text": "I am a member of the Royal Dutch Society for Physical Therapy and work according to the guidelines and quality standards of the profession."
+      },
+      {
+        "icon": "bi-mortarboard",
+        "title": "Master's in Manual Therapy",
+        "text": "Graduated from SOMT University in Amersfoort (MSc), specialising in spinal and joint complaints."
+      }
+    ]
   }
 }

@@ -33,5 +33,26 @@
     "highlight": "Verhaal",
     "paragraph1": "Na mijn studie Fysiotherapie aan de Saxion Hogeschool in Enschede heb ik mijn kennis verder verdiept met de master Manuele Therapie aan SOMT University in Amersfoort. Daar heb ik geleerd om verder te kijken dan alleen de plek waar iemand pijn heeft, en vooral te zoeken naar de oorzaak achter de klacht.",
     "paragraph2": "Daarnaast heb ik jarenlang op hoog niveau geturnd bij Borne '28. Die sportieve achtergrond heeft mijn kijk op bewegen, belasting en herstel sterk gevormd. Ik weet hoe belangrijk vertrouwen in je lichaam is, zeker wanneer pijn of blessures je beperken."
+  },
+  "credentials": {
+    "title": "Registraties &",
+    "highlight": "Kwalificaties",
+    "items": [
+      {
+        "icon": "bi-patch-check",
+        "title": "BIG-geregistreerd",
+        "text": "Als fysiotherapeut sta ik ingeschreven in het BIG-register onder nummer {big}."
+      },
+      {
+        "icon": "bi-people",
+        "title": "Lid van het KNGF",
+        "text": "Ik ben lid van het Koninklijk Nederlands Genootschap voor Fysiotherapie en werk volgens de richtlijnen en kwaliteitseisen van de beroepsgroep."
+      },
+      {
+        "icon": "bi-mortarboard",
+        "title": "Master Manuele Therapie",
+        "text": "Afgestudeerd aan SOMT University in Amersfoort (MSc), gespecialiseerd in klachten van de wervelkolom en gewrichten."
+      }
+    ]
   }
 }
