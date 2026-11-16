@@ -74,11 +74,12 @@ const credentials = computed(() => tm("overmij.credentials.items"))
         <h2 class="section-title mb-4">{{ t('overmij.credentials.title') }} <span class="text-main">{{ t('overmij.credentials.highlight') }}</span></h2>
         <div class="row g-4">
           <div v-for="(item, i) in credentials" :key="i" class="col-md-4">
-            <div class="credential-card h-100">
+            <a class="credential-card h-100" :href="site.credentialLinks[i]" target="_blank" rel="noopener">
               <i class="bi credential-icon" :class="item.icon"></i>
               <h3 class="credential-title">{{ t(`overmij.credentials.items.${i}.title`) }}</h3>
               <p class="credential-text mb-0">{{ t(`overmij.credentials.items.${i}.text`, { big: site.big }) }}</p>
-            </div>
+              <i class="bi bi-box-arrow-up-right credential-arrow"></i>
+            </a>
           </div>
         </div>
       </div>
@@ -237,9 +238,25 @@ const credentials = computed(() => tm("overmij.credentials.items"))
 }
 
 .credential-card {
+  display: block;
+  position: relative;
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s;
   background-color: white;
   border-top: 3px solid var(--main);
   padding: 1.75rem 1.5rem;
+}
+
+.credential-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.credential-arrow {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  color: #94a3b8;
 }
 
 .credential-icon {

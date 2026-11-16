@@ -61,5 +61,10 @@
       "url": "https://www.chronischzorgnet.nl/"
     }
   ],
-  "big": "XXXXXXXXXXX"
+  "big": "XXXXXXXXXXX",
+  "credentialLinks": [
+    "https://zoeken.bigregister.nl/",
+    "https://www.kngf.nl/",
+    "https://somt.nl/onderwijs/hbo-masteropleidingen-in-de-fysiotherapie/master-manuele-therapie/"
+  ]
 }
