@@ -1,6 +1,6 @@
 # Performance Fysiotherapie Twente — website
 
-Marketing site for a physiotherapy practice in Enschede. Live at https://www.performancefysiotwente.com, hosted on Vercel.
+Marketing site for a physiotherapy practice in Enschede. Live at https://www.performancefysiotwente.com, hosted on Cloudflare.
 
 ## Stack
 
@@ -19,13 +19,23 @@ npm run build    # vite-ssg build into dist/
 npm run preview
 ```
 
+## Hosting
+
+Cloudflare builds the site with `npm run build` and serves the static files in `dist/`; nothing runs server-side.
+
+- `/contact` is served from `dist/contact.html`; Cloudflare handles the clean URLs itself.
+- Unknown URLs get `dist/404.html`.
+- Redirects go in `public/_redirects`, one per line: `/old-path /new-path 301`. The file is copied into `dist/` on build.
+- The `VITE_EMAILJS_*` variables are read at build time, so they must be set as build environment variables in the Cloudflare project as well as in your local `.env`.
+- The build needs Node `^20.19.0 || >=22.12.0` (`engines` in `package.json`).
+
 There are no tests and no linter. Verify changes with `npm run build` and by looking at the pages in a browser, at phone width (320–414px) as well as desktop.
 
 ## Layout
 
 ```
 vite.config.js           build config; also writes dist/sitemap.xml and dist/llms.txt
-public/                  robots.txt, og-image.jpg, favicons
+public/                  copied into dist/ as is: robots.txt, og-image.jpg, favicons
 src/
   main.js                ViteSSG entry
   router.js              the list of pages (routes) + scrollBehavior
@@ -58,7 +68,7 @@ Page components live in `src/pages/<Name>Components/` (`HomeComponents`, `BlogCo
 2. Create `locales/{nl,en}/<name>.json` with `meta.title`, `meta.description` and `meta.nav` (the short label used in links).
 3. Add one line to `router.js`: `{ path: '/<url>', name: '<name>', component: ..., meta: { footer: true } }`. `name` must equal the locale file name. `footer: true` puts the link in the footer; the navbar is edited by hand in `NavBar.vue`.
 
-Head tags, the sitemap and llms.txt follow from that line. To change a URL, change only `path` in `router.js`, and add a redirect to `vercel.json` if the old URL was live.
+Head tags, the sitemap and llms.txt follow from that line. To change a URL, change only `path` in `router.js`, and add a redirect to `public/_redirects` if the old URL was live.
 
 ### A treatment
 1. Copy an existing file to `locales/{nl,en}/behandelingen/<slug>.json`. `card` is the tile on the overview pages; the rest is the detail page.
@@ -75,12 +85,12 @@ Body text supports only `**bold**` and `[text](/internal-path)` (see `RichText.v
 ## Things that are easy to get wrong
 
 ### Data and text
-- `src/data/` holds what is not translated: `site.json` (name, address, phone, e-mail, socials, opening hours, networks), `tarieven.json` (rates), `zorgverzekeraars.json` (insurer table), `behandelingen.json` and `blog.json` (which treatments and posts exist, in display order) and `llms.md` (the intro of the generated llms.txt).
+- `src/data/` holds what is not translated: `site.json` (name, address, phone, e-mail, socials, opening hours, networks, BIG number, the links of the credential cards on the about page), `tarieven.json` (rates), `zorgverzekeraars.json` (insurer table), `behandelingen.json` and `blog.json` (which treatments and posts exist, in display order) and `llms.md` (the intro of the generated llms.txt).
 - Never write the phone number, e-mail or address in a component. Use `import site from '@/data/site.json'`: `site.phone` is the visible number (`06 27500183`), `site.phoneIntl` goes in `tel:` links.
 - Row labels in `tarieven.json` and notes in `zorgverzekeraars.json` carry their own `{ nl, en }` text.
 
 ### Links
-- Link by route name, never by path: `:to="{ name: 'contact' }"`, `{ name: 'behandeling', params: { slug } }`, `{ name: 'blogpost', params: { slug } }`, `{ name: 'vergoedingen', hash: '#tarieven' }`. A name that does not exist fails the build.
+- Link by route name, never by path (only the home link uses `to="/"`): `:to="{ name: 'contact' }"`, `{ name: 'behandeling', params: { slug } }`, `{ name: 'blogpost', params: { slug } }`, `{ name: 'vergoedingen', hash: '#tarieven' }`. A name that does not exist fails the build.
 
 ### Server rendering
 Components run in Node during the build. Never touch `window`, `document` or `localStorage` outside `onMounted` or a `typeof` guard. The saved language is applied in `App.vue` after mount for this reason.
@@ -91,6 +101,10 @@ Components run in Node during the build. Never touch `window`, `document` or `lo
 - Treatments and blog posts are not vue-i18n messages. Read them through `content.js` (`getTreatments(locale)`, `getTreatment(slug, locale)`, `posts`, `getPost(slug)`) as plain objects: `treatment.hero.title`, `post.title`. The special characters below need no escaping in those files.
 - In vue-i18n messages the characters `@ { } |` are special. Write `{'@'}` for a literal `@`. Strings containing `|` (page titles) must be read with `tm()`, not `t()`; see `raw()` in `seo.js`.
 - All visible text, including image `alt`, goes through i18n.
+
+### Images
+- The hero photo has two files: `background-TST_2.webp` for desktop and `background-TST_2-800.webp` (800px wide) for screens up to 768px. When the photo is replaced, replace both.
+- Give every `<img>` a `width` and `height` so the page does not shift while it loads.
 
 ### CSS
 - Only the Bootstrap utilities listed in `src/assets/bootstrap.scss` are generated. If a utility class has no effect, add its key to that map.
@@ -103,7 +117,11 @@ Components run in Node during the build. Never touch `window`, `document` or `lo
 - The rates table (`#tarieven`) is on the `vergoedingen` page, not on the home page.
 
 ### Reviews
-The reviews pill in `GoogleReviewsWidget.vue` is static. Clicking it opens a dialog and loads the Trustindex script into it on first open; the widget itself is configured in the Trustindex dashboard.
+`GoogleReviewsWidget.vue` uses two Trustindex widgets, both configured in the Trustindex dashboard:
+- The pill in the floating dock first shows a static Google logo and label. Once the browser is idle it loads a small rating widget into the pill and swaps the logo for it; clicks pass through it to the pill.
+- Clicking the pill opens a dialog and loads the full reviews widget into it on first open.
+
+Keep the pill at the same height as the other dock buttons: 55px, and 48px below 576px.
 
 ### Contact form
 EmailJS is configured through `VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID_BUSINESS`, `VITE_EMAILJS_TEMPLATE_ID_CUSTOMER` and `VITE_EMAILJS_PUBLIC_KEY` in `.env` (not committed). Never submit the form with valid data while testing; it sends real e-mails.
