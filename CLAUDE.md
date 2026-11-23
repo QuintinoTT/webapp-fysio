@@ -34,12 +34,12 @@ There are no tests and no linter. Verify changes with `npm run build` and by loo
 ## Layout
 
 ```
-vite.config.js           build config; also writes dist/sitemap.xml and dist/llms.txt
+vite.config.js           build config; also writes dist/sitemap.xml and dist/llms.txt from the routes, treatments, klachten and posts
 public/                  copied into dist/ as is: robots.txt, og-image.jpg, favicons
 src/
   main.js                ViteSSG entry
   router.js              the list of pages (routes) + scrollBehavior
-  content.js             loads locales/ and data/: i18n setup, treatments, blog posts
+  content.js             loads locales/ and data/: i18n setup, treatments, klachten, blog posts
   seo.js                 head tags and JSON-LD per route
   animations.js          fly-in animation composable
   assets/                bootstrap.scss, stylesheet.css, images
@@ -58,7 +58,7 @@ A URL, its text and its image share one name:
 | `/klachten/<slug>` | `locales/<lang>/klachten/<slug>.json` | `assets/img/klachten/<slug>.webp` |
 | `/blog/<slug>` | `locales/nl/blog/<slug>.json` | `assets/img/blog/<slug>.<ext>` |
 
-Page components live in `src/pages/<Name>Components/` (`HomeComponents`, `BlogComponents`, `VergoedingComponents`, …). Shared ones (NavBar, Footer, NotFound) are in `GeneralComponents`. Put new components in the folder of the page they belong to. Import with the `@/` alias.
+Page components live in `src/pages/<Name>Components/` (`HomeComponents`, `BehandelingComponents`, `KlachtenComponents`, `BlogComponents`, `VergoedingComponents`, …). Shared ones (NavBar, Footer, NotFound) are in `GeneralComponents`. Put new components in the folder of the page they belong to. Import with the `@/` alias.
 
 ## Adding content
 
@@ -81,6 +81,10 @@ Head tags, the sitemap and llms.txt follow from that line. To change a URL, chan
 2. Add `{ "slug", "icon", "treatments", "posts" }` to `data/klachten.json`. `treatments` are slugs from `data/behandelingen.json` (shown as cards on the klacht page, and the treatment pages link back); `posts` are slugs from `data/blog.json`.
 3. Optionally add `assets/img/klachten/<slug>.webp`.
 
+A klacht page has a hero, an intro, `recognize` ("Hoe herken je …": text, items, note) and `causes` ("Hoe ontstaan …": text and cards of `title` + `text`), followed by the treatment cards, related posts and CTA.
+
+The sitemap and llms.txt are generated on every build; new pages, treatments, klachten and posts appear in them automatically.
+
 ### A blog post
 1. Copy an existing file to `locales/nl/blog/<slug>.json`.
 2. Add `{ "slug", "datePublished", "treatmentSlug" }` at the top of `data/blog.json`. The order in this file is the order on the site, newest first. `treatmentSlug` is a slug from `data/behandelingen.json` or `null`.
@@ -91,7 +95,7 @@ Body text, and the paragraphs and `approach.text` of treatments and the paragrap
 ## Things that are easy to get wrong
 
 ### Data and text
-- `src/data/` holds what is not translated: `site.json` (name, address, phone, e-mail, socials, opening hours, networks, BIG number, the links of the credential cards on the about page), `tarieven.json` (rates), `zorgverzekeraars.json` (insurer table), `behandelingen.json` and `blog.json` (which treatments and posts exist, in display order) and `llms.md` (the intro of the generated llms.txt).
+- `src/data/` holds what is not translated: `site.json` (name, address, phone, e-mail, socials, opening hours, networks, BIG number, the links of the credential cards on the about page), `tarieven.json` (rates), `zorgverzekeraars.json` (insurer table), `behandelingen.json`, `klachten.json` and `blog.json` (which treatments, klachten and posts exist, in display order) and `llms.md` (the intro of the generated llms.txt).
 - Never write the phone number, e-mail or address in a component. Use `import site from '@/data/site.json'`: `site.phone` is the visible number (`06 27500183`), `site.phoneIntl` goes in `tel:` links.
 - Row labels in `tarieven.json` and notes in `zorgverzekeraars.json` carry their own `{ nl, en }` text.
 
@@ -104,7 +108,7 @@ Components run in Node during the build. Never touch `window`, `document` or `lo
 ### Translations
 - Dutch (`nl`) is the default and fallback; English (`en`) is the second language. The two folders must have identical key structure. Blog posts (`nl/blog/`) are Dutch only.
 - A file `locales/nl/foo.json` becomes the namespace `foo.*`. `common.json` holds the text shared by all pages (footer, widgets, 404).
-- Treatments and blog posts are not vue-i18n messages. Read them through `content.js` (`getTreatments(locale)`, `getTreatment(slug, locale)`, `posts`, `getPost(slug)`) as plain objects: `treatment.hero.title`, `post.title`. The special characters below need no escaping in those files.
+- Treatments, klachten and blog posts are not vue-i18n messages. Read them through `content.js` (`getTreatments(locale)`, `getTreatment(slug, locale)`, `getKlachten(locale)`, `getKlacht(slug, locale)`, `posts`, `getPost(slug)`) as plain objects: `treatment.hero.title`, `klacht.causes.items`, `post.title`. The special characters below need no escaping in those files.
 - In vue-i18n messages the characters `@ { } |` are special. Write `{'@'}` for a literal `@`. Strings containing `|` (page titles) must be read with `tm()`, not `t()`; see `raw()` in `seo.js`.
 - All visible text, including image `alt`, goes through i18n.
 
