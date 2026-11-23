@@ -105,9 +105,6 @@ watch(() => route.params.slug, () => { imageError.value = false })
             </div>
           </div>
         </div>
-        <div class="approach-callout mt-5">
-          <p class="mb-0 fs-5">{{ klacht.causes.note }}</p>
-        </div>
       </div>
     </section>
 
