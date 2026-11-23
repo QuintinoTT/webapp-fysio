@@ -81,5 +81,16 @@
         "answer": "Not every treatment is suitable for everyone. During an initial consultation, we will discuss your situation and determine which treatment is appropriate and safe for you."
       }
     ]
+  },
+  "bereikbaarheid": {
+    "title": "Easy to Reach From All of Enschede",
+    "text": "You will find the practice at Rigtersbleek-Aalten 35. From every part of Enschede you can get here easily by bike, car or public transport.",
+    "areas": {
+      "centrum": "City centre",
+      "noord": "North",
+      "zuid": "South",
+      "west": "West"
+    },
+    "route": "Plan your route"
   }
 }

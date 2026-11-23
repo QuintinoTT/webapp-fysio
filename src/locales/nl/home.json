@@ -81,5 +81,16 @@
         "answer": "Niet iedere behandeling is voor iedereen geschikt. Tijdens een eerste gesprek bespreken we jouw situatie en kijken we welke behandeling verantwoord en passend is."
       }
     ]
+  },
+  "bereikbaarheid": {
+    "title": "Bereikbaar vanuit heel Enschede",
+    "text": "Je vindt de praktijk aan de Rigtersbleek-Aalten 35. Vanuit alle stadsdelen van Enschede ben je er met de fiets, de auto of het openbaar vervoer zo.",
+    "areas": {
+      "centrum": "Centrum",
+      "noord": "Noord",
+      "zuid": "Zuid",
+      "west": "West"
+    },
+    "route": "Plan je route"
   }
 }

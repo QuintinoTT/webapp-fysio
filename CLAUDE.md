@@ -95,7 +95,7 @@ Body text, and the paragraphs and `approach.text` of treatments and the paragrap
 ## Things that are easy to get wrong
 
 ### Data and text
-- `src/data/` holds what is not translated: `site.json` (name, address, phone, e-mail, socials, opening hours, networks, BIG number, the links of the credential cards on the about page), `tarieven.json` (rates), `zorgverzekeraars.json` (insurer table), `behandelingen.json`, `klachten.json` and `blog.json` (which treatments, klachten and posts exist, in display order) and `llms.md` (the intro of the generated llms.txt).
+- `src/data/` holds what is not translated: `site.json` (name, address, phone, e-mail, socials, opening hours, networks, BIG number, the links of the credential cards on the about page), `tarieven.json` (rates), `wijken.json` (the Enschede wijken per stadsdeel on the home page), `zorgverzekeraars.json` (insurer table), `behandelingen.json`, `klachten.json` and `blog.json` (which treatments, klachten and posts exist, in display order) and `llms.md` (the intro of the generated llms.txt).
 - Never write the phone number, e-mail or address in a component. Use `import site from '@/data/site.json'`: `site.phone` is the visible number (`06 27500183`), `site.phoneIntl` goes in `tel:` links.
 - Row labels in `tarieven.json` and notes in `zorgverzekeraars.json` carry their own `{ nl, en }` text.
 
