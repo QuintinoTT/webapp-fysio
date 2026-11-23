@@ -52,6 +52,16 @@
         "icon": "bi-mortarboard",
         "title": "Master's in Manual Therapy",
         "text": "Graduated from SOMT University in Amersfoort (MSc), specialising in spinal and joint complaints."
+      },
+      {
+        "icon": "bi-lungs",
+        "title": "COPD Course",
+        "text": "Completed the course on physiotherapy for COPD at CIVA, for guiding people with a lung condition."
+      },
+      {
+        "icon": "bi-lightning-charge",
+        "title": "Dry Needling Course",
+        "text": "Trained in dry needling at Dry Needling Skills, for treating trigger points in muscles."
       }
     ]
   }

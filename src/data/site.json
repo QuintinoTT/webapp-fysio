@@ -53,10 +53,12 @@
   ],
   "networks": [
     {
+      "id": "adviesbijklachten",
       "name": "AdviesBijKlachten",
       "url": "https://www.adviesbijklachten.nl/"
     },
     {
+      "id": "chronischzorgnet",
       "name": "ChronischZorgNet",
       "url": "https://www.chronischzorgnet.nl/"
     }
@@ -65,6 +67,9 @@
   "credentialLinks": [
     "https://zoeken.bigregister.nl/zoeken/bignummer",
     "https://www.kngf.nl/",
-    "https://somt.nl/onderwijs/hbo-masteropleidingen-in-de-fysiotherapie/master-manuele-therapie/"
-  ]
+    "https://somt.nl/onderwijs/hbo-masteropleidingen-in-de-fysiotherapie/master-manuele-therapie/",
+    "https://www.civabv.nl/copd/",
+    "https://dryneedling-cursus.nl/"
+  ],
+  "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19552.100177413286!2d6.833579379101571!3d52.224990300000016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47b81302edda2e0b%3A0x738ec1c1b09869ce!2sFysiotherapie%20Enschede%20-%20Performance%20Fysiotherapie%20Twente!5e0!3m2!1snl!2snl!4v1795459330460!5m2!1snl!2snl"
 }

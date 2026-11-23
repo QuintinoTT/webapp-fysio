@@ -52,6 +52,16 @@
         "icon": "bi-mortarboard",
         "title": "Master Manuele Therapie",
         "text": "Afgestudeerd aan SOMT University in Amersfoort (MSc), gespecialiseerd in klachten van de wervelkolom en gewrichten."
+      },
+      {
+        "icon": "bi-lungs",
+        "title": "Cursus COPD",
+        "text": "Cursus fysiotherapie bij COPD gevolgd bij CIVA, voor de begeleiding van mensen met een longaandoening."
+      },
+      {
+        "icon": "bi-lightning-charge",
+        "title": "Cursus dry needling",
+        "text": "Opgeleid in dry needling bij Dry Needling Skills, voor de behandeling van triggerpoints in spieren."
       }
     ]
   }

@@ -73,7 +73,7 @@ const credentials = computed(() => tm("overmij.credentials.items"))
       <div class="container">
         <h2 class="section-title mb-4">{{ t('overmij.credentials.title') }} <span class="text-main">{{ t('overmij.credentials.highlight') }}</span></h2>
         <div class="row g-4">
-          <div v-for="(item, i) in credentials" :key="i" class="col-md-4">
+          <div v-for="(item, i) in credentials" :key="i" class="col-md-6 col-lg-4">
             <a class="credential-card h-100" :href="site.credentialLinks[i]" target="_blank" rel="noopener">
               <i class="bi credential-icon" :class="item.icon"></i>
               <h3 class="credential-title">{{ t(`overmij.credentials.items.${i}.title`) }}</h3>
