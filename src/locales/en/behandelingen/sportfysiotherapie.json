@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "Sports Physiotherapy in Enschede | Performance Fysio Twente",
+    "description": "Sports physiotherapy in Enschede: recovery after a sports injury or ACL reconstruction and a responsible return to sport. Book your intake today."
+  },
+  "card": {
+    "title": "Sports Physiotherapy",
+    "description": "Guidance for sports injuries and sports rehabilitation, for example after ACL reconstruction, aimed at a responsible return to your sport."
+  },
+  "image": {
+    "alt": "Physiotherapist guiding an athlete during sports rehabilitation in Enschede"
+  },
+  "hero": {
+    "title": "Sports Physiotherapy in Enschede",
+    "subtitle": "From sports injury back to your sport, step by step"
+  },
+  "intro": {
+    "title": "What Is Sports Physiotherapy in Enschede?",
+    "paragraphs": [
+      "Did you get injured during sport, or do you develop complaints as soon as you increase your training? Sports physiotherapy in Enschede focuses not only on recovering from your injury, but also on how you can return to sport responsibly. At Performance Fysiotherapie Twente in Enschede, we guide recreational athletes as well as athletes competing at a higher level.",
+      "Every sport places different demands on your body. A runner loads the calves and knees differently from a footballer who turns and sprints, or a gymnast who lands on their hands. That is why we look at the demands of your sport, your training load and your goals.",
+      "During sports rehabilitation, we gradually build up the load, from basic exercises to sport-specific training. We regularly evaluate how your body responds and adjust the programme accordingly."
+    ]
+  },
+  "indications": {
+    "title": "How Can Sports Physiotherapy Help?",
+    "items": [
+      "Knee injuries, such as cruciate ligament or meniscus injuries",
+      "Rehabilitation after ACL reconstruction",
+      "Ankle sprains and unstable ankles",
+      "Hamstring and groin injuries",
+      "Shoulder problems in throwing, swimming or gymnastics",
+      "Tendon problems, such as of the Achilles or patellar tendon",
+      "Overuse complaints from increasing training too quickly",
+      "Returning to sport after an injury or surgery"
+    ]
+  },
+  "approach": {
+    "text": "Sports rehabilitation at Rigtersbleek-Aalten in Enschede largely takes place in the training room. Depending on your injury and stage of recovery, we work on strength, stability, mobility, explosiveness and movement control. Later on, we practise movements from your own sport, such as sprinting, turning, jumping and landing. Tests help us track your progress, so that decisions about increasing the load are not based on feel alone. We also discuss how to build up your training outside the practice responsibly."
+  },
+  "cta": {
+    "title": "Sports Rehabilitation in Enschede",
+    "text": "Do you play sport in Enschede or elsewhere in Twente and want to get back to it responsibly after an injury? Contact Performance Fysiotherapie Twente in Enschede, at Rigtersbleek-Aalten 35. During an intake, we discuss your injury and your sporting goals.",
+    "button": "Book an Appointment"
+  },
+  "sections": [
+    {
+      "title": "Rehabilitation After a Knee Injury in Enschede",
+      "paragraphs": [
+        "Knee injuries are common in sports that involve turning, sprinting, jumping or stopping abruptly, such as football, hockey, handball and korfball. Whether or not you have had surgery, the goal is a knee that is strong and stable enough for your sport again."
+      ],
+      "subsections": [
+        {
+          "title": "Rehabilitation After ACL Reconstruction",
+          "paragraphs": [
+            "After an anterior cruciate ligament (ACL) reconstruction, we follow your orthopaedic surgeon's rehabilitation protocol. In the first phase, we work on reducing swelling, regaining full extension and activating your thigh muscles. After that, we build strength, balance and stability further, followed by running, jumping and agility.",
+            "Recovering from an ACL reconstruction takes patience. We make a plan with you for each phase, so you know what you are working on and what the next step is."
+          ]
+        },
+        {
+          "title": "Returning to Sport After ACL Reconstruction",
+          "paragraphs": [
+            "When you can play sport again does not depend only on the number of weeks since surgery. Strength, hop and agility tests help us judge whether your knee is ready for the next step. Your confidence in the knee also plays a role.",
+            "The return happens in stages: from individual training to team training and then to matches. This way you work step by step towards a responsible return, which may help lower the risk of a new injury."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Physiotherapy From a Former Gymnast",
+      "paragraphs": [
+        "Wouter Smoors competed in gymnastics at a high level for many years at Borne '28. He knows from experience what training at that level demands of your body and how frustrating an injury can be. He brings that experience to the way he guides athletes.",
+        "After his physiotherapy degree, Wouter completed a master's in Manual Therapy. As a result, with sports injuries he also looks at how joints work together, such as the role of your hip and back in knee problems, or your upper back in shoulder problems."
+      ]
+    }
+  ]
+}

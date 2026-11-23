@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "Fysiotherapie voor ouderen in Enschede | Performance Fysio Twente",
+    "description": "Fysiotherapie voor ouderen in Enschede: werken aan balans, kracht en mobiliteit, zodat je zelfstandig en met vertrouwen kunt blijven bewegen."
+  },
+  "card": {
+    "title": "Geriatrie Fysiotherapie",
+    "description": "Fysiotherapie voor ouderen, gericht op balans, kracht en mobiliteit, zodat je zo lang mogelijk zelfstandig en zeker kunt blijven bewegen."
+  },
+  "image": {
+    "alt": "Fysiotherapeut oefent balans met een oudere patiënt in Enschede"
+  },
+  "hero": {
+    "title": "Fysiotherapie voor ouderen in Enschede",
+    "subtitle": "Werken aan balans, kracht en zelfstandigheid"
+  },
+  "intro": {
+    "title": "Wat is fysiotherapie voor ouderen in Enschede?",
+    "paragraphs": [
+      "Merk je dat traplopen, opstaan uit een stoel of een stuk wandelen lastiger wordt? Of voel je je minder zeker op je benen? Bij Performance Fysiotherapie Twente in Enschede begeleiden we ouderen die willen werken aan hun balans, kracht en mobiliteit, zodat ze zo lang mogelijk zelfstandig kunnen blijven bewegen.",
+      "Ouder worden gaat vaak samen met veranderingen in je lichaam, zoals minder spierkracht, stijvere gewrichten of een minder goede balans. Ook een ziekte of een ziekenhuisopname kan ervoor zorgen dat bewegen tijdelijk moeilijker gaat. Met gerichte oefeningen en begeleiding kun je daar vaak zelf iets aan doen.",
+      "Tijdens de intake bespreken we wat je in het dagelijks leven belangrijk vindt, zoals boodschappen doen, fietsen, in de tuin werken of met de kleinkinderen op pad gaan. Die doelen vormen het uitgangspunt van de behandeling."
+    ]
+  },
+  "indications": {
+    "title": "Waarbij kun je terecht?",
+    "items": [
+      "Minder goede balans of angst om te vallen",
+      "Afgenomen spierkracht en conditie",
+      "Moeite met opstaan, traplopen of lopen",
+      "Stijve of pijnlijke gewrichten door artrose",
+      "Herstel na een ziekte of ziekenhuisopname",
+      "Herstel na een val",
+      "Rug-, nek- of schouderklachten",
+      "Zelfstandig en actief willen blijven"
+    ]
+  },
+  "approach": {
+    "text": "In onze praktijk aan de Rigtersbleek-Aalten in Enschede werken we in een rustig tempo en stemmen we de oefeningen af op je gezondheid en belastbaarheid. De behandeling kan bestaan uit balans- en krachtoefeningen, looptraining en het oefenen van dagelijkse handelingen zoals opstaan en traplopen. Je krijgt oefeningen mee die je veilig thuis kunt doen. We evalueren regelmatig hoe het gaat en passen het programma aan wanneer dat nodig is. Waar nodig stemmen we af met je huisarts of andere betrokken zorgverleners."
+  },
+  "cta": {
+    "title": "Samen werken aan je zelfstandigheid in Enschede",
+    "text": "Woon je in Enschede of elders in Twente en wil je werken aan je balans, kracht of mobiliteit? Neem contact op met Performance Fysiotherapie Twente in Enschede, aan de Rigtersbleek-Aalten 35. Je bent ook welkom om samen met je partner of een familielid te komen.",
+    "button": "Maak een afspraak"
+  },
+  "sections": [
+    {
+      "title": "Waar we samen aan kunnen werken",
+      "paragraphs": [
+        "Iedereen is anders, dus ook iedere behandeling. Afhankelijk van je klachten en doelen kan de begeleiding zich richten op een of meer van de volgende onderwerpen."
+      ],
+      "subsections": [
+        {
+          "title": "Balans en valpreventie",
+          "paragraphs": [
+            "Een val kan grote gevolgen hebben voor je zelfstandigheid. Met balans- en krachtoefeningen kun je werken aan meer stabiliteit en zekerheid tijdens het lopen. Ook bespreken we situaties waarin je je onzeker voelt en wat je kunt doen om de kans op een val te verkleinen."
+          ]
+        },
+        {
+          "title": "Mobiliteit en zelfstandig blijven",
+          "paragraphs": [
+            "We oefenen de bewegingen die je dagelijks nodig hebt, zoals opstaan uit een stoel, traplopen, in en uit bed komen en een stuk wandelen. Zo werk je gericht aan de activiteiten die je zelfstandig wilt blijven doen."
+          ]
+        },
+        {
+          "title": "Artrose en stijve gewrichten",
+          "paragraphs": [
+            "Bij artrose in bijvoorbeeld je knie of heup kan bewegen pijnlijk zijn, terwijl blijven bewegen juist belangrijk is. We zoeken samen naar een belasting die je lichaam aankan en bouwen die geleidelijk op."
+          ]
+        },
+        {
+          "title": "Herstel na ziekte of een ziekenhuisopname",
+          "paragraphs": [
+            "Na een periode van ziekte of een opname in het ziekenhuis kunnen je kracht en conditie flink zijn afgenomen. We helpen je om stap voor stap weer op te bouwen naar het niveau van voorheen, of zo dicht mogelijk daarbij."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ervaring met oudere patiënten",
+      "paragraphs": [
+        "Wouter Smoors heeft affiniteit met het begeleiden van ouderen. Die heeft hij opgebouwd in de vier jaar dat hij als fysiotherapeut in een gezondheidscentrum werkte."
+      ]
+    }
+  ]
+}
