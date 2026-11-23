@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "Shoulder Complaints in Enschede | Performance Fysio Twente",
+    "description": "Shoulder pain or stiffness? Physiotherapy in Enschede for calcific tendinitis, frozen shoulder and other shoulder problems. Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "Shoulder Complaints",
+    "description": "Pain when lifting your arm, a stiff shoulder or pain that wakes you at night, for example from calcific tendinitis or a frozen shoulder."
+  },
+  "image": {
+    "alt": "Physiotherapist examining a patient's shoulder in Enschede"
+  },
+  "hero": {
+    "title": "Shoulder Complaints in Enschede",
+    "subtitle": "Physiotherapy for pain and stiffness in your shoulder"
+  },
+  "intro": {
+    "title": "Physiotherapy for Shoulder Complaints in Enschede",
+    "paragraphs": [
+      "Putting on your coat, reaching into a high cupboard or sleeping on your side suddenly becomes difficult when your shoulder hurts. The shoulder is the most mobile joint in your body, so complaints can have many causes, from an overloaded tendon to a stiff joint capsule.",
+      "At Performance Fysiotherapie Twente in Enschede we start with an assessment. We ask when the pain occurs, test how far and how strongly you can move your arm, and also look at your neck and upper back, because they can cause pain in the shoulder. Then we choose the treatment together.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "sections": [
+    {
+      "title": "Calcific Tendinitis",
+      "paragraphs": [
+        "With calcific tendinitis there is a calcium deposit in one of the shoulder tendons, usually the tendon on top of the joint. It can be very painful when you lift your arm or lie on that shoulder at night. Calcium on an X-ray or ultrasound often causes no symptoms at all, so we base the treatment on your complaints and the assessment.",
+        "We usually start with exercises that gradually load the tendon again and advice on using your arm in daily life. If the complaints persist, [shockwave therapy](/behandelingen/shockwave-therapie) can be an addition. It directs pressure waves at the tendon."
+      ]
+    },
+    {
+      "title": "Frozen Shoulder",
+      "paragraphs": [
+        "With a frozen shoulder the capsule around the shoulder joint becomes thicker and tighter. The shoulder first becomes mainly painful and then increasingly stiff, even when someone else gently tries to move your arm. Recovery often takes a long time, sometimes a year or more.",
+        "In the painful phase you move within the limits of the pain, because forcing it usually makes the pain worse. Once the pain eases, we build up mobility and strength step by step, with [manual therapy](/behandelingen/manuele-therapie) where needed. Our blog post on [physiotherapy for a frozen shoulder](/blog/frozen-shoulder-fysiotherapie-enschede) (in Dutch) explains the phases and what you can do yourself."
+      ]
+    }
+  ],
+  "symptoms": {
+    "title": "Which Shoulder Complaints Can We Help With?",
+    "items": [
+      "Pain when lifting or turning your arm",
+      "Pain at night or when lying on your shoulder",
+      "A stiff shoulder that moves less and less",
+      "Calcific tendinitis",
+      "A frozen shoulder",
+      "Tendon problems from sport or overhead work",
+      "Loss of strength in your arm",
+      "Recovery after shoulder surgery or a dislocated shoulder"
+    ]
+  },
+  "approach": {
+    "text": "During treatment at Rigtersbleek-Aalten in Enschede you mainly work on exercises for the mobility, strength and control of your shoulder and shoulder blade. You get a programme to do at home, and we agree on how to adjust work, sport and sleep for a while. If you have had shoulder surgery, we follow the hospital's protocol. You can read more under [rehabilitation after surgery](/behandelingen/post-op-revalidatie)."
+  },
+  "cta": {
+    "title": "An Appointment for Your Shoulder in Enschede",
+    "text": "Is your shoulder bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

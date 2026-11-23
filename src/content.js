@@ -1,6 +1,7 @@
 import { createI18n } from 'vue-i18n'
 import treatmentList from '@/data/behandelingen.json'
 import postList from '@/data/blog.json'
+import klachtList from '@/data/klachten.json'
 import site from '@/data/site.json'
 
 const pages = import.meta.glob('./locales/*/*.json', { eager: true, import: 'default' })
@@ -45,6 +46,14 @@ function checkRegistry(folder, list) {
 if (import.meta.env.DEV || import.meta.env.SSR) {
     checkRegistry('behandelingen', treatmentList)
     checkRegistry('blog', postList)
+    checkRegistry('klachten', klachtList)
+
+    klachtList.forEach((klacht) => {
+        const treatment = klacht.treatments.find((slug) => !treatmentList.some((t) => t.slug === slug))
+        if (treatment) throw new Error(`src/data/klachten.json: "${klacht.slug}" lists treatment "${treatment}", which is not in src/data/behandelingen.json`)
+        const post = klacht.posts.find((slug) => !postList.some((p) => p.slug === slug))
+        if (post) throw new Error(`src/data/klachten.json: "${klacht.slug}" lists post "${post}", which is not in src/data/blog.json`)
+    })
 
     postList.forEach((post, i) => {
         if (post.treatmentSlug && !treatmentList.some((t) => t.slug === post.treatmentSlug)) {
@@ -82,6 +91,17 @@ export const getTreatments = (locale) => treatmentList.map(({ slug, icon }) => (
 }))
 
 export const getTreatment = (slug, locale) => getTreatments(locale).find((t) => t.slug === slug) ?? null
+
+export const getKlachten = (locale) => klachtList.map(({ slug, icon, treatments, posts }) => ({
+    slug,
+    icon,
+    treatments,
+    posts,
+    imageSrc: image('klachten', slug),
+    ...withFallback(text('nl', 'klachten', slug), text(locale, 'klachten', slug))
+}))
+
+export const getKlacht = (slug, locale) => getKlachten(locale).find((k) => k.slug === slug) ?? null
 
 export const posts = postList.map((item) => {
     const post = text('nl', 'blog', item.slug)

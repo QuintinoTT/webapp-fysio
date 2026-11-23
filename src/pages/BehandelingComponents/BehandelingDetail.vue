@@ -5,13 +5,14 @@ import { useI18n } from 'vue-i18n'
 import NotFound from '@/pages/GeneralComponents/NotFound.vue'
 import RichText from '@/pages/BlogComponents/RichText.vue'
 import site from '@/data/site.json'
-import { getTreatment, posts } from '@/content.js'
+import { getKlachten, getTreatment, posts } from '@/content.js'
 
 const route = useRoute()
 const { t, locale } = useI18n()
 
 const treatment = computed(() => getTreatment(route.params.slug, locale.value))
 const relatedPosts = computed(() => posts.filter((p) => p.treatmentSlug === route.params.slug))
+const klachten = computed(() => getKlachten(locale.value).filter((k) => k.treatments.includes(route.params.slug)))
 const imageError = ref(false)
 
 watch(() => route.params.slug, () => { imageError.value = false })
@@ -107,6 +108,23 @@ watch(() => route.params.slug, () => { imageError.value = false })
       <div class="container">
         <div class="approach-callout mx-auto">
           <p class="mb-0 fs-5"><RichText :text="treatment.approach.text" /></p>
+        </div>
+      </div>
+    </section>
+
+    <section v-if="klachten.length" class="pb-5">
+      <div class="container">
+        <div class="related-posts mx-auto">
+          <h2 class="related-title mb-3">{{ t('behandelingen.detailText.klachten') }}</h2>
+          <ul class="list-unstyled mb-0">
+            <li v-for="k in klachten" :key="k.slug">
+              <RouterLink :to="{ name: 'klacht', params: { slug: k.slug } }" class="related-link">
+                <i :class="['bi', k.icon]" aria-hidden="true"></i>
+                <span>{{ k.card.title }}</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </RouterLink>
+            </li>
+          </ul>
         </div>
       </div>
     </section>

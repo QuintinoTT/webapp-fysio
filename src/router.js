@@ -7,6 +7,8 @@ export const routes = [
     { path: '/', name: 'home', component: Home, meta: { footer: true } },
     { path: '/behandelingen', name: 'behandelingen', component: () => import('@/pages/BehandelingComponents/BehandelingenOverzicht.vue'), meta: { footer: true } },
     { path: '/behandelingen/:slug', name: 'behandeling', component: BehandelingDetail },
+    { path: '/klachten', name: 'klachten', component: () => import('@/pages/KlachtenComponents/KlachtenOverzicht.vue'), meta: { footer: true } },
+    { path: '/klachten/:slug', name: 'klacht', component: () => import('@/pages/KlachtenComponents/KlachtDetail.vue') },
     { path: '/informatie', name: 'informatie', component: () => import('@/pages/InformatieComponents/Informatie.vue'), meta: { footer: true } },
     { path: '/overmij', name: 'overmij', component: OverMij, meta: { footer: true } },
     { path: '/blog', name: 'blog', component: () => import('@/pages/BlogComponents/BlogIndex.vue'), meta: { footer: true } },

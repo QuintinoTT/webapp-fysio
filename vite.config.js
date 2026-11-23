@@ -19,6 +19,7 @@ function collectPages(routes) {
     const path = (name, slug) => routes.find((r) => r.name === name).path.replace(':slug', slug)
     const posts = json('./src/data/blog.json')
     const treatments = json('./src/data/behandelingen.json')
+    const klachten = json('./src/data/klachten.json')
 
     const found = {
         static: routes.filter((r) => !/[:*]/.test(r.path)).map((r) => {
@@ -32,6 +33,10 @@ function collectPages(routes) {
             const { card } = json(`./src/locales/nl/behandelingen/${slug}.json`)
             return { path: path('behandeling', slug), ...card }
         }),
+        klachten: klachten.map(({ slug }) => {
+            const { card } = json(`./src/locales/nl/klachten/${slug}.json`)
+            return { path: path('klacht', slug), ...card }
+        }),
         posts: posts.map(({ slug }) => {
             const post = json(`./src/locales/nl/blog/${slug}.json`)
             return { path: path('blogpost', slug), title: post.title, description: post.meta.description }
@@ -41,7 +46,8 @@ function collectPages(routes) {
     const paths = Object.values(found).flat().map((p) => p.path)
     const texts = [
         ...posts.map(({ slug }) => `nl/blog/${slug}`),
-        ...treatments.flatMap(({ slug }) => ['nl', 'en'].map((lang) => `${lang}/behandelingen/${slug}`))
+        ...treatments.flatMap(({ slug }) => ['nl', 'en'].map((lang) => `${lang}/behandelingen/${slug}`)),
+        ...klachten.flatMap(({ slug }) => ['nl', 'en'].map((lang) => `${lang}/klachten/${slug}`))
     ]
     for (const text of texts) {
         for (const [, target] of read(`./src/locales/${text}.json`).matchAll(/\]\((\/[^)#]*)/g)) {
@@ -81,6 +87,10 @@ function writeSeoFiles() {
         '## Behandelingen',
         '',
         ...pages.treatments.map(link),
+        '',
+        '## Klachten',
+        '',
+        ...pages.klachten.map(link),
         '',
         '## Blog',
         '',

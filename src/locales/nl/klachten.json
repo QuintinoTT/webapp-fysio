@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "title": "Klachten en aandoeningen | Performance Fysio Twente",
+    "description": "Welke klacht heb je? Lees wat fysiotherapie in Enschede kan doen bij onder meer schouderklachten, met uitleg over oorzaken en behandeling.",
+    "nav": "Klachten"
+  },
+  "title": "Klachten en aandoeningen",
+  "heading": "Klachten en aandoeningen",
+  "subtitle": "Lees per lichaamsdeel wat er aan de hand kan zijn en hoe we je in Enschede kunnen helpen.",
+  "intro": [
+    "Weet je nog niet welke behandeling je nodig hebt? Begin dan bij je klacht. Per lichaamsdeel lees je welke aandoeningen vaak voorkomen, hoe we ze onderzoeken en welke behandelingen kunnen helpen.",
+    "Staat je klacht er niet bij? Bel of mail ons dan. Met de meeste klachten aan spieren, pezen en gewrichten kun je bij ons terecht."
+  ],
+  "readMore": "Meer informatie",
+  "cta": {
+    "title": "Twijfel je over je klacht?",
+    "text": "Plan een intake. We onderzoeken je klacht en bespreken welke behandeling past. Meestal heb je binnen 48 uur een afspraak.",
+    "button": "Maak een afspraak"
+  },
+  "detailText": {
+    "treatments": "Behandelingen die kunnen helpen",
+    "blog": "Lees meer op de blog"
+  }
+}
