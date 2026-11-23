@@ -20,7 +20,7 @@
     "icon": "bi-lightning-charge"
   },
   {
-    "slug": "copd",
+    "slug": "longfysiotherapie",
     "icon": "bi-lungs"
   },
   {
@@ -36,7 +36,7 @@
     "icon": "bi-bandaid"
   },
   {
-    "slug": "fysio-training",
+    "slug": "medische-fitness",
     "icon": "bi-graph-up-arrow"
   },
   {

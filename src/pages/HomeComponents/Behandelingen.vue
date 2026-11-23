@@ -28,7 +28,7 @@ const behandelingen = computed(() => getTreatments(locale.value).slice(0, 6))
           <RouterLink :to="{ name: 'behandeling', params: { slug: item.slug } }" class="service-link">
             <div class="service-card h-100">
               <i :class="['bi', item.icon, 'service-icon']" aria-hidden="true"></i>
-              <h3 class="service-title">{{ item.card.title }}</h3>
+              <h3 class="service-title">{{ item.card.title.replaceAll('/', '/\u200b') }}</h3>
               <p class="mb-3">{{ item.card.description }}</p>
               <span class="read-more">
                 {{ t('home.behandelingen.readMore') }}

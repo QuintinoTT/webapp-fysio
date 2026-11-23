@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Longfysiotherapie in Enschede | Performance Fysio Twente",
+    "description": "Longfysiotherapie in Enschede bij COPD, astma of een andere longaandoening. Werk aan je conditie, ademhaling en energie. Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Longfysiotherapie",
+    "description": "Begeleiding bij COPD en andere longaandoeningen. Met gerichte training werken we aan conditie, kracht, ademhaling en beter functioneren in het dagelijks leven."
+  },
+  "image": {
+    "alt": "Fysiotherapeut begeleidt patiënt met een longaandoening tijdens conditietraining in Enschede"
+  },
+  "hero": {
+    "title": "Longfysiotherapie in Enschede",
+    "subtitle": "Begeleiding bij bewegen met COPD of een andere longaandoening"
+  },
+  "intro": {
+    "title": "Wat is longfysiotherapie in Enschede?",
+    "paragraphs": [
+      "Zoek je longfysiotherapie in Enschede? Bij Performance Fysiotherapie Twente in Enschede begeleiden we mensen met een longaandoening, zoals COPD of astma. Een longaandoening kan invloed hebben op je conditie, je energie en je vertrouwen in bewegen.",
+      "Met longfysiotherapie in Twente werk je gericht aan je conditie, het omgaan met benauwdheid en vermoeidheid en je zelfstandigheid. Tijdens de intake bespreken we welke dagelijkse activiteiten lastig zijn en wat je graag weer wilt kunnen.",
+      "De begeleiding wordt afgestemd op je aandoening, gezondheid, belastbaarheid en persoonlijke doelen. Waar nodig vindt afstemming plaats met je huisarts, longarts of andere betrokken zorgverleners."
+    ]
+  },
+  "indications": {
+    "title": "Met welke klachten kun je terecht?",
+    "items": [
+      "COPD (chronische bronchitis of longemfyseem)",
+      "Astma",
+      "Andere chronische longaandoeningen",
+      "Herstel na een longontsteking",
+      "Een verminderde conditie door een longaandoening",
+      "Benauwdheid tijdens dagelijkse activiteiten",
+      "Vermoeidheid en moeite met het verdelen van energie",
+      "Onzekerheid bij bewegen door benauwdheid"
+    ]
+  },
+  "approach": {
+    "text": "Je fysiotherapeut in Enschede stelt samen met jou een programma op dat kan bestaan uit conditie- en krachttraining, ademhalingsoefeningen en advies over het verdelen van je energie. Je leert hoe je activiteiten verantwoord kunt opbouwen en rekening houdt met de signalen van je lichaam. In onze praktijk aan de Rigtersbleek-Aalten stemmen we de oefeningen af op je gezondheid, belastbaarheid en persoonlijke doelen. Waar nodig vindt afstemming plaats met je huisarts, longarts of andere betrokken zorgverleners. Welke begeleiding passend is, hangt af van je aandoening en medische situatie."
+  },
+  "cta": {
+    "title": "Begeleiding bij een longaandoening in Enschede",
+    "text": "Wil je in Enschede werken aan je conditie met begeleiding bij COPD of een andere longaandoening? Neem contact op met Performance Fysiotherapie Twente in Enschede. Je vindt onze praktijk aan de Rigtersbleek-Aalten 35. Ook als je elders in Twente woont, kun je hier je hulpvraag en de behandelmogelijkheden bespreken.",
+    "button": "Maak een afspraak"
+  },
+  "sections": [
+    {
+      "title": "Fysiotherapie bij COPD in Enschede",
+      "paragraphs": [
+        "Bij COPD zijn de luchtwegen blijvend vernauwd, waardoor je bij inspanning sneller benauwd raakt. Daardoor ga je vaak minder bewegen, terwijl je conditie en spierkracht dan verder afnemen. Met gerichte training kun je die cirkel doorbreken, zodat dagelijkse activiteiten minder zwaar worden.",
+        "Fysiotherapie bij COPD kan, afhankelijk van de ernst van je aandoening, deels vergoed worden vanuit de basisverzekering. Daarvoor heb je een verwijzing van je huisarts of longarts nodig. Meer hierover lees je op de pagina [vergoedingen](/vergoedingen)."
+      ]
+    }
+  ]
+}
