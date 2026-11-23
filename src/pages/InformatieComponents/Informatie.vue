@@ -1,11 +1,23 @@
 <script setup>
-import { ref } from 'vue'
+import { nextTick, onMounted, ref, watch } from 'vue'
+import { useRoute } from 'vue-router'
 import { useI18n } from "vue-i18n";
 import site from '@/data/site.json'
 
 const { t, tm } = useI18n()
 
+const route = useRoute()
 const activeTab = ref('klachten')
+
+async function openFromHash(hash) {
+  if (hash !== '#klachtenregeling' && hash !== '#huisregels') return
+  activeTab.value = hash === '#huisregels' ? 'huisregels' : 'klachten'
+  await nextTick()
+  document.querySelector(hash)?.scrollIntoView()
+}
+
+onMounted(() => openFromHash(route.hash))
+watch(() => route.hash, openFromHash)
 const klachtenSections = ['doel', 'bespreek', 'formeel', 'extern', 'vertrouwelijk']
 const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'betaling', 'veiligheid']
 
@@ -50,7 +62,7 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
 
     <div class="p-4 bg-white">
       <div v-if="activeTab === 'klachten'" id="panel-klachten" role="tabpanel" aria-labelledby="tab-klachten">
-        <h2>{{ t('informatie.klachten.title') }}</h2>
+        <h2 id="klachtenregeling">{{ t('informatie.klachten.title') }}</h2>
 
         <template v-for="key in klachtenSections" :key="key">
           <h3 class="mt-4">{{ t(`informatie.klachten.sections.${key}.title`) }}</h3>
@@ -58,16 +70,24 @@ const huisregelsSections = ['algemeen', 'afspraken', 'hygiene', 'privacy', 'beta
             <li v-if="key !== 'formeel'">
               {{ t(`informatie.klachten.sections.${key}.text`) }}
             </li>
-            <li v-else>
-              {{ t('informatie.klachten.sections.formeel.text') }}
-              <a class="text-main" :href="`mailto:${site.email}`">{{ site.email }}</a>
-            </li>
+            <template v-else>
+              <li>{{ t('informatie.klachten.sections.formeel.text') }}</li>
+              <li>
+                {{ t('informatie.klachten.sections.formeel.email') }}
+                <a class="text-main" :href="`mailto:${site.email}`">{{ site.email }}</a>
+              </li>
+              <li>
+                {{ t('informatie.klachten.sections.formeel.post') }}
+                {{ site.name }}, {{ site.address.street }}, {{ site.address.postalCode }} {{ site.address.city }}
+              </li>
+              <li>{{ t('informatie.klachten.sections.formeel.termijn') }}</li>
+            </template>
           </ul>
         </template>
       </div>
 
       <div v-if="activeTab === 'huisregels'" id="panel-huisregels" role="tabpanel" aria-labelledby="tab-huisregels">
-        <h2>{{ t('informatie.huisregels.title') }}</h2>
+        <h2 id="huisregels">{{ t('informatie.huisregels.title') }}</h2>
 
         <template v-for="key in huisregelsSections" :key="key">
           <h3 class="mt-4">{{ t(`informatie.huisregels.sections.${key}.title`) }}</h3>

@@ -207,6 +207,13 @@ async function sendEmail() {
             <span>{{ t(`common.openingstijden.days.${tijd.day}`) }}:</span>
             <span>{{ tijd.opens }} - {{ tijd.closes }}</span>
           </div>
+
+          <hr>
+
+          <p class="info-lbl mb-0">
+            {{ t('contact.klachtenregeling.text') }}
+            <RouterLink class="text-main" :to="{ name: 'informatie', hash: '#klachtenregeling' }">{{ t('contact.klachtenregeling.link') }}</RouterLink>
+          </p>
         </div>
         <div class="col-lg-8 d-flex flex-column">
 

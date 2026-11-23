@@ -2,7 +2,7 @@
   "meta": {
     "title": "Practice Information: Complaints Procedure and House Rules | Performance Fysiotherapie Twente",
     "description": "Practice information for Performance Fysiotherapie Twente in Enschede: the complaints procedure and house rules.",
-    "nav": "Information"
+    "nav": "Complaints & house rules"
   },
   "title": "Practice ",
   "highlight": "information",
@@ -24,7 +24,10 @@
       },
       "formeel": {
         "title": "3. Formal Complaint",
-        "text": "If necessary, you can submit a written complaint including your details, the date, and a description of the issue."
+        "text": "If necessary, you can submit a written complaint including your details, the date, and a description of the issue.",
+        "email": "By e-mail:",
+        "post": "By post:",
+        "termijn": "We respond as soon as possible. No later than six weeks after receiving your complaint, you will receive a written decision. If more time is needed, we will let you know within those six weeks; the period is then extended by up to four weeks."
       },
       "extern": {
         "title": "4. External Complaints Committee",
