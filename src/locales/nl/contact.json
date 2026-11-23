@@ -34,5 +34,9 @@
     "required": "Dit veld is verplicht.",
     "phone": "Vul een geldig telefoonnummer in van 10 tot 15 cijfers, bijvoorbeeld 06 12345678.",
     "email": "Vul een geldig e-mailadres in, bijvoorbeeld naam{'@'}email.nl."
+  },
+  "klachtenregeling": {
+    "text": "Niet tevreden over uw behandeling?",
+    "link": "Lees onze klachtenregeling"
   }
 }

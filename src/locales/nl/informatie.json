@@ -2,7 +2,7 @@
   "meta": {
     "title": "Praktijkinformatie: klachtenregeling en huisregels | Performance Fysiotherapie Twente",
     "description": "Praktijkinformatie van Performance Fysiotherapie Twente in Enschede: de klachtenregeling en huisregels van de praktijk.",
-    "nav": "Informatie"
+    "nav": "Klachtenregeling & huisregels"
   },
   "title": "Praktijk­",
   "highlight": "informatie",
@@ -24,7 +24,10 @@
       },
       "formeel": {
         "title": "3. Formele klacht",
-        "text": "Indien nodig kunt u een schriftelijke klacht indienen met uw gegevens, datum en omschrijving."
+        "text": "Indien nodig kunt u een schriftelijke klacht indienen met uw gegevens, datum en omschrijving.",
+        "email": "Per e-mail:",
+        "post": "Per post:",
+        "termijn": "Wij reageren zo snel mogelijk. Uiterlijk zes weken nadat wij uw klacht hebben ontvangen, krijgt u een schriftelijk besluit. Is meer tijd nodig, dan laten wij u dat binnen die zes weken weten; de termijn wordt dan met maximaal vier weken verlengd."
       },
       "extern": {
         "title": "4. Externe klachtencommissie",

@@ -9,6 +9,7 @@
       "medische-fitness"
     ],
     "posts": [
+      "nekklachten-fysiotherapeut-enschede",
       "manuele-therapie-uitleg-enschede",
       "bijwerkingen-manipulatie-manuele-therapie-enschede"
     ]
@@ -35,7 +36,9 @@
       "dry-needling",
       "medical-taping"
     ],
-    "posts": []
+    "posts": [
+      "tennisarm-behandeling-enschede"
+    ]
   },
   {
     "slug": "rug",
@@ -47,6 +50,7 @@
       "dry-needling"
     ],
     "posts": [
+      "lage-rugpijn-fysiotherapeut-enschede",
       "manuele-therapie-uitleg-enschede",
       "bijwerkingen-manipulatie-manuele-therapie-enschede"
     ]
@@ -74,6 +78,8 @@
       "medische-fitness"
     ],
     "posts": [
+      "revalidatie-voorste-kruisband-enschede",
+      "hardloopblessure-fysiotherapeut-enschede",
       "fysiotherapie-knieprothese-enschede",
       "fysiotherapie-meniscectomie-enschede"
     ]
@@ -88,6 +94,9 @@
       "medical-taping"
     ],
     "posts": [
+      "achillespeesklachten-hardlopen-enschede",
+      "shockwave-hielspoor-enschede",
+      "hardloopblessure-fysiotherapeut-enschede",
       "fysiotherapie-enkeltrauma-enschede"
     ]
   }
