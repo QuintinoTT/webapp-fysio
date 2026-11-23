@@ -53,12 +53,6 @@ const mapLoaded = ref(false)
           </div>
         </div>
       </div>
-
-      <div class="mt-4">
-        <a :href="site.route" class="btn btn-outline-brand" target="_blank" rel="noopener">
-          <i class="bi bi-geo-alt-fill me-2" aria-hidden="true"></i>{{ t('home.bereikbaarheid.route') }}
-        </a>
-      </div>
     </div>
   </section>
 </template>
