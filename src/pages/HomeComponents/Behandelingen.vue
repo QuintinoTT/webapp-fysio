@@ -38,12 +38,6 @@ const behandelingen = computed(() => getTreatments(locale.value).slice(0, 6))
           </RouterLink>
         </div>
       </div>
-
-      <div class="text-center mt-5">
-        <RouterLink :to="{ name: 'behandelingen' }" class="btn btn-outline-brand">
-          {{ t('home.behandelingen.all') }}
-        </RouterLink>
-      </div>
     </div>
   </section>
 </template>
