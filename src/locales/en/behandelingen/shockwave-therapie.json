@@ -26,6 +26,7 @@
     "title": "When Can Shockwave Therapy Be Used?",
     "items": [
       "Certain persistent tendon conditions",
+      "Heel spur (plantar fasciitis)",
       "Ongoing symptoms for which shockwave therapy may be a suitable addition to the treatment",
       "Tendon conditions for which a combination of exercises and advice is being considered"
     ]
@@ -37,5 +38,14 @@
     "title": "Shockwave Therapy as Part of Your Treatment in Enschede",
     "text": "Would you like to know whether this approach is suitable for your symptoms? Contact Performance Fysiotherapie Twente in Enschede, at Rigtersbleek-Aalten 35, to schedule an initial consultation.",
     "button": "Book an Appointment"
-  }
+  },
+  "sections": [
+    {
+      "title": "Shockwave for Heel Spur",
+      "paragraphs": [
+        "Heel spur is one of the best-known uses of shockwave therapy. With a heel spur you feel pain under the heel, often mainly during your first steps in the morning or after sitting for a long time. The condition is also called plantar fasciitis: an overload of the tendon plate under your foot. An X-ray sometimes shows a bony outgrowth, but that is usually not what causes the pain.",
+        "If the pain continues despite exercises and adjusted load, shockwave can be an addition to your treatment. A course of treatment usually consists of a few sessions, combined with stretching and strengthening exercises for the calf and foot and advice on footwear and load."
+      ]
+    }
+  ]
 }

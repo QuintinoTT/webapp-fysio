@@ -21,7 +21,7 @@ const behandelingen = computed(() => getTreatments(locale.value))
           </li>
         </ol>
       </nav>
-      <h1>{{ t('behandelingen.title') }}</h1>
+      <h1>{{ t('behandelingen.heading') }}</h1>
       <p class="lead mb-0" style="max-width: 640px;">{{ t('behandelingen.subtitle') }}</p>
     </div>
   </section>

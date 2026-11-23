@@ -42,5 +42,33 @@
     "title": "Rehabilitation After Surgery in Enschede",
     "text": "Do you live in Enschede or elsewhere in Twente and are you looking for guidance after surgery? Contact Performance Fysiotherapie Twente in Enschede, at Rigtersbleek-Aalten 35. Please bring any available information from the hospital to your first appointment so that we can tailor your treatment accordingly.",
     "button": "Book an Appointment"
-  }
+  },
+  "sections": [
+    {
+      "title": "Physiotherapy After Knee Surgery in Enschede",
+      "paragraphs": [
+        "After knee surgery we work step by step on bending and straightening your knee, reducing swelling, strengthening your thigh muscles and walking with confidence again. How quickly you can progress depends on the procedure and your orthopaedic surgeon's instructions."
+      ],
+      "subsections": [
+        {
+          "title": "Rehabilitation After ACL Reconstruction",
+          "paragraphs": [
+            "After an anterior cruciate ligament (ACL) reconstruction we follow your orthopaedic surgeon's rehabilitation protocol. In the first weeks we focus on reducing swelling, regaining full extension and activating your thigh muscles. After that we build strength, stability and balance further, with the aim of safely returning to work and sport. Strength and hop tests help us judge when you can return to sport responsibly."
+          ]
+        },
+        {
+          "title": "Rehabilitation After a Knee Replacement",
+          "paragraphs": [
+            "After a knee replacement we work on bending and straightening your knee, walking with and later without walking aids, climbing stairs and doing daily activities independently again."
+          ]
+        },
+        {
+          "title": "Rehabilitation After Meniscus Surgery",
+          "paragraphs": [
+            "After meniscus surgery, how you progress depends on the procedure. After part of the meniscus has been removed you can often bear weight sooner than after a meniscus repair. We therefore match the load to your orthopaedic surgeon's advice."
+          ]
+        }
+      ]
+    }
+  ]
 }

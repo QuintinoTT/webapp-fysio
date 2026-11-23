@@ -52,6 +52,19 @@ watch(() => route.params.slug, () => { imageError.value = false })
       </div>
     </section>
 
+    <section v-for="(section, i) in treatment.sections" :key="i" class="pb-5">
+      <div class="container">
+        <h2 class="section-title mb-4">{{ section.title }}</h2>
+        <div style="max-width: 800px;">
+          <p class="fs-5" v-for="(paragraph, j) in section.paragraphs" :key="j">{{ paragraph }}</p>
+          <template v-for="(sub, j) in section.subsections" :key="j">
+            <h3 class="subsection-title mt-4 mb-3">{{ sub.title }}</h3>
+            <p class="fs-5" v-for="(paragraph, k) in sub.paragraphs" :key="k">{{ paragraph }}</p>
+          </template>
+        </div>
+      </div>
+    </section>
+
     <section class="dark-info-section">
       <div class="container">
         <div class="row align-items-center gy-5 gx-lg-5">
@@ -154,6 +167,10 @@ watch(() => route.params.slug, () => { imageError.value = false })
 
 .section-title {
   font-size: 2rem;
+}
+
+.subsection-title {
+  font-size: 1.4rem;
 }
 
 .dark-info-section {

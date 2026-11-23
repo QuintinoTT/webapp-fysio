@@ -3,7 +3,7 @@ import { useRoute, useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { useHead } from '@unhead/vue'
 import site from '@/data/site.json'
-import { getPost, getTreatment } from '@/content.js'
+import { formatOpeningHours, getPost, getTreatment } from '@/content.js'
 
 const OG_IMAGE = `${site.origin}/og-image.jpg`
 const OG_LOCALES = { nl: 'nl_NL', en: 'en_GB' }
@@ -145,8 +145,9 @@ function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment }) {
             publisher: { '@id': practiceId }
         })
 
+        const hours = formatOpeningHours(t)
         const faq = tm('home.faq.questions')
-            .map((q) => ({ question: str(q.question), answer: str(q.answer) }))
+            .map((q, i) => ({ question: str(q.question), answer: t(`home.faq.questions.${i}.answer`, { hours }) }))
             .filter((q) => q.question && q.answer)
 
         if (faq.length) {

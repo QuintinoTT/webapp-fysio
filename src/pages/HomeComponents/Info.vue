@@ -1,6 +1,9 @@
 <script setup>
+import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { formatOpeningHours } from '@/content.js'
 const { t, tm } = useI18n()
+const hours = computed(() => formatOpeningHours(t))
 </script>
 
 <template>
@@ -17,7 +20,10 @@ const { t, tm } = useI18n()
 
           <div v-for="(text, i) in tm('home.info.items')" :key="i" class="check-item anim-fly-right" :style="{ '--delay': `${i * 0.25}s` }">
             <i class="bi bi-check2-square" aria-hidden="true"></i>
-            <span>{{ text }}</span>
+            <span>
+              {{ text }}
+              <span v-if="i === 0" class="check-sub">{{ t('home.info.hours', { hours }) }}</span>
+            </span>
           </div>
           <div class="d-flex gap-3 flex-wrap mt-4">
             <RouterLink :to="{ name: 'overmij' }" class="btn btn-brand">{{ t('home.info.link1') }}</RouterLink>
@@ -96,5 +102,11 @@ const { t, tm } = useI18n()
   color: var(--main-ink);
   font-size: 1.5rem;
   margin-right: 1rem;
+}
+
+.check-sub {
+  display: block;
+  color: #cbd5e1;
+  font-size: 0.95rem;
 }
 </style>

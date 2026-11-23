@@ -1,6 +1,7 @@
 import { createI18n } from 'vue-i18n'
 import treatmentList from '@/data/behandelingen.json'
 import postList from '@/data/blog.json'
+import site from '@/data/site.json'
 
 const pages = import.meta.glob('./locales/*/*.json', { eager: true, import: 'default' })
 const entries = import.meta.glob('./locales/*/*/*.json', { eager: true, import: 'default' })
@@ -98,3 +99,17 @@ export const posts = postList.map((item) => {
 })
 
 export const getPost = (slug) => posts.find((p) => p.slug === slug) ?? null
+
+export function formatOpeningHours(t) {
+    const groups = []
+    for (const { day, opens, closes } of site.openingHours) {
+        const last = groups.at(-1)
+        if (last && last.opens === opens && last.closes === closes) last.to = day
+        else groups.push({ from: day, to: day, opens, closes })
+    }
+    const day = (d) => t(`common.openingstijden.inline.${d}`)
+    return groups.map(({ from, to, opens, closes }) => from === to
+        ? t('common.openingstijden.single', { day: day(from), opens, closes })
+        : t('common.openingstijden.range', { from: day(from), to: day(to), opens, closes })
+    ).join(', ')
+}
