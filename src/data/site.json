@@ -53,10 +53,12 @@
   ],
   "networks": [
     {
+      "id": "adviesbijklachten",
       "name": "AdviesBijKlachten",
       "url": "https://www.adviesbijklachten.nl/"
     },
     {
+      "id": "chronischzorgnet",
       "name": "ChronischZorgNet",
       "url": "https://www.chronischzorgnet.nl/"
     }

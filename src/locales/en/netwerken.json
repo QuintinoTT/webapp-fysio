@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Networks | Performance Fysio Twente",
+    "description": "Performance Fysiotherapie Twente is a member of AdviesBijKlachten and Chronisch ZorgNet. Read what these networks mean for you as a patient.",
+    "nav": "Networks"
+  },
+  "title": "Networks",
+  "subtitle": "Working with other healthcare providers, so you get the right care in the right place.",
+  "intro": "Through networks we share knowledge with other healthcare providers, and you as a patient know where to go. Performance Fysiotherapie Twente is a member of these networks.",
+  "networks": {
+    "adviesbijklachten": {
+      "title": "AdviesBijKlachten",
+      "paragraphs": [
+        "AdviesBijKlachten.nl offers clear information about physical complaints, from low back pain to wrist and hand problems. The Klachtencheck helps you choose step by step between self-care, physiotherapy or contacting your GP. It also has self-tests, for example for tennis elbow or an ankle injury.",
+        "The BehandelaarWijzer helps you find a physiotherapy practice in your region that suits your complaint. The website does not give a diagnosis and does not replace a GP or physiotherapist."
+      ],
+      "link": "Go to AdviesBijKlachten.nl"
+    },
+    "chronischzorgnet": {
+      "title": "Chronisch ZorgNet",
+      "paragraphs": [
+        "Chronisch ZorgNet is a national network of healthcare providers specialised in treating people with a chronic condition, such as cardiovascular disease, lung conditions and osteoporosis. The network started more than ten years ago as ClaudicatioNet, for people with intermittent claudication.",
+        "Member therapists offer supervised exercise therapy and lifestyle coaching, as close to home as possible and in consultation with your GP or specialist. At Performance Fysiotherapie Twente you can come to us for respiratory physiotherapy, for example with COPD."
+      ],
+      "link": "Go to ChronischZorgNet.nl"
+    }
+  },
+  "imageAlt": "Logo of {name}",
+  "cta": {
+    "title": "Questions about your treatment?",
+    "text": "Get in touch. We discuss your complaint and look together at which care suits you. You can usually get an appointment within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}
