@@ -1,13 +1,38 @@
 <script setup>
-import { ref, watch, onMounted, onBeforeUnmount } from 'vue'
+import { computed, ref, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import site from '@/data/site.json'
-import { posts } from '@/content.js'
-const { t } = useI18n()
+import { getKlachten, getTreatments, posts } from '@/content.js'
+const { t, locale } = useI18n()
 
 const RECENT_POSTS = 3
 const route = useRoute()
+
+const HOME_TREATMENTS = 6
+
+const dropdowns = computed(() => [
+  {
+    name: 'behandelingen',
+    label: t('behandelingen.meta.nav'),
+    overview: { to: { name: 'behandelingen' }, label: t('behandelingen.navbar') },
+    items: getTreatments(locale.value).slice(0, HOME_TREATMENTS).map((item) => ({
+      key: item.slug,
+      to: { name: 'behandeling', params: { slug: item.slug } },
+      label: item.card.title
+    }))
+  },
+  {
+    name: 'klachten',
+    label: t('klachten.meta.nav'),
+    overview: { to: { name: 'klachten' }, label: t('klachten.navbar') },
+    items: getKlachten(locale.value).map((item) => ({
+      key: item.slug,
+      to: { name: 'klacht', params: { slug: item.slug } },
+      label: item.card.title
+    }))
+  }
+])
 
 const blogPosts = posts.slice(0, RECENT_POSTS).map(post => ({
   title: post.meta.nav ?? post.title,
@@ -108,11 +133,32 @@ onBeforeUnmount(() => {
           <li class="nav-item">
             <RouterLink class="nav-link" to="/">{{ t('home.meta.nav') }}</RouterLink>
           </li>
-          <li class="nav-item">
-            <RouterLink class="nav-link" :to="{ name: 'behandelingen' }">{{ t('behandelingen.meta.nav') }}</RouterLink>
-          </li>
-          <li class="nav-item">
-            <RouterLink class="nav-link" :to="{ name: 'klachten' }">{{ t('klachten.meta.nav') }}</RouterLink>
+          <li v-for="dropdown in dropdowns" :key="dropdown.name" class="nav-item nav-dropdown">
+            <button
+                type="button"
+                class="nav-link nav-dropdown-toggle"
+                aria-haspopup="true"
+                :aria-controls="`${dropdown.name}-dropdown`"
+                :aria-expanded="activeDropdown === dropdown.name"
+                @click="toggleDropdown(dropdown.name)"
+            >
+              {{ dropdown.label }}
+
+              <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === dropdown.name }"></i>
+            </button>
+
+            <ul :id="`${dropdown.name}-dropdown`" class="nav-dropdown-menu" :class="{ show: activeDropdown === dropdown.name }">
+              <li>
+                <RouterLink class="nav-dropdown-item" :to="dropdown.overview.to">
+                  {{ dropdown.overview.label }}
+                </RouterLink>
+              </li>
+              <li v-for="item in dropdown.items" :key="item.key">
+                <RouterLink class="nav-dropdown-item" :to="item.to">
+                  {{ item.label }}
+                </RouterLink>
+              </li>
+            </ul>
           </li>
           <li class="nav-item">
             <RouterLink class="nav-link" :to="{ name: 'vergoedingen' }">{{ t('vergoedingen.meta.nav') }}</RouterLink>
@@ -148,12 +194,15 @@ onBeforeUnmount(() => {
             </ul>
           </li>
           <li class="nav-item">
+            <RouterLink class="nav-link" :to="{ name: 'netwerken' }">{{ t('netwerken.meta.nav') }}</RouterLink>
+          </li>
+          <li class="nav-item">
             <RouterLink class="nav-link" :to="{ name: 'overmij' }">{{ t('overmij.meta.nav') }}</RouterLink>
           </li>
         </ul>
         <div class="nav-actions ms-lg-auto">
           <a
-              class="btn btn-outline-brand"
+              class="btn btn-outline-brand nav-route"
               :href="site.route"
               target="_blank"
               rel="noopener noreferrer"
@@ -362,6 +411,12 @@ onBeforeUnmount(() => {
     gap: 0.75rem;
     margin-top: 0;
     margin-left: 1rem;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1279.98px) {
+  .nav-route {
+    display: none;
   }
 }
 
