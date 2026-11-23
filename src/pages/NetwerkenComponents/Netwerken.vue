@@ -129,16 +129,15 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
   padding: 2rem;
 }
 .network-image.has-image {
-  display: block;
   aspect-ratio: auto;
-  padding: 0;
   background: white;
 }
 .network-image img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
-  max-height: 420px;
+  max-height: 360px;
   object-fit: contain;
 }
 .network-image i {
