@@ -544,7 +544,6 @@ async function sendEmail() {
   font-size: .72rem;
   font-weight: 700;
   letter-spacing: .08em;
-  text-transform: uppercase;
 }
 .info-val {
   font-size: .9rem;
