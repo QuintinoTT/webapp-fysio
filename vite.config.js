@@ -18,6 +18,7 @@ let pages
 function collectPages(routes) {
     const path = (name, slug) => routes.find((r) => r.name === name).path.replace(':slug', slug)
     const posts = json('./src/data/blog.json')
+    const treatments = json('./src/data/behandelingen.json')
 
     const found = {
         static: routes.filter((r) => !/[:*]/.test(r.path)).map((r) => {
@@ -27,7 +28,7 @@ function collectPages(routes) {
             }
             return { path: r.path, title: meta.nav, description: meta.description }
         }),
-        treatments: json('./src/data/behandelingen.json').map(({ slug }) => {
+        treatments: treatments.map(({ slug }) => {
             const { card } = json(`./src/locales/nl/behandelingen/${slug}.json`)
             return { path: path('behandeling', slug), ...card }
         }),
@@ -38,10 +39,14 @@ function collectPages(routes) {
     }
 
     const paths = Object.values(found).flat().map((p) => p.path)
-    for (const { slug } of posts) {
-        for (const [, target] of read(`./src/locales/nl/blog/${slug}.json`).matchAll(/\]\((\/[^)#]*)/g)) {
+    const texts = [
+        ...posts.map(({ slug }) => `nl/blog/${slug}`),
+        ...treatments.flatMap(({ slug }) => ['nl', 'en'].map((lang) => `${lang}/behandelingen/${slug}`))
+    ]
+    for (const text of texts) {
+        for (const [, target] of read(`./src/locales/${text}.json`).matchAll(/\]\((\/[^)#]*)/g)) {
             if (!paths.includes(target)) {
-                throw new Error(`src/locales/nl/blog/${slug}.json links to ${target}, which is not a page`)
+                throw new Error(`src/locales/${text}.json links to ${target}, which is not a page`)
             }
         }
     }

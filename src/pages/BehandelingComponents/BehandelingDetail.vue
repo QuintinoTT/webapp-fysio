@@ -3,13 +3,15 @@ import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import NotFound from '@/pages/GeneralComponents/NotFound.vue'
+import RichText from '@/pages/BlogComponents/RichText.vue'
 import site from '@/data/site.json'
-import { getTreatment } from '@/content.js'
+import { getTreatment, posts } from '@/content.js'
 
 const route = useRoute()
 const { t, locale } = useI18n()
 
 const treatment = computed(() => getTreatment(route.params.slug, locale.value))
+const relatedPosts = computed(() => posts.filter((p) => p.treatmentSlug === route.params.slug))
 const imageError = ref(false)
 
 watch(() => route.params.slug, () => { imageError.value = false })
@@ -46,7 +48,7 @@ watch(() => route.params.slug, () => { imageError.value = false })
               v-for="(paragraph, i) in treatment.intro.paragraphs"
               :key="i"
           >
-            {{ paragraph }}
+            <RichText :text="paragraph" />
           </p>
         </div>
       </div>
@@ -56,10 +58,10 @@ watch(() => route.params.slug, () => { imageError.value = false })
       <div class="container">
         <h2 class="section-title mb-4">{{ section.title }}</h2>
         <div style="max-width: 800px;">
-          <p class="fs-5" v-for="(paragraph, j) in section.paragraphs" :key="j">{{ paragraph }}</p>
+          <p class="fs-5" v-for="(paragraph, j) in section.paragraphs" :key="j"><RichText :text="paragraph" /></p>
           <template v-for="(sub, j) in section.subsections" :key="j">
             <h3 class="subsection-title mt-4 mb-3">{{ sub.title }}</h3>
-            <p class="fs-5" v-for="(paragraph, k) in sub.paragraphs" :key="k">{{ paragraph }}</p>
+            <p class="fs-5" v-for="(paragraph, k) in sub.paragraphs" :key="k"><RichText :text="paragraph" /></p>
           </template>
         </div>
       </div>
@@ -104,7 +106,24 @@ watch(() => route.params.slug, () => { imageError.value = false })
     <section class="py-5">
       <div class="container">
         <div class="approach-callout mx-auto">
-          <p class="mb-0 fs-5">{{ treatment.approach.text }}</p>
+          <p class="mb-0 fs-5"><RichText :text="treatment.approach.text" /></p>
+        </div>
+      </div>
+    </section>
+
+    <section v-if="relatedPosts.length" class="pb-5">
+      <div class="container">
+        <div class="related-posts mx-auto">
+          <h2 class="related-title mb-3">{{ t('behandelingen.detailText.blog') }}</h2>
+          <ul class="list-unstyled mb-0">
+            <li v-for="p in relatedPosts" :key="p.slug">
+              <RouterLink :to="{ name: 'blogpost', params: { slug: p.slug } }" class="related-link" lang="nl">
+                <i class="bi bi-journal-text" aria-hidden="true"></i>
+                <span>{{ p.title }}</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </RouterLink>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
@@ -245,6 +264,37 @@ watch(() => route.params.slug, () => { imageError.value = false })
 .image-fallback i {
   font-size: 4rem;
   color: var(--main-ink);
+}
+
+.related-posts {
+  max-width: 760px;
+}
+.related-title {
+  font-size: 1.4rem;
+}
+.related-link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1.25rem;
+  margin-bottom: 0.75rem;
+  border: 1px solid #e2e8f0;
+  color: var(--brand-dark);
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s;
+}
+.related-link:hover {
+  border-color: var(--main);
+  color: var(--main-ink);
+}
+.related-link i {
+  color: var(--main-ink);
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+.related-link .bi-arrow-right {
+  margin-left: auto;
 }
 
 .approach-callout {

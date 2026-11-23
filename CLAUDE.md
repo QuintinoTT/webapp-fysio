@@ -80,7 +80,7 @@ Head tags, the sitemap and llms.txt follow from that line. To change a URL, chan
 2. Add `{ "slug", "datePublished", "treatmentSlug" }` at the top of `data/blog.json`. The order in this file is the order on the site, newest first. `treatmentSlug` is a slug from `data/behandelingen.json` or `null`.
 3. Add `assets/img/blog/<slug>.<ext>`.
 
-Body text supports only `**bold**` and `[text](/internal-path)` (see `RichText.vue`). Links must point to an existing page.
+Body text, and the paragraphs and `approach.text` of treatments, support only `**bold**` and `[text](/internal-path)` (see `RichText.vue`). Links must point to an existing page.
 
 ## Things that are easy to get wrong
 
