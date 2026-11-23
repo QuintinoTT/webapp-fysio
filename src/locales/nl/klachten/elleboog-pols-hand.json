@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Elleboog-, pols- en handklachten in Enschede | Performance Fysio Twente",
+    "description": "Pijn aan je elleboog, pols of hand, zoals een tennisarm of muisarm? Fysiotherapie in Enschede. Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Elleboog-, pols- en handklachten",
+    "description": "Pijn bij grijpen, tillen of typen, bijvoorbeeld door een tennisarm, golfersarm, muisarm of na een val op je hand."
+  },
+  "image": {
+    "alt": "Fysiotherapeut onderzoekt de pols en elleboog van een patiënt in Enschede"
+  },
+  "hero": {
+    "title": "Elleboog-, pols- en handklachten in Enschede",
+    "subtitle": "Fysiotherapie bij pijn in je elleboog, pols of hand"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij elleboog-, pols- en handklachten in Enschede",
+    "paragraphs": [
+      "Een pot openen, een tas optillen of een dag typen: je gebruikt je armen en handen bij bijna alles. Pijn aan je elleboog, pols of hand maakt gewone taken daardoor snel lastig.",
+      "Bij Performance Fysiotherapie Twente in Enschede onderzoeken we welke bewegingen pijn doen en hoe je je arm gebruikt op je werk, thuis en bij sport. Ook kijken we naar je nek en schouder, omdat klachten daarvandaan naar je arm kunnen trekken.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je elleboog-, pols- en handklachten?",
+    "text": "Klachten aan elleboog, pols en hand ontstaan vaak geleidelijk en worden erger bij grijpen, draaien of herhaalde bewegingen.",
+    "items": [
+      "Pijn aan de buitenkant of binnenkant van je elleboog bij grijpen of tillen",
+      "Pijn aan je pols bij steunen, draaien of typen",
+      "Minder knijpkracht of dingen laten vallen",
+      "Stijfheid van je pols of vingers na een val of operatie",
+      "Tintelingen of een doof gevoel in je vingers",
+      "Klachten die toenemen tijdens computerwerk of sport"
+    ],
+    "note": "Hoeveel pijn je hebt, zegt niet altijd iets over de oorzaak. Daarom beginnen we met een gesprek en lichamelijk onderzoek."
+  },
+  "causes": {
+    "title": "Hoe ontstaan elleboog-, pols- en handklachten?",
+    "text": "Deze klachten ontstaan vaak door herhaalde belasting zonder genoeg herstel. Soms is er een duidelijke aanleiding, zoals een val op je hand.",
+    "items": [
+      {
+        "title": "Tennisarm en golfersarm",
+        "text": "Bij een tennisarm doet de buitenkant van je elleboog pijn, bij een golfersarm de binnenkant. De pezen van je onderarmspieren zijn dan overbelast, vaak door werk of klussen en minder vaak door sport. We bouwen de belasting op met oefeningen. Bij langdurige klachten kan [shockwave therapie](/behandelingen/shockwave-therapie) een aanvulling zijn."
+      },
+      {
+        "title": "Muisarm (KANS)",
+        "text": "Veel typen en muizen zonder pauzes kan pijn, stijfheid of tintelingen geven in je hand, pols, arm, nek of schouder. We kijken naar je werkplek en je pauzes en werken aan kracht en afwisseling."
+      },
+      {
+        "title": "Na een val op je hand",
+        "text": "Een val op je uitgestrekte hand kan je pols verstuiken of breken. Na de gipsperiode of operatie werken we aan beweeglijkheid, kracht en het weer gebruiken van je hand."
+      },
+      {
+        "title": "Uitstraling vanuit de nek",
+        "text": "Tintelingen of pijn in je arm en vingers komen soms uit je nek. Daarom onderzoeken we ook je nek en schouder. Meer daarover lees je bij [nekklachten](/klachten/nek)."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je arm of hand in Enschede",
+    "text": "Heb je last van je elleboog, pols of hand? Neem contact op met Performance Fysiotherapie Twente aan de Rigtersbleek-Aalten 35 in Enschede. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

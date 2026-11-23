@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Nekklachten in Enschede | Performance Fysio Twente",
+    "description": "Een stijve of pijnlijke nek, of hoofdpijn vanuit je nek? Fysiotherapie en manuele therapie in Enschede. Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Nekklachten",
+    "description": "Een stijve nek, pijn bij omkijken of hoofdpijn die vanuit je nek komt, bijvoorbeeld na lang beeldschermwerk of een whiplash."
+  },
+  "image": {
+    "alt": "Fysiotherapeut onderzoekt de nek van een patiënt in Enschede"
+  },
+  "hero": {
+    "title": "Nekklachten in Enschede",
+    "subtitle": "Fysiotherapie bij pijn en stijfheid in je nek"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij nekklachten in Enschede",
+    "paragraphs": [
+      "Achteruit kijken bij het inparkeren, een dag achter je laptop of slapen in een vreemde houding: met een stijve nek merk je hoe vaak je je hoofd draait. Nekklachten gaan soms samen met hoofdpijn, pijn tussen de schouderbladen of uitstraling naar je arm.",
+      "Bij Performance Fysiotherapie Twente in Enschede onderzoeken we hoe je nek, bovenrug en schouders bewegen en welke houdingen of activiteiten de pijn uitlokken. Wouter is [manueel therapeut](/behandelingen/manuele-therapie), gespecialiseerd in klachten van de wervelkolom.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je nekklachten?",
+    "text": "Nekpijn kan plotseling opkomen, bijvoorbeeld als je wakker wordt met een stijve nek, of langzaam erger worden tijdens drukke weken.",
+    "items": [
+      "Pijn of stijfheid bij draaien of buigen van je hoofd",
+      "Hoofdpijn die achter in je hoofd begint en vanuit je nek lijkt te komen",
+      "Pijn tussen je schouderbladen of boven op je schouders",
+      "Pijn, tintelingen of een doof gevoel die naar je arm trekken",
+      "Klachten die toenemen na lang zitten of beeldschermwerk",
+      "Duizeligheid of een onzeker gevoel samen met nekpijn"
+    ],
+    "note": "Hoeveel pijn je hebt, zegt niet altijd iets over de oorzaak. Daarom beginnen we met een gesprek en lichamelijk onderzoek."
+  },
+  "causes": {
+    "title": "Hoe ontstaan nekklachten?",
+    "text": "Nekklachten ontstaan vaak door een combinatie van belasting, weinig afwisseling en spanning. Soms is er een duidelijke aanleiding, zoals een auto-ongeluk.",
+    "items": [
+      {
+        "title": "Lang in dezelfde houding",
+        "text": "Uren achter een scherm, veel autorijden of op je telefoon kijken belast steeds dezelfde spieren en gewrichten. Je nek raakt daardoor stijf en gevoelig, vooral aan het eind van de dag."
+      },
+      {
+        "title": "Stress en weinig herstel",
+        "text": "Drukte, slecht slapen en weinig bewegen maken je nek gevoeliger voor pijn. Gespannen spieren kunnen daarbij pijnlijke plekken geven. Soms is [dry needling](/behandelingen/dry-needling) dan een aanvulling."
+      },
+      {
+        "title": "Whiplash",
+        "text": "Bij een kop-staartbotsing of val beweegt je hoofd plotseling heen en weer. Daarna kun je pijn, stijfheid en hoofdpijn houden. We bouwen het bewegen weer stap voor stap op."
+      },
+      {
+        "title": "Uitstraling naar de arm",
+        "text": "Trekt de pijn met tintelingen naar je arm, dan kan een zenuw in de nek geprikkeld zijn. We onderzoeken kracht, gevoel en reflexen en overleggen met je huisarts als dat nodig is."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je nek in Enschede",
+    "text": "Heb je last van je nek? Neem contact op met Performance Fysiotherapie Twente aan de Rigtersbleek-Aalten 35 in Enschede. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

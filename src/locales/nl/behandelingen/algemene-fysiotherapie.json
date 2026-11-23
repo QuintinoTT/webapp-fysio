@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "Algemene fysiotherapie in Enschede | Performance Fysio Twente",
+    "description": "Algemene fysiotherapie in Enschede bij rug-, nek-, schouder- en knieklachten of een blessure. Zonder verwijzing, meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Algemene Fysiotherapie",
+    "description": "Onderzoek en behandeling van klachten aan rug, nek, schouder, knie of enkel, bij overbelasting of na een blessure."
+  },
+  "image": {
+    "alt": "Fysiotherapeut onderzoekt een patiënt met rugklachten bij Performance Fysiotherapie Twente"
+  },
+  "hero": {
+    "title": "Algemene fysiotherapie",
+    "subtitle": "Voor klachten aan je spieren, gewrichten en pezen, zonder verwijzing"
+  },
+  "intro": {
+    "title": "Wat is algemene fysiotherapie?",
+    "paragraphs": [
+      "Heb je last van je rug, nek, schouder of knie, of herstelt een blessure minder snel dan je had gehoopt? Algemene fysiotherapie is het startpunt voor de meeste klachten aan het bewegingsapparaat. Bij Performance Fysiotherapie Twente in Enschede onderzoeken we waar je klacht vandaan komt en wat je nodig hebt om weer goed te kunnen bewegen.",
+      "Je fysiotherapeut kijkt niet alleen naar de plek waar het pijn doet. We bespreken hoe de klacht is ontstaan, wat je dagelijks doet op je werk, thuis en tijdens het sporten, en welke bewegingen lastig zijn. Op basis daarvan stellen we samen een behandelplan op.",
+      "Blijkt tijdens het onderzoek dat een specifieke behandeling beter past, zoals [manuele therapie](/behandelingen/manuele-therapie), [dry needling](/behandelingen/dry-needling) of [oefentherapie/medische fitness](/behandelingen/medische-fitness)? Dan bespreken we dat met je. Zo krijg je de begeleiding die bij jouw klacht en doelen hoort."
+    ]
+  },
+  "indications": {
+    "title": "Met welke klachten kun je terecht?",
+    "items": [
+      "Lage rugpijn en rugklachten",
+      "Nekklachten en een stijve nek",
+      "Schouderklachten",
+      "Elleboog-, pols- en handklachten",
+      "Heup- en knieklachten",
+      "Enkel- en voetklachten",
+      "Klachten door overbelasting",
+      "Blessures tijdens sport of werk",
+      "Spier- en peesklachten",
+      "Klachten door langdurig zitten of eenzijdig werk"
+    ]
+  },
+  "approach": {
+    "text": "In onze praktijk aan de Rigtersbleek-Aalten in Enschede combineren we de behandeling vaak met oefeningen die je ook thuis kunt doen. Afhankelijk van je klacht kan de behandeling bestaan uit oefentherapie, mobiliserende technieken, advies over houding en belasting en het geleidelijk opbouwen van activiteiten. We evalueren regelmatig hoe het gaat en passen het plan aan op de reactie van je lichaam. Het doel is dat je weer met vertrouwen beweegt en weet wat je zelf kunt doen om terugkeer van je klachten te helpen voorkomen."
+  },
+  "cta": {
+    "title": "Een afspraak voor fysiotherapie in Enschede",
+    "text": "Woon je in Enschede of elders in Twente en wil je van je klachten af? Neem contact op met Performance Fysiotherapie Twente, aan de Rigtersbleek-Aalten 35. Je hebt geen verwijzing van de huisarts nodig.",
+    "button": "Maak een afspraak"
+  },
+  "sections": [
+    {
+      "title": "Fysiotherapie zonder verwijzing",
+      "paragraphs": [
+        "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct een afspraak maken. Tijdens de eerste afspraak beoordelen we met een korte screening of fysiotherapie bij jouw klacht past. Is dat niet zo, dan adviseren we je om contact op te nemen met je huisarts.",
+        "Sommige zorgverzekeraars vragen voor [vergoeding uit de aanvullende verzekering](/vergoedingen) wel om een verwijzing. Kijk dit daarom even na in je polis."
+      ]
+    },
+    {
+      "title": "Hoe verloopt een behandeling?",
+      "paragraphs": [
+        "Een behandeltraject bij Performance Fysiotherapie Twente bestaat uit een aantal vaste stappen. Hoeveel behandelingen je nodig hebt, verschilt per klacht en per persoon."
+      ],
+      "subsections": [
+        {
+          "title": "Intake en onderzoek",
+          "paragraphs": [
+            "We beginnen met een gesprek over je klacht, je gezondheid en wat je weer wilt kunnen. Daarna onderzoeken we hoe je beweegt en welke structuren mogelijk bijdragen aan je klacht, zoals gewrichten, spieren of pezen."
+          ]
+        },
+        {
+          "title": "Behandelplan en behandeling",
+          "paragraphs": [
+            "Na het onderzoek leggen we uit wat we gevonden hebben en stellen we samen een behandelplan op met concrete doelen. De behandeling stemmen we af op je klacht en je dagelijkse belasting."
+          ]
+        },
+        {
+          "title": "Zelf aan de slag",
+          "paragraphs": [
+            "Je krijgt oefeningen en adviezen mee die passen bij je herstel. Door ook tussen de afspraken door actief bezig te zijn, werk je zelf mee aan je herstel en weet je na afloop hoe je je klachten de baas kunt blijven."
+          ]
+        }
+      ]
+    }
+  ]
+}

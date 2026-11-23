@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "Sport fysiotherapie in Enschede | Performance Fysio Twente",
+    "description": "Sport fysiotherapie in Enschede: herstel na een sportblessure of kruisbandreconstructie en verantwoord terug naar je sport. Plan direct een intake."
+  },
+  "card": {
+    "title": "Sport Fysiotherapie",
+    "description": "Begeleiding bij sportblessures en sportrevalidatie, bijvoorbeeld na een kruisbandreconstructie, met als doel een verantwoorde terugkeer naar je sport."
+  },
+  "image": {
+    "alt": "Fysiotherapeut begeleidt een sporter tijdens sportrevalidatie in Enschede"
+  },
+  "hero": {
+    "title": "Sport fysiotherapie in Enschede",
+    "subtitle": "Van sportblessure stap voor stap terug naar je sport"
+  },
+  "intro": {
+    "title": "Wat is sport fysiotherapie in Enschede?",
+    "paragraphs": [
+      "Ben je geblesseerd geraakt tijdens het sporten, of krijg je klachten zodra je de training opvoert? Bij sport fysiotherapie in Enschede staat niet alleen het herstel van je blessure centraal, maar ook de vraag hoe je weer verantwoord kunt sporten. Bij Performance Fysiotherapie Twente in Enschede begeleiden we recreatieve sporters en sporters die op een hoger niveau actief zijn.",
+      "Elke sport vraagt iets anders van je lichaam. Een hardloper belast zijn kuiten en knieën anders dan een voetballer die draait en sprint, of een turner die landt op zijn handen. Daarom kijken we naar de eisen van jouw sport, je trainingsbelasting en je doelen.",
+      "Tijdens de sportrevalidatie bouwen we de belasting geleidelijk op, van basisoefeningen naar sportspecifieke training. We evalueren regelmatig hoe je lichaam reageert en passen het programma daarop aan."
+    ]
+  },
+  "indications": {
+    "title": "Waarbij kan sport fysiotherapie helpen?",
+    "items": [
+      "Knieblessures, zoals een kruisband- of meniscusletsel",
+      "Revalidatie na een kruisbandreconstructie",
+      "Enkelverstuikingen en instabiele enkels",
+      "Hamstring- en liesblessures",
+      "Schouderklachten bij werp-, zwem- of turnsporten",
+      "Peesklachten, zoals aan de achillespees of knieschijfpees",
+      "Overbelastingsklachten door te snel opbouwen van training",
+      "Terugkeren naar sport na een blessure of operatie"
+    ]
+  },
+  "approach": {
+    "text": "Sportrevalidatie aan de Rigtersbleek-Aalten in Enschede gebeurt grotendeels in de oefenzaal. Afhankelijk van je blessure en herstelfase werken we aan kracht, stabiliteit, mobiliteit, explosiviteit en bewegingscontrole. Later in het traject oefenen we bewegingen uit je eigen sport, zoals sprinten, draaien, springen en landen. Met testen brengen we je vooruitgang in kaart, zodat beslissingen over het opvoeren van de belasting niet alleen op gevoel gebaseerd zijn. Ook bespreken we hoe je je training buiten de praktijk verantwoord kunt opbouwen."
+  },
+  "cta": {
+    "title": "Sportrevalidatie in Enschede",
+    "text": "Sport je in Enschede of elders in Twente en wil je na een blessure weer verantwoord aan de slag? Neem contact op met Performance Fysiotherapie Twente in Enschede, aan de Rigtersbleek-Aalten 35. Tijdens een intake bespreken we je blessure en je sportieve doelen.",
+    "button": "Maak een afspraak"
+  },
+  "sections": [
+    {
+      "title": "Revalidatie na een knieblessure in Enschede",
+      "paragraphs": [
+        "Knieblessures komen veel voor bij sporten waarin je draait, sprint, springt of abrupt stopt, zoals voetbal, hockey, handbal en korfbal. Of je nu geopereerd bent of niet, het doel is een knie die weer sterk en stabiel genoeg is voor jouw sport."
+      ],
+      "subsections": [
+        {
+          "title": "Revalidatie na een kruisbandreconstructie",
+          "paragraphs": [
+            "Na een voorste kruisbandreconstructie volgen we, net als bij [revalidatie na een operatie](/behandelingen/post-op-revalidatie), het revalidatieprotocol van je orthopeed. In de eerste fase werken we aan het verminderen van zwelling, het terugkrijgen van de strekking en het aansturen van je bovenbeenspieren. Daarna bouwen we kracht, balans en stabiliteit verder op, en volgen hardlopen, springen en wendbaarheid.",
+            "Het herstel na een kruisbandreconstructie vraagt geduld. We maken met je een plan per fase, zodat je weet waar je aan werkt en wat de volgende stap is."
+          ]
+        },
+        {
+          "title": "Terugkeer naar sport na een kruisbandreconstructie",
+          "paragraphs": [
+            "Wanneer je weer kunt sporten, hangt niet alleen af van het aantal weken na de operatie. Met kracht-, spring- en wendbaarheidstesten beoordelen we of je knie klaar is voor de volgende stap. Ook je vertrouwen in de knie speelt een rol.",
+            "De terugkeer verloopt in stappen: van individuele training naar teamtraining en daarna naar wedstrijden. Zo werk je stap voor stap naar een verantwoorde terugkeer en kan de kans op een nieuwe blessure mogelijk kleiner worden."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fysiotherapie van een oud-turner",
+      "paragraphs": [
+        "[Wouter Smoors](/overmij) heeft jarenlang op hoog niveau geturnd bij Borne '28. Hij weet uit eigen ervaring wat trainen op niveau van je lichaam vraagt en hoe frustrerend een blessure kan zijn. Die ervaring neemt hij mee in de begeleiding van sporters.",
+        "Na zijn opleiding fysiotherapie volgde Wouter de master [Manuele Therapie](/behandelingen/manuele-therapie). Daardoor kijkt hij bij sportblessures ook naar de samenhang tussen gewrichten, zoals de rol van je heup en rug bij knieklachten of van je bovenrug bij schouderklachten."
+      ]
+    }
+  ]
+}

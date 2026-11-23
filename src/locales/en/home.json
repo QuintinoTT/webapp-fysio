@@ -8,7 +8,7 @@
     "titleLine1": "START",
     "titleHighlight": "YOUR",
     "titleLine2": "RECOVERY.",
-    "intro": "No cookie-cutter treatments. I offer results-driven physiotherapy and sports rehabilitation for active people. Come back stronger than ever.",
+    "intro": "No cookie-cutter treatments. I offer results-driven physiotherapy, manual therapy and sports physiotherapy. Come back stronger than ever.",
     "ctaPrimary": "Start Your Recovery",
     "ctaSecondary": "View treatments",
     "eyebrow": "Physiotherapy in Enschede"
@@ -16,7 +16,8 @@
   "behandelingen": {
     "titlePre": "MY",
     "titleHighlight": "EXPERTISE",
-    "readMore": "Read More"
+    "readMore": "Read More",
+    "all": "View all treatments"
   },
   "info": {
     "titleLine1": "NOT JUST TREATING SYMPTOMS,",
@@ -29,7 +30,8 @@
     ],
     "link1": "Read more about me",
     "link2": "Look at my expertise",
-    "imageAlt": "Physiotherapist at Performance Fysio Twente"
+    "imageAlt": "Physiotherapist at Performance Fysio Twente",
+    "hours": "Open {hours}"
   },
   "zorgverzekeraars": {
     "label": "health insurers",
@@ -45,6 +47,14 @@
       {
         "question": "How can I make an appointment?",
         "answer": "You can easily contact me via the contact form, by phone or by email. Together, we will look at which appointment best suits your needs."
+      },
+      {
+        "question": "What are the opening hours?",
+        "answer": "The practice is open {hours}. You can book an appointment through the contact form, by phone or by e-mail."
+      },
+      {
+        "question": "Do I need a referral?",
+        "answer": "No, you don't need a GP referral for physiotherapy or manual therapy. You can book an appointment directly. At your first appointment I do a short screening to check whether physiotherapy suits your complaint. Some health insurers do ask for a referral before reimbursing treatment from a supplementary policy, so check your policy. For reimbursement from basic insurance, for example for a chronic condition such as COPD, a referral from your GP or specialist is always required."
       },
       {
         "question": "How long does a treatment take?",

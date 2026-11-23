@@ -1,15 +1,27 @@
 [
   {
+    "slug": "algemene-fysiotherapie",
+    "icon": "bi-person-check"
+  },
+  {
     "slug": "manuele-therapie",
     "icon": "bi-person-arms-up"
   },
   {
-    "slug": "copd",
-    "icon": "bi-lungs"
+    "slug": "sportfysiotherapie",
+    "icon": "bi-trophy"
+  },
+  {
+    "slug": "geriatrie-fysiotherapie",
+    "icon": "bi-person-walking"
   },
   {
     "slug": "dry-needling",
     "icon": "bi-lightning-charge"
+  },
+  {
+    "slug": "longfysiotherapie",
+    "icon": "bi-lungs"
   },
   {
     "slug": "post-op-revalidatie",
@@ -24,7 +36,7 @@
     "icon": "bi-bandaid"
   },
   {
-    "slug": "fysio-training",
+    "slug": "medische-fitness",
     "icon": "bi-graph-up-arrow"
   },
   {

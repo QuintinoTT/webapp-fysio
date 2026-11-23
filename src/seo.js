@@ -3,7 +3,7 @@ import { useRoute, useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { useHead } from '@unhead/vue'
 import site from '@/data/site.json'
-import { getPost, getTreatment } from '@/content.js'
+import { formatOpeningHours, getKlacht, getPost, getTreatment } from '@/content.js'
 
 const OG_IMAGE = `${site.origin}/og-image.jpg`
 const OG_LOCALES = { nl: 'nl_NL', en: 'en_GB' }
@@ -24,7 +24,8 @@ export function useRouteSeo() {
         const post = route.name === 'blogpost' ? getPost(route.params.slug) : null
         const treatment = route.name === 'behandeling' ? getTreatment(route.params.slug, locale.value) : null
         const page = te(`${route.name}.meta.title`) ? pageMeta(`${route.name}.meta`) : null
-        const meta = post?.meta ?? treatment?.meta ?? page
+        const klacht = route.name === 'klacht' ? getKlacht(route.params.slug, locale.value) : null
+        const meta = post?.meta ?? treatment?.meta ?? klacht?.meta ?? page
         const indexable = Boolean(meta)
 
         const path = route.path === '/' ? '/' : route.path.replace(/\/+$/, '')
@@ -39,7 +40,7 @@ export function useRouteSeo() {
             published: post?.datePublished ?? null,
             url,
             indexable,
-            schema: indexable ? buildSchema({ t, tm, rt, href, route, locale: locale.value, url, post, treatment }) : null
+            schema: indexable ? buildSchema({ t, tm, rt, href, route, locale: locale.value, url, post, treatment, klacht }) : null
         }
     })
 
@@ -76,7 +77,7 @@ export function useRouteSeo() {
     })
 }
 
-function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment }) {
+function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment, klacht }) {
     const str = (v) => (typeof v === 'string' ? v : rt(v))
     const crumbs = (...items) => ({
         '@type': 'BreadcrumbList',
@@ -145,8 +146,9 @@ function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment }) {
             publisher: { '@id': practiceId }
         })
 
+        const hours = formatOpeningHours(t)
         const faq = tm('home.faq.questions')
-            .map((q) => ({ question: str(q.question), answer: str(q.answer) }))
+            .map((q, i) => ({ question: str(q.question), answer: t(`home.faq.questions.${i}.answer`, { hours }) }))
             .filter((q) => q.question && q.answer)
 
         if (faq.length) {
@@ -169,6 +171,14 @@ function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment }) {
 
     if (treatment) {
         graph.push(crumbs(home, [t('behandelingen.title'), href('behandelingen')], [treatment.hero.title, url]))
+    }
+
+    if (route.name === 'klachten') {
+        graph.push(crumbs(home, [t('klachten.title'), url]))
+    }
+
+    if (klacht) {
+        graph.push(crumbs(home, [t('klachten.title'), href('klachten')], [klacht.hero.title, url]))
     }
 
     if (post) {

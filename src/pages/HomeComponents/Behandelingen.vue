@@ -4,7 +4,7 @@ import { useI18n } from 'vue-i18n'
 import { getTreatments } from '@/content.js'
 const { t, locale } = useI18n()
 
-const behandelingen = computed(() => getTreatments(locale.value))
+const behandelingen = computed(() => getTreatments(locale.value).slice(0, 6))
 
 </script>
 
@@ -21,14 +21,14 @@ const behandelingen = computed(() => getTreatments(locale.value))
 
       <div class="row g-4">
         <div
-            class="col-md-6 col-lg-3"
+            class="col-md-6 col-lg-4"
             v-for="item in behandelingen"
             :key="item.slug"
         >
           <RouterLink :to="{ name: 'behandeling', params: { slug: item.slug } }" class="service-link">
             <div class="service-card h-100">
               <i :class="['bi', item.icon, 'service-icon']" aria-hidden="true"></i>
-              <h3 class="service-title">{{ item.card.title }}</h3>
+              <h3 class="service-title">{{ item.card.title.replaceAll('/', '/\u200b') }}</h3>
               <p class="mb-3">{{ item.card.description }}</p>
               <span class="read-more">
                 {{ t('home.behandelingen.readMore') }}
@@ -37,6 +37,12 @@ const behandelingen = computed(() => getTreatments(locale.value))
             </div>
           </RouterLink>
         </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <RouterLink :to="{ name: 'behandelingen' }" class="btn btn-outline-brand">
+          {{ t('home.behandelingen.all') }}
+        </RouterLink>
       </div>
     </div>
   </section>

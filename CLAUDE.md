@@ -55,6 +55,7 @@ A URL, its text and its image share one name:
 |---|---|---|
 | `/contact` (route name `contact`) | `locales/<lang>/contact.json` | |
 | `/behandelingen/<slug>` | `locales/<lang>/behandelingen/<slug>.json` | `assets/img/behandelingen/<slug>.webp` |
+| `/klachten/<slug>` | `locales/<lang>/klachten/<slug>.json` | `assets/img/klachten/<slug>.webp` |
 | `/blog/<slug>` | `locales/nl/blog/<slug>.json` | `assets/img/blog/<slug>.<ext>` |
 
 Page components live in `src/pages/<Name>Components/` (`HomeComponents`, `BlogComponents`, `VergoedingComponents`, …). Shared ones (NavBar, Footer, NotFound) are in `GeneralComponents`. Put new components in the folder of the page they belong to. Import with the `@/` alias.
@@ -75,12 +76,17 @@ Head tags, the sitemap and llms.txt follow from that line. To change a URL, chan
 2. Add `{ "slug": "<slug>", "icon": "bi-..." }` to `data/behandelingen.json` at the position where it should appear.
 3. Optionally add `assets/img/behandelingen/<slug>.webp`; without one a placeholder is shown.
 
+### A klacht (body region)
+1. Copy `locales/{nl,en}/klachten/schouder.json` to `locales/{nl,en}/klachten/<slug>.json`.
+2. Add `{ "slug", "icon", "treatments", "posts" }` to `data/klachten.json`. `treatments` are slugs from `data/behandelingen.json` (shown as cards on the klacht page, and the treatment pages link back); `posts` are slugs from `data/blog.json`.
+3. Optionally add `assets/img/klachten/<slug>.webp`.
+
 ### A blog post
 1. Copy an existing file to `locales/nl/blog/<slug>.json`.
 2. Add `{ "slug", "datePublished", "treatmentSlug" }` at the top of `data/blog.json`. The order in this file is the order on the site, newest first. `treatmentSlug` is a slug from `data/behandelingen.json` or `null`.
 3. Add `assets/img/blog/<slug>.<ext>`.
 
-Body text supports only `**bold**` and `[text](/internal-path)` (see `RichText.vue`). Links must point to an existing page.
+Body text, and the paragraphs and `approach.text` of treatments and the paragraphs and cause texts of klachten, support only `**bold**` and `[text](/internal-path)` (see `RichText.vue`). Links must point to an existing page.
 
 ## Things that are easy to get wrong
 

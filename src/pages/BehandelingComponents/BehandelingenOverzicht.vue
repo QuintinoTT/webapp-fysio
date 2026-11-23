@@ -21,7 +21,7 @@ const behandelingen = computed(() => getTreatments(locale.value))
           </li>
         </ol>
       </nav>
-      <h1>{{ t('behandelingen.title') }}</h1>
+      <h1>{{ t('behandelingen.heading') }}</h1>
       <p class="lead mb-0" style="max-width: 640px;">{{ t('behandelingen.subtitle') }}</p>
     </div>
   </section>
@@ -40,14 +40,14 @@ const behandelingen = computed(() => getTreatments(locale.value))
 
       <div class="row g-4">
         <div
-            class="col-md-6 col-lg-3"
+            class="col-md-6 col-lg-4"
             v-for="item in behandelingen"
             :key="item.slug"
         >
           <RouterLink :to="{ name: 'behandeling', params: { slug: item.slug } }" class="service-link">
             <div class="service-card h-100">
               <i :class="['bi', item.icon, 'service-icon']" aria-hidden="true"></i>
-              <h2 class="service-title">{{ item.card.title }}</h2>
+              <h2 class="service-title">{{ item.card.title.replaceAll('/', '/\u200b') }}</h2>
               <p class="mb-3">{{ item.card.description }}</p>
               <span class="read-more">
                 {{ t('behandelingen.readMore') }}

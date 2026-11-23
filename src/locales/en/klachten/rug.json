@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Back Complaints in Enschede | Performance Fysio Twente",
+    "description": "Low back pain, lumbago or a stiff back? Physiotherapy and manual therapy in Enschede, focused on moving again. Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "Back Complaints",
+    "description": "Pain in your lower back when bending, lifting or sitting for a long time, lumbago or pain that travels to your buttock or leg."
+  },
+  "image": {
+    "alt": "Physiotherapist examining a patient's back in Enschede"
+  },
+  "hero": {
+    "title": "Back Complaints in Enschede",
+    "subtitle": "Physiotherapy for low back pain, lumbago and a stiff back"
+  },
+  "intro": {
+    "title": "Physiotherapy for back complaints in Enschede",
+    "paragraphs": [
+      "Putting on your socks, emptying the dishwasher or an hour in the car: with back pain ordinary things suddenly become hard. Low back pain is common and for most people it settles within a few weeks. If the pain lasts longer or keeps coming back, guidance helps you move with confidence again.",
+      "At Performance Fysiotherapie Twente in Enschede we discuss how the pain started, what makes it better or worse and what you want to be able to do again. Then we examine how you move and choose the approach together.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise Back Complaints?",
+    "text": "Back pain does not feel the same for everyone. Sometimes it comes on suddenly, sometimes it slowly gets worse.",
+    "items": [
+      "Pain or stiffness in your lower back, especially after long sitting or when getting up",
+      "More pain when bending, lifting or twisting",
+      "A sudden stab of pain in your back, also called lumbago",
+      "Pain that travels to your buttock or leg",
+      "Tingling or numbness in your leg",
+      "Difficulty walking, working, exercising or sleeping because of your back"
+    ],
+    "note": "How much pain you have does not always say much about the cause. That is why we start with a conversation and a physical examination."
+  },
+  "causes": {
+    "title": "How Do Back Complaints Develop?",
+    "text": "In most people with low back pain no damage can be found that explains the pain. Load, recovery, sleep and stress often play a part together.",
+    "items": [
+      {
+        "title": "A change in load",
+        "text": "A day of gardening, moving house or suddenly exercising more asks more of your back than you are used to. Your back then becomes sensitive for a while."
+      },
+      {
+        "title": "Lumbago",
+        "text": "With lumbago the pain suddenly shoots into your lower back and moving is hard for a while. It feels severe, but there is usually no serious cause. Moving gently helps recovery."
+      },
+      {
+        "title": "Long-lasting back pain",
+        "text": "If the pain lasts longer than a few months, sleep, stress, worries and moving less often play a part. We build up your activities step by step, for example with [exercise therapy/medical fitness](/behandelingen/medische-fitness)."
+      },
+      {
+        "title": "Pain radiating into the leg",
+        "text": "If the pain travels into your leg with tingling, a nerve may be irritated, for example by a herniated disc. We test strength, sensation and reflexes, and consult your GP when needed."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your Back in Enschede",
+    "text": "Is your back bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Heupklachten in Enschede | Performance Fysio Twente",
+    "description": "Pijn in je heup of lies, artrose of herstel na een nieuwe heup? Fysiotherapie in Enschede. Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Heupklachten",
+    "description": "Pijn in je lies of aan de zijkant van je heup, stijfheid bij opstaan of herstel na een nieuwe heup."
+  },
+  "image": {
+    "alt": "Fysiotherapeut onderzoekt de heup van een patiënt in Enschede"
+  },
+  "hero": {
+    "title": "Heupklachten in Enschede",
+    "subtitle": "Fysiotherapie bij pijn en stijfheid in je heup"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij heupklachten in Enschede",
+    "paragraphs": [
+      "Uit de auto stappen, je schoenen aantrekken of een stuk wandelen: met heupklachten gaat dat stroever. Heuppijn zit niet altijd op de plek die je verwacht. Je kunt het voelen in je lies, aan de zijkant van je heup, in je bil of zelfs in je knie.",
+      "Bij Performance Fysiotherapie Twente in Enschede onderzoeken we hoe je heup beweegt, hoe sterk de spieren eromheen zijn en hoe je loopt. We kijken ook naar je onderrug, omdat pijn daarvandaan naar je heup kan trekken.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je heupklachten?",
+    "text": "Heupklachten beginnen vaak geleidelijk. Je merkt ze eerst bij bepaalde bewegingen of aan het begin van de dag.",
+    "items": [
+      "Pijn in je lies bij lopen, traplopen of opstaan",
+      "Pijn aan de zijkant van je heup, ook als je 's nachts op die kant ligt",
+      "Stijfheid in de ochtend of na lang zitten",
+      "Moeite met je schoenen en sokken aantrekken",
+      "Mank lopen of korter kunnen wandelen dan voorheen",
+      "Pijn in je heup of lies bij sport, zoals hardlopen of voetbal"
+    ],
+    "note": "Hoeveel pijn je hebt, zegt niet altijd iets over de oorzaak. Daarom beginnen we met een gesprek en lichamelijk onderzoek."
+  },
+  "causes": {
+    "title": "Hoe ontstaan heupklachten?",
+    "text": "Heupklachten hebben verschillende oorzaken, afhankelijk van je leeftijd, je activiteiten en waar de pijn zit.",
+    "items": [
+      {
+        "title": "Artrose",
+        "text": "Bij artrose wordt het kraakbeen in het heupgewricht dunner. Je heup wordt stijver en kan pijn doen bij lopen en opstaan. Gericht oefenen helpt veel mensen om langer actief te blijven. Bij ouderen kijken we ook naar balans, zie [fysiotherapie voor ouderen](/behandelingen/geriatrie-fysiotherapie)."
+      },
+      {
+        "title": "Pijn aan de zijkant van de heup",
+        "text": "De pezen aan de buitenkant van je heup kunnen overbelast raken, bijvoorbeeld door veel wandelen, traplopen of liggen op je zij. De pijn zit dan op het uitstekende bot aan de zijkant van je heup."
+      },
+      {
+        "title": "Liesklachten bij sport",
+        "text": "Bij sporten met sprinten, draaien en trappen kunnen de spieren en pezen rond je lies overbelast raken. We bouwen de belasting op richting je eigen sport met [sport fysiotherapie](/behandelingen/sportfysiotherapie)."
+      },
+      {
+        "title": "Na een nieuwe heup",
+        "text": "Na het plaatsen van een heupprothese werk je aan lopen, traplopen en kracht. In onze blog over [fysiotherapie na een heupprothese](/blog/fysiotherapie-heupprothese-enschede) lees je hoe dat verloopt."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je heup in Enschede",
+    "text": "Heb je last van je heup? Neem contact op met Performance Fysiotherapie Twente aan de Rigtersbleek-Aalten 35 in Enschede. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

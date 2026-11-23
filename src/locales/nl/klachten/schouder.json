@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Schouderklachten in Enschede | Performance Fysio Twente",
+    "description": "Pijn of stijfheid in je schouder? Fysiotherapie in Enschede bij een kalkschouder, frozen shoulder en andere schouderklachten. Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Schouderklachten",
+    "description": "Pijn bij het optillen van je arm, een stijve schouder of 's nachts wakker van de pijn, bijvoorbeeld door een kalkschouder of frozen shoulder."
+  },
+  "image": {
+    "alt": "Fysiotherapeut onderzoekt de schouder van een patiënt in Enschede"
+  },
+  "hero": {
+    "title": "Schouderklachten in Enschede",
+    "subtitle": "Fysiotherapie bij pijn en stijfheid in je schouder"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij schouderklachten in Enschede",
+    "paragraphs": [
+      "Je jas aantrekken, iets uit een hoge kast pakken of op je zij slapen gaat ineens moeilijk als je schouder pijn doet. De schouder is het beweeglijkste gewricht van je lichaam. Klachten kunnen daardoor veel oorzaken hebben, van een overbelaste pees tot een stijf gewrichtskapsel.",
+      "Bij Performance Fysiotherapie Twente in Enschede beginnen we met een onderzoek. We vragen wanneer de pijn optreedt, testen hoe ver en met hoeveel kracht je je arm beweegt en kijken ook naar je nek en bovenrug, omdat die pijn naar de schouder kunnen geven. Daarna kiezen we samen de behandeling.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je schouderklachten?",
+    "text": "Schouderpijn voelt niet bij iedereen hetzelfde. Bij de een doet vooral één beweging pijn, bij de ander is de schouder de hele dag gevoelig of wordt hij steeds stijver.",
+    "items": [
+      "Pijn aan de buitenkant van je bovenarm als je je arm optilt of opzij beweegt",
+      "Pijn in de nacht, vooral als je op de schouder ligt",
+      "Moeite met je jas aantrekken, je haar doen of achter je rug reiken",
+      "Een schouder die steeds minder ver beweegt, ook als iemand anders je arm beweegt",
+      "Krachtverlies of snel vermoeid bij werken boven schouderhoogte",
+      "Pijn die vanuit je nek naar je schouder of arm trekt"
+    ],
+    "note": "Hoeveel pijn je hebt, zegt niet altijd iets over de oorzaak. Daarom beginnen we met een gesprek en lichamelijk onderzoek."
+  },
+  "causes": {
+    "title": "Hoe ontstaan schouderklachten?",
+    "text": "Schouderklachten ontstaan vaak geleidelijk, door een verandering in belasting of te weinig herstel. Soms is er een duidelijke aanleiding, zoals een val.",
+    "items": [
+      {
+        "title": "Overbelasting van de pezen",
+        "text": "Meer werk boven schouderhoogte, een nieuwe sport of een plotselinge toename van trainingen kan de pezen rond je schouder overbelasten. De pijn zit dan vaak aan de buitenkant van je bovenarm."
+      },
+      {
+        "title": "Kalkschouder",
+        "text": "Er zit kalk in een van de pezen van de schouder, meestal boven op het gewricht. Dat kan veel pijn geven bij het optillen van je arm en 's nachts. Houden de klachten aan, dan kan [shockwave therapie](/behandelingen/shockwave-therapie) een aanvulling zijn op de oefeningen."
+      },
+      {
+        "title": "Frozen shoulder",
+        "text": "Het kapsel rond het schoudergewricht wordt dikker en strakker. De schouder wordt eerst pijnlijk en daarna stijf, en het herstel duurt vaak een jaar of langer. In onze blog over [fysiotherapie bij een frozen shoulder](/blog/frozen-shoulder-fysiotherapie-enschede) lees je meer over de fases."
+      },
+      {
+        "title": "Na een val, luxatie of operatie",
+        "text": "Een val op je arm of een schouder die uit de kom is geweest, kan pezen en kapsel beschadigen. Ben je aan je schouder geopereerd, dan volgen we het protocol van het ziekenhuis bij [revalidatie na een operatie](/behandelingen/post-op-revalidatie)."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je schouder in Enschede",
+    "text": "Heb je last van je schouder? Neem contact op met Performance Fysiotherapie Twente aan de Rigtersbleek-Aalten 35 in Enschede. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Hip Complaints in Enschede | Performance Fysio Twente",
+    "description": "Pain in your hip or groin, osteoarthritis or recovery after a hip replacement? Physiotherapy in Enschede. Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "Hip Complaints",
+    "description": "Pain in your groin or on the side of your hip, stiffness when getting up or recovery after a hip replacement."
+  },
+  "image": {
+    "alt": "Physiotherapist examining a patient's hip in Enschede"
+  },
+  "hero": {
+    "title": "Hip Complaints in Enschede",
+    "subtitle": "Physiotherapy for pain and stiffness in your hip"
+  },
+  "intro": {
+    "title": "Physiotherapy for hip complaints in Enschede",
+    "paragraphs": [
+      "Getting out of the car, putting on your shoes or a long walk: with hip complaints these get harder. Hip pain is not always where you expect it. You may feel it in your groin, on the side of your hip, in your buttock or even in your knee.",
+      "At Performance Fysiotherapie Twente in Enschede we examine how your hip moves, how strong the surrounding muscles are and how you walk. We also look at your lower back, because pain from there can travel to your hip.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise Hip Complaints?",
+    "text": "Hip complaints often start gradually. You first notice them with certain movements or at the start of the day.",
+    "items": [
+      "Groin pain when walking, climbing stairs or getting up",
+      "Pain on the side of your hip, also when you lie on that side at night",
+      "Stiffness in the morning or after sitting for a long time",
+      "Difficulty putting on your shoes and socks",
+      "Limping or being able to walk less far than before",
+      "Pain in your hip or groin during sport, such as running or football"
+    ],
+    "note": "How much pain you have does not always say much about the cause. That is why we start with a conversation and a physical examination."
+  },
+  "causes": {
+    "title": "How Do Hip Complaints Develop?",
+    "text": "Hip complaints have different causes, depending on your age, your activities and where the pain is.",
+    "items": [
+      {
+        "title": "Osteoarthritis",
+        "text": "With osteoarthritis the cartilage in the hip joint becomes thinner. Your hip gets stiffer and can hurt when walking and getting up. Targeted exercise helps many people stay active for longer. For older adults we also look at balance, see [physiotherapy for older adults](/behandelingen/geriatrie-fysiotherapie)."
+      },
+      {
+        "title": "Pain on the side of the hip",
+        "text": "The tendons on the outside of your hip can become overloaded, for example from a lot of walking, climbing stairs or lying on your side. The pain is then felt on the bony point on the side of your hip."
+      },
+      {
+        "title": "Groin pain in sport",
+        "text": "In sports with sprinting, turning and kicking, the muscles and tendons around your groin can become overloaded. We build up the load towards your own sport with [sports physiotherapy](/behandelingen/sportfysiotherapie)."
+      },
+      {
+        "title": "After a hip replacement",
+        "text": "After a hip replacement you work on walking, climbing stairs and strength. Our blog post on [physiotherapy after a hip replacement](/blog/fysiotherapie-heupprothese-enschede) (in Dutch) explains how that goes."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your Hip in Enschede",
+    "text": "Is your hip bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Rugklachten in Enschede | Performance Fysio Twente",
+    "description": "Lage rugpijn, spit of een stijve rug? Fysiotherapie en manuele therapie in Enschede, gericht op weer bewegen. Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Rugklachten",
+    "description": "Pijn onder in je rug bij bukken, tillen of lang zitten, spit of pijn die naar je bil of been trekt."
+  },
+  "image": {
+    "alt": "Fysiotherapeut onderzoekt de rug van een patiënt in Enschede"
+  },
+  "hero": {
+    "title": "Rugklachten in Enschede",
+    "subtitle": "Fysiotherapie bij lage rugpijn, spit en een stijve rug"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij rugklachten in Enschede",
+    "paragraphs": [
+      "Je sokken aantrekken, de vaatwasser uitruimen of een uur in de auto zitten: met rugpijn worden gewone dingen ineens zwaar. Lage rugpijn komt veel voor en gaat bij de meeste mensen binnen een paar weken weer over. Blijft de pijn langer, of komt hij steeds terug, dan helpt begeleiding om weer met vertrouwen te bewegen.",
+      "Bij Performance Fysiotherapie Twente in Enschede bespreken we hoe de pijn is begonnen, wat hem erger of minder maakt en wat je weer wilt kunnen. Daarna onderzoeken we hoe je beweegt en kiezen we samen de aanpak.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je rugklachten?",
+    "text": "Rugpijn voelt niet bij iedereen hetzelfde. Soms schiet het er plotseling in, soms wordt het langzaam erger.",
+    "items": [
+      "Pijn of stijfheid onder in je rug, vooral na lang zitten of bij opstaan",
+      "Meer pijn bij bukken, tillen of draaien",
+      "Een plotselinge pijnscheut in je rug, ook wel spit genoemd",
+      "Pijn die naar je bil of been trekt",
+      "Tintelingen of een doof gevoel in je been",
+      "Moeite met lopen, werken, sporten of slapen door je rug"
+    ],
+    "note": "Hoeveel pijn je hebt, zegt niet altijd iets over de oorzaak. Daarom beginnen we met een gesprek en lichamelijk onderzoek."
+  },
+  "causes": {
+    "title": "Hoe ontstaan rugklachten?",
+    "text": "Bij de meeste mensen met lage rugpijn is er geen beschadiging te vinden die de pijn verklaart. Belasting, herstel, slaap en spanning spelen vaak samen een rol.",
+    "items": [
+      {
+        "title": "Verandering in belasting",
+        "text": "Een dag tuinieren, verhuizen of ineens meer sporten vraagt meer van je rug dan je gewend bent. Je rug wordt dan tijdelijk gevoelig."
+      },
+      {
+        "title": "Spit",
+        "text": "Bij spit schiet de pijn plotseling in je onderrug en kun je even moeilijk bewegen. Het ziet er heftig uit, maar meestal is er geen ernstige oorzaak. Rustig blijven bewegen helpt het herstel."
+      },
+      {
+        "title": "Langdurige rugpijn",
+        "text": "Duurt de pijn langer dan een paar maanden, dan spelen slaap, stress, zorgen en minder bewegen vaak mee. We bouwen je activiteiten stap voor stap op, bijvoorbeeld met [oefentherapie/medische fitness](/behandelingen/medische-fitness)."
+      },
+      {
+        "title": "Uitstraling naar het been",
+        "text": "Trekt de pijn met tintelingen naar je been, dan kan een zenuw geprikkeld zijn, bijvoorbeeld door een hernia. We onderzoeken kracht, gevoel en reflexen en overleggen met je huisarts als dat nodig is."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je rug in Enschede",
+    "text": "Heb je last van je rug? Neem contact op met Performance Fysiotherapie Twente aan de Rigtersbleek-Aalten 35 in Enschede. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "Physio for Older Adults in Enschede | Performance Fysio Twente",
+    "description": "Physiotherapy for older adults in Enschede: work on balance, strength and mobility so you can keep moving independently and with confidence."
+  },
+  "card": {
+    "title": "Physiotherapy for Older Adults",
+    "description": "Physiotherapy for older adults, focused on balance, strength and mobility, so you can keep moving independently and confidently for as long as possible."
+  },
+  "image": {
+    "alt": "Physiotherapist practising balance with an older patient in Enschede"
+  },
+  "hero": {
+    "title": "Physiotherapy for Older Adults in Enschede",
+    "subtitle": "Working on balance, strength and independence"
+  },
+  "intro": {
+    "title": "What Is Physiotherapy for Older Adults in Enschede?",
+    "paragraphs": [
+      "Are you finding it harder to climb stairs, get up from a chair or go for a walk? Or do you feel less steady on your feet? At Performance Fysiotherapie Twente in Enschede, we guide older adults who want to work on their balance, strength and mobility, so they can keep moving independently for as long as possible.",
+      "Getting older often comes with changes in your body, such as less muscle strength, stiffer joints or poorer balance. An illness or a hospital stay can also make moving temporarily more difficult. With targeted exercises and guidance, you can often do something about this yourself.",
+      "During the intake, we discuss what matters to you in daily life, such as doing the shopping, cycling, gardening or going out with your grandchildren. Those goals form the starting point of the treatment."
+    ]
+  },
+  "indications": {
+    "title": "What Can We Help With?",
+    "items": [
+      "Poorer balance or fear of falling",
+      "Reduced muscle strength and fitness",
+      "Difficulty getting up, climbing stairs or walking",
+      "Stiff or painful joints due to osteoarthritis",
+      "Recovery after an illness or hospital stay",
+      "Recovery after a fall",
+      "Back, neck or shoulder problems",
+      "Wanting to stay independent and active"
+    ]
+  },
+  "approach": {
+    "text": "At our practice at Rigtersbleek-Aalten in Enschede, we work at a calm pace and tailor the exercises to your health and capacity. Treatment may include balance and strength exercises, walking practice and practising daily tasks such as getting up and climbing stairs. You will receive exercises you can safely do at home. We regularly evaluate your progress and adjust the programme when needed. Where necessary, we coordinate with your GP or other healthcare providers involved."
+  },
+  "cta": {
+    "title": "Working on Your Independence in Enschede",
+    "text": "Do you live in Enschede or elsewhere in Twente and want to work on your balance, strength or mobility? Contact Performance Fysiotherapie Twente in Enschede, at Rigtersbleek-Aalten 35. You are also welcome to come together with your partner or a family member.",
+    "button": "Book an Appointment"
+  },
+  "sections": [
+    {
+      "title": "What We Can Work on Together",
+      "paragraphs": [
+        "Everyone is different, and so is every treatment. Depending on your complaints and goals, the guidance may focus on one or more of the following topics."
+      ],
+      "subsections": [
+        {
+          "title": "Balance and Fall Prevention",
+          "paragraphs": [
+            "A fall can have a big impact on your independence. Balance and strength exercises can help you work on more stability and confidence while walking. We also discuss situations in which you feel unsteady and what you can do to reduce the risk of a fall."
+          ]
+        },
+        {
+          "title": "Mobility and Staying Independent",
+          "paragraphs": [
+            "We practise the movements you need every day, such as getting up from a chair, climbing stairs, getting in and out of bed and going for a walk. This way you work specifically on the activities you want to keep doing independently."
+          ]
+        },
+        {
+          "title": "Osteoarthritis and Stiff Joints",
+          "paragraphs": [
+            "With osteoarthritis in your knee or hip, for example, moving can be painful, while staying active is important. Together we look for a load your body can handle and build it up gradually."
+          ]
+        },
+        {
+          "title": "Recovery After Illness or a Hospital Stay",
+          "paragraphs": [
+            "After a period of illness or a stay in hospital, your strength and fitness may have declined considerably. We help you build back up step by step to your previous level, or as close to it as possible."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Experience With Older Patients",
+      "paragraphs": [
+        "Wouter Smoors has an affinity for working with older adults, which he developed during the four years he worked as a physiotherapist at a health centre."
+      ]
+    }
+  ]
+}

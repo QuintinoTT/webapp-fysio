@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Shoulder Complaints in Enschede | Performance Fysio Twente",
+    "description": "Shoulder pain or stiffness? Physiotherapy in Enschede for calcific tendinitis, frozen shoulder and other shoulder problems. Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "Shoulder Complaints",
+    "description": "Pain when lifting your arm, a stiff shoulder or pain that wakes you at night, for example from calcific tendinitis or a frozen shoulder."
+  },
+  "image": {
+    "alt": "Physiotherapist examining a patient's shoulder in Enschede"
+  },
+  "hero": {
+    "title": "Shoulder Complaints in Enschede",
+    "subtitle": "Physiotherapy for pain and stiffness in your shoulder"
+  },
+  "intro": {
+    "title": "Physiotherapy for Shoulder Complaints in Enschede",
+    "paragraphs": [
+      "Putting on your coat, reaching into a high cupboard or sleeping on your side suddenly becomes difficult when your shoulder hurts. The shoulder is the most mobile joint in your body, so complaints can have many causes, from an overloaded tendon to a stiff joint capsule.",
+      "At Performance Fysiotherapie Twente in Enschede we start with an assessment. We ask when the pain occurs, test how far and how strongly you can move your arm, and also look at your neck and upper back, because they can cause pain in the shoulder. Then we choose the treatment together.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise Shoulder Complaints?",
+    "text": "Shoulder pain does not feel the same for everyone. For some people one movement hurts most, for others the shoulder is sensitive all day or keeps getting stiffer.",
+    "items": [
+      "Pain on the outside of your upper arm when you lift your arm or move it sideways",
+      "Pain at night, especially when you lie on the shoulder",
+      "Difficulty putting on your coat, doing your hair or reaching behind your back",
+      "A shoulder that moves less and less, even when someone else moves your arm",
+      "Loss of strength or quick fatigue when working above shoulder height",
+      "Pain that travels from your neck to your shoulder or arm"
+    ],
+    "note": "How much pain you have does not always say much about the cause. That is why we start with a conversation and a physical examination."
+  },
+  "causes": {
+    "title": "How Do Shoulder Complaints Develop?",
+    "text": "Shoulder complaints often develop gradually, through a change in load or too little recovery. Sometimes there is a clear cause, such as a fall.",
+    "items": [
+      {
+        "title": "Overloaded tendons",
+        "text": "More overhead work, a new sport or a sudden increase in training can overload the tendons around your shoulder. The pain is then often felt on the outside of your upper arm."
+      },
+      {
+        "title": "Calcific tendinitis",
+        "text": "There is a calcium deposit in one of the shoulder tendons, usually on top of the joint. It can be very painful when you lift your arm and at night. If the complaints persist, [shockwave therapy](/behandelingen/shockwave-therapie) can be added to the exercises."
+      },
+      {
+        "title": "Frozen shoulder",
+        "text": "The capsule around the shoulder joint becomes thicker and tighter. The shoulder first becomes painful and then stiff, and recovery often takes a year or longer. Our blog post on [physiotherapy for a frozen shoulder](/blog/frozen-shoulder-fysiotherapie-enschede) (in Dutch) explains the phases."
+      },
+      {
+        "title": "After a fall, dislocation or surgery",
+        "text": "A fall on your arm or a shoulder that has been dislocated can damage tendons and the capsule. If you have had shoulder surgery, we follow the hospital's protocol during [rehabilitation after surgery](/behandelingen/post-op-revalidatie)."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your Shoulder in Enschede",
+    "text": "Is your shoulder bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

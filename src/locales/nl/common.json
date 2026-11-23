@@ -28,7 +28,17 @@
       "Thursday": "Donderdag",
       "Friday": "Vrijdag",
       "Saturday": "Zaterdag"
-    }
+    },
+    "inline": {
+      "Monday": "maandag",
+      "Tuesday": "dinsdag",
+      "Wednesday": "woensdag",
+      "Thursday": "donderdag",
+      "Friday": "vrijdag",
+      "Saturday": "zaterdag"
+    },
+    "range": "{from} t/m {to} van {opens} tot {closes}",
+    "single": "{day} van {opens} tot {closes}"
   },
   "socials": {
     "toggle": "Open social media en WhatsApp",

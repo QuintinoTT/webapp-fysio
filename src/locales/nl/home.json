@@ -1,14 +1,14 @@
 {
   "meta": {
     "title": "Fysiotherapie Enschede - Performance Fysiotherapie Twente",
-    "description": "Persoonlijke fysiotherapie en sportrevalidatie in Enschede. Meestal binnen 48 uur een afspraak, contracten met alle zorgverzekeraars. Plan direct een intake.",
+    "description": "Persoonlijke fysio in Enschede voor fysiotherapie en sportrevalidatie. Meestal binnen 48 uur een afspraak, contracten met alle zorgverzekeraars. Plan direct een intake.",
     "nav": "Home"
   },
   "hero": {
     "titleLine1": "START",
     "titleHighlight": "JOUW",
     "titleLine2": "HERSTEL.",
-    "intro": "Geen standaard behandelingen. Ik bied resultaatgerichte fysiotherapie en sportrevalidatie voor de actieve mens. Kom sterker terug dan ooit.",
+    "intro": "Geen standaard behandelingen. Ik bied resultaatgerichte fysiotherapie, manuele therapie en sport fysiotherapie. Kom sterker terug dan ooit.",
     "ctaPrimary": "Start Je Herstel",
     "ctaSecondary": "Bekijk behandelingen",
     "eyebrow": "Fysiotherapie in Enschede"
@@ -16,7 +16,8 @@
   "behandelingen": {
     "titlePre": "MIJN",
     "titleHighlight": "EXPERTISE",
-    "readMore": "Meer informatie"
+    "readMore": "Meer informatie",
+    "all": "Bekijk alle behandelingen"
   },
   "info": {
     "titleLine1": "GEEN PLEISTERS PLAKKEN,",
@@ -29,7 +30,8 @@
     ],
     "link1": "Lees meer over mij",
     "link2": "Bekijk mijn expertise",
-    "imageAlt": "Fysiotherapeut van Performance fysio Twente"
+    "imageAlt": "Fysiotherapeut van Performance fysio Twente",
+    "hours": "Open {hours}"
   },
   "zorgverzekeraars": {
     "label": "zorgverzekeraars",
@@ -45,6 +47,14 @@
       {
         "question": "Hoe kan ik een afspraak maken?",
         "answer": "Je kunt eenvoudig contact met mij opnemen via het contactformulier, telefonisch of via mail. Samen bekijken we welke afspraak het beste bij je past."
+      },
+      {
+        "question": "Wat zijn de openingstijden?",
+        "answer": "De praktijk is open op {hours}. Een afspraak maak je via het contactformulier, telefonisch of per mail."
+      },
+      {
+        "question": "Heb ik een verwijzing nodig?",
+        "answer": "Nee, voor fysiotherapie en manuele therapie heb je geen verwijzing van de huisarts nodig. Je kunt direct een afspraak maken. Tijdens de eerste afspraak beoordeel ik met een korte screening of fysiotherapie bij jouw klacht past. Sommige zorgverzekeraars vragen voor vergoeding uit de aanvullende verzekering wel om een verwijzing, dus kijk dit even na in je polis. Voor vergoeding uit de basisverzekering, bijvoorbeeld bij een chronische aandoening zoals COPD, is altijd een verwijzing van je huisarts of specialist nodig."
       },
       {
         "question": "Hoe lang duurt een behandeling?",

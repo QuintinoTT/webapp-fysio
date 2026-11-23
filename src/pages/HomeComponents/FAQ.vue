@@ -1,6 +1,7 @@
 <script>
-import { defineComponent, ref } from "vue";
+import { computed, defineComponent, ref } from "vue";
 import { useI18n } from "vue-i18n";
+import { formatOpeningHours } from "@/content.js";
 
 export default defineComponent({
   name: "FAQ",
@@ -8,6 +9,7 @@ export default defineComponent({
   setup() {
     const { t, tm } = useI18n();
     const activeIndex = ref(null);
+    const hours = computed(() => formatOpeningHours(t));
 
     const toggle = (index) => {
       activeIndex.value =
@@ -18,6 +20,7 @@ export default defineComponent({
       t,
       tm,
       activeIndex,
+      hours,
       toggle
     };
   }
@@ -79,7 +82,7 @@ export default defineComponent({
                   :inert="activeIndex !== index"
               >
                 <div class="faq-answer-inner">
-                  <div class="faq-answer-text">{{ item.answer }}</div>
+                  <div class="faq-answer-text">{{ t(`home.faq.questions.${index}.answer`, { hours }) }}</div>
                 </div>
               </div>
             </div>

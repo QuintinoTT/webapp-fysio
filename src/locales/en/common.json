@@ -28,7 +28,17 @@
       "Thursday": "Thursday",
       "Friday": "Friday",
       "Saturday": "Saturday"
-    }
+    },
+    "inline": {
+      "Monday": "Monday",
+      "Tuesday": "Tuesday",
+      "Wednesday": "Wednesday",
+      "Thursday": "Thursday",
+      "Friday": "Friday",
+      "Saturday": "Saturday"
+    },
+    "range": "{from} to {to}, {opens}–{closes}",
+    "single": "{day}, {opens}–{closes}"
   },
   "socials": {
     "toggle": "Open social media and WhatsApp",

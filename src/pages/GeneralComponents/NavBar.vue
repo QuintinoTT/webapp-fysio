@@ -112,6 +112,9 @@ onBeforeUnmount(() => {
             <RouterLink class="nav-link" :to="{ name: 'behandelingen' }">{{ t('behandelingen.meta.nav') }}</RouterLink>
           </li>
           <li class="nav-item">
+            <RouterLink class="nav-link" :to="{ name: 'klachten' }">{{ t('klachten.meta.nav') }}</RouterLink>
+          </li>
+          <li class="nav-item">
             <RouterLink class="nav-link" :to="{ name: 'vergoedingen' }">{{ t('vergoedingen.meta.nav') }}</RouterLink>
           </li>
           <li class="nav-item">
