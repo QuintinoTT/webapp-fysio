@@ -22,37 +22,41 @@
       "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
     ]
   },
-  "sections": [
-    {
-      "title": "Calcific Tendinitis",
-      "paragraphs": [
-        "With calcific tendinitis there is a calcium deposit in one of the shoulder tendons, usually the tendon on top of the joint. It can be very painful when you lift your arm or lie on that shoulder at night. Calcium on an X-ray or ultrasound often causes no symptoms at all, so we base the treatment on your complaints and the assessment.",
-        "We usually start with exercises that gradually load the tendon again and advice on using your arm in daily life. If the complaints persist, [shockwave therapy](/behandelingen/shockwave-therapie) can be an addition. It directs pressure waves at the tendon."
-      ]
-    },
-    {
-      "title": "Frozen Shoulder",
-      "paragraphs": [
-        "With a frozen shoulder the capsule around the shoulder joint becomes thicker and tighter. The shoulder first becomes mainly painful and then increasingly stiff, even when someone else gently tries to move your arm. Recovery often takes a long time, sometimes a year or more.",
-        "In the painful phase you move within the limits of the pain, because forcing it usually makes the pain worse. Once the pain eases, we build up mobility and strength step by step, with [manual therapy](/behandelingen/manuele-therapie) where needed. Our blog post on [physiotherapy for a frozen shoulder](/blog/frozen-shoulder-fysiotherapie-enschede) (in Dutch) explains the phases and what you can do yourself."
-      ]
-    }
-  ],
-  "symptoms": {
-    "title": "Which Shoulder Complaints Can We Help With?",
+  "recognize": {
+    "title": "How Do You Recognise Shoulder Complaints?",
+    "text": "Shoulder pain does not feel the same for everyone. For some people one movement hurts most, for others the shoulder is sensitive all day or keeps getting stiffer.",
     "items": [
-      "Pain when lifting or turning your arm",
-      "Pain at night or when lying on your shoulder",
-      "A stiff shoulder that moves less and less",
-      "Calcific tendinitis",
-      "A frozen shoulder",
-      "Tendon problems from sport or overhead work",
-      "Loss of strength in your arm",
-      "Recovery after shoulder surgery or a dislocated shoulder"
-    ]
+      "Pain on the outside of your upper arm when you lift your arm or move it sideways",
+      "Pain at night, especially when you lie on the shoulder",
+      "Difficulty putting on your coat, doing your hair or reaching behind your back",
+      "A shoulder that moves less and less, even when someone else moves your arm",
+      "Loss of strength or quick fatigue when working above shoulder height",
+      "Pain that travels from your neck to your shoulder or arm"
+    ],
+    "note": "How much pain you have does not always say much about the cause. That is why we start with a conversation and a physical examination."
   },
-  "approach": {
-    "text": "During treatment at Rigtersbleek-Aalten in Enschede you mainly work on exercises for the mobility, strength and control of your shoulder and shoulder blade. You get a programme to do at home, and we agree on how to adjust work, sport and sleep for a while. If you have had shoulder surgery, we follow the hospital's protocol. You can read more under [rehabilitation after surgery](/behandelingen/post-op-revalidatie)."
+  "causes": {
+    "title": "How Do Shoulder Complaints Develop?",
+    "text": "Shoulder complaints often develop gradually, through a change in load or too little recovery. Sometimes there is a clear cause, such as a fall.",
+    "items": [
+      {
+        "title": "Overloaded tendons",
+        "text": "More overhead work, a new sport or a sudden increase in training can overload the tendons around your shoulder. The pain is then often felt on the outside of your upper arm."
+      },
+      {
+        "title": "Calcific tendinitis",
+        "text": "There is a calcium deposit in one of the shoulder tendons, usually on top of the joint. It can be very painful when you lift your arm and at night. If the complaints persist, [shockwave therapy](/behandelingen/shockwave-therapie) can be added to the exercises."
+      },
+      {
+        "title": "Frozen shoulder",
+        "text": "The capsule around the shoulder joint becomes thicker and tighter. The shoulder first becomes painful and then stiff, and recovery often takes a year or longer. Our blog post on [physiotherapy for a frozen shoulder](/blog/frozen-shoulder-fysiotherapie-enschede) (in Dutch) explains the phases."
+      },
+      {
+        "title": "After a fall, dislocation or surgery",
+        "text": "A fall on your arm or a shoulder that has been dislocated can damage tendons and the capsule. If you have had shoulder surgery, we follow the hospital's protocol during [rehabilitation after surgery](/behandelingen/post-op-revalidatie)."
+      }
+    ],
+    "note": "Not every shoulder pain needs an ultrasound or X-ray. During the intake we discuss whether further examination through your GP is needed."
   },
   "cta": {
     "title": "An Appointment for Your Shoulder in Enschede",

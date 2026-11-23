@@ -55,19 +55,6 @@ watch(() => route.params.slug, () => { imageError.value = false })
       </div>
     </section>
 
-    <section v-for="(section, i) in klacht.sections" :key="i" class="pb-5">
-      <div class="container">
-        <h2 class="section-title mb-4">{{ section.title }}</h2>
-        <div style="max-width: 800px;">
-          <p class="fs-5" v-for="(paragraph, j) in section.paragraphs" :key="j"><RichText :text="paragraph" /></p>
-          <template v-for="(sub, j) in section.subsections" :key="j">
-            <h3 class="subsection-title mt-4 mb-3">{{ sub.title }}</h3>
-            <p class="fs-5" v-for="(paragraph, k) in sub.paragraphs" :key="k"><RichText :text="paragraph" /></p>
-          </template>
-        </div>
-      </div>
-    </section>
-
     <section class="dark-info-section">
       <div class="container">
         <div class="row align-items-center gy-5 gx-lg-5">
@@ -90,15 +77,17 @@ watch(() => route.params.slug, () => { imageError.value = false })
             </div>
           </div>
           <div class="col-lg-6 order-lg-1">
-            <h2>{{ klacht.symptoms.title }}</h2>
+            <h2>{{ klacht.recognize.title }}</h2>
+            <p class="recognize-text">{{ klacht.recognize.text }}</p>
             <div
                 class="check-item"
-                v-for="(item, i) in klacht.symptoms.items"
+                v-for="(item, i) in klacht.recognize.items"
                 :key="i"
             >
               <i class="bi bi-check2" aria-hidden="true"></i>
               <span>{{ item }}</span>
             </div>
+            <p class="recognize-note mb-0">{{ klacht.recognize.note }}</p>
           </div>
         </div>
       </div>
@@ -106,8 +95,18 @@ watch(() => route.params.slug, () => { imageError.value = false })
 
     <section class="py-5">
       <div class="container">
-        <div class="approach-callout mx-auto">
-          <p class="mb-0 fs-5"><RichText :text="klacht.approach.text" /></p>
+        <h2 class="section-title mb-4">{{ klacht.causes.title }}</h2>
+        <p class="fs-5 mb-4" style="max-width: 800px;">{{ klacht.causes.text }}</p>
+        <div class="row g-4">
+          <div class="col-md-6" v-for="(cause, i) in klacht.causes.items" :key="i">
+            <div class="cause-card h-100">
+              <h3 class="cause-title">{{ cause.title }}</h3>
+              <p class="mb-0"><RichText :text="cause.text" /></p>
+            </div>
+          </div>
+        </div>
+        <div class="approach-callout mt-5">
+          <p class="mb-0 fs-5">{{ klacht.causes.note }}</p>
         </div>
       </div>
     </section>
@@ -204,10 +203,6 @@ watch(() => route.params.slug, () => { imageError.value = false })
 
 .section-title {
   font-size: 2rem;
-}
-
-.subsection-title {
-  font-size: 1.4rem;
 }
 
 .dark-info-section {
@@ -372,8 +367,30 @@ watch(() => route.params.slug, () => { imageError.value = false })
   margin-left: auto;
 }
 
+.recognize-text {
+  color: #cbd5e1;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+.recognize-note {
+  color: #cbd5e1;
+  margin-top: 1.5rem;
+}
+
+.cause-card {
+  padding: 1.75rem;
+  border: 1px solid #e2e8f0;
+  border-top: 3px solid var(--main);
+  background: white;
+}
+.cause-title {
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+}
+
 .approach-callout {
-  max-width: 760px;
+  max-width: 800px;
   padding: 2rem 2.5rem;
   border-left: 4px solid var(--main);
   background-color: #faf9f7;

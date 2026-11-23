@@ -22,37 +22,41 @@
       "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
     ]
   },
-  "sections": [
-    {
-      "title": "Kalkschouder",
-      "paragraphs": [
-        "Bij een kalkschouder zit er kalk in een van de pezen van de schouder, meestal in de pees boven op het gewricht. Dat kan veel pijn geven als je je arm optilt of 's nachts op die schouder ligt. Kalk op een röntgenfoto of echo geeft lang niet altijd klachten, dus we stemmen de behandeling af op je klachten en het onderzoek.",
-        "We beginnen meestal met oefeningen die de pees geleidelijk weer belasten en met advies over het gebruik van je arm in het dagelijks leven. Houden de klachten aan, dan kan [shockwave therapie](/behandelingen/shockwave-therapie) een aanvulling zijn. Daarbij richten we drukgolven op de pees."
-      ]
-    },
-    {
-      "title": "Frozen shoulder",
-      "paragraphs": [
-        "Bij een frozen shoulder wordt het kapsel rond het schoudergewricht dikker en strakker. De schouder wordt eerst vooral pijnlijk en daarna steeds stijver, ook als iemand anders je arm voorzichtig probeert te bewegen. Het herstel duurt vaak lang, soms een jaar of meer.",
-        "In de pijnlijke fase beweeg je binnen de pijngrens, want forceren maakt de pijn meestal erger. Neemt de pijn af, dan bouwen we de beweeglijkheid en kracht stap voor stap op, waar nodig met [manuele therapie](/behandelingen/manuele-therapie). In onze blog over [fysiotherapie bij een frozen shoulder](/blog/frozen-shoulder-fysiotherapie-enschede) lees je meer over de fases en wat je zelf kunt doen."
-      ]
-    }
-  ],
-  "symptoms": {
-    "title": "Met welke schouderklachten kun je terecht?",
+  "recognize": {
+    "title": "Hoe herken je schouderklachten?",
+    "text": "Schouderpijn voelt niet bij iedereen hetzelfde. Bij de een doet vooral één beweging pijn, bij de ander is de schouder de hele dag gevoelig of wordt hij steeds stijver.",
     "items": [
-      "Pijn bij het optillen of draaien van je arm",
-      "Pijn in de nacht of bij liggen op je schouder",
-      "Een stijve schouder die steeds minder ver beweegt",
-      "Een kalkschouder",
-      "Een frozen shoulder",
-      "Peesklachten door sport of werk boven schouderhoogte",
-      "Krachtverlies in je arm",
-      "Herstel na een schouderoperatie of een uit de kom geschoten schouder"
-    ]
+      "Pijn aan de buitenkant van je bovenarm als je je arm optilt of opzij beweegt",
+      "Pijn in de nacht, vooral als je op de schouder ligt",
+      "Moeite met je jas aantrekken, je haar doen of achter je rug reiken",
+      "Een schouder die steeds minder ver beweegt, ook als iemand anders je arm beweegt",
+      "Krachtverlies of snel vermoeid bij werken boven schouderhoogte",
+      "Pijn die vanuit je nek naar je schouder of arm trekt"
+    ],
+    "note": "Hoeveel pijn je hebt, zegt niet altijd iets over de oorzaak. Daarom beginnen we met een gesprek en lichamelijk onderzoek."
   },
-  "approach": {
-    "text": "Tijdens de behandeling aan de Rigtersbleek-Aalten in Enschede werk je vooral met oefeningen voor de beweeglijkheid, kracht en controle van je schouder en schouderblad. Je krijgt een schema mee voor thuis en we spreken af hoe je werk, sport en slapen tijdelijk aanpast. Ben je aan je schouder geopereerd, dan volgen we het protocol van het ziekenhuis. Meer daarover lees je bij [revalidatie na een operatie](/behandelingen/post-op-revalidatie)."
+  "causes": {
+    "title": "Hoe ontstaan schouderklachten?",
+    "text": "Schouderklachten ontstaan vaak geleidelijk, door een verandering in belasting of te weinig herstel. Soms is er een duidelijke aanleiding, zoals een val.",
+    "items": [
+      {
+        "title": "Overbelasting van de pezen",
+        "text": "Meer werk boven schouderhoogte, een nieuwe sport of een plotselinge toename van trainingen kan de pezen rond je schouder overbelasten. De pijn zit dan vaak aan de buitenkant van je bovenarm."
+      },
+      {
+        "title": "Kalkschouder",
+        "text": "Er zit kalk in een van de pezen van de schouder, meestal boven op het gewricht. Dat kan veel pijn geven bij het optillen van je arm en 's nachts. Houden de klachten aan, dan kan [shockwave therapie](/behandelingen/shockwave-therapie) een aanvulling zijn op de oefeningen."
+      },
+      {
+        "title": "Frozen shoulder",
+        "text": "Het kapsel rond het schoudergewricht wordt dikker en strakker. De schouder wordt eerst pijnlijk en daarna stijf, en het herstel duurt vaak een jaar of langer. In onze blog over [fysiotherapie bij een frozen shoulder](/blog/frozen-shoulder-fysiotherapie-enschede) lees je meer over de fases."
+      },
+      {
+        "title": "Na een val, luxatie of operatie",
+        "text": "Een val op je arm of een schouder die uit de kom is geweest, kan pezen en kapsel beschadigen. Ben je aan je schouder geopereerd, dan volgen we het protocol van het ziekenhuis bij [revalidatie na een operatie](/behandelingen/post-op-revalidatie)."
+      }
+    ],
+    "note": "Niet elke schouderpijn vraagt om een echo of röntgenfoto. Tijdens de intake bespreken we of verder onderzoek via je huisarts nodig is."
   },
   "cta": {
     "title": "Een afspraak voor je schouder in Enschede",
