@@ -34,7 +34,7 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
     <div class="container">
       <div class="row align-items-center gy-4 gx-lg-5">
         <div class="col-lg-5" :class="{ 'order-lg-2': i % 2 }">
-          <div class="network-image">
+          <div class="network-image" :class="{ 'has-image': imageFor(network.id) }">
             <img
                 v-if="imageFor(network.id)"
                 :src="imageFor(network.id)"
@@ -128,9 +128,17 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
   background: #faf9f7;
   padding: 2rem;
 }
+.network-image.has-image {
+  display: block;
+  aspect-ratio: auto;
+  padding: 0;
+  background: white;
+}
 .network-image img {
+  display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
+  max-height: 420px;
   object-fit: contain;
 }
 .network-image i {
