@@ -1,8 +1,13 @@
 <script setup>
+import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import site from '@/data/site.json'
 import wijken from '@/data/wijken.json'
 const { t } = useI18n()
+
+const { street, postalCode, city } = site.address
+const mapSrc = `https://maps.google.com/maps?q=${encodeURIComponent(`${site.name}, ${street}, ${postalCode} ${city}`)}&z=15&output=embed`
+const mapLoaded = ref(false)
 </script>
 
 <template>
@@ -16,12 +21,35 @@ const { t } = useI18n()
       </div>
 
       <div class="row g-4">
-        <div v-for="group in wijken" :key="group.area" class="col-sm-6 col-lg-3">
-          <div class="area-card h-100">
-            <h3 class="area-title">{{ t(`home.bereikbaarheid.areas.${group.area}`) }}</h3>
-            <ul class="list-unstyled mb-0">
-              <li v-for="wijk in group.wijken" :key="wijk">{{ wijk }}</li>
-            </ul>
+        <div class="col-lg-7">
+          <div class="row g-4">
+            <div v-for="group in wijken" :key="group.area" class="col-sm-6">
+              <div class="area-card h-100">
+                <h3 class="area-title">{{ t(`home.bereikbaarheid.areas.${group.area}`) }}</h3>
+                <ul class="list-unstyled mb-0">
+                  <li v-for="wijk in group.wijken" :key="wijk">{{ wijk }}</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="map-frame">
+            <iframe
+                v-if="mapLoaded"
+                :src="mapSrc"
+                :title="t('home.bereikbaarheid.map.title')"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+            ></iframe>
+            <div v-else class="map-placeholder">
+              <i class="bi bi-map" aria-hidden="true"></i>
+              <button type="button" class="btn btn-brand" @click="mapLoaded = true">
+                {{ t('home.bereikbaarheid.map.load') }}
+              </button>
+              <p class="map-note mb-0">{{ t('home.bereikbaarheid.map.note') }}</p>
+            </div>
           </div>
         </div>
       </div>
@@ -47,6 +75,39 @@ const { t } = useI18n()
   text-transform: uppercase;
   letter-spacing: 0.02em;
   margin-bottom: 0.75rem;
+}
+.map-frame {
+  height: 100%;
+  min-height: 320px;
+  border: 1px solid #e2e8f0;
+  border-top: 3px solid var(--main);
+  background: #faf9f7;
+}
+.map-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  border: 0;
+}
+.map-placeholder {
+  height: 100%;
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+  text-align: center;
+}
+.map-placeholder i {
+  font-size: 3rem;
+  color: var(--main-ink);
+}
+.map-note {
+  font-size: 0.85rem;
+  color: #64748b;
 }
 .area-card li {
   padding: 0.2rem 0;

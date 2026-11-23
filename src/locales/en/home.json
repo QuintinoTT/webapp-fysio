@@ -91,6 +91,11 @@
       "zuid": "South",
       "west": "West"
     },
-    "route": "Plan your route"
+    "route": "Plan your route",
+    "map": {
+      "title": "Map of the practice at Rigtersbleek-Aalten in Enschede",
+      "load": "Load map",
+      "note": "Loading the map shares data with Google."
+    }
   }
 }

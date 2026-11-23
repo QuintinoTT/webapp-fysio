@@ -91,6 +91,11 @@
       "zuid": "Zuid",
       "west": "West"
     },
-    "route": "Plan je route"
+    "route": "Plan je route",
+    "map": {
+      "title": "Kaart van de praktijk aan de Rigtersbleek-Aalten in Enschede",
+      "load": "Kaart laden",
+      "note": "Bij het laden van de kaart worden gegevens gedeeld met Google."
+    }
   }
 }
