@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Knieklachten in Enschede | Performance Fysio Twente",
+    "description": "Pijn in je knie bij traplopen, sporten of na een blessure of operatie? Fysiotherapie in Enschede. Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Knieklachten",
+    "description": "Pijn bij traplopen, hurken of sporten, een instabiele knie of herstel na een knieblessure of operatie."
+  },
+  "image": {
+    "alt": "Fysiotherapeut onderzoekt de knie van een patiënt in Enschede"
+  },
+  "hero": {
+    "title": "Knieklachten in Enschede",
+    "subtitle": "Fysiotherapie bij pijn en blessures aan je knie"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij knieklachten in Enschede",
+    "paragraphs": [
+      "Traplopen, hurken in de tuin of een rondje hardlopen: je knie draagt bij bijna elke stap je lichaamsgewicht. Knieklachten kunnen geleidelijk ontstaan door overbelasting of plotseling door een blessure bij sport.",
+      "Bij Performance Fysiotherapie Twente in Enschede onderzoeken we je knie, maar ook hoe je heup en enkel bewegen en hoe je loopt, springt en landt. Daarna stellen we samen een plan op dat past bij je dagelijks leven of je sport.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je knieklachten?",
+    "text": "Knieklachten voelen per oorzaak anders. Let op wanneer de pijn optreedt en waar hij precies zit.",
+    "items": [
+      "Pijn rond of achter je knieschijf bij traplopen, hurken of lang zitten",
+      "Pijn net onder je knieschijf bij springen of hardlopen",
+      "Een knie die dik wordt na belasting",
+      "Een knie die op slot schiet of blijft haken",
+      "Het gevoel dat je knie wegzakt of door je knie heen gaat",
+      "Stijfheid in de ochtend of na lang zitten"
+    ],
+    "note": "Hoeveel pijn je hebt, zegt niet altijd iets over de oorzaak. Daarom beginnen we met een gesprek en lichamelijk onderzoek."
+  },
+  "causes": {
+    "title": "Hoe ontstaan knieklachten?",
+    "text": "Knieklachten ontstaan vaak door overbelasting, maar ook door een blessure tijdens sport of door slijtage.",
+    "items": [
+      {
+        "title": "Overbelasting",
+        "text": "Ineens meer hardlopen, springen of hurken kan pijn geven rond je knieschijf of in de pees eronder. We passen de belasting tijdelijk aan en bouwen kracht op, bijvoorbeeld met [oefentherapie/medische fitness](/behandelingen/medische-fitness)."
+      },
+      {
+        "title": "Kruisband- of meniscusletsel",
+        "text": "Draaien met je voet op de grond, zoals bij voetbal of hockey, kan je kruisband of meniscus beschadigen. Na zo'n blessure werken we met [sport fysiotherapie](/behandelingen/sportfysiotherapie) aan een verantwoorde terugkeer naar je sport."
+      },
+      {
+        "title": "Artrose",
+        "text": "Bij artrose wordt het kraakbeen in de knie dunner. Je knie wordt stijver en kan pijn doen bij lopen en traplopen. Gericht oefenen helpt veel mensen om actief te blijven."
+      },
+      {
+        "title": "Na een knieoperatie",
+        "text": "Na een nieuwe knie, meniscus- of kruisbandoperatie volgen we het protocol van het ziekenhuis bij [revalidatie na een operatie](/behandelingen/post-op-revalidatie). Lees ook onze blog over [fysiotherapie na een knieprothese](/blog/fysiotherapie-knieprothese-enschede)."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je knie in Enschede",
+    "text": "Heb je last van je knie? Neem contact op met Performance Fysiotherapie Twente aan de Rigtersbleek-Aalten 35 in Enschede. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

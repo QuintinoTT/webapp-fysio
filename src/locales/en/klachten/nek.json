@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Neck Complaints in Enschede | Performance Fysio Twente",
+    "description": "A stiff or painful neck, or headaches from your neck? Physiotherapy and manual therapy in Enschede. Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "Neck Complaints",
+    "description": "A stiff neck, pain when looking over your shoulder or headaches coming from your neck, for example after long screen work or whiplash."
+  },
+  "image": {
+    "alt": "Physiotherapist examining a patient's neck in Enschede"
+  },
+  "hero": {
+    "title": "Neck Complaints in Enschede",
+    "subtitle": "Physiotherapy for pain and stiffness in your neck"
+  },
+  "intro": {
+    "title": "Physiotherapy for neck complaints in Enschede",
+    "paragraphs": [
+      "Looking back when parking, a day behind your laptop or sleeping in an awkward position: with a stiff neck you notice how often you turn your head. Neck complaints sometimes come with headaches, pain between the shoulder blades or pain radiating into your arm.",
+      "At Performance Fysiotherapie Twente in Enschede we examine how your neck, upper back and shoulders move and which positions or activities trigger the pain. Wouter is a [manual therapist](/behandelingen/manuele-therapie), specialised in problems of the spine.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise Neck Complaints?",
+    "text": "Neck pain can come on suddenly, for example when you wake up with a stiff neck, or slowly get worse during busy weeks.",
+    "items": [
+      "Pain or stiffness when turning or bending your head",
+      "Headaches that start at the back of your head and seem to come from your neck",
+      "Pain between your shoulder blades or on top of your shoulders",
+      "Pain, tingling or numbness travelling into your arm",
+      "Complaints that increase after long sitting or screen work",
+      "Dizziness or feeling unsteady together with neck pain"
+    ],
+    "note": "How much pain you have does not always say much about the cause. That is why we start with a conversation and a physical examination."
+  },
+  "causes": {
+    "title": "How Do Neck Complaints Develop?",
+    "text": "Neck complaints often develop through a combination of load, little variation and tension. Sometimes there is a clear cause, such as a car accident.",
+    "items": [
+      {
+        "title": "Long periods in one position",
+        "text": "Hours behind a screen, a lot of driving or looking at your phone keeps loading the same muscles and joints. Your neck becomes stiff and sensitive, especially at the end of the day."
+      },
+      {
+        "title": "Stress and too little recovery",
+        "text": "Busy periods, poor sleep and little exercise make your neck more sensitive to pain. Tense muscles can add painful spots. [Dry needling](/behandelingen/dry-needling) can sometimes be an addition."
+      },
+      {
+        "title": "Whiplash",
+        "text": "In a rear-end collision or fall your head suddenly moves back and forth. Pain, stiffness and headaches can remain afterwards. We build up movement again step by step."
+      },
+      {
+        "title": "Pain radiating into the arm",
+        "text": "If the pain travels into your arm with tingling, a nerve in the neck may be irritated. We test strength, sensation and reflexes, and consult your GP when needed."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your Neck in Enschede",
+    "text": "Is your neck bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

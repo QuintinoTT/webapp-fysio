@@ -1,5 +1,19 @@
 [
   {
+    "slug": "nek",
+    "icon": "bi-person-bounding-box",
+    "treatments": [
+      "manuele-therapie",
+      "algemene-fysiotherapie",
+      "dry-needling",
+      "medische-fitness"
+    ],
+    "posts": [
+      "manuele-therapie-uitleg-enschede",
+      "bijwerkingen-manipulatie-manuele-therapie-enschede"
+    ]
+  },
+  {
     "slug": "schouder",
     "icon": "bi-person-raised-hand",
     "treatments": [
@@ -10,6 +24,71 @@
     ],
     "posts": [
       "frozen-shoulder-fysiotherapie-enschede"
+    ]
+  },
+  {
+    "slug": "elleboog-pols-hand",
+    "icon": "bi-hand-index",
+    "treatments": [
+      "algemene-fysiotherapie",
+      "shockwave-therapie",
+      "dry-needling",
+      "medical-taping"
+    ],
+    "posts": []
+  },
+  {
+    "slug": "rug",
+    "icon": "bi-person-standing",
+    "treatments": [
+      "manuele-therapie",
+      "algemene-fysiotherapie",
+      "medische-fitness",
+      "dry-needling"
+    ],
+    "posts": [
+      "manuele-therapie-uitleg-enschede",
+      "bijwerkingen-manipulatie-manuele-therapie-enschede"
+    ]
+  },
+  {
+    "slug": "heup",
+    "icon": "bi-person-standing-dress",
+    "treatments": [
+      "algemene-fysiotherapie",
+      "post-op-revalidatie",
+      "geriatrie-fysiotherapie",
+      "medische-fitness"
+    ],
+    "posts": [
+      "fysiotherapie-heupprothese-enschede"
+    ]
+  },
+  {
+    "slug": "knie",
+    "icon": "bi-activity",
+    "treatments": [
+      "sportfysiotherapie",
+      "algemene-fysiotherapie",
+      "post-op-revalidatie",
+      "medische-fitness"
+    ],
+    "posts": [
+      "fysiotherapie-knieprothese-enschede",
+      "fysiotherapie-meniscectomie-enschede"
+    ]
+  },
+  {
+    "slug": "enkel-voet",
+    "icon": "bi-sign-turn-right",
+    "treatments": [
+      "sportfysiotherapie",
+      "algemene-fysiotherapie",
+      "shockwave-therapie",
+      "medical-taping"
+    ],
+    "posts": [
+      "fysiotherapie-enkeltrauma-enschede"
     ]
   }
 ]

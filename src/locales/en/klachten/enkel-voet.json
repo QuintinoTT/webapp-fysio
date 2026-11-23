@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Ankle and Foot Complaints in Enschede | Performance Fysio Twente",
+    "description": "A sprained ankle, heel pain or Achilles tendon problems? Physiotherapy in Enschede. Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "Ankle and Foot Complaints",
+    "description": "A sprained or unstable ankle, pain under your heel or Achilles tendon problems when walking and exercising."
+  },
+  "image": {
+    "alt": "Physiotherapist examining a patient's ankle in Enschede"
+  },
+  "hero": {
+    "title": "Ankle and Foot Complaints in Enschede",
+    "subtitle": "Physiotherapy for ankle injuries, heel pain and tendon problems"
+  },
+  "intro": {
+    "title": "Physiotherapy for ankle and foot complaints in Enschede",
+    "paragraphs": [
+      "Missing a kerb, landing badly after a jump or pain under your heel after a walk: your ankles and feet absorb your weight with every step. You notice complaints there with almost everything you do.",
+      "At Performance Fysiotherapie Twente in Enschede we examine your ankle and foot, your balance and how you walk and land. Then we build up the load towards what you want to do again, from walking to sport.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise Ankle and Foot Complaints?",
+    "text": "Ankle and foot complaints come on suddenly through a sprain or gradually through overload.",
+    "items": [
+      "Pain and swelling after spraining your ankle",
+      "The feeling that your ankle rolls easily or is unstable",
+      "Pain under your heel with your first steps in the morning",
+      "Pain or stiffness in your Achilles tendon, especially when starting to move",
+      "Foot pain after long standing, walking or running",
+      "Less confidence when walking on uneven ground"
+    ],
+    "note": "How much pain you have does not always say much about the cause. That is why we start with a conversation and a physical examination."
+  },
+  "causes": {
+    "title": "How Do Ankle and Foot Complaints Develop?",
+    "text": "Most ankle and foot complaints come from a sprain or from more load than your foot is used to.",
+    "items": [
+      {
+        "title": "Ankle sprain",
+        "text": "With a sprain the ligaments on the outside of your ankle are stretched or torn. Exercises for strength and balance reduce the chance of rolling your ankle again. Read more in our blog post on [physiotherapy after an ankle injury](/blog/fysiotherapie-enkeltrauma-enschede) (in Dutch)."
+      },
+      {
+        "title": "Heel spur",
+        "text": "With a heel spur the tendon plate under your foot is overloaded. You feel pain under your heel, especially with your first steps. For persistent complaints [shockwave therapy](/behandelingen/shockwave-therapie) can be added to the exercises."
+      },
+      {
+        "title": "Achilles tendon problems",
+        "text": "Suddenly running or jumping more can overload your Achilles tendon. The tendon feels stiff and painful, especially when you start moving. We build up the load with strengthening exercises for your calf."
+      },
+      {
+        "title": "Unstable ankle",
+        "text": "After one or more sprains your ankle can keep feeling unstable. We train balance, strength and jumping, and in sport [medical taping](/behandelingen/medical-taping) can give temporary extra support."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your Ankle or Foot in Enschede",
+    "text": "Is your ankle or foot bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Elbow, Wrist and Hand Complaints in Enschede | Performance Fysio Twente",
+    "description": "Pain in your elbow, wrist or hand, such as tennis elbow or RSI? Physiotherapy in Enschede. Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "Elbow, Wrist and Hand Complaints",
+    "description": "Pain when gripping, lifting or typing, for example from tennis elbow, golfer's elbow, RSI or after a fall on your hand."
+  },
+  "image": {
+    "alt": "Physiotherapist examining a patient's wrist and elbow in Enschede"
+  },
+  "hero": {
+    "title": "Elbow, Wrist and Hand Complaints in Enschede",
+    "subtitle": "Physiotherapy for pain in your elbow, wrist or hand"
+  },
+  "intro": {
+    "title": "Physiotherapy for elbow, wrist and hand complaints in Enschede",
+    "paragraphs": [
+      "Opening a jar, lifting a bag or a day of typing: you use your arms and hands for almost everything. Pain in your elbow, wrist or hand quickly makes ordinary tasks difficult.",
+      "At Performance Fysiotherapie Twente in Enschede we examine which movements hurt and how you use your arm at work, at home and in sport. We also look at your neck and shoulder, because complaints from there can travel into your arm.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise Elbow, Wrist and Hand Complaints?",
+    "text": "Elbow, wrist and hand complaints often develop gradually and get worse with gripping, twisting or repeated movements.",
+    "items": [
+      "Pain on the outside or inside of your elbow when gripping or lifting",
+      "Wrist pain when leaning on your hand, twisting or typing",
+      "Less grip strength or dropping things",
+      "Stiffness of your wrist or fingers after a fall or surgery",
+      "Tingling or numbness in your fingers",
+      "Complaints that increase during computer work or sport"
+    ],
+    "note": "How much pain you have does not always say much about the cause. That is why we start with a conversation and a physical examination."
+  },
+  "causes": {
+    "title": "How Do Elbow, Wrist and Hand Complaints Develop?",
+    "text": "These complaints often develop through repeated load without enough recovery. Sometimes there is a clear cause, such as a fall on your hand.",
+    "items": [
+      {
+        "title": "Tennis elbow and golfer's elbow",
+        "text": "With tennis elbow the outside of your elbow hurts, with golfer's elbow the inside. The tendons of your forearm muscles are overloaded, often from work or DIY and less often from sport. We build up the load with exercises. For long-lasting complaints [shockwave therapy](/behandelingen/shockwave-therapie) can be an addition."
+      },
+      {
+        "title": "RSI (CANS)",
+        "text": "A lot of typing and mouse work without breaks can cause pain, stiffness or tingling in your hand, wrist, arm, neck or shoulder. We look at your workstation and breaks and work on strength and variation."
+      },
+      {
+        "title": "After a fall on your hand",
+        "text": "Falling on your outstretched hand can sprain or break your wrist. After the cast or surgery we work on mobility, strength and using your hand again."
+      },
+      {
+        "title": "Pain from the neck",
+        "text": "Tingling or pain in your arm and fingers sometimes comes from your neck. That is why we also examine your neck and shoulder. Read more under [neck complaints](/klachten/nek)."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your Arm or Hand in Enschede",
+    "text": "Is your elbow, wrist or hand bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

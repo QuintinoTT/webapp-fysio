@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Knee Complaints in Enschede | Performance Fysio Twente",
+    "description": "Knee pain on stairs, during sport or after an injury or surgery? Physiotherapy in Enschede. Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "Knee Complaints",
+    "description": "Pain on stairs, when squatting or during sport, an unstable knee or recovery after a knee injury or surgery."
+  },
+  "image": {
+    "alt": "Physiotherapist examining a patient's knee in Enschede"
+  },
+  "hero": {
+    "title": "Knee Complaints in Enschede",
+    "subtitle": "Physiotherapy for knee pain and injuries"
+  },
+  "intro": {
+    "title": "Physiotherapy for knee complaints in Enschede",
+    "paragraphs": [
+      "Climbing stairs, squatting in the garden or going for a run: your knee carries your body weight with almost every step. Knee complaints can develop gradually through overload or suddenly through a sports injury.",
+      "At Performance Fysiotherapie Twente in Enschede we examine your knee, but also how your hip and ankle move and how you walk, jump and land. Then we make a plan together that fits your daily life or your sport.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise Knee Complaints?",
+    "text": "Knee complaints feel different depending on the cause. Notice when the pain occurs and exactly where it is.",
+    "items": [
+      "Pain around or behind your kneecap on stairs, when squatting or after long sitting",
+      "Pain just below your kneecap when jumping or running",
+      "A knee that swells after activity",
+      "A knee that locks or catches",
+      "The feeling that your knee gives way",
+      "Stiffness in the morning or after sitting for a long time"
+    ],
+    "note": "How much pain you have does not always say much about the cause. That is why we start with a conversation and a physical examination."
+  },
+  "causes": {
+    "title": "How Do Knee Complaints Develop?",
+    "text": "Knee complaints often come from overload, but also from a sports injury or wear and tear.",
+    "items": [
+      {
+        "title": "Overload",
+        "text": "Suddenly running, jumping or squatting more can cause pain around your kneecap or in the tendon below it. We adjust the load for a while and build strength, for example with [exercise therapy/medical fitness](/behandelingen/medische-fitness)."
+      },
+      {
+        "title": "Cruciate ligament or meniscus injury",
+        "text": "Twisting with your foot planted, as in football or hockey, can damage your cruciate ligament or meniscus. After such an injury we use [sports physiotherapy](/behandelingen/sportfysiotherapie) to work towards a safe return to your sport."
+      },
+      {
+        "title": "Osteoarthritis",
+        "text": "With osteoarthritis the cartilage in the knee becomes thinner. Your knee gets stiffer and can hurt when walking and climbing stairs. Targeted exercise helps many people stay active."
+      },
+      {
+        "title": "After knee surgery",
+        "text": "After a knee replacement, meniscus or ACL surgery we follow the hospital's protocol during [rehabilitation after surgery](/behandelingen/post-op-revalidatie). Also read our blog post on [physiotherapy after a knee replacement](/blog/fysiotherapie-knieprothese-enschede) (in Dutch)."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your Knee in Enschede",
+    "text": "Is your knee bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

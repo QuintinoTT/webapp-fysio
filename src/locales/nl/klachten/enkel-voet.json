@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Enkel- en voetklachten in Enschede | Performance Fysio Twente",
+    "description": "Een verzwikte enkel, hielpijn of klachten aan je achillespees? Fysiotherapie in Enschede. Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Enkel- en voetklachten",
+    "description": "Een verzwikte of instabiele enkel, pijn onder je hiel of klachten aan je achillespees bij lopen en sporten."
+  },
+  "image": {
+    "alt": "Fysiotherapeut onderzoekt de enkel van een patiënt in Enschede"
+  },
+  "hero": {
+    "title": "Enkel- en voetklachten in Enschede",
+    "subtitle": "Fysiotherapie bij enkelblessures, hielpijn en peesklachten"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij enkel- en voetklachten in Enschede",
+    "paragraphs": [
+      "Een stoeprand missen, verkeerd landen bij een sprong of na een wandeling pijn onder je hiel: je enkels en voeten vangen bij elke stap je gewicht op. Klachten daar merk je dus bij bijna alles wat je doet.",
+      "Bij Performance Fysiotherapie Twente in Enschede onderzoeken we je enkel en voet, je balans en hoe je loopt en landt. Daarna bouwen we de belasting op richting wat je weer wilt kunnen, van wandelen tot sporten.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je enkel- en voetklachten?",
+    "text": "Enkel- en voetklachten ontstaan plotseling door een verzwikking of geleidelijk door overbelasting.",
+    "items": [
+      "Pijn en zwelling na het verzwikken van je enkel",
+      "Het gevoel dat je enkel snel omslaat of onstabiel is",
+      "Pijn onder je hiel bij de eerste stappen in de ochtend",
+      "Pijn of stijfheid in je achillespees, vooral bij opstarten",
+      "Pijn in je voet na lang staan, lopen of hardlopen",
+      "Minder vertrouwen bij lopen op oneffen ondergrond"
+    ],
+    "note": "Hoeveel pijn je hebt, zegt niet altijd iets over de oorzaak. Daarom beginnen we met een gesprek en lichamelijk onderzoek."
+  },
+  "causes": {
+    "title": "Hoe ontstaan enkel- en voetklachten?",
+    "text": "De meeste enkel- en voetklachten komen door een verzwikking of door meer belasting dan je voet gewend is.",
+    "items": [
+      {
+        "title": "Enkelverstuiking",
+        "text": "Bij een verzwikking rekken of scheuren de banden aan de buitenkant van je enkel. Met oefeningen voor kracht en balans verklein je de kans dat je enkel opnieuw omslaat. Lees meer in onze blog over [fysiotherapie na een enkeltrauma](/blog/fysiotherapie-enkeltrauma-enschede)."
+      },
+      {
+        "title": "Hielspoor",
+        "text": "Bij hielspoor is de peesplaat onder je voet overbelast. Je voelt pijn onder je hiel, vooral bij de eerste stappen. Bij aanhoudende klachten kan [shockwave therapie](/behandelingen/shockwave-therapie) een aanvulling zijn op de oefeningen."
+      },
+      {
+        "title": "Achillespeesklachten",
+        "text": "Ineens meer hardlopen of springen kan je achillespees overbelasten. De pees voelt stijf en pijnlijk, vooral bij het opstarten. We bouwen de belasting op met krachtoefeningen voor je kuit."
+      },
+      {
+        "title": "Instabiele enkel",
+        "text": "Na een of meer verzwikkingen kan je enkel onstabiel blijven aanvoelen. We trainen balans, kracht en sprongen, en bij sport kan [medical taping](/behandelingen/medical-taping) tijdelijk extra steun geven."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je enkel of voet in Enschede",
+    "text": "Heb je last van je enkel of voet? Neem contact op met Performance Fysiotherapie Twente aan de Rigtersbleek-Aalten 35 in Enschede. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}
