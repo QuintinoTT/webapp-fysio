@@ -6,7 +6,7 @@ import wijken from '@/data/wijken.json'
 const { t } = useI18n()
 
 const { street, postalCode, city } = site.address
-const mapSrc = `https://maps.google.com/maps?q=${encodeURIComponent(`${site.name}, ${street}, ${postalCode} ${city}`)}&z=15&output=embed`
+const mapSrc = site.mapEmbed || `https://maps.google.com/maps?q=${encodeURIComponent(`${site.name}, ${street}, ${postalCode} ${city}`)}&z=15&output=embed`
 const mapLoaded = ref(false)
 </script>
 
