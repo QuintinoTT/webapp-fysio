@@ -23,8 +23,8 @@ export default defineComponent({
   <behandelingen></behandelingen>
   <Info></Info>
   <Zorgverzekeraars></Zorgverzekeraars>
-  <div style="width: 100%; height: 10px; background-color: var(--main);"></div>
   <Bereikbaarheid></Bereikbaarheid>
+  <div style="width: 100%; height: 10px; background-color: var(--main);"></div>
   <FAQ></FAQ>
   </div>
 </template>

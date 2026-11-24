@@ -17,7 +17,8 @@
     }
   },
   "netwerken": {
-    "title": "Networks"
+    "title": "Networks",
+    "more": "Overview"
   },
   "openingstijden": {
     "title": "opening hours",
