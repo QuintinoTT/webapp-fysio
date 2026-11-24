@@ -31,6 +31,9 @@ const pages = useRouter().options.routes.filter((route) => route.meta?.footer)
               {{ netwerk.name }}
             </a>
           </div>
+          <RouterLink class="footer-link" :to="{ name: 'netwerken' }">
+            {{ t('common.netwerken.more') }} &rarr;
+          </RouterLink>
         </div>
 
         <div class="col-lg-3">
