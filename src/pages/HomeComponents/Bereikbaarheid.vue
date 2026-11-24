@@ -11,12 +11,12 @@ const mapLoaded = ref(false)
 </script>
 
 <template>
-  <section id="bereikbaarheid" class="py-5 my-4">
+  <section id="bereikbaarheid" class="bereikbaarheid-section">
     <div class="container">
       <div class="row mb-4">
         <div class="col-lg-8">
           <h2 class="section-title">{{ t('home.bereikbaarheid.title') }}</h2>
-          <p class="fs-5 mb-0">{{ t('home.bereikbaarheid.text') }}</p>
+          <p class="fs-5 mb-0 section-text">{{ t('home.bereikbaarheid.text') }}</p>
         </div>
       </div>
 
@@ -58,11 +58,23 @@ const mapLoaded = ref(false)
 </template>
 
 <style scoped>
+.bereikbaarheid-section {
+  background-color: var(--brand-dark);
+  color: white;
+  padding: 5rem 0;
+}
+.bereikbaarheid-section h2,
+.bereikbaarheid-section h3 {
+  color: white;
+}
+.section-text {
+  color: #cbd5e1;
+}
 .area-card {
   padding: 1.5rem;
-  border: 1px solid #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.15);
   border-top: 3px solid var(--main);
-  background: white;
+  background: rgba(255, 255, 255, 0.04);
 }
 .area-title {
   font-size: 1.2rem;
@@ -73,9 +85,9 @@ const mapLoaded = ref(false)
 .map-frame {
   height: 100%;
   min-height: 320px;
-  border: 1px solid #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.15);
   border-top: 3px solid var(--main);
-  background: #faf9f7;
+  background: rgba(255, 255, 255, 0.04);
 }
 .map-frame iframe {
   display: block;
@@ -101,10 +113,10 @@ const mapLoaded = ref(false)
 }
 .map-note {
   font-size: 0.85rem;
-  color: #64748b;
+  color: #94a3b8;
 }
 .area-card li {
   padding: 0.2rem 0;
-  color: #475569;
+  color: #cbd5e1;
 }
 </style>
