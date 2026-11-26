@@ -7,25 +7,27 @@ const { t } = useI18n()
 
 const details = ref(false)
 const analytics = ref(false)
+const marketing = ref(false)
 const media = ref(false)
 
 watch(() => consent.open, (open) => {
   if (!open) return
   analytics.value = consent.analytics
+  marketing.value = consent.marketing
   media.value = consent.media
   details.value = consent.decided
 })
 
 function acceptAll() {
-  saveConsent({ analytics: true, media: true })
+  saveConsent({ analytics: true, marketing: true, media: true })
 }
 
 function rejectAll() {
-  saveConsent({ analytics: false, media: false })
+  saveConsent({ analytics: false, marketing: false, media: false })
 }
 
 function saveChoice() {
-  saveConsent({ analytics: analytics.value, media: media.value })
+  saveConsent({ analytics: analytics.value, marketing: marketing.value, media: media.value })
 }
 </script>
 
@@ -50,6 +52,13 @@ function saveChoice() {
         <span>
           <strong>{{ t('common.cookies.analytics.title') }}</strong>
           <small>{{ t('common.cookies.analytics.text') }}</small>
+        </span>
+      </label>
+      <label class="cookie-option">
+        <input v-model="marketing" type="checkbox" />
+        <span>
+          <strong>{{ t('common.cookies.marketing.title') }}</strong>
+          <small>{{ t('common.cookies.marketing.text') }}</small>
         </span>
       </label>
       <label class="cookie-option">

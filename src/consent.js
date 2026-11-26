@@ -2,12 +2,13 @@ import { reactive } from 'vue'
 import site from '@/data/site.json'
 
 const KEY = 'consent'
-const VERSION = 1
+const VERSION = 2
 
 export const consent = reactive({
   decided: false,
   open: false,
   analytics: false,
+  marketing: false,
   media: false
 })
 
@@ -21,9 +22,12 @@ function applyConsent() {
   if (typeof window === 'undefined') return
   window.dataLayer = window.dataLayer || []
   gtag('consent', 'update', {
-    analytics_storage: consent.analytics ? 'granted' : 'denied'
+    analytics_storage: consent.analytics ? 'granted' : 'denied',
+    ad_storage: consent.marketing ? 'granted' : 'denied',
+    ad_user_data: consent.marketing ? 'granted' : 'denied',
+    ad_personalization: consent.marketing ? 'granted' : 'denied'
   })
-  if (consent.analytics && !gtmLoaded && site.gtmId) {
+  if ((consent.analytics || consent.marketing) && !gtmLoaded && site.gtmId) {
     gtmLoaded = true
     window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' })
     const script = document.createElement('script')
@@ -45,6 +49,7 @@ export function initConsent() {
     const saved = JSON.parse(localStorage.getItem(KEY))
     if (saved?.v === VERSION) {
       consent.analytics = !!saved.analytics
+      consent.marketing = !!saved.marketing
       consent.media = !!saved.media
       consent.decided = true
     }
@@ -53,15 +58,17 @@ export function initConsent() {
   applyConsent()
 }
 
-export function saveConsent({ analytics, media }) {
+export function saveConsent({ analytics, marketing, media }) {
+  const revoked = (consent.analytics && !analytics) || (consent.marketing && !marketing)
   consent.analytics = analytics
+  consent.marketing = marketing
   consent.media = media
   consent.decided = true
   consent.open = false
   try {
-    localStorage.setItem(KEY, JSON.stringify({ v: VERSION, analytics, media, date: new Date().toISOString() }))
+    localStorage.setItem(KEY, JSON.stringify({ v: VERSION, analytics, marketing, media, date: new Date().toISOString() }))
   } catch {}
-  if (!analytics && gtmLoaded) {
+  if (revoked && gtmLoaded) {
     window.location.reload()
     return
   }

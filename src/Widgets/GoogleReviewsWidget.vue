@@ -57,7 +57,7 @@ async function loadReviews() {
 }
 
 function allowMedia() {
-  saveConsent({ analytics: consent.analytics, media: true })
+  saveConsent({ analytics: consent.analytics, marketing: consent.marketing, media: true })
 }
 
 onBeforeUnmount(() => {

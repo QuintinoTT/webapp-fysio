@@ -71,7 +71,7 @@
   },
   "cookies": {
     "title": "Cookies on this website",
-    "text": "We use essential storage to make the website work. With your consent we also use Google Tag Manager for statistics and load external media (Google Maps and Google reviews via Trustindex). These services may set cookies. You can change your choice at any time via 'Cookie settings' at the bottom of the page.",
+    "text": "We use essential storage to make the website work. With your consent we also use cookies for statistics and advertising (Google Tag Manager, Google Analytics and Google Ads) and load external media (Google Maps and Google reviews via Trustindex). You can change your choice at any time via 'Cookie settings' at the bottom of the page.",
     "privacy": "Read our privacy statement.",
     "acceptAll": "Accept all",
     "reject": "Essential only",
@@ -91,6 +91,10 @@
       "text": "Google Maps map and Google reviews (Trustindex). These services receive your IP address."
     },
     "mediaBlocked": "To show the reviews we load content from Trustindex. This requires your consent for external media.",
-    "mediaAllow": "Allow external media"
+    "mediaAllow": "Allow external media",
+    "marketing": {
+      "title": "Marketing",
+      "text": "Google Ads: measuring which ads lead to an appointment and showing relevant ads on other websites."
+    }
   }
 }

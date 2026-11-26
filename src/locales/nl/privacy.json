@@ -47,6 +47,11 @@
         "basis": "Gerechtvaardigd belang of toestemming"
       },
       {
+        "title": "Advertenties",
+        "description": "Met jouw toestemming meten wij via Google Ads welke advertenties tot een bezoek of contactaanvraag leiden, en kunnen wij je advertenties van onze praktijk tonen op andere websites.",
+        "basis": "Toestemming"
+      },
+      {
         "title": "Wettelijke verplichtingen",
         "description": "In sommige gevallen zijn wij wettelijk verplicht bepaalde gegevens te bewaren of te verstrekken.",
         "basis": "Wettelijke verplichting"
@@ -55,21 +60,21 @@
   },
   "automated": {
     "title": "Geautomatiseerde besluitvorming",
-    "text": "PerformanceFysioTwente neemt geen besluiten op basis van geautomatiseerde verwerkingen die gevolgen kunnen hebben voor personen. Er worden geen profielen opgesteld en er worden geen geautomatiseerde beslissingen genomen zonder menselijke tussenkomst."
+    "text": "PerformanceFysioTwente neemt geen besluiten op basis van geautomatiseerde verwerkingen die gevolgen kunnen hebben voor personen. Als je toestemming geeft voor marketingcookies, kan Google op basis van jouw websitebezoek bepalen welke advertenties je ziet. Wij stellen zelf geen profielen op."
   },
   "retention": {
     "title": "Bewaartermijnen",
     "intro": "Wij bewaren persoonsgegevens niet langer dan noodzakelijk is voor de doeleinden waarvoor deze zijn verzameld:",
     "items": [
       "Contactaanvragen: maximaal 2 jaar na afhandeling",
-      "Website-analyses: maximaal 26 maanden",
+      "Statistiek- en advertentiecookies: maximaal 13 maanden; website-analyses: maximaal 26 maanden",
       "Administratieve gegevens: conform wettelijke bewaartermijnen",
       "Medische dossiers: conform de wettelijke bewaartermijn binnen de gezondheidszorg"
     ]
   },
   "thirdParties": {
     "title": "Delen met derden",
-    "text": "Wij verkopen jouw persoonsgegevens nooit aan derden. Wij delen persoonsgegevens uitsluitend wanneer dit noodzakelijk is voor onze dienstverlening of wanneer wij daartoe wettelijk verplicht zijn. Denk hierbij aan hosting- en websiteleveranciers, e-mailproviders, analyse- en statistiekdiensten en softwareleveranciers voor planning of communicatie. Op onze website tonen wij de gemiddelde Google-beoordeling en het aantal Google-reviews van onze praktijk. Die twee getallen haalt onze server zelf op bij Google; jouw browser maakt daarvoor geen verbinding met Google en er worden geen gegevens van jou aan Google doorgegeven. Berichten die je via het contactformulier verstuurt, worden via de dienst EmailJS naar ons doorgestuurd."
+    "text": "Wij verkopen jouw persoonsgegevens nooit aan derden. Wij delen persoonsgegevens uitsluitend wanneer dit noodzakelijk is voor onze dienstverlening, wanneer je daarvoor toestemming hebt gegeven of wanneer wij daartoe wettelijk verplicht zijn. Denk hierbij aan hosting- en websiteleveranciers, e-mailproviders, analyse- en advertentiediensten en softwareleveranciers voor planning of communicatie. Berichten die je via het contactformulier verstuurt, worden via de dienst EmailJS naar ons doorgestuurd. Google en Trustindex kunnen gegevens verwerken buiten de Europese Economische Ruimte; zij doen dat op basis van het EU-VS Data Privacy Framework of standaardcontractbepalingen. Wij sturen nooit de inhoud van het contactformulier of medische gegevens naar Google."
   },
   "cameras": {
     "title": "Cameratoezicht",
@@ -77,7 +82,14 @@
   },
   "cookies": {
     "title": "Cookies",
-    "text": "Onze website maakt gebruik van cookies om de website goed te laten functioneren, voorkeuren te onthouden en inzicht te krijgen in het gebruik van de website. Analytische cookies worden gebruikt om inzicht te krijgen in het gebruik van onze website, waarbij IP-adressen zo veel mogelijk worden geanonimiseerd."
+    "text": "Onze website gebruikt cookies en vergelijkbare technieken. Noodzakelijke opslag gebruiken wij altijd; voor alle andere cookies vragen wij eerst jouw toestemming via de cookiemelding.",
+    "items": [
+      "Noodzakelijk (altijd aan): onthoudt jouw taalkeuze en jouw cookiekeuze, lokaal in je browser.",
+      "Statistieken (met toestemming): Google Tag Manager en Google Analytics laten ons zien hoe de website wordt gebruikt.",
+      "Marketing (met toestemming): Google Ads meet welke advertenties tot een bezoek of contactaanvraag leiden en kan je advertenties van onze praktijk tonen op andere websites.",
+      "Externe media (met toestemming): de Google Maps-kaart op de homepage en de Google reviews via Trustindex. Deze diensten ontvangen jouw IP-adres en kunnen cookies plaatsen."
+    ],
+    "change": "Je kunt jouw toestemming op elk moment wijzigen of intrekken."
   },
   "rights": {
     "title": "Jouw rechten",
