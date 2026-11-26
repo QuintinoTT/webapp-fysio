@@ -1,5 +1,6 @@
 <script setup>
-import { nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
+import { nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { consent, saveConsent } from '@/consent.js'
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
@@ -22,8 +23,11 @@ function loadScript(src, target) {
   target?.appendChild(script)
 }
 
+let pillLoaded = false
+
 function loadPill() {
-  if (!pill.value) return
+  if (!pill.value || !consent.media || pillLoaded) return
+  pillLoaded = true
   observer = new MutationObserver(() => {
     if (!pill.value?.querySelector('.ti-widget')) return
     live.value = true
@@ -39,16 +43,30 @@ onMounted(() => {
   else setTimeout(loadPill, 1500)
 })
 
+watch(() => consent.media, async (allowed) => {
+  if (!allowed) return
+  loadPill()
+  if (dialog.value?.open) await loadReviews()
+})
+
+async function loadReviews() {
+  if (loaded || !consent.media) return
+  loaded = true
+  await nextTick()
+  loadScript(TRUSTINDEX_SRC, slot.value)
+}
+
+function allowMedia() {
+  saveConsent({ analytics: consent.analytics, marketing: consent.marketing, media: true })
+}
+
 onBeforeUnmount(() => {
   observer?.disconnect()
 })
 
 async function open() {
   dialog.value?.showModal()
-  if (loaded) return
-  loaded = true
-  await nextTick()
-  loadScript(TRUSTINDEX_SRC, slot.value)
+  await loadReviews()
 }
 
 function close() {
@@ -82,7 +100,11 @@ function onBackdrop(event) {
       <button type="button" class="reviews-dialog-close" :aria-label="t('common.reviews.close')" @click="close">
         <i class="bi bi-x-lg" aria-hidden="true"></i>
       </button>
-      <div ref="slot" class="reviews-dialog-content"></div>
+      <div v-if="!consent.media" class="reviews-consent">
+        <p>{{ t('common.cookies.mediaBlocked') }}</p>
+        <button type="button" class="btn btn-brand" @click="allowMedia">{{ t('common.cookies.mediaAllow') }}</button>
+      </div>
+      <div v-show="consent.media" ref="slot" class="reviews-dialog-content"></div>
     </div>
   </dialog>
 </template>
@@ -168,6 +190,11 @@ function onBackdrop(event) {
 
 .reviews-dialog-content {
   min-height: 200px;
+}
+
+.reviews-consent {
+  text-align: center;
+  padding: 1rem;
 }
 
 .reviews-dialog-close {

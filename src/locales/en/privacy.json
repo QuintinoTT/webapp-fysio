@@ -47,6 +47,11 @@
         "basis": "Legitimate interest or consent"
       },
       {
+        "title": "Advertising",
+        "description": "With your consent we use Google Ads to measure which ads lead to a visit or contact request, and we may show you ads for our practice on other websites.",
+        "basis": "Consent"
+      },
+      {
         "title": "Legal Obligations",
         "description": "In certain cases, we are legally required to retain or disclose specific information.",
         "basis": "Legal obligation"
@@ -55,21 +60,21 @@
   },
   "automated": {
     "title": "Automated Decision-Making",
-    "text": "PerformanceFysioTwente does not make decisions based on automated processing that could have consequences for individuals. No profiles are created, and no automated decisions are made without human intervention."
+    "text": "PerformanceFysioTwente does not make decisions based on automated processing that could affect individuals. If you consent to marketing cookies, Google may use your visit to decide which ads you see. We do not create profiles ourselves."
   },
   "retention": {
     "title": "Data Retention Periods",
     "intro": "We do not retain personal data for longer than necessary for the purposes for which it was collected:",
     "items": [
       "Contact inquiries: up to 2 years after resolution",
-      "Website analytics: up to 26 months",
+      "Statistics and advertising cookies: up to 13 months; website analytics: up to 26 months",
       "Administrative records: in accordance with statutory retention periods",
       "Medical records: in accordance with the statutory retention period applicable to healthcare"
     ]
   },
   "thirdParties": {
     "title": "Sharing Data with Third Parties",
-    "text": "We never sell your personal data to third parties. We only share personal data when necessary to provide our services or when legally required to do so. This may include hosting and website providers, email providers, analytics and statistics services, and software providers for scheduling or communication. Our website shows the average Google rating and the number of Google reviews of our practice. Our server fetches these two numbers from Google itself; your browser does not connect to Google for this and none of your data is passed on to Google. Messages you send through the contact form are forwarded to us via the EmailJS service."
+    "text": "We never sell your personal data to third parties. We only share personal data when necessary to provide our services, when you have given consent, or when legally required to do so. This may include hosting and website providers, email providers, analytics and advertising services, and software providers for scheduling or communication. Messages you send through the contact form are forwarded to us via the EmailJS service. Google and Trustindex may process data outside the European Economic Area; they do so under the EU-US Data Privacy Framework or standard contractual clauses. We never send the contents of the contact form or medical information to Google."
   },
   "cameras": {
     "title": "Video Surveillance",
@@ -77,7 +82,14 @@
   },
   "cookies": {
     "title": "Cookies",
-    "text": "Our website uses cookies to ensure the website functions properly, remember preferences, and gain insights into website usage. Analytical cookies are used to understand how our website is used, with IP addresses anonymized as much as possible."
+    "text": "Our website uses cookies and similar technologies. We always use essential storage; for all other cookies we first ask for your consent through the cookie notice.",
+    "items": [
+      "Essential (always on): remembers your language and your cookie choice, locally in your browser.",
+      "Statistics (with consent): Google Tag Manager and Google Analytics show us how the website is used.",
+      "Marketing (with consent): Google Ads measures which ads lead to a visit or contact request and may show you ads for our practice on other websites.",
+      "External media (with consent): the Google Maps map on the home page and the Google reviews via Trustindex. These services receive your IP address and may set cookies."
+    ],
+    "change": "You can change or withdraw your consent at any time."
   },
   "rights": {
     "title": "Your Rights",

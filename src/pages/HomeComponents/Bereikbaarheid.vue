@@ -1,5 +1,6 @@
 <script setup>
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
+import { consent } from '@/consent.js'
 import { useI18n } from 'vue-i18n'
 import site from '@/data/site.json'
 import wijken from '@/data/wijken.json'
@@ -7,7 +8,8 @@ const { t } = useI18n()
 
 const { street, postalCode, city } = site.address
 const mapSrc = site.mapEmbed || `https://maps.google.com/maps?q=${encodeURIComponent(`${site.name}, ${street}, ${postalCode} ${city}`)}&z=15&output=embed`
-const mapLoaded = ref(false)
+const mapClicked = ref(false)
+const mapLoaded = computed(() => consent.media || mapClicked.value)
 </script>
 
 <template>
@@ -45,7 +47,7 @@ const mapLoaded = ref(false)
             ></iframe>
             <div v-else class="map-placeholder">
               <i class="bi bi-map" aria-hidden="true"></i>
-              <button type="button" class="btn btn-brand" @click="mapLoaded = true">
+              <button type="button" class="btn btn-brand" @click="mapClicked = true">
                 {{ t('home.bereikbaarheid.map.load') }}
               </button>
               <p class="map-note mb-0">{{ t('home.bereikbaarheid.map.note') }}</p>

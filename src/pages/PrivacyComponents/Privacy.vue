@@ -1,6 +1,7 @@
 <script setup>
 import { useI18n } from "vue-i18n";
 import site from '@/data/site.json'
+import { openConsent } from '@/consent.js'
 
 const { t, tm } = useI18n();
 </script>
@@ -92,6 +93,13 @@ const { t, tm } = useI18n();
     <div class="pf-section">
       <h2>{{ t("privacy.cookies.title") }}</h2>
       <p>{{ t("privacy.cookies.text") }}</p>
+      <ul>
+        <li v-for="item in tm('privacy.cookies.items')" :key="item">{{ item }}</li>
+      </ul>
+      <p>
+        {{ t("privacy.cookies.change") }}
+        <button type="button" class="btn btn-brand mt-2 d-block" @click="openConsent">{{ t("common.cookies.footerLink") }}</button>
+      </p>
     </div>
 
     <div class="pf-section">
