@@ -68,5 +68,29 @@
     "home": "Back to homepage",
     "contact": "Book an appointment",
     "treatments": "Our treatments"
+  },
+  "cookies": {
+    "title": "Cookies on this website",
+    "text": "We use essential storage to make the website work. With your consent we also use Google Tag Manager for statistics and load external media (Google Maps and Google reviews via Trustindex). These services may set cookies. You can change your choice at any time via 'Cookie settings' at the bottom of the page.",
+    "privacy": "Read our privacy statement.",
+    "acceptAll": "Accept all",
+    "reject": "Essential only",
+    "settings": "Settings",
+    "save": "Save choice",
+    "footerLink": "Cookie settings",
+    "necessary": {
+      "title": "Essential",
+      "text": "Remembers your language and your cookie choice. Always on."
+    },
+    "analytics": {
+      "title": "Statistics",
+      "text": "Google Tag Manager and Google Analytics: anonymous insight into how the website is used."
+    },
+    "media": {
+      "title": "External media",
+      "text": "Google Maps map and Google reviews (Trustindex). These services receive your IP address."
+    },
+    "mediaBlocked": "To show the reviews we load content from Trustindex. This requires your consent for external media.",
+    "mediaAllow": "Allow external media"
   }
 }

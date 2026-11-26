@@ -68,5 +68,29 @@
     "home": "Naar de homepage",
     "contact": "Maak een afspraak",
     "treatments": "Onze behandelingen"
+  },
+  "cookies": {
+    "title": "Cookies op deze website",
+    "text": "Wij gebruiken noodzakelijke opslag om de website te laten werken. Met uw toestemming gebruiken we ook Google Tag Manager voor statistieken en laden we externe media (Google Maps en Google reviews via Trustindex). Die diensten kunnen cookies plaatsen. U kunt uw keuze altijd wijzigen via 'Cookie-instellingen' onderaan de pagina.",
+    "privacy": "Lees onze privacyverklaring.",
+    "acceptAll": "Alles accepteren",
+    "reject": "Alleen noodzakelijk",
+    "settings": "Instellingen",
+    "save": "Keuze opslaan",
+    "footerLink": "Cookie-instellingen",
+    "necessary": {
+      "title": "Noodzakelijk",
+      "text": "Onthoudt uw taal en uw cookiekeuze. Altijd aan."
+    },
+    "analytics": {
+      "title": "Statistieken",
+      "text": "Google Tag Manager en Google Analytics: anoniem inzicht in hoe de website wordt gebruikt."
+    },
+    "media": {
+      "title": "Externe media",
+      "text": "Google Maps-kaart en Google reviews (Trustindex). Deze diensten ontvangen uw IP-adres."
+    },
+    "mediaBlocked": "Om de reviews te tonen laden we inhoud van Trustindex. Daarvoor is uw toestemming voor externe media nodig.",
+    "mediaAllow": "Externe media toestaan"
   }
 }

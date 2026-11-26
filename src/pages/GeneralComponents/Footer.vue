@@ -2,6 +2,7 @@
 import { useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import site from '@/data/site.json'
+import { openConsent } from '@/consent.js'
 
 const { t } = useI18n()
 
@@ -82,6 +83,9 @@ const pages = useRouter().options.routes.filter((route) => route.meta?.footer)
           <RouterLink :to="{ name: 'privacy' }">
             {{ t('privacy.meta.nav') }}
           </RouterLink>
+          <button type="button" class="footer-cookie-link" @click="openConsent">
+            {{ t('common.cookies.footerLink') }}
+          </button>
         </div>
       </div>
     </div>
@@ -89,6 +93,16 @@ const pages = useRouter().options.routes.filter((route) => route.meta?.footer)
 </template>
 
 <style scoped>
+.footer-cookie-link {
+  margin-left: 1rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
 footer {
   background-color: #020617;
   color: #94a3b8;
