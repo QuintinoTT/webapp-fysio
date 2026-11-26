@@ -104,7 +104,7 @@ function onBackdrop(event) {
         <p>{{ t('common.cookies.mediaBlocked') }}</p>
         <button type="button" class="btn btn-brand" @click="allowMedia">{{ t('common.cookies.mediaAllow') }}</button>
       </div>
-      <div ref="slot" class="reviews-dialog-content"></div>
+      <div v-show="consent.media" ref="slot" class="reviews-dialog-content"></div>
     </div>
   </dialog>
 </template>
