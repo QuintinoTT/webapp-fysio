@@ -8,7 +8,8 @@ import { useI18n } from "vue-i18n";
 
 export default defineComponent({
   components: {
-    FloatingDock, Footer, NavBar },
+    FloatingDock, Footer, NavBar
+  },
   setup() {
     useRouteSeo()
     const { locale } = useI18n()
