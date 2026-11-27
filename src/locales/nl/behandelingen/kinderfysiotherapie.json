@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "Fysiotherapie voor kinderen in Enschede | Performance Fysio Twente",
+    "description": "Fysiotherapie voor kinderen en jongeren in Enschede: hulp bij sportblessures, groeiklachten en pijn aan rug, nek of gewrichten. Vergoed uit de basisverzekering."
+  },
+  "card": {
+    "title": "Kinder Fysiotherapie",
+    "description": "Fysiotherapie voor kinderen en jongeren met sportblessures, groeiklachten of pijn aan rug, nek of gewrichten, zodat ze weer zonder klachten kunnen bewegen en sporten."
+  },
+  "image": {
+    "alt": "Fysiotherapeut doet een oefening met een kind in de praktijk in Enschede"
+  },
+  "hero": {
+    "title": "Fysiotherapie voor kinderen in Enschede",
+    "subtitle": "Zodat je kind weer zonder klachten kan spelen, sporten en bewegen"
+  },
+  "intro": {
+    "title": "Wat is fysiotherapie voor kinderen in Enschede?",
+    "paragraphs": [
+      "Heeft je kind pijn in de knie na het voetballen, last van de hiel na de gymles, of klaagt je tiener over rug- of nekpijn? Bij Performance Fysiotherapie Twente in Enschede begeleiden we kinderen en jongeren met klachten aan spieren en gewrichten, zodat ze weer zonder pijn kunnen spelen, sporten en bewegen.",
+      "Een kind is geen kleine volwassene. Botten, pezen en spieren zijn nog in de groei, en tijdens een groeispurt verandert de belastbaarheid van het lichaam snel. Daarom kijken we niet alleen naar de pijnlijke plek, maar ook naar de groeifase, de hoeveelheid sport en de rest van de week.",
+      "Tijdens de intake bespreken we samen met je kind wat het graag weer wil kunnen, zoals meedoen met de training, de gymles of buiten spelen. Ouders zijn bij de behandeling welkom, en bij jonge kinderen is dat ook de bedoeling."
+    ]
+  },
+  "indications": {
+    "title": "Waarbij kun je terecht?",
+    "items": [
+      "Sportblessures, zoals een verzwikte enkel of een knieblessure",
+      "Groeiklachten aan de knie, zoals Osgood-Schlatter",
+      "Hielpijn bij sportende kinderen, zoals de ziekte van Sever",
+      "Rug- en nekklachten, bijvoorbeeld door veel zitten of schermgebruik",
+      "Overbelasting door veel trainen, zoals bij turnen, voetbal of dansen",
+      "Hypermobiele of instabiele gewrichten",
+      "Herstel na een botbreuk of operatie",
+      "Hoofdpijn die samenhangt met nek- of houdingsklachten"
+    ]
+  },
+  "approach": {
+    "text": "In onze praktijk aan de Rigtersbleek-Aalten in Enschede maken we de behandeling passend bij de leeftijd van je kind. We werken vooral met oefeningen die uitdagen en leuk zijn om te doen, en houden de oefeningen voor thuis kort en overzichtelijk. Samen met jou en je kind maken we afspraken over sport en belasting, zodat het herstel ook buiten de praktijk doorgaat. Waar nodig stemmen we af met de huisarts, de trainer of de gymdocent. Kinderen tot 18 jaar krijgen een aantal behandelingen per jaar vergoed uit de basisverzekering, zonder eigen risico; meer daarover lees je op de pagina [vergoedingen](/vergoedingen)."
+  },
+  "cta": {
+    "title": "Fysiotherapie voor je kind in Enschede",
+    "text": "Woon je in Enschede of elders in Twente en heeft je kind last van een blessure of pijn bij het bewegen? Neem contact op met Performance Fysiotherapie Twente in Enschede, aan de Rigtersbleek-Aalten 35. Tijdens de intake bespreken we samen met je kind de klachten en de doelen.",
+    "button": "Maak een afspraak"
+  },
+  "sections": [
+    {
+      "title": "Klachten bij kinderen die veel voorkomen",
+      "paragraphs": [
+        "De klachten van kinderen en jongeren hebben vaak te maken met groei, sport of een combinatie van beide. Hieronder lees je waar we het vaakst mee te maken hebben."
+      ],
+      "subsections": [
+        {
+          "title": "Groeiklachten aan knie en hiel",
+          "paragraphs": [
+            "Tijdens een groeispurt groeien de botten sneller dan de spieren en pezen meegroeien. Waar een pees aan het bot vastzit, kan dan bij veel springen en rennen pijn ontstaan, zoals onder de knieschijf bij Osgood-Schlatter of aan de achterkant van de hiel bij de ziekte van Sever.",
+            "Stoppen met sporten is meestal niet nodig. We zoeken samen naar een hoeveelheid sport die het lichaam aankan, en bouwen met gerichte oefeningen de kracht op, zodat je kind kan blijven meedoen."
+          ]
+        },
+        {
+          "title": "Sportblessures bij kinderen",
+          "paragraphs": [
+            "Steeds meer kinderen sporten meerdere keren per week, soms bij meer dan één club. Daardoor zien we vaker blessures door overbelasting. Net als bij [sport fysiotherapie](/behandelingen/sportfysiotherapie) bouwen we de belasting stap voor stap op, maar dan afgestemd op de leeftijd en groeifase van je kind."
+          ]
+        },
+        {
+          "title": "Rug- en nekklachten bij jongeren",
+          "paragraphs": [
+            "Lang stilzitten op school, huiswerk maken en veel tijd achter een scherm kunnen bijdragen aan rug- en nekklachten bij tieners. We kijken naar houding en beweging gedurende de dag en geven oefeningen en tips die passen bij het dagelijks leven van je kind."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Wanneer verwijzen we door?",
+      "paragraphs": [
+        "Bij Performance Fysiotherapie Twente richten we ons op klachten aan spieren en gewrichten. Maak je je zorgen over de motorische ontwikkeling van je baby of jonge kind, bijvoorbeeld omdat het laat gaat kruipen of lopen of vaak valt? Dan is een geregistreerd kinderfysiotherapeut de juiste plek. We denken graag met je mee en verwijzen je door wanneer dat beter past."
+      ]
+    },
+    {
+      "title": "Ervaring met jonge sporters",
+      "paragraphs": [
+        "[Wouter Smoors](/overmij) heeft jarenlang op hoog niveau geturnd bij Borne '28 en begon daar, zoals de meeste turners, al op jonge leeftijd. Hij weet uit eigen ervaring hoeveel jonge sporters trainen en hoe groot de impact van een blessure kan zijn. Die ervaring neemt hij mee in de begeleiding van kinderen en jongeren."
+      ]
+    }
+  ]
+}
