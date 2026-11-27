@@ -25,16 +25,14 @@ const pages = useRouter().options.routes.filter((route) => route.meta?.footer)
           <RouterLink class="footer-link" :to="{ name: 'netwerken' }">
             {{ t('common.netwerken.more') }}
           </RouterLink>
-          <div v-for="netwerk in site.networks" :key="netwerk.url">
-            <a
-                class="footer-link"
-                :href="netwerk.url"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-              {{ netwerk.name }}
-            </a>
-          </div>
+          <RouterLink
+              v-for="netwerk in site.networks"
+              :key="netwerk.id"
+              class="footer-link"
+              :to="{ name: 'netwerken', hash: `#${netwerk.id}` }"
+          >
+            {{ netwerk.name }}
+          </RouterLink>
         </div>
 
         <div class="col-lg-3">

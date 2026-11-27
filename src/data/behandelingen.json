@@ -24,6 +24,10 @@
     "icon": "bi-lungs"
   },
   {
+    "slug": "kinderfysiotherapie",
+    "icon": "bi-balloon"
+  },
+  {
     "slug": "post-op-revalidatie",
     "icon": "bi-heart-pulse"
   },
