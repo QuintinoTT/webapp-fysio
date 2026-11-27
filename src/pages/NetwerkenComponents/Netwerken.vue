@@ -30,7 +30,7 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
     </div>
   </section>
 
-  <section v-for="(network, i) in site.networks" :key="network.id" class="pb-5">
+  <section v-for="(network, i) in site.networks" :key="network.id" :id="network.id" class="pb-5">
     <div class="container">
       <div class="row align-items-center gy-4 gx-lg-5">
         <div class="col-lg-5" :class="{ 'order-lg-2': i % 2 }">
