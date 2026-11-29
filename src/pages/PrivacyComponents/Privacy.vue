@@ -8,12 +8,14 @@ const { t, tm } = useI18n();
 <template>
   <div class="pf-wrap">
     <h1 class="heading-caps">{{ t("privacy.title") }}</h1>
+    <p class="pf-updated">{{ t("privacy.updated") }}</p>
     <div class="pf-hero-bar"></div>
 
     <div class="pf-intro">
       <p>{{ t("privacy.intro.p1") }}</p>
+      <p>{{ t("privacy.intro.p2") }}</p>
       <p style="margin-bottom:0;">
-        {{ t("privacy.intro.p2") }}
+        {{ t("privacy.intro.controller", { name: site.name, kvk: site.kvk }) }}
       </p>
     </div>
 
@@ -119,13 +121,14 @@ const { t, tm } = useI18n();
 
       <div class="pf-contact-block">
         <p>
-          <strong>PerformanceFysioTwente</strong>
+          <strong>{{ site.name }}</strong>
         </p>
         <hr/>
         <p>
           {{ site.address.street }}<br>
           {{ site.address.postalCode }} {{ site.address.city }}<br>
-          {{ site.email }}
+          {{ site.email }}<br>
+          {{ t("privacy.contact.kvk", { kvk: site.kvk }) }}
         </p>
       </div>
     </div>
@@ -150,6 +153,12 @@ const { t, tm } = useI18n();
   letter-spacing: 0.04em;
   margin: 0 0 0.25rem;
   color: var(--brand-dark);
+}
+
+.pf-wrap .pf-updated {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0 0 0.75rem;
 }
 
 .pf-hero-bar {

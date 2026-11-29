@@ -5,9 +5,11 @@
     "nav": "Privacy Policy"
   },
   "title": "Privacy Policy",
+  "updated": "Last updated: 29 November 2026",
   "intro": {
     "p1": "At PerformanceFysioTwente, we place great importance on protecting your personal data. This privacy policy explains what personal data we collect, why we process it, and how we protect your information.",
-    "p2": "We process personal data exclusively in accordance with the General Data Protection Regulation (GDPR) and other applicable laws and regulations."
+    "p2": "We process personal data exclusively in accordance with the General Data Protection Regulation (GDPR) and other applicable laws and regulations.",
+    "controller": "The controller responsible for processing your personal data is {name}, registered with the Netherlands Chamber of Commerce (KvK) under number {kvk}. Our contact details are at the bottom of this page."
   },
   "personalData": {
     "title": "Personal Data We Process",
@@ -26,7 +28,7 @@
   },
   "sensitiveData": {
     "title": "Special Categories of Personal Data and/or Sensitive Information",
-    "text": "We do not actively request medical information or other special categories of personal data through our website. If you voluntarily provide medical information through a contact form that is relevant to your request for assistance, we will process this information solely to respond to your inquiry or prepare for a potential treatment. We do not process personal data of individuals under the age of 16 without the consent of a parent or legal guardian."
+    "text": "We do not actively request medical information or other special categories of personal data through our website. If you voluntarily provide medical information through a contact form that is relevant to your request for assistance, we will process this information solely to respond to your inquiry or prepare for a potential treatment. If the request concerns a child under the age of 16, we ask a parent or legal guardian to contact us and, where needed, to give consent."
   },
   "processing": {
     "title": "Purpose and Legal Basis for Processing",
@@ -74,7 +76,7 @@
   },
   "thirdParties": {
     "title": "Sharing Data with Third Parties",
-    "text": "We never sell your personal data to third parties. We only share personal data when necessary to provide our services, when you have given consent, or when legally required to do so. This may include hosting and website providers, email providers, analytics and advertising services, and software providers for scheduling or communication. Messages you send through the contact form are forwarded to us via the EmailJS service. Google and Trustindex may process data outside the European Economic Area; they do so under the EU-US Data Privacy Framework or standard contractual clauses. We never send the contents of the contact form or medical information to Google."
+    "text": "We never sell your personal data to third parties. We only share personal data when necessary to provide our services, when you have given consent, or when legally required to do so. This may include hosting and website providers, email providers, analytics and advertising services, and software providers for scheduling or communication. The website is hosted by Cloudflare, which processes your IP address to deliver and secure the website. Messages you send through the contact form are forwarded to us via the EmailJS service. Cloudflare, Google and Trustindex may process data outside the European Economic Area; they do so under the EU-US Data Privacy Framework or standard contractual clauses. We never send the contents of the contact form or medical information to Google."
   },
   "cameras": {
     "title": "Video Surveillance",
@@ -93,7 +95,7 @@
   },
   "rights": {
     "title": "Your Rights",
-    "text": "You have the right to access, correct, and delete your personal data, object to its processing, withdraw your consent, or request data portability. Please contact us to exercise these rights."
+    "text": "You have the right to access, correct, and delete your personal data, object to its processing, withdraw your consent, or request data portability. Please contact us to exercise these rights. We respond to your request within one month. If you are not satisfied with how we handle your personal data, you can file a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens, autoriteitpersoonsgegevens.nl)."
   },
   "security": {
     "title": "Security",
@@ -101,6 +103,7 @@
   },
   "contact": {
     "title": "Contact",
-    "intro": "If you have any questions about this privacy policy, please contact us:"
+    "intro": "If you have any questions about this privacy policy, please contact us:",
+    "kvk": "Chamber of Commerce (KvK) number: {kvk}"
   }
 }

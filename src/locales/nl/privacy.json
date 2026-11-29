@@ -5,9 +5,11 @@
     "nav": "Privacybeleid"
   },
   "title": "Privacy­verklaring",
+  "updated": "Laatst bijgewerkt: 29 november 2026",
   "intro": {
     "p1": "Bij PerformanceFysioTwente hechten wij veel waarde aan de bescherming van jouw persoonsgegevens. In deze privacyverklaring leggen wij uit welke persoonsgegevens wij verzamelen, waarom wij deze verwerken en hoe wij jouw gegevens beschermen.",
-    "p2": "Wij verwerken persoonsgegevens uitsluitend in overeenstemming met de Algemene Verordening Gegevensbescherming (AVG) en andere toepasselijke wet- en regelgeving."
+    "p2": "Wij verwerken persoonsgegevens uitsluitend in overeenstemming met de Algemene Verordening Gegevensbescherming (AVG) en andere toepasselijke wet- en regelgeving.",
+    "controller": "Verantwoordelijk voor de verwerking van jouw persoonsgegevens is {name}, ingeschreven bij de Kamer van Koophandel onder nummer {kvk}. De contactgegevens vind je onderaan deze pagina."
   },
   "personalData": {
     "title": "Persoonsgegevens die wij verwerken",
@@ -26,7 +28,7 @@
   },
   "sensitiveData": {
     "title": "Bijzondere en/of gevoelige persoonsgegevens",
-    "text": "Via de website vragen wij niet actief om medische gegevens of andere bijzondere persoonsgegevens. Wanneer je via een contactformulier vrijwillig medische informatie verstrekt die relevant is voor jouw hulpvraag, verwerken wij deze gegevens uitsluitend voor het beantwoorden van jouw aanvraag of het voorbereiden van een eventuele behandeling. Wij verwerken geen persoonsgegevens van personen jonger dan 16 jaar zonder toestemming van een ouder of wettelijke vertegenwoordiger."
+    "text": "Via de website vragen wij niet actief om medische gegevens of andere bijzondere persoonsgegevens. Wanneer je via een contactformulier vrijwillig medische informatie verstrekt die relevant is voor jouw hulpvraag, verwerken wij deze gegevens uitsluitend voor het beantwoorden van jouw aanvraag of het voorbereiden van een eventuele behandeling. Gaat het om een kind jonger dan 16 jaar, dan vragen wij een ouder of wettelijke vertegenwoordiger om contact met ons op te nemen en, waar nodig, toestemming te geven."
   },
   "processing": {
     "title": "Doel en grondslag van verwerking",
@@ -74,7 +76,7 @@
   },
   "thirdParties": {
     "title": "Delen met derden",
-    "text": "Wij verkopen jouw persoonsgegevens nooit aan derden. Wij delen persoonsgegevens uitsluitend wanneer dit noodzakelijk is voor onze dienstverlening, wanneer je daarvoor toestemming hebt gegeven of wanneer wij daartoe wettelijk verplicht zijn. Denk hierbij aan hosting- en websiteleveranciers, e-mailproviders, analyse- en advertentiediensten en softwareleveranciers voor planning of communicatie. Berichten die je via het contactformulier verstuurt, worden via de dienst EmailJS naar ons doorgestuurd. Google en Trustindex kunnen gegevens verwerken buiten de Europese Economische Ruimte; zij doen dat op basis van het EU-VS Data Privacy Framework of standaardcontractbepalingen. Wij sturen nooit de inhoud van het contactformulier of medische gegevens naar Google."
+    "text": "Wij verkopen jouw persoonsgegevens nooit aan derden. Wij delen persoonsgegevens uitsluitend wanneer dit noodzakelijk is voor onze dienstverlening, wanneer je daarvoor toestemming hebt gegeven of wanneer wij daartoe wettelijk verplicht zijn. Denk hierbij aan hosting- en websiteleveranciers, e-mailproviders, analyse- en advertentiediensten en softwareleveranciers voor planning of communicatie. De website wordt gehost door Cloudflare, dat daarvoor jouw IP-adres verwerkt om de website te tonen en te beveiligen. Berichten die je via het contactformulier verstuurt, worden via de dienst EmailJS naar ons doorgestuurd. Cloudflare, Google en Trustindex kunnen gegevens verwerken buiten de Europese Economische Ruimte; zij doen dat op basis van het EU-VS Data Privacy Framework of standaardcontractbepalingen. Wij sturen nooit de inhoud van het contactformulier of medische gegevens naar Google."
   },
   "cameras": {
     "title": "Cameratoezicht",
@@ -93,7 +95,7 @@
   },
   "rights": {
     "title": "Jouw rechten",
-    "text": "Je hebt het recht om jouw persoonsgegevens in te zien, te corrigeren, te verwijderen, bezwaar te maken tegen verwerking, toestemming in te trekken of gegevensoverdraagbaarheid aan te vragen. Neem hiervoor contact met ons op."
+    "text": "Je hebt het recht om jouw persoonsgegevens in te zien, te corrigeren, te verwijderen, bezwaar te maken tegen verwerking, toestemming in te trekken of gegevensoverdraagbaarheid aan te vragen. Neem hiervoor contact met ons op. Wij reageren binnen een maand op je verzoek. Ben je niet tevreden over hoe wij met jouw persoonsgegevens omgaan, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens (autoriteitpersoonsgegevens.nl)."
   },
   "security": {
     "title": "Beveiliging",
@@ -101,6 +103,7 @@
   },
   "contact": {
     "title": "Contact",
-    "intro": "Heb je vragen over deze privacyverklaring? Neem dan contact met ons op:"
+    "intro": "Heb je vragen over deze privacyverklaring? Neem dan contact met ons op:",
+    "kvk": "KvK-nummer: {kvk}"
   }
 }
