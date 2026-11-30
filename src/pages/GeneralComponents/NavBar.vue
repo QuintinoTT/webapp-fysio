@@ -108,7 +108,7 @@ onBeforeUnmount(() => {
         <img src="../../assets/img/logo_vector.svg" width="240" height="72" alt="Logo Performance Fysio Twente">
       </RouterLink>
       <div class="d-none d-lg-flex gap-4">
-        <a :href="site.maps" class="topbar-link" target="_blank"><i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ site.address.street }}, {{ site.address.postalCode }} {{ site.address.city }}</a>
+        <a :href="site.maps" class="topbar-link" target="_blank" rel="noopener noreferrer"><i class="bi bi-geo-alt-fill me-2 text-main"></i> {{ site.address.street }}, {{ site.address.postalCode }} {{ site.address.city }}</a>
         <a :href="`tel:${site.phoneIntl}`" class="topbar-link"><i class="bi bi-telephone-fill me-2 text-main"></i>{{ site.phone }}</a>
         <a :href="`mailto:${site.email}`" class="topbar-link"><i class="bi bi-envelope-fill me-2 text-main"></i>{{ site.email }}</a>
       </div>
