@@ -9,7 +9,7 @@ import GoogleReviewsWidget from '@/Widgets/GoogleReviewsWidget.vue'
     <SocialsWidget />
   </div>
   <div class="floating-dock floating-dock--center">
-<!--    <GoogleReviewsWidget />-->
+    <GoogleReviewsWidget />
   </div>
   <div class="floating-dock floating-dock--right">
     <LanguageSwitcher />

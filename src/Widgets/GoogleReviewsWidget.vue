@@ -5,8 +5,8 @@ import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
 
-const TRUSTINDEX_SRC = 'https://cdn.trustindex.io/loader.js?4fa2002851c076542066e551a23'
-const TRUSTINDEX_PILL_SRC = 'https://cdn.trustindex.io/loader.js?dfcd1738526480043416615addd'
+const TRUSTINDEX_SRC = 'https://cdn.trustindex.io/loader.js?3c9dfec86645929b9756bf02ba7'
+const TRUSTINDEX_PILL_SRC = 'https://cdn.trustindex.io/loader.js?5f66e5b86c77929f043639d0343'
 
 const dialog = ref(null)
 const slot = ref(null)
