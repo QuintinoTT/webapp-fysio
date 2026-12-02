@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Nekklachten in Enschede",
-    "description": "Een stijve of pijnlijke nek, of hoofdpijn vanuit je nek? Fysiotherapie en manuele therapie in Enschede. Meestal binnen 48 uur terecht."
+    "title": "Nekklachten",
+    "description": "Een stijve of pijnlijke nek, of hoofdpijn vanuit je nek? Fysiotherapie en manuele therapie. Meestal binnen 48 uur terecht."
   },
   "card": {
     "title": "Nekklachten",
     "description": "Een stijve nek, pijn bij omkijken of hoofdpijn die vanuit je nek komt, bijvoorbeeld na lang beeldschermwerk of een whiplash."
   },
   "image": {
-    "alt": "Fysiotherapeut onderzoekt de nek van een patiënt in Enschede"
+    "alt": "Fysiotherapeut onderzoekt de nek van een patiënt"
   },
   "hero": {
-    "title": "Nekklachten in Enschede",
+    "title": "Nekklachten",
     "subtitle": "Fysiotherapie bij pijn en stijfheid in je nek"
   },
   "intro": {
-    "title": "Fysiotherapie bij nekklachten in Enschede",
+    "title": "Fysiotherapie bij nekklachten",
     "paragraphs": [
       "Achteruit kijken bij het inparkeren, een dag achter je laptop of slapen in een vreemde houding: met een stijve nek merk je hoe vaak je je hoofd draait. Nekklachten gaan soms samen met hoofdpijn, pijn tussen de schouderbladen of uitstraling naar je arm.",
-      "Bij Performance Fysiotherapie Twente in Enschede onderzoeken we hoe je nek, bovenrug en schouders bewegen en welke houdingen of activiteiten de pijn uitlokken. Wouter is [manueel therapeut](/behandelingen/manuele-therapie), gespecialiseerd in klachten van de wervelkolom.",
+      "Bij Performance Fysiotherapie Twente onderzoeken we hoe je nek, bovenrug en schouders bewegen en welke houdingen of activiteiten de pijn uitlokken. Wouter is [manueel therapeut](/behandelingen/manuele-therapie), gespecialiseerd in klachten van de wervelkolom.",
       "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
     ]
   },
@@ -58,8 +58,8 @@
     ]
   },
   "cta": {
-    "title": "Een afspraak voor je nek in Enschede",
-    "text": "Heb je last van je nek? Neem contact op met Performance Fysiotherapie Twente aan de Rigtersbleek-Aalten 35 in Enschede. Meestal kun je binnen 48 uur terecht.",
+    "title": "Een afspraak voor je nek",
+    "text": "Heb je last van je nek? Neem contact op met Performance Fysiotherapie Twente. Meestal kun je binnen 48 uur terecht.",
     "button": "Maak een afspraak"
   }
 }

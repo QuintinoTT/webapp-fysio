@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Elbow, Wrist and Hand Complaints in Enschede",
-    "description": "Pain in your elbow, wrist or hand, such as tennis elbow or RSI? Physiotherapy in Enschede. Usually seen within 48 hours."
+    "title": "Elbow, Wrist and Hand Complaints",
+    "description": "Pain in your elbow, wrist or hand, such as tennis elbow or RSI? Usually seen within 48 hours."
   },
   "card": {
     "title": "Elbow, Wrist and Hand Complaints",
     "description": "Pain when gripping, lifting or typing, for example from tennis elbow, golfer's elbow, RSI or after a fall on your hand."
   },
   "image": {
-    "alt": "Physiotherapist examining a patient's wrist and elbow in Enschede"
+    "alt": "Physiotherapist examining a patient's wrist and elbow"
   },
   "hero": {
-    "title": "Elbow, Wrist and Hand Complaints in Enschede",
+    "title": "Elbow, Wrist and Hand Complaints",
     "subtitle": "Physiotherapy for pain in your elbow, wrist or hand"
   },
   "intro": {
-    "title": "Physiotherapy for elbow, wrist and hand complaints in Enschede",
+    "title": "Physiotherapy for elbow, wrist and hand complaints",
     "paragraphs": [
       "Opening a jar, lifting a bag or a day of typing: you use your arms and hands for almost everything. Pain in your elbow, wrist or hand quickly makes ordinary tasks difficult.",
-      "At Performance Fysiotherapie Twente in Enschede we examine which movements hurt and how you use your arm at work, at home and in sport. We also look at your neck and shoulder, because complaints from there can travel into your arm.",
+      "At Performance Fysiotherapie Twente we examine which movements hurt and how you use your arm at work, at home and in sport. We also look at your neck and shoulder, because complaints from there can travel into your arm.",
       "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
     ]
   },
@@ -58,8 +58,8 @@
     ]
   },
   "cta": {
-    "title": "An Appointment for Your Arm or Hand in Enschede",
-    "text": "Is your elbow, wrist or hand bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "title": "An Appointment for Your Arm or Hand",
+    "text": "Is your elbow, wrist or hand bothering you? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
     "button": "Book an Appointment"
   }
 }

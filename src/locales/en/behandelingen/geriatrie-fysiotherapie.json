@@ -1,23 +1,23 @@
 {
   "meta": {
-    "title": "Physio for Older Adults in Enschede",
-    "description": "Physiotherapy for older adults in Enschede: work on balance, strength and mobility so you can keep moving independently and with confidence."
+    "title": "Physio for Older Adults",
+    "description": "Physiotherapy for older adults: work on balance, strength and mobility so you can keep moving independently and with confidence."
   },
   "card": {
     "title": "Physiotherapy for Older Adults",
     "description": "Physiotherapy for older adults, focused on balance, strength and mobility, so you can keep moving independently and confidently for as long as possible."
   },
   "image": {
-    "alt": "Physiotherapist practising balance with an older patient in Enschede"
+    "alt": "Physiotherapist practising balance with an older patient"
   },
   "hero": {
-    "title": "Physiotherapy for Older Adults in Enschede",
+    "title": "Physiotherapy for Older Adults",
     "subtitle": "Working on balance, strength and independence"
   },
   "intro": {
-    "title": "What Is Physiotherapy for Older Adults in Enschede?",
+    "title": "What Is Physiotherapy for Older Adults?",
     "paragraphs": [
-      "Are you finding it harder to climb stairs, get up from a chair or go for a walk? Or do you feel less steady on your feet? At Performance Fysiotherapie Twente in Enschede, we guide older adults who want to work on their balance, strength and mobility, so they can keep moving independently for as long as possible.",
+      "Are you finding it harder to climb stairs, get up from a chair or go for a walk? Or do you feel less steady on your feet? At Performance Fysiotherapie Twente, we guide older adults who want to work on their balance, strength and mobility, so they can keep moving independently for as long as possible.",
       "Getting older often comes with changes in your body, such as less muscle strength, stiffer joints or poorer balance. An illness or a hospital stay can also make moving temporarily more difficult. With targeted exercises and guidance, you can often do something about this yourself.",
       "During the intake, we discuss what matters to you in daily life, such as doing the shopping, cycling, gardening or going out with your grandchildren. Those goals form the starting point of the treatment."
     ]
@@ -36,11 +36,11 @@
     ]
   },
   "approach": {
-    "text": "At our practice at Rigtersbleek-Aalten in Enschede, we work at a calm pace and tailor the exercises to your health and capacity. Treatment may include balance and strength exercises, walking practice and practising daily tasks such as getting up and climbing stairs. You will receive exercises you can safely do at home. We regularly evaluate your progress and adjust the programme when needed. Where necessary, we coordinate with your GP or other healthcare providers involved."
+    "text": "At our practice we work at a calm pace and tailor the exercises to your health and capacity. Treatment may include balance and strength exercises, walking practice and practising daily tasks such as getting up and climbing stairs. You will receive exercises you can safely do at home. We regularly evaluate your progress and adjust the programme when needed. Where necessary, we coordinate with your GP or other healthcare providers involved."
   },
   "cta": {
-    "title": "Working on Your Independence in Enschede",
-    "text": "Do you live in Enschede or elsewhere in Twente and want to work on your balance, strength or mobility? Contact Performance Fysiotherapie Twente in Enschede, at Rigtersbleek-Aalten 35. You are also welcome to come together with your partner or a family member.",
+    "title": "Working on Your Independence",
+    "text": "Do you live in Enschede or elsewhere in Twente and want to work on your balance, strength or mobility? Contact Performance Fysiotherapie Twente. You are also welcome to come together with your partner or a family member.",
     "button": "Book an Appointment"
   },
   "sections": [

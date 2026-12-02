@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Back Complaints in Enschede",
-    "description": "Low back pain, lumbago or a stiff back? Physiotherapy and manual therapy in Enschede, focused on moving again. Usually seen within 48 hours."
+    "title": "Back Complaints",
+    "description": "Low back pain, lumbago or a stiff back? Physiotherapy and manual therapy, focused on moving again. Usually seen within 48 hours."
   },
   "card": {
     "title": "Back Complaints",
     "description": "Pain in your lower back when bending, lifting or sitting for a long time, lumbago or pain that travels to your buttock or leg."
   },
   "image": {
-    "alt": "Physiotherapist examining a patient's back in Enschede"
+    "alt": "Physiotherapist examining a patient's back"
   },
   "hero": {
-    "title": "Back Complaints in Enschede",
+    "title": "Back Complaints",
     "subtitle": "Physiotherapy for low back pain, lumbago and a stiff back"
   },
   "intro": {
-    "title": "Physiotherapy for back complaints in Enschede",
+    "title": "Physiotherapy for back complaints",
     "paragraphs": [
       "Putting on your socks, emptying the dishwasher or an hour in the car: with back pain ordinary things suddenly become hard. Low back pain is common and for most people it settles within a few weeks. If the pain lasts longer or keeps coming back, guidance helps you move with confidence again.",
-      "At Performance Fysiotherapie Twente in Enschede we discuss how the pain started, what makes it better or worse and what you want to be able to do again. Then we examine how you move and choose the approach together.",
+      "At Performance Fysiotherapie Twente we discuss how the pain started, what makes it better or worse and what you want to be able to do again. Then we examine how you move and choose the approach together.",
       "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
     ]
   },
@@ -58,8 +58,8 @@
     ]
   },
   "cta": {
-    "title": "An Appointment for Your Back in Enschede",
-    "text": "Is your back bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "title": "An Appointment for Your Back",
+    "text": "Is your back bothering you? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
     "button": "Book an Appointment"
   }
 }

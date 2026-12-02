@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Knieklachten in Enschede",
-    "description": "Pijn in je knie bij traplopen, sporten of na een blessure of operatie? Fysiotherapie in Enschede. Meestal binnen 48 uur terecht."
+    "title": "Knieklachten",
+    "description": "Pijn in je knie bij traplopen, sporten of na een blessure of operatie? Meestal binnen 48 uur terecht."
   },
   "card": {
     "title": "Knieklachten",
     "description": "Pijn bij traplopen, hurken of sporten, een instabiele knie of herstel na een knieblessure of operatie."
   },
   "image": {
-    "alt": "Fysiotherapeut onderzoekt de knie van een patiënt in Enschede"
+    "alt": "Fysiotherapeut onderzoekt de knie van een patiënt"
   },
   "hero": {
-    "title": "Knieklachten in Enschede",
+    "title": "Knieklachten",
     "subtitle": "Fysiotherapie bij pijn en blessures aan je knie"
   },
   "intro": {
-    "title": "Fysiotherapie bij knieklachten in Enschede",
+    "title": "Fysiotherapie bij knieklachten",
     "paragraphs": [
       "Traplopen, hurken in de tuin of een rondje hardlopen: je knie draagt bij bijna elke stap je lichaamsgewicht. Knieklachten kunnen geleidelijk ontstaan door overbelasting of plotseling door een blessure bij sport.",
-      "Bij Performance Fysiotherapie Twente in Enschede onderzoeken we je knie, maar ook hoe je heup en enkel bewegen en hoe je loopt, springt en landt. Daarna stellen we samen een plan op dat past bij je dagelijks leven of je sport.",
+      "Bij Performance Fysiotherapie Twente onderzoeken we je knie, maar ook hoe je heup en enkel bewegen en hoe je loopt, springt en landt. Daarna stellen we samen een plan op dat past bij je dagelijks leven of je sport.",
       "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
     ]
   },
@@ -58,8 +58,8 @@
     ]
   },
   "cta": {
-    "title": "Een afspraak voor je knie in Enschede",
-    "text": "Heb je last van je knie? Neem contact op met Performance Fysiotherapie Twente aan de Rigtersbleek-Aalten 35 in Enschede. Meestal kun je binnen 48 uur terecht.",
+    "title": "Een afspraak voor je knie",
+    "text": "Heb je last van je knie? Neem contact op met Performance Fysiotherapie Twente. Meestal kun je binnen 48 uur terecht.",
     "button": "Maak een afspraak"
   }
 }

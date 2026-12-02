@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Medical taping in Enschede",
-    "description": "Medical taping in Enschede: tijdelijke ondersteuning van spieren en gewrichten met elastische tape, als aanvulling op je behandeling. Plan een intake."
+    "title": "Medical taping",
+    "description": "Medical taping: tijdelijke ondersteuning van spieren en gewrichten met elastische tape, als aanvulling op je behandeling. Plan een intake."
   },
   "card": {
     "title": "Medical Taping",
     "description": "Tijdelijke ondersteuning van spieren en gewrichten zonder je bewegingsvrijheid te beperken, bijvoorbeeld tijdens het sporten."
   },
   "image": {
-    "alt": "Fysiotherapeut brengt elastische medical tape aan bij een patiënt in Enschede"
+    "alt": "Fysiotherapeut brengt elastische medical tape aan bij een patiënt"
   },
   "hero": {
-    "title": "Medical taping in Enschede",
+    "title": "Medical taping",
     "subtitle": "Tijdelijke ondersteuning van spieren en gewrichten met elastische tape"
   },
   "intro": {
-    "title": "Wat is medical taping in Enschede?",
+    "title": "Wat is medical taping?",
     "paragraphs": [
-      "Medical taping in Enschede is een mogelijke aanvulling op fysiotherapie waarbij elastische tape op de huid wordt aangebracht. Deze methode staat ook bekend als kinesiotaping. De tape beweegt mee met het lichaam en kan een tijdelijk gevoel van ondersteuning geven, zonder de beweging volledig te beperken.",
-      "Bij Performance Fysiotherapie Twente in Enschede bekijken we eerst je klachten, hoe je beweegt en welke activiteiten problemen geven. Onze fysiotherapeut in Enschede bespreekt daarna met je of elastische tape een zinvolle aanvulling kan zijn op je behandeling.",
+      "Medical taping is een mogelijke aanvulling op fysiotherapie waarbij elastische tape op de huid wordt aangebracht. Deze methode staat ook bekend als kinesiotaping. De tape beweegt mee met het lichaam en kan een tijdelijk gevoel van ondersteuning geven, zonder de beweging volledig te beperken.",
+      "Bij Performance Fysiotherapie Twente bekijken we eerst je klachten, hoe je beweegt en welke activiteiten problemen geven. Onze fysiotherapeut bespreekt daarna met je of elastische tape een zinvolle aanvulling kan zijn op je behandeling.",
       "De tape geeft prikkels aan de huid. Sommige mensen ervaren hierdoor tijdelijk minder pijn, meer bewegingscontrole of een groter gevoel van ondersteuning tijdens dagelijkse activiteiten of sport. Het effect verschilt per persoon en per klacht."
     ]
   },
@@ -33,11 +33,11 @@
     ]
   },
   "approach": {
-    "text": "Tijdens je afspraak aan de Rigtersbleek-Aalten in Enschede brengen we de elastische tape aan op het te behandelen gebied. Medical taping wordt binnen onze praktijk doorgaans gecombineerd met oefeningen, advies en het opbouwen van belastbaarheid. Taping neemt de oorzaak van klachten niet automatisch weg. Je krijgt uitleg over het dragen en verwijderen van de tape. Ontstaan jeuk, huidirritatie of andere klachten, verwijder de tape dan en overleg met je fysiotherapeut."
+    "text": "Tijdens je afspraak brengen we de elastische tape aan op het te behandelen gebied. Medical taping wordt binnen onze praktijk doorgaans gecombineerd met oefeningen, advies en het opbouwen van belastbaarheid. Taping neemt de oorzaak van klachten niet automatisch weg. Je krijgt uitleg over het dragen en verwijderen van de tape. Ontstaan jeuk, huidirritatie of andere klachten, verwijder de tape dan en overleg met je fysiotherapeut."
   },
   "cta": {
-    "title": "Medical taping bij jouw fysiotherapeut in Enschede",
-    "text": "Zoek je in Twente een fysiotherapeut die medical taping aanbiedt? Neem contact op met Performance Fysiotherapie Twente in Enschede. In onze praktijk aan de Rigtersbleek-Aalten 35 bekijken we welke behandeling past bij jouw klachten en bewegingsdoelen.",
+    "title": "Medical taping bij jouw fysiotherapeut",
+    "text": "Zoek je in Twente een fysiotherapeut die medical taping aanbiedt? Neem contact op met Performance Fysiotherapie Twente. In onze praktijk bekijken we welke behandeling past bij jouw klachten en bewegingsdoelen.",
     "button": "Maak een afspraak"
   }
 }
