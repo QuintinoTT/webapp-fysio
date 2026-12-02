@@ -96,5 +96,13 @@
       "title": "Marketing",
       "text": "Google Ads: measuring which ads lead to an appointment and showing relevant ads on other websites."
     }
+  },
+  "author": {
+    "writtenBy": "Written by",
+    "by": "By",
+    "role": "Physiotherapist and manual therapist",
+    "big": "BIG number {big}",
+    "more": "More about Wouter",
+    "imageAlt": "Portrait of Wouter Smoors"
   }
 }

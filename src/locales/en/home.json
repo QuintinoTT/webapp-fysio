@@ -83,13 +83,18 @@
     ]
   },
   "bereikbaarheid": {
-    "title": "Easy to Reach From All of Enschede",
-    "text": "You will find the practice at Rigtersbleek-Aalten 35. From every part of Enschede you can get here easily by bike, car or public transport.",
-    "areas": {
-      "centrum": "City centre",
-      "noord": "North",
-      "zuid": "South",
-      "west": "West"
+    "title": "Getting Here",
+    "text": "The practice is at Rigtersbleek-Aalten in Enschede and is easy to reach by bike, car and bus.",
+    "address": {
+      "title": "Address"
+    },
+    "parking": {
+      "title": "Free parking",
+      "text": "You can park for free close to the practice."
+    },
+    "transport": {
+      "title": "By bus",
+      "text": "The bus stop is right across the street."
     },
     "route": "Plan your route",
     "map": {

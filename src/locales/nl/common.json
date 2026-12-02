@@ -96,5 +96,13 @@
       "title": "Marketing",
       "text": "Google Ads: meten welke advertenties tot een afspraak leiden en relevante advertenties tonen op andere websites."
     }
+  },
+  "author": {
+    "writtenBy": "Geschreven door",
+    "by": "Door",
+    "role": "Fysiotherapeut en manueel therapeut",
+    "big": "BIG-nummer {big}",
+    "more": "Meer over Wouter",
+    "imageAlt": "Portret van Wouter Smoors"
   }
 }
