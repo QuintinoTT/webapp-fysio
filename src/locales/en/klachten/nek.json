@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Neck Complaints in Enschede",
-    "description": "A stiff or painful neck, or headaches from your neck? Physiotherapy and manual therapy in Enschede. Usually seen within 48 hours."
+    "title": "Neck Complaints",
+    "description": "A stiff or painful neck, or headaches from your neck? Physiotherapy and manual therapy. Usually seen within 48 hours."
   },
   "card": {
     "title": "Neck Complaints",
     "description": "A stiff neck, pain when looking over your shoulder or headaches coming from your neck, for example after long screen work or whiplash."
   },
   "image": {
-    "alt": "Physiotherapist examining a patient's neck in Enschede"
+    "alt": "Physiotherapist examining a patient's neck"
   },
   "hero": {
-    "title": "Neck Complaints in Enschede",
+    "title": "Neck Complaints",
     "subtitle": "Physiotherapy for pain and stiffness in your neck"
   },
   "intro": {
-    "title": "Physiotherapy for neck complaints in Enschede",
+    "title": "Physiotherapy for neck complaints",
     "paragraphs": [
       "Looking back when parking, a day behind your laptop or sleeping in an awkward position: with a stiff neck you notice how often you turn your head. Neck complaints sometimes come with headaches, pain between the shoulder blades or pain radiating into your arm.",
-      "At Performance Fysiotherapie Twente in Enschede we examine how your neck, upper back and shoulders move and which positions or activities trigger the pain. Wouter is a [manual therapist](/behandelingen/manuele-therapie), specialised in problems of the spine.",
+      "At Performance Fysiotherapie Twente we examine how your neck, upper back and shoulders move and which positions or activities trigger the pain. Wouter is a [manual therapist](/behandelingen/manuele-therapie), specialised in problems of the spine.",
       "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
     ]
   },
@@ -58,8 +58,8 @@
     ]
   },
   "cta": {
-    "title": "An Appointment for Your Neck in Enschede",
-    "text": "Is your neck bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "title": "An Appointment for Your Neck",
+    "text": "Is your neck bothering you? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
     "button": "Book an Appointment"
   }
 }

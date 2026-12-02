@@ -3,6 +3,7 @@ import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import NotFound from '@/pages/GeneralComponents/NotFound.vue'
+import AuthorCard from '@/pages/GeneralComponents/AuthorCard.vue'
 import RichText from '@/pages/BlogComponents/RichText.vue'
 import site from '@/data/site.json'
 import { getKlacht, getTreatment, posts } from '@/content.js'
@@ -122,6 +123,12 @@ watch(() => route.params.slug, () => { imageError.value = false })
             </RouterLink>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="pb-5">
+      <div class="container">
+        <AuthorCard class="related-posts mx-auto" />
       </div>
     </section>
 

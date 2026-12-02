@@ -61,7 +61,7 @@
   "notFound": {
     "meta": {
       "title": "Page Not Found",
-      "description": "This page does not exist (anymore). View our treatments or contact Performance Fysiotherapie Twente in Enschede."
+      "description": "This page does not exist (anymore). View our treatments or contact Performance Fysiotherapie Twente."
     },
     "title": "Page not found",
     "text": "This page no longer exists or the address is not quite right. Head back to the homepage or take a look at one of our treatments.",
@@ -96,5 +96,13 @@
       "title": "Marketing",
       "text": "Google Ads: measuring which ads lead to an appointment and showing relevant ads on other websites."
     }
+  },
+  "author": {
+    "writtenBy": "Written by",
+    "by": "By",
+    "role": "Physiotherapist and manual therapist",
+    "big": "BIG number {big}",
+    "more": "More about Wouter",
+    "imageAlt": "Portrait of Wouter Smoors"
   }
 }

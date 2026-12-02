@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Shoulder Complaints in Enschede",
-    "description": "Shoulder pain or stiffness? Physiotherapy in Enschede for calcific tendinitis, frozen shoulder and other shoulder problems. Usually seen within 48 hours."
+    "title": "Shoulder Complaints",
+    "description": "Shoulder pain or stiffness? Physiotherapy for calcific tendinitis, frozen shoulder and other shoulder problems. Usually seen within 48 hours."
   },
   "card": {
     "title": "Shoulder Complaints",
     "description": "Pain when lifting your arm, a stiff shoulder or pain that wakes you at night, for example from calcific tendinitis or a frozen shoulder."
   },
   "image": {
-    "alt": "Physiotherapist examining a patient's shoulder in Enschede"
+    "alt": "Physiotherapist examining a patient's shoulder"
   },
   "hero": {
-    "title": "Shoulder Complaints in Enschede",
+    "title": "Shoulder Complaints",
     "subtitle": "Physiotherapy for pain and stiffness in your shoulder"
   },
   "intro": {
-    "title": "Physiotherapy for Shoulder Complaints in Enschede",
+    "title": "Physiotherapy for Shoulder Complaints",
     "paragraphs": [
       "Putting on your coat, reaching into a high cupboard or sleeping on your side suddenly becomes difficult when your shoulder hurts. The shoulder is the most mobile joint in your body, so complaints can have many causes, from an overloaded tendon to a stiff joint capsule.",
-      "At Performance Fysiotherapie Twente in Enschede we start with an assessment. We ask when the pain occurs, test how far and how strongly you can move your arm, and also look at your neck and upper back, because they can cause pain in the shoulder. Then we choose the treatment together.",
+      "At Performance Fysiotherapie Twente we start with an assessment. We ask when the pain occurs, test how far and how strongly you can move your arm, and also look at your neck and upper back, because they can cause pain in the shoulder. Then we choose the treatment together.",
       "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
     ]
   },
@@ -58,8 +58,8 @@
     ]
   },
   "cta": {
-    "title": "An Appointment for Your Shoulder in Enschede",
-    "text": "Is your shoulder bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "title": "An Appointment for Your Shoulder",
+    "text": "Is your shoulder bothering you? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
     "button": "Book an Appointment"
   }
 }

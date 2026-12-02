@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Schouderklachten in Enschede",
-    "description": "Pijn of stijfheid in je schouder? Fysiotherapie in Enschede bij een kalkschouder, frozen shoulder en andere schouderklachten. Meestal binnen 48 uur terecht."
+    "title": "Schouderklachten",
+    "description": "Pijn of stijfheid in je schouder? Fysiotherapie bij een kalkschouder, frozen shoulder en andere schouderklachten. Meestal binnen 48 uur terecht."
   },
   "card": {
     "title": "Schouderklachten",
     "description": "Pijn bij het optillen van je arm, een stijve schouder of 's nachts wakker van de pijn, bijvoorbeeld door een kalkschouder of frozen shoulder."
   },
   "image": {
-    "alt": "Fysiotherapeut onderzoekt de schouder van een patiënt in Enschede"
+    "alt": "Fysiotherapeut onderzoekt de schouder van een patiënt"
   },
   "hero": {
-    "title": "Schouderklachten in Enschede",
+    "title": "Schouderklachten",
     "subtitle": "Fysiotherapie bij pijn en stijfheid in je schouder"
   },
   "intro": {
-    "title": "Fysiotherapie bij schouderklachten in Enschede",
+    "title": "Fysiotherapie bij schouderklachten",
     "paragraphs": [
       "Je jas aantrekken, iets uit een hoge kast pakken of op je zij slapen gaat ineens moeilijk als je schouder pijn doet. De schouder is het beweeglijkste gewricht van je lichaam. Klachten kunnen daardoor veel oorzaken hebben, van een overbelaste pees tot een stijf gewrichtskapsel.",
-      "Bij Performance Fysiotherapie Twente in Enschede beginnen we met een onderzoek. We vragen wanneer de pijn optreedt, testen hoe ver en met hoeveel kracht je je arm beweegt en kijken ook naar je nek en bovenrug, omdat die pijn naar de schouder kunnen geven. Daarna kiezen we samen de behandeling.",
+      "Bij Performance Fysiotherapie Twente beginnen we met een onderzoek. We vragen wanneer de pijn optreedt, testen hoe ver en met hoeveel kracht je je arm beweegt en kijken ook naar je nek en bovenrug, omdat die pijn naar de schouder kunnen geven. Daarna kiezen we samen de behandeling.",
       "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
     ]
   },
@@ -58,8 +58,8 @@
     ]
   },
   "cta": {
-    "title": "Een afspraak voor je schouder in Enschede",
-    "text": "Heb je last van je schouder? Neem contact op met Performance Fysiotherapie Twente aan de Rigtersbleek-Aalten 35 in Enschede. Meestal kun je binnen 48 uur terecht.",
+    "title": "Een afspraak voor je schouder",
+    "text": "Heb je last van je schouder? Neem contact op met Performance Fysiotherapie Twente. Meestal kun je binnen 48 uur terecht.",
     "button": "Maak een afspraak"
   }
 }

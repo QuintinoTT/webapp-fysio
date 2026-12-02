@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Algemene fysiotherapie in Enschede",
-    "description": "Algemene fysiotherapie in Enschede bij rug-, nek-, schouder- en knieklachten of een blessure. Zonder verwijzing, meestal binnen 48 uur terecht."
+    "title": "Algemene fysiotherapie",
+    "description": "Algemene fysiotherapie bij rug-, nek-, schouder- en knieklachten of een blessure. Zonder verwijzing, meestal binnen 48 uur terecht."
   },
   "card": {
     "title": "Algemene Fysiotherapie",
@@ -17,7 +17,7 @@
   "intro": {
     "title": "Wat is algemene fysiotherapie?",
     "paragraphs": [
-      "Heb je last van je rug, nek, schouder of knie, of herstelt een blessure minder snel dan je had gehoopt? Algemene fysiotherapie is het startpunt voor de meeste klachten aan het bewegingsapparaat. Bij Performance Fysiotherapie Twente in Enschede onderzoeken we waar je klacht vandaan komt en wat je nodig hebt om weer goed te kunnen bewegen.",
+      "Heb je last van je rug, nek, schouder of knie, of herstelt een blessure minder snel dan je had gehoopt? Algemene fysiotherapie is het startpunt voor de meeste klachten aan het bewegingsapparaat. Wij onderzoeken waar je klacht vandaan komt en wat je nodig hebt om weer goed te kunnen bewegen.",
       "Je fysiotherapeut kijkt niet alleen naar de plek waar het pijn doet. We bespreken hoe de klacht is ontstaan, wat je dagelijks doet op je werk, thuis en tijdens het sporten, en welke bewegingen lastig zijn. Op basis daarvan stellen we samen een behandelplan op.",
       "Blijkt tijdens het onderzoek dat een specifieke behandeling beter past, zoals [manuele therapie](/behandelingen/manuele-therapie), [dry needling](/behandelingen/dry-needling) of [oefentherapie/medische fitness](/behandelingen/medische-fitness)? Dan bespreken we dat met je. Zo krijg je de begeleiding die bij jouw klacht en doelen hoort."
     ]
@@ -38,11 +38,11 @@
     ]
   },
   "approach": {
-    "text": "In onze praktijk aan de Rigtersbleek-Aalten in Enschede combineren we de behandeling vaak met oefeningen die je ook thuis kunt doen. Afhankelijk van je klacht kan de behandeling bestaan uit oefentherapie, mobiliserende technieken, advies over houding en belasting en het geleidelijk opbouwen van activiteiten. We evalueren regelmatig hoe het gaat en passen het plan aan op de reactie van je lichaam. Het doel is dat je weer met vertrouwen beweegt en weet wat je zelf kunt doen om terugkeer van je klachten te helpen voorkomen."
+    "text": "In onze praktijk combineren we de behandeling vaak met oefeningen die je ook thuis kunt doen. Afhankelijk van je klacht kan de behandeling bestaan uit oefentherapie, mobiliserende technieken, advies over houding en belasting en het geleidelijk opbouwen van activiteiten. We evalueren regelmatig hoe het gaat en passen het plan aan op de reactie van je lichaam. Het doel is dat je weer met vertrouwen beweegt en weet wat je zelf kunt doen om terugkeer van je klachten te helpen voorkomen."
   },
   "cta": {
-    "title": "Een afspraak voor fysiotherapie in Enschede",
-    "text": "Woon je in Enschede of elders in Twente en wil je van je klachten af? Neem contact op met Performance Fysiotherapie Twente, aan de Rigtersbleek-Aalten 35. Je hebt geen verwijzing van de huisarts nodig.",
+    "title": "Een afspraak voor fysiotherapie",
+    "text": "Woon je in Enschede of elders in Twente en wil je van je klachten af? Neem contact op met Performance Fysiotherapie Twente. Je hebt geen verwijzing van de huisarts nodig.",
     "button": "Maak een afspraak"
   },
   "sections": [

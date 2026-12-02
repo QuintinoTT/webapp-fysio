@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Heupklachten in Enschede",
-    "description": "Pijn in je heup of lies, artrose of herstel na een nieuwe heup? Fysiotherapie in Enschede. Meestal binnen 48 uur terecht."
+    "title": "Heupklachten",
+    "description": "Pijn in je heup of lies, artrose of herstel na een nieuwe heup? Meestal binnen 48 uur terecht."
   },
   "card": {
     "title": "Heupklachten",
     "description": "Pijn in je lies of aan de zijkant van je heup, stijfheid bij opstaan of herstel na een nieuwe heup."
   },
   "image": {
-    "alt": "Fysiotherapeut onderzoekt de heup van een patiënt in Enschede"
+    "alt": "Fysiotherapeut onderzoekt de heup van een patiënt"
   },
   "hero": {
-    "title": "Heupklachten in Enschede",
+    "title": "Heupklachten",
     "subtitle": "Fysiotherapie bij pijn en stijfheid in je heup"
   },
   "intro": {
-    "title": "Fysiotherapie bij heupklachten in Enschede",
+    "title": "Fysiotherapie bij heupklachten",
     "paragraphs": [
       "Uit de auto stappen, je schoenen aantrekken of een stuk wandelen: met heupklachten gaat dat stroever. Heuppijn zit niet altijd op de plek die je verwacht. Je kunt het voelen in je lies, aan de zijkant van je heup, in je bil of zelfs in je knie.",
-      "Bij Performance Fysiotherapie Twente in Enschede onderzoeken we hoe je heup beweegt, hoe sterk de spieren eromheen zijn en hoe je loopt. We kijken ook naar je onderrug, omdat pijn daarvandaan naar je heup kan trekken.",
+      "Bij Performance Fysiotherapie Twente onderzoeken we hoe je heup beweegt, hoe sterk de spieren eromheen zijn en hoe je loopt. We kijken ook naar je onderrug, omdat pijn daarvandaan naar je heup kan trekken.",
       "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
     ]
   },
@@ -58,8 +58,8 @@
     ]
   },
   "cta": {
-    "title": "Een afspraak voor je heup in Enschede",
-    "text": "Heb je last van je heup? Neem contact op met Performance Fysiotherapie Twente aan de Rigtersbleek-Aalten 35 in Enschede. Meestal kun je binnen 48 uur terecht.",
+    "title": "Een afspraak voor je heup",
+    "text": "Heb je last van je heup? Neem contact op met Performance Fysiotherapie Twente. Meestal kun je binnen 48 uur terecht.",
     "button": "Maak een afspraak"
   }
 }

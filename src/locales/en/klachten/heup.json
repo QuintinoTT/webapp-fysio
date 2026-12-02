@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Hip Complaints in Enschede",
-    "description": "Pain in your hip or groin, osteoarthritis or recovery after a hip replacement? Physiotherapy in Enschede. Usually seen within 48 hours."
+    "title": "Hip Complaints",
+    "description": "Pain in your hip or groin, osteoarthritis or recovery after a hip replacement? Usually seen within 48 hours."
   },
   "card": {
     "title": "Hip Complaints",
     "description": "Pain in your groin or on the side of your hip, stiffness when getting up or recovery after a hip replacement."
   },
   "image": {
-    "alt": "Physiotherapist examining a patient's hip in Enschede"
+    "alt": "Physiotherapist examining a patient's hip"
   },
   "hero": {
-    "title": "Hip Complaints in Enschede",
+    "title": "Hip Complaints",
     "subtitle": "Physiotherapy for pain and stiffness in your hip"
   },
   "intro": {
-    "title": "Physiotherapy for hip complaints in Enschede",
+    "title": "Physiotherapy for hip complaints",
     "paragraphs": [
       "Getting out of the car, putting on your shoes or a long walk: with hip complaints these get harder. Hip pain is not always where you expect it. You may feel it in your groin, on the side of your hip, in your buttock or even in your knee.",
-      "At Performance Fysiotherapie Twente in Enschede we examine how your hip moves, how strong the surrounding muscles are and how you walk. We also look at your lower back, because pain from there can travel to your hip.",
+      "At Performance Fysiotherapie Twente we examine how your hip moves, how strong the surrounding muscles are and how you walk. We also look at your lower back, because pain from there can travel to your hip.",
       "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
     ]
   },
@@ -58,8 +58,8 @@
     ]
   },
   "cta": {
-    "title": "An Appointment for Your Hip in Enschede",
-    "text": "Is your hip bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "title": "An Appointment for Your Hip",
+    "text": "Is your hip bothering you? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
     "button": "Book an Appointment"
   }
 }
