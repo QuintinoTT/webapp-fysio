@@ -4,6 +4,7 @@ import { useI18n } from 'vue-i18n'
 import { useHead } from '@unhead/vue'
 import site from '@/data/site.json'
 import { formatOpeningHours, getKlacht, getPost, getTreatment } from '@/content.js'
+import portrait from '@/assets/img/fysio_3.webp'
 
 const OG_IMAGE = `${site.origin}/og-image.jpg`
 const OG_LOCALES = { nl: 'nl_NL', en: 'en_GB' }
@@ -85,6 +86,7 @@ function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment, kla
     })
 
     const practiceId = `${site.origin}/#practice`
+    const personId = `${site.origin}/overmij#person`
     const home = ['Home', `${site.origin}/`]
 
     const byHours = new Map()
@@ -125,16 +127,41 @@ function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment, kla
             propertyID: 'KvK',
             value: site.kvk
         },
-        founder: {
-            '@type': 'Person',
-            name: site.owner,
-            jobTitle: t('overmij.eyebrow'),
-            url: href('overmij')
-        },
+        founder: { '@id': personId },
         sameAs: [site.instagram, site.facebook]
     }
 
-    const graph = [practice]
+    const person = {
+        '@type': 'Person',
+        '@id': personId,
+        name: site.owner,
+        honorificSuffix: 'MSc',
+        jobTitle: t('common.author.role'),
+        url: href('overmij'),
+        image: new URL(portrait, site.origin).href,
+        worksFor: { '@id': practiceId },
+        identifier: {
+            '@type': 'PropertyValue',
+            propertyID: 'BIG',
+            value: site.big
+        },
+        alumniOf: [
+            { '@type': 'CollegeOrUniversity', name: 'Saxion Hogeschool' },
+            { '@type': 'CollegeOrUniversity', name: 'SOMT University' }
+        ]
+    }
+
+    const authoredPage = (meta) => ({
+        '@type': 'WebPage',
+        '@id': url,
+        url,
+        name: meta.title,
+        inLanguage: locale,
+        author: { '@id': personId },
+        publisher: { '@id': practiceId }
+    })
+
+    const graph = [practice, person]
 
     if (route.name === 'home') {
         graph.push({
@@ -170,6 +197,7 @@ function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment, kla
     }
 
     if (treatment) {
+        graph.push(authoredPage(treatment.meta))
         graph.push(crumbs(home, [t('behandelingen.title'), href('behandelingen')], [treatment.hero.title, url]))
     }
 
@@ -178,6 +206,7 @@ function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment, kla
     }
 
     if (klacht) {
+        graph.push(authoredPage(klacht.meta))
         graph.push(crumbs(home, [t('klachten.title'), href('klachten')], [klacht.hero.title, url]))
     }
 
@@ -192,7 +221,7 @@ function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment, kla
             datePublished: post.datePublished,
             dateModified: post.dateModified ?? post.datePublished,
             image: post.image ? new URL(post.image, site.origin).href : OG_IMAGE,
-            author: { '@id': practiceId },
+            author: { '@id': personId },
             publisher: { '@id': practiceId }
         })
         graph.push(crumbs(home, ['Blog', href('blog')], [post.title, url]))

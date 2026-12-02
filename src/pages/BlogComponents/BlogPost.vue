@@ -3,7 +3,9 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import NotFound from '@/pages/GeneralComponents/NotFound.vue'
+import AuthorCard from '@/pages/GeneralComponents/AuthorCard.vue'
 import RichText from '@/pages/BlogComponents/RichText.vue'
+import site from '@/data/site.json'
 import { posts, getPost, getTreatment } from '@/content.js'
 
 const route = useRoute()
@@ -35,7 +37,7 @@ const date = computed(() =>
           </ol>
         </nav>
         <h1 lang="nl">{{ post.title }}</h1>
-        <p class="blog-date">{{ t('blog.published') }} <time :datetime="post.datePublished">{{ date }}</time></p>
+        <p class="blog-date">{{ t('common.author.by') }} <RouterLink :to="{ name: 'overmij' }">{{ site.owner }}</RouterLink> · {{ t('blog.published') }} <time :datetime="post.datePublished">{{ date }}</time></p>
       </div>
     </header>
 
@@ -63,6 +65,8 @@ const date = computed(() =>
               <p v-else class="fs-5"><RichText :text="block" /></p>
             </template>
           </section>
+
+          <AuthorCard class="mt-5" />
 
           <div v-if="treatment" class="blog-callout">
             <RouterLink :to="{ name: 'behandeling', params: { slug: treatment.slug } }">
@@ -97,6 +101,7 @@ const date = computed(() =>
 .blog-hero .breadcrumb-item a:hover { color: var(--main-ink); }
 .blog-hero .breadcrumb-item.active { color: var(--main-ink); }
 .blog-date { color: #94a3b8; font-size: 0.85rem; margin: 1rem 0 0; }
+.blog-date a { color: #cbd5e1; }
 
 .blog-h2 { font-size: 1.6rem; }
 
