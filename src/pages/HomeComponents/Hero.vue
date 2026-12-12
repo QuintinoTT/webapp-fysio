@@ -128,22 +128,10 @@ const { t } = useI18n()
   z-index: 1;
   background: linear-gradient(
       135deg,
-      rgba(15, 23, 42, 0.9) 0%,
-      rgba(15, 23, 42, 0.8) 40%
+      rgba(15, 23, 42, 0.8) 0%,
+      rgba(15, 23, 42, 0.65) 45%,
+      rgba(15, 23, 42, 0.5) 100%
   );
-}
-
-.hero-section::before {
-  content: '';
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  width: 50%;
-  height: 100%;
-  background-color: var(--main);
-  clip-path: polygon(100% 0, 100% 100%, 20% 100%);
-  opacity: 0.85;
-  z-index: 2;
 }
 
 .hero-content {
@@ -195,12 +183,6 @@ const { t } = useI18n()
     background-color: white;
     border-color: white;
     color: var(--brand-dark);
-  }
-}
-
-@media (max-width: 992px) {
-  .hero-section::before {
-    display: none;
   }
 }
 
