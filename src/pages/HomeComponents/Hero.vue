@@ -13,20 +13,20 @@ const { t } = useI18n()
 <template>
   <header class="hero-section" id="hero">
     <picture>
-      <source media="(max-width: 768px)" :srcset="heroImgSmall" />
+      <source media="(max-width: 768px)" :srcset="behandelkamerImgSmall" />
       <img
           class="hero-bg"
-          :src="heroImg"
+          :src="behandelkamerImg"
           alt=""
-          width="1920"
-          height="1280"
+          width="1800"
+          height="1200"
           fetchpriority="high"
           decoding="async"
       />
     </picture>
     <picture>
-      <source media="(max-width: 768px)" :srcset="behandelkamerImgSmall" />
-      <img class="hero-bg hero-bg-slide" :src="behandelkamerImg" alt="" width="1800" height="1200" fetchpriority="low" decoding="async" />
+      <source media="(max-width: 768px)" :srcset="heroImgSmall" />
+      <img class="hero-bg hero-bg-slide" :src="heroImg" alt="" width="1920" height="1280" fetchpriority="low" decoding="async" />
     </picture>
     <picture>
       <source media="(max-width: 768px)" :srcset="wachtruimteImgSmall" />
