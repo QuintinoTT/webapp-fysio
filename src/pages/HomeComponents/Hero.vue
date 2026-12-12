@@ -128,9 +128,9 @@ const { t } = useI18n()
   z-index: 1;
   background: linear-gradient(
       135deg,
-      rgba(15, 23, 42, 0.8) 0%,
-      rgba(15, 23, 42, 0.65) 45%,
-      rgba(15, 23, 42, 0.5) 100%
+      rgba(15, 23, 42, 0.85) 0%,
+      rgba(15, 23, 42, 0.72) 45%,
+      rgba(15, 23, 42, 0.6) 100%
   );
 }
 
