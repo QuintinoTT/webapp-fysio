@@ -19,6 +19,7 @@ const parts = computed(() =>
 <template>
   <template v-for="(p, i) in parts" :key="i">
     <strong v-if="p.type === 'bold'">{{ p.text }}</strong>
+    <a v-else-if="p.type === 'link' && /^https?:/.test(p.to)" :href="p.to" class="rich-link" target="_blank" rel="noopener">{{ p.text }}</a>
     <RouterLink v-else-if="p.type === 'link'" :to="p.to" class="rich-link">{{ p.text }}</RouterLink>
     <template v-else>{{ p.text }}</template>
   </template>
