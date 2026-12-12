@@ -1,6 +1,7 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
 import site from '@/data/site.json'
+import RichText from '@/pages/BlogComponents/RichText.vue'
 
 const { t, tm } = useI18n()
 
@@ -54,7 +55,7 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
               v-for="(paragraph, j) in tm(`netwerken.networks.${network.id}.paragraphs`)"
               :key="j"
           >
-            {{ t(`netwerken.networks.${network.id}.paragraphs.${j}`) }}
+            <RichText :text="t(`netwerken.networks.${network.id}.paragraphs.${j}`)" />
           </p>
           <a :href="network.url" class="btn btn-outline-brand" target="_blank" rel="noopener noreferrer">
             {{ t(`netwerken.networks.${network.id}.link`) }}

@@ -46,5 +46,9 @@
   {
     "slug": "shockwave-therapie",
     "icon": "bi-soundwave"
+  },
+  {
+    "slug": "echografie",
+    "icon": "bi-broadcast"
   }
 ]

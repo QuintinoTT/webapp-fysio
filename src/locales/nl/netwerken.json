@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Netwerken",
-    "description": "Performance Fysiotherapie Twente is aangesloten bij AdviesBijKlachten en Chronisch ZorgNet. Lees wat deze netwerken voor jou als patiënt betekenen.",
+    "description": "Performance Fysiotherapie Twente is aangesloten bij AdviesBijKlachten en Chronisch ZorgNet en werkt samen met Fysiotherapie Weinreder voor echografie. Lees wat dat voor jou als patiënt betekent.",
     "nav": "Netwerken"
   },
   "title": "Netwerken",
   "subtitle": "Samenwerken met andere zorgverleners, zodat je de juiste zorg op de juiste plek krijgt.",
-  "intro": "Via netwerken delen we kennis met andere zorgverleners en weet je als patiënt waar je terechtkunt. Performance Fysiotherapie Twente is aangesloten bij deze netwerken.",
+  "intro": "Via netwerken en samenwerkingen delen we kennis met andere zorgverleners en weet je als patiënt waar je terechtkunt. Performance Fysiotherapie Twente is aangesloten bij deze netwerken en praktijken.",
   "networks": {
     "adviesbijklachten": {
       "title": "AdviesBijKlachten",
@@ -23,6 +23,14 @@
         "Aangesloten therapeuten bieden begeleide beweegtherapie en leefstijlbegeleiding, zo dicht mogelijk bij huis en in overleg met je huisarts of specialist. Bij Performance Fysiotherapie Twente kun je hiervoor terecht met longfysiotherapie, bijvoorbeeld bij COPD."
       ],
       "link": "Naar ChronischZorgNet.nl"
+    },
+    "weinreder": {
+      "title": "Fysiotherapie Weinreder: echografie in Almelo",
+      "paragraphs": [
+        "We werken nauw samen met Fysiotherapie Weinreder in Almelo. Daar kun je terecht voor [musculoskeletale echografie](/behandelingen/echografie): met geluidsgolven worden spieren, pezen, slijmbeurzen en gewrichtsbanden in beeld gebracht, in rust en tijdens beweging. Het onderzoek is niet-invasief en gebruikt geen röntgenstraling. Het helpt bijvoorbeeld bij schouderklachten, achillespees- en kniepeesklachten en hamstringblessures.",
+        "Blijkt tijdens het onderzoek dat een echo van meerwaarde is, dan verwijzen we je gericht door. Met jouw toestemming komen de bevindingen bij ons terug en nemen we ze mee in je behandeling, zonder dat je van behandelaar hoeft te wisselen. Andersom verwijst Fysiotherapie Weinreder sporters naar ons voor sportspecifieke revalidatie bij TrainingsstudioNL in Enschede."
+      ],
+      "link": "Echografie bij Fysiotherapie Weinreder"
     }
   },
   "imageAlt": "Logo van {name}",
