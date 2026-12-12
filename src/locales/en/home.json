@@ -33,13 +33,6 @@
     "imageAlt": "Physiotherapist at Performance Fysio Twente",
     "hours": "Open {hours}"
   },
-  "praktijk": {
-    "title": "The practice",
-    "text": "A look inside the practice: the training area, the treatment room and the waiting area.",
-    "gymAlt": "Training area with strength equipment",
-    "behandelkamerAlt": "Treatment room with treatment table and desk",
-    "wachtruimteAlt": "Waiting area with wooden table and chairs"
-  },
   "zorgverzekeraars": {
     "label": "health insurers",
     "title": "Contracts with all Dutch health insurers",

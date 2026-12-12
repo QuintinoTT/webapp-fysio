@@ -2,6 +2,10 @@
 import { useI18n } from 'vue-i18n'
 import heroImg from '@/assets/img/background-TST_2.webp'
 import heroImgSmall from '@/assets/img/background-TST_2-800.webp'
+import behandelkamerImg from '@/assets/img/praktijk_1.webp'
+import behandelkamerImgSmall from '@/assets/img/praktijk_1-800.webp'
+import wachtruimteImg from '@/assets/img/praktijk_2.webp'
+import wachtruimteImgSmall from '@/assets/img/praktijk_2-800.webp'
 
 const { t } = useI18n()
 </script>
@@ -19,6 +23,14 @@ const { t } = useI18n()
           fetchpriority="high"
           decoding="async"
       />
+    </picture>
+    <picture>
+      <source media="(max-width: 768px)" :srcset="behandelkamerImgSmall" />
+      <img class="hero-bg hero-bg-slide" :src="behandelkamerImg" alt="" width="1800" height="1200" fetchpriority="low" decoding="async" />
+    </picture>
+    <picture>
+      <source media="(max-width: 768px)" :srcset="wachtruimteImgSmall" />
+      <img class="hero-bg hero-bg-slide" :src="wachtruimteImg" alt="" width="1800" height="1350" fetchpriority="low" decoding="async" />
     </picture>
 
     <div class="hero-overlay"></div>
@@ -79,6 +91,35 @@ const { t } = useI18n()
   object-fit: cover;
   object-position: center;
   display: block;
+}
+
+.hero-section picture:nth-of-type(1) .hero-bg {
+  animation: hero-fade 21s -1.5s infinite;
+}
+.hero-section picture:nth-of-type(2) .hero-bg {
+  opacity: 0;
+  animation: hero-fade 21s 5.5s infinite both;
+}
+.hero-section picture:nth-of-type(3) .hero-bg {
+  opacity: 0;
+  animation: hero-fade 21s 12.5s infinite both;
+}
+
+@keyframes hero-fade {
+  0% { opacity: 0; }
+  7.14% { opacity: 1; }
+  33.33% { opacity: 1; }
+  40.48% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-section picture .hero-bg {
+    animation: none;
+  }
+  .hero-section .hero-bg-slide {
+    display: none;
+  }
 }
 
 .hero-overlay {

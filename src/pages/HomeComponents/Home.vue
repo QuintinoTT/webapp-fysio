@@ -7,10 +7,9 @@ import Info from "@/pages/HomeComponents/Info.vue";
 import FAQ from "@/pages/HomeComponents/FAQ.vue";
 import Zorgverzekeraars from "@/pages/HomeComponents/Zorgverzekeraars.vue";
 import Bereikbaarheid from "@/pages/HomeComponents/Bereikbaarheid.vue";
-import Praktijk from "@/pages/HomeComponents/Praktijk.vue";
 
 export default defineComponent({
-  components: { Praktijk, Bereikbaarheid, Zorgverzekeraars, FAQ, Info, Hero, Behandelingen },
+  components: { Bereikbaarheid, Zorgverzekeraars, FAQ, Info, Hero, Behandelingen },
   setup() {
     const root = ref(null)
     useFlyInAnimation(root)
@@ -23,7 +22,6 @@ export default defineComponent({
   <Hero></Hero>
   <behandelingen></behandelingen>
   <Info></Info>
-  <Praktijk></Praktijk>
   <Zorgverzekeraars></Zorgverzekeraars>
   <Bereikbaarheid></Bereikbaarheid>
   <div style="width: 100%; height: 10px; background-color: var(--main);"></div>

@@ -33,13 +33,6 @@
     "imageAlt": "Fysiotherapeut van Performance fysio Twente",
     "hours": "Open {hours}"
   },
-  "praktijk": {
-    "title": "De praktijk",
-    "text": "Een kijkje in de praktijk: de trainingszaal, de behandelkamer en de wachtruimte.",
-    "gymAlt": "Trainingszaal met krachtapparatuur",
-    "behandelkamerAlt": "Behandelkamer met behandeltafel en bureau",
-    "wachtruimteAlt": "Wachtruimte met houten tafel en stoelen"
-  },
   "zorgverzekeraars": {
     "label": "zorgverzekeraars",
     "title": "Contracten met alle Nederlandse zorgverzekeraars",
