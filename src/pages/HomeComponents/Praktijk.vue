@@ -2,8 +2,8 @@
 import { useI18n } from 'vue-i18n'
 import gymImg from '@/assets/img/background-TST_2.webp'
 import gymImgSmall from '@/assets/img/background-TST_2-800.webp'
-import behandelkamerImg from '@/assets/img/praktijk-behandelkamer.webp'
-import wachtruimteImg from '@/assets/img/praktijk-wachtruimte.webp'
+import behandelkamerImg from '@/assets/img/praktijk_1.webp'
+import wachtruimteImg from '@/assets/img/praktijk_2.webp'
 
 const { t } = useI18n()
 </script>
