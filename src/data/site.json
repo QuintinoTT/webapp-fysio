@@ -61,6 +61,11 @@
       "id": "chronischzorgnet",
       "name": "ChronischZorgNet",
       "url": "https://www.chronischzorgnet.nl/"
+    },
+    {
+      "id": "weinreder",
+      "name": "Fysiotherapie Weinreder",
+      "url": "https://www.fysioweinreder.nl/"
     }
   ],
   "big": "79933326304",
