@@ -196,5 +196,9 @@ const { t } = useI18n()
   .hero-section p {
     font-size: 1rem;
   }
+  .hero-section .btn {
+    padding: 0.65rem 1.25rem;
+    font-size: 0.85rem;
+  }
 }
 </style>
