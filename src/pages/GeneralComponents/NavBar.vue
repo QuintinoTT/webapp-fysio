@@ -246,7 +246,7 @@ onBeforeUnmount(() => {
 
 .top-bar {
   color: var(--brand-dark);
-  padding: 0.5rem 0;
+  padding: 0.35rem 0;
 }
 
 .topbar-link {
@@ -266,7 +266,7 @@ onBeforeUnmount(() => {
 
 .navbar {
   background-color: transparent;
-  padding: 1rem 0;
+  padding: 0.5rem 0;
 }
 
 .nav-link {
@@ -500,7 +500,7 @@ onBeforeUnmount(() => {
 }
 .topbar-logo img {
   display: block;
-  height: 72px;
+  height: 58px;
   width: auto;
   max-width: 100%;
 }
@@ -511,7 +511,7 @@ onBeforeUnmount(() => {
     margin-right: 12px;
   }
   .topbar-logo img {
-    height: 52px;
+    height: 46px;
     max-width: calc(100vw - 32px - 44px - 12px);
   }
   .navbar {
@@ -520,10 +520,10 @@ onBeforeUnmount(() => {
   .navbar.menu-open {
     padding: 0 0 0.75rem;
   }
-  /* header is sticky, so the open menu must scroll itself; 52px logo + 1rem top-bar padding + 0.75rem navbar padding */
+  /* header is sticky, so the open menu must scroll itself; 46px logo + 0.7rem top-bar padding + 0.75rem navbar padding */
   .nav-menu.open {
-    max-height: calc(100vh - 52px - 1.75rem);
-    max-height: calc(100dvh - 52px - 1.75rem);
+    max-height: calc(100vh - 46px - 1.45rem);
+    max-height: calc(100dvh - 46px - 1.45rem);
     overflow-y: auto;
   }
   .nav-toggler {
