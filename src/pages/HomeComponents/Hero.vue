@@ -154,7 +154,7 @@ const { t } = useI18n()
 .hero-section .hero-title {
   color: white;
   font-family: 'Montserrat', sans-serif;
-  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  font-size: clamp(3rem, 6vw, 4.5rem);
   font-weight: 900;
   line-height: 0.9;
   letter-spacing: -0.02em;
@@ -189,6 +189,12 @@ const { t } = useI18n()
 @media (max-width: 576px) {
   .hero-section {
     min-height: 75vh;
+  }
+  .hero-section .hero-title {
+    font-size: 2.25rem;
+  }
+  .hero-section p {
+    font-size: 1rem;
   }
 }
 </style>
