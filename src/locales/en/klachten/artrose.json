@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Osteoarthritis",
+    "description": "Stiff, painful joints from osteoarthritis in your knee, hip or hand? Physiotherapy and exercise therapy in Enschede. Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "Osteoarthritis",
+    "description": "Stiff or painful joints, pain when you start moving after sitting and difficulty walking or climbing stairs from osteoarthritis."
+  },
+  "image": {
+    "alt": "Physiotherapist guiding a patient with osteoarthritis through exercises"
+  },
+  "hero": {
+    "title": "Osteoarthritis",
+    "subtitle": "Physiotherapy and exercise therapy for osteoarthritis"
+  },
+  "intro": {
+    "title": "Physiotherapy for Osteoarthritis",
+    "paragraphs": [
+      "Getting up after sitting for a long time, climbing the stairs or going for a walk: with osteoarthritis your joints feel stiff and can hurt. Osteoarthritis is most common in the knee, hip, hands and lower back.",
+      "Osteoarthritis cannot be cured, but you can do a lot about it. Movement and targeted exercise are among the best treatments. At Performance Fysiotherapie Twente we look together for a load your joints can handle and build it up gradually, so you stay active.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise Osteoarthritis?",
+    "text": "Osteoarthritis usually develops slowly. The complaints often vary: good periods alternate with periods of more pain.",
+    "items": [
+      "Start-up pain: pain and stiffness in the first steps after sitting",
+      "Morning stiffness that eases within half an hour",
+      "Pain when walking, climbing stairs or getting up from a chair",
+      "A joint that cannot bend or straighten as far",
+      "Creaking or a grinding feeling when moving",
+      "Sometimes a swollen or warm joint"
+    ],
+    "note": "How much pain you have does not always say much about the cause. That is why we start with a conversation and a physical examination."
+  },
+  "causes": {
+    "title": "How Does Osteoarthritis Develop?",
+    "text": "With osteoarthritis the whole joint changes: the cartilage gets thinner and the bone underneath adapts. Age, heredity, being overweight and earlier injuries increase the risk. How bad it looks on an X-ray says little about how much it bothers you.",
+    "items": [
+      {
+        "title": "Osteoarthritis of the knee or hip",
+        "text": "You notice it when walking, climbing stairs and getting up. Stronger muscles around your knee and hip relieve the joint. Read more about [knee complaints](/klachten/knie) and [hip complaints](/klachten/heup)."
+      },
+      {
+        "title": "Too little movement",
+        "text": "Pain makes you move less, so muscles get weaker and the joint stiffer. With [exercise therapy/medical fitness](/behandelingen/medische-fitness) you break that cycle."
+      },
+      {
+        "title": "Getting older",
+        "text": "Osteoarthritis becomes more common as you get older. With [physiotherapy for older adults](/behandelingen/geriatrie-fysiotherapie) we also pay attention to your balance and what you want to keep doing independently at home."
+      },
+      {
+        "title": "Before and after a joint replacement",
+        "text": "If the complaints become too severe, a knee or hip replacement can be an option. We then guide you with [rehabilitation after surgery](/behandelingen/post-op-revalidatie). Also read our blog post on [physiotherapy after a knee replacement](/blog/fysiotherapie-knieprothese-enschede) (in Dutch)."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your Osteoarthritis",
+    "text": "Suffering from osteoarthritis? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

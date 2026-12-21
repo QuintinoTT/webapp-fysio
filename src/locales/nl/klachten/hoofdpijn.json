@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Hoofdpijn",
+    "description": "Hoofdpijn vanuit je nek of door spanning? Fysiotherapie en manuele therapie in Enschede. Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Hoofdpijn",
+    "description": "Spanningshoofdpijn of hoofdpijn die vanuit je nek komt, bijvoorbeeld na lang beeldschermwerk, stress of een whiplash."
+  },
+  "image": {
+    "alt": "Fysiotherapeut behandelt de nek van een patiënt met hoofdpijn"
+  },
+  "hero": {
+    "title": "Hoofdpijn",
+    "subtitle": "Fysiotherapie bij spanningshoofdpijn en hoofdpijn vanuit de nek"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij hoofdpijn",
+    "paragraphs": [
+      "Een drukkende band om je hoofd aan het eind van een werkdag, of pijn die achter in je nek begint en naar je voorhoofd trekt: hoofdpijn maakt concentreren, werken en ontspannen lastig. Niet elke hoofdpijn komt uit je nek, maar bij spanningshoofdpijn en hoofdpijn vanuit de nek kan fysiotherapie helpen.",
+      "Bij Performance Fysiotherapie Twente vragen we eerst wanneer de hoofdpijn begint en wat hem erger of minder maakt. Daarna onderzoeken we je nek, bovenrug en kaak. Wouter is [manueel therapeut](/behandelingen/manuele-therapie), gespecialiseerd in klachten van de wervelkolom.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je hoofdpijn vanuit je nek?",
+    "text": "Hoofdpijn die met je nek of met spanning samenhangt, voelt vaak drukkend en komt en gaat met je houding, drukte of slaap.",
+    "items": [
+      "Hoofdpijn die achter in je hoofd of in je nek begint",
+      "Een drukkend of knellend gevoel, als een band om je hoofd",
+      "Hoofdpijn aan één kant die erger wordt bij bewegen van je nek",
+      "Een stijve nek of gevoelige spieren in je nek en schouders",
+      "Hoofdpijn die toeneemt na lang zitten, beeldschermwerk of slecht slapen",
+      "Pijn rond je kaak of klachten bij kauwen samen met hoofdpijn"
+    ],
+    "note": "Hoeveel pijn je hebt, zegt niet altijd iets over de oorzaak. Daarom beginnen we met een gesprek en lichamelijk onderzoek."
+  },
+  "causes": {
+    "title": "Hoe ontstaat hoofdpijn?",
+    "text": "Hoofdpijn heeft veel oorzaken. Fysiotherapie helpt vooral bij hoofdpijn die samenhangt met je nek, je houding of spanning. Is je hoofdpijn plotseling heel hevig, of heb je er ook uitval, verwardheid of koorts bij, ga dan direct naar je huisarts.",
+    "items": [
+      {
+        "title": "Spanningshoofdpijn",
+        "text": "Drukte, stress en weinig herstel maken de spieren rond je hoofd en nek gevoeliger. Je voelt een drukkende pijn aan beide kanten van je hoofd. We werken aan ontspanning, beweging en een betere balans in belasting. Soms is [dry needling](/behandelingen/dry-needling) een aanvulling."
+      },
+      {
+        "title": "Hoofdpijn vanuit de nek",
+        "text": "Bij cervicogene hoofdpijn komt de pijn uit de gewrichten en spieren van je bovenste nekwervels. De hoofdpijn zit vaak aan één kant en wordt erger bij bepaalde nekbewegingen. Lees meer over [nekklachten](/klachten/nek)."
+      },
+      {
+        "title": "Lang in dezelfde houding",
+        "text": "Uren achter een scherm of veel autorijden belast steeds dezelfde spieren. Met oefeningen voor je nek en bovenrug en meer afwisseling in je dag nemen de klachten vaak af."
+      },
+      {
+        "title": "Na een whiplash",
+        "text": "Na een kop-staartbotsing of val houden veel mensen naast nekpijn ook hoofdpijn. We bouwen het bewegen stap voor stap weer op en letten op wat je nek al aankan."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je hoofdpijn",
+    "text": "Heb je last van hoofdpijn? Neem contact op met Performance Fysiotherapie Twente. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

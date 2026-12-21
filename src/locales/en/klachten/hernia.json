@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Herniated Disc",
+    "description": "Back pain radiating to your leg from a herniated disc? Physiotherapy and manual therapy in Enschede. Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "Herniated Disc",
+    "description": "Back or neck pain radiating into your leg or arm, with tingling or numbness, caused by an irritated nerve."
+  },
+  "image": {
+    "alt": "Physiotherapist examining the lower back of a patient with a herniated disc"
+  },
+  "hero": {
+    "title": "Herniated Disc",
+    "subtitle": "Physiotherapy for a herniated disc and radiating pain"
+  },
+  "intro": {
+    "title": "Physiotherapy for a Herniated Disc",
+    "paragraphs": [
+      "Pain shooting from your lower back into your buttock and leg, tingling in your foot or difficulty sitting and bending: with a herniated disc, part of an intervertebral disc presses on a nerve. A herniated disc can also be in your neck, with pain radiating into your arm.",
+      "The good news: in most people the complaints ease on their own within a few weeks to months. At Performance Fysiotherapie Twente we examine your back, strength, sensation and reflexes, explain what you can and had better not do, and build your activities back up. Wouter is a [manual therapist](/behandelingen/manuele-therapie) specialised in spinal complaints.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise a Herniated Disc?",
+    "text": "With a herniated disc, the pain in your leg or arm is often worse than the pain in your back or neck.",
+    "items": [
+      "Pain radiating from your lower back or buttock into your leg, sometimes down to your foot",
+      "Tingling or numbness in your leg or foot",
+      "Pain that gets worse when coughing, sneezing or straining",
+      "Difficulty sitting for long, bending or lifting",
+      "Less strength in your leg or foot, for example when walking on your heels",
+      "Pain with tingling in your arm with a herniated disc in your neck"
+    ],
+    "note": "Do you have trouble urinating or with bowel movements, numbness around your anus or genitals, or is your leg quickly getting weaker? Contact your GP or the out-of-hours GP service immediately."
+  },
+  "causes": {
+    "title": "How Does a Herniated Disc Develop?",
+    "text": "Between your vertebrae are intervertebral discs. With a herniated disc, the core of a disc bulges out and irritates a nerve root. Often there is no clear cause; sometimes it starts after lifting or bending.",
+    "items": [
+      {
+        "title": "Pain radiating to the leg",
+        "text": "With a lumbar herniated disc in your lower back, a nerve to your leg is irritated, also known as sciatica. We look at which postures and movements reduce the pain and build up from there. Also read about [lower back complaints](/klachten/rug)."
+      },
+      {
+        "title": "Herniated disc in the neck",
+        "text": "A cervical herniated disc causes pain, tingling or weakness in your arm. We test strength, sensation and reflexes and consult your GP if needed. Also read about [neck complaints](/klachten/nek)."
+      },
+      {
+        "title": "Keep moving",
+        "text": "Prolonged bed rest does not help. Keeping moving within what the pain allows, and expanding that step by step, usually gives the best recovery. With [exercise therapy/medical fitness](/behandelingen/medische-fitness) you build strength and confidence."
+      },
+      {
+        "title": "After surgery",
+        "text": "Sometimes surgery is needed, for example with increasing weakness. Afterwards we guide you through [rehabilitation after surgery](/behandelingen/post-op-revalidatie) following the hospital's agreements."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your Herniated Disc",
+    "text": "Suffering from a herniated disc or radiating pain? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

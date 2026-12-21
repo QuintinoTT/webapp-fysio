@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Dizziness",
+    "description": "Dizzy when turning over in bed or along with neck pain? Physiotherapy for dizziness and balance problems in Enschede."
+  },
+  "card": {
+    "title": "Dizziness",
+    "description": "Dizzy when turning over or looking up, dizziness along with neck complaints or feeling unsteady when walking."
+  },
+  "image": {
+    "alt": "Physiotherapist examining a patient with dizziness"
+  },
+  "hero": {
+    "title": "Dizziness",
+    "subtitle": "Physiotherapy for dizziness and balance problems"
+  },
+  "intro": {
+    "title": "Physiotherapy for Dizziness",
+    "paragraphs": [
+      "You turn over in bed and the room starts spinning, or you feel unsteady on your feet when you move your head quickly. Dizziness is unpleasant and can make you afraid to move, while moving often actually helps recovery.",
+      "Dizziness can have many causes. At Performance Fysiotherapie Twente we therefore first ask about your complaints in detail and examine your balance, your neck and which movements bring on the dizziness. If it is not a matter for physiotherapy, we refer you to your GP.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise Dizziness?",
+    "text": "Dizziness does not feel the same for everyone. Sometimes everything spins, other times you feel light-headed or unsteady when walking.",
+    "items": [
+      "Brief spinning when turning over in bed, lying down or getting up",
+      "Dizziness when looking up or bending forward",
+      "Dizziness along with neck pain or a stiff neck",
+      "Feeling unsteady when walking, especially in the dark or on uneven ground",
+      "Nausea during the dizziness",
+      "Avoiding movements for fear of getting dizzy"
+    ],
+    "note": "Do you suddenly get dizzy with double vision, difficulty speaking, weakness in an arm or leg or trouble walking? Call 112 immediately."
+  },
+  "causes": {
+    "title": "How Does Dizziness Develop?",
+    "text": "Your balance comes from your inner ear, your eyes and the signals from your muscles and joints, including those in your neck. If one of these sources does not work well, you can get dizzy. Illness and medication can also cause dizziness; then your GP is the first step.",
+    "items": [
+      {
+        "title": "Positional vertigo (BPPV)",
+        "text": "Tiny crystals in your inner ear end up in the wrong place. Certain head movements then make everything spin for a moment. We use positional tests to check whether this fits. Read more in our blog post on [BPPV](/blog/bppd-bppv-positieduizeligheid-enschede) (in Dutch)."
+      },
+      {
+        "title": "Dizziness from the neck",
+        "text": "With neck complaints, for example after whiplash, you can feel dizzy or unsteady when turning your head. We treat your neck and train the interplay between your eyes, neck and balance. Read more about [neck complaints](/klachten/nek)."
+      },
+      {
+        "title": "Reduced balance",
+        "text": "After an illness, a fall or less activity, your balance can decline. Targeted balance and strength exercises help you feel steadier again, also as part of [physiotherapy for older adults](/behandelingen/geriatrie-fysiotherapie)."
+      },
+      {
+        "title": "Avoiding movements",
+        "text": "If you are afraid of getting dizzy, you start avoiding certain movements. Your balance system then becomes less used to them. We build them up again step by step."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your Dizziness",
+    "text": "Suffering from dizziness? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

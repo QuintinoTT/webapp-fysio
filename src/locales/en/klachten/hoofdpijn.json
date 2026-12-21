@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Headaches",
+    "description": "Headaches from your neck or caused by tension? Physiotherapy and manual therapy in Enschede. Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "Headaches",
+    "description": "Tension headaches or headaches coming from your neck, for example after long screen work, stress or whiplash."
+  },
+  "image": {
+    "alt": "Physiotherapist treating the neck of a patient with headaches"
+  },
+  "hero": {
+    "title": "Headaches",
+    "subtitle": "Physiotherapy for tension headaches and headaches from the neck"
+  },
+  "intro": {
+    "title": "Physiotherapy for Headaches",
+    "paragraphs": [
+      "A pressing band around your head at the end of a working day, or pain that starts at the back of your neck and spreads to your forehead: headaches make it hard to concentrate, work and relax. Not every headache comes from your neck, but physiotherapy can help with tension headaches and headaches coming from the neck.",
+      "At Performance Fysiotherapie Twente we first ask when the headache starts and what makes it better or worse. Then we examine your neck, upper back and jaw. Wouter is a [manual therapist](/behandelingen/manuele-therapie) specialised in spinal complaints.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise a Headache From Your Neck?",
+    "text": "A headache linked to your neck or to tension often feels like pressure and comes and goes with your posture, busy periods or sleep.",
+    "items": [
+      "A headache that starts at the back of your head or in your neck",
+      "A pressing or tight feeling, like a band around your head",
+      "A one-sided headache that gets worse when you move your neck",
+      "A stiff neck or tender muscles in your neck and shoulders",
+      "Headaches that increase after long sitting, screen work or poor sleep",
+      "Pain around your jaw or trouble chewing along with the headache"
+    ],
+    "note": "How much pain you have does not always say much about the cause. That is why we start with a conversation and a physical examination."
+  },
+  "causes": {
+    "title": "How Do Headaches Develop?",
+    "text": "Headaches have many causes. Physiotherapy mainly helps with headaches linked to your neck, your posture or tension. If your headache is suddenly very severe, or comes with weakness, confusion or fever, see your GP straight away.",
+    "items": [
+      {
+        "title": "Tension headache",
+        "text": "Busy periods, stress and too little recovery make the muscles around your head and neck more sensitive. You feel a pressing pain on both sides of your head. We work on relaxation, movement and a better balance in load. Sometimes [dry needling](/behandelingen/dry-needling) is a useful addition."
+      },
+      {
+        "title": "Headache from the neck",
+        "text": "With a cervicogenic headache the pain comes from the joints and muscles of your upper neck. It is often one-sided and gets worse with certain neck movements. Read more about [neck complaints](/klachten/nek)."
+      },
+      {
+        "title": "Long periods in one position",
+        "text": "Hours behind a screen or a lot of driving load the same muscles over and over. Exercises for your neck and upper back and more variety in your day often reduce the complaints."
+      },
+      {
+        "title": "After whiplash",
+        "text": "After a rear-end collision or a fall, many people have headaches as well as neck pain. We build up movement step by step and pay attention to what your neck can already handle."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your Headaches",
+    "text": "Suffering from headaches? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Artrose",
+    "description": "Stijve, pijnlijke gewrichten door artrose in je knie, heup of hand? Fysiotherapie en oefentherapie in Enschede. Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Artrose",
+    "description": "Stijve of pijnlijke gewrichten, startpijn na stilzitten en moeite met lopen of traplopen door artrose."
+  },
+  "image": {
+    "alt": "Fysiotherapeut begeleidt een patiënt met artrose bij oefeningen"
+  },
+  "hero": {
+    "title": "Artrose",
+    "subtitle": "Fysiotherapie en oefentherapie bij artrose"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij artrose",
+    "paragraphs": [
+      "Opstaan na lang zitten, de trap op of een stuk wandelen: bij artrose voelen je gewrichten stijf en kunnen ze pijn doen. Artrose komt het meest voor in de knie, heup, handen en onderrug.",
+      "Artrose is niet te genezen, maar je kunt er wel veel aan doen. Bewegen en gerichte oefeningen behoren tot de beste behandelingen. Bij Performance Fysiotherapie Twente zoeken we samen naar een belasting die je gewrichten aankunnen en bouwen die geleidelijk op, zodat je actief blijft.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je artrose?",
+    "text": "Artrose ontwikkelt zich meestal langzaam. De klachten wisselen vaak: goede periodes worden afgewisseld met periodes met meer pijn.",
+    "items": [
+      "Startpijn: pijn en stijfheid bij de eerste stappen na stilzitten",
+      "Stijfheid in de ochtend die binnen een half uur afneemt",
+      "Pijn bij lopen, traplopen of opstaan uit een stoel",
+      "Een gewricht dat minder ver kan buigen of strekken",
+      "Kraken of een schurend gevoel bij bewegen",
+      "Soms een dik of warm gewricht"
+    ],
+    "note": "Hoeveel pijn je hebt, zegt niet altijd iets over de oorzaak. Daarom beginnen we met een gesprek en lichamelijk onderzoek."
+  },
+  "causes": {
+    "title": "Hoe ontstaat artrose?",
+    "text": "Bij artrose verandert het hele gewricht: het kraakbeen wordt dunner en het bot eronder past zich aan. Leeftijd, erfelijkheid, overgewicht en eerdere blessures vergroten de kans. Hoe erg het er op een foto uitziet, zegt weinig over hoeveel last je hebt.",
+    "items": [
+      {
+        "title": "Artrose in knie of heup",
+        "text": "Je merkt het bij lopen, traplopen en opstaan. Sterkere spieren rond je knie en heup ontlasten het gewricht. Lees meer over [knieklachten](/klachten/knie) en [heupklachten](/klachten/heup)."
+      },
+      {
+        "title": "Te weinig bewegen",
+        "text": "Pijn maakt dat je minder gaat bewegen, waardoor spieren zwakker worden en het gewricht stijver. Met [oefentherapie/medische fitness](/behandelingen/medische-fitness) doorbreek je die cirkel."
+      },
+      {
+        "title": "Ouder worden",
+        "text": "Artrose komt vaker voor naarmate je ouder wordt. Bij [fysiotherapie voor ouderen](/behandelingen/geriatrie-fysiotherapie) letten we ook op je balans en wat je thuis zelfstandig wilt blijven doen."
+      },
+      {
+        "title": "Voor en na een prothese",
+        "text": "Worden de klachten te groot, dan kan een knie- of heupprothese een optie zijn. Met [revalidatie na een operatie](/behandelingen/post-op-revalidatie) begeleiden we je daarna. Lees ook onze blog over [fysiotherapie na een knieprothese](/blog/fysiotherapie-knieprothese-enschede)."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je artrose",
+    "text": "Heb je last van artrose? Neem contact op met Performance Fysiotherapie Twente. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

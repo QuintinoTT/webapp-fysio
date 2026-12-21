@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Psychosomatische klachten",
+    "description": "Lichamelijke klachten door stress, spanning of vermoeidheid? Fysiotherapie met aandacht voor lichaam en hoofd in Enschede."
+  },
+  "card": {
+    "title": "Psychosomatische klachten",
+    "description": "Lichamelijke klachten die samenhangen met stress of spanning, zoals vermoeidheid, hyperventilatie of pijn zonder duidelijke oorzaak."
+  },
+  "image": {
+    "alt": "Fysiotherapeut in gesprek met een patiënt over stressklachten"
+  },
+  "hero": {
+    "title": "Psychosomatische klachten",
+    "subtitle": "Fysiotherapie bij klachten door stress en spanning"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij psychosomatische klachten",
+    "paragraphs": [
+      "Je lichaam en je hoofd werken nauw samen. Langdurige stress, spanning of zorgen kunnen lichamelijke klachten geven, zoals vermoeidheid, gespannen spieren, hoofdpijn of een benauwd gevoel. Andersom kunnen langdurige klachten weer zorgen en spanning geven.",
+      "Bij Performance Fysiotherapie Twente nemen we je klachten serieus en kijken we naar het geheel: je lichaam, je dagritme, je slaap en wat er speelt. Samen werken we aan ontspanning, ademhaling en het weer opbouwen van bewegen. Als het nodig is, overleggen we met je huisarts of praktijkondersteuner.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je psychosomatische klachten?",
+    "text": "Psychosomatische klachten zijn echt en kunnen veel invloed hebben op je dag. Vaak is er niet één duidelijke lichamelijke oorzaak te vinden.",
+    "items": [
+      "Vermoeidheid die niet overgaat met rust",
+      "Gespannen spieren in je nek, schouders of kaak",
+      "Een benauwd gevoel, snel ademen of hyperventileren",
+      "Hoofdpijn, rugpijn of pijn op wisselende plekken",
+      "Slecht slapen en moeilijk kunnen ontspannen",
+      "Klachten die toenemen in drukke of spannende periodes"
+    ],
+    "note": "Psychosomatische klachten zijn geen aanstellerij. Daarom beginnen we met een uitgebreid gesprek en lichamelijk onderzoek."
+  },
+  "causes": {
+    "title": "Hoe ontstaan psychosomatische klachten?",
+    "text": "Bij stress zet je lichaam zich schrap: je spieren spannen aan, je ademhaling versnelt en je hart klopt sneller. Duurt die spanning lang zonder voldoende herstel, dan kan je lichaam klachten gaan geven.",
+    "items": [
+      {
+        "title": "Langdurige stress",
+        "text": "Werkdruk, zorgen of ingrijpende gebeurtenissen houden je lichaam in de aan-stand. We leren je spanning eerder te herkennen en werken aan een betere balans tussen belasting en herstel."
+      },
+      {
+        "title": "Hyperventilatie",
+        "text": "Snel of hoog ademen kan duizeligheid, tintelingen, een benauwd gevoel of hartkloppingen geven. Met ademhalingsoefeningen krijg je weer meer grip op je ademhaling."
+      },
+      {
+        "title": "Spanning in spieren",
+        "text": "Aanhoudende spanning geeft pijn in je nek, schouders, kaak of rug, vaak samen met [hoofdpijn](/klachten/hoofdpijn). We combineren ontspanning met bewegen en oefeningen."
+      },
+      {
+        "title": "Vermoeidheid en burn-out",
+        "text": "Na een periode van overbelasting kost alles energie. Met [oefentherapie/medische fitness](/behandelingen/medische-fitness) bouwen we je conditie en vertrouwen in je lichaam stap voor stap weer op."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak bij psychosomatische klachten",
+    "text": "Heb je last van klachten door stress of spanning? Neem contact op met Performance Fysiotherapie Twente. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}
