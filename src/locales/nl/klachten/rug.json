@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Rugklachten in Enschede",
-    "description": "Lage rugpijn, spit of een stijve rug? Fysiotherapie en manuele therapie in Enschede, gericht op weer bewegen. Meestal binnen 48 uur terecht."
+    "title": "Rugklachten",
+    "description": "Lage rugpijn, spit of een stijve rug? Fysiotherapie en manuele therapie, gericht op weer bewegen. Meestal binnen 48 uur terecht."
   },
   "card": {
     "title": "Rugklachten",
     "description": "Pijn onder in je rug bij bukken, tillen of lang zitten, spit of pijn die naar je bil of been trekt."
   },
   "image": {
-    "alt": "Fysiotherapeut onderzoekt de rug van een patiënt in Enschede"
+    "alt": "Fysiotherapeut onderzoekt de rug van een patiënt"
   },
   "hero": {
-    "title": "Rugklachten in Enschede",
+    "title": "Rugklachten",
     "subtitle": "Fysiotherapie bij lage rugpijn, spit en een stijve rug"
   },
   "intro": {
-    "title": "Fysiotherapie bij rugklachten in Enschede",
+    "title": "Fysiotherapie bij rugklachten",
     "paragraphs": [
       "Je sokken aantrekken, de vaatwasser uitruimen of een uur in de auto zitten: met rugpijn worden gewone dingen ineens zwaar. Lage rugpijn komt veel voor en gaat bij de meeste mensen binnen een paar weken weer over. Blijft de pijn langer, of komt hij steeds terug, dan helpt begeleiding om weer met vertrouwen te bewegen.",
-      "Bij Performance Fysiotherapie Twente in Enschede bespreken we hoe de pijn is begonnen, wat hem erger of minder maakt en wat je weer wilt kunnen. Daarna onderzoeken we hoe je beweegt en kiezen we samen de aanpak.",
+      "Bij Performance Fysiotherapie Twente bespreken we hoe de pijn is begonnen, wat hem erger of minder maakt en wat je weer wilt kunnen. Daarna onderzoeken we hoe je beweegt en kiezen we samen de aanpak.",
       "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
     ]
   },
@@ -58,8 +58,8 @@
     ]
   },
   "cta": {
-    "title": "Een afspraak voor je rug in Enschede",
-    "text": "Heb je last van je rug? Neem contact op met Performance Fysiotherapie Twente aan de Rigtersbleek-Aalten 35 in Enschede. Meestal kun je binnen 48 uur terecht.",
+    "title": "Een afspraak voor je rug",
+    "text": "Heb je last van je rug? Neem contact op met Performance Fysiotherapie Twente. Meestal kun je binnen 48 uur terecht.",
     "button": "Maak een afspraak"
   }
 }

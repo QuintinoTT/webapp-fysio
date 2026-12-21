@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Enkel- en voetklachten in Enschede",
-    "description": "Een verzwikte enkel, hielpijn of klachten aan je achillespees? Fysiotherapie in Enschede. Meestal binnen 48 uur terecht."
+    "title": "Enkel- en voetklachten",
+    "description": "Een verzwikte enkel, hielpijn of klachten aan je achillespees? Meestal binnen 48 uur terecht."
   },
   "card": {
     "title": "Enkel- en voetklachten",
     "description": "Een verzwikte of instabiele enkel, pijn onder je hiel of klachten aan je achillespees bij lopen en sporten."
   },
   "image": {
-    "alt": "Fysiotherapeut onderzoekt de enkel van een patiënt in Enschede"
+    "alt": "Fysiotherapeut onderzoekt de enkel van een patiënt"
   },
   "hero": {
-    "title": "Enkel- en voetklachten in Enschede",
+    "title": "Enkel- en voetklachten",
     "subtitle": "Fysiotherapie bij enkelblessures, hielpijn en peesklachten"
   },
   "intro": {
-    "title": "Fysiotherapie bij enkel- en voetklachten in Enschede",
+    "title": "Fysiotherapie bij enkel- en voetklachten",
     "paragraphs": [
       "Een stoeprand missen, verkeerd landen bij een sprong of na een wandeling pijn onder je hiel: je enkels en voeten vangen bij elke stap je gewicht op. Klachten daar merk je dus bij bijna alles wat je doet.",
-      "Bij Performance Fysiotherapie Twente in Enschede onderzoeken we je enkel en voet, je balans en hoe je loopt en landt. Daarna bouwen we de belasting op richting wat je weer wilt kunnen, van wandelen tot sporten.",
+      "Bij Performance Fysiotherapie Twente onderzoeken we je enkel en voet, je balans en hoe je loopt en landt. Daarna bouwen we de belasting op richting wat je weer wilt kunnen, van wandelen tot sporten.",
       "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
     ]
   },
@@ -58,8 +58,8 @@
     ]
   },
   "cta": {
-    "title": "Een afspraak voor je enkel of voet in Enschede",
-    "text": "Heb je last van je enkel of voet? Neem contact op met Performance Fysiotherapie Twente aan de Rigtersbleek-Aalten 35 in Enschede. Meestal kun je binnen 48 uur terecht.",
+    "title": "Een afspraak voor je enkel of voet",
+    "text": "Heb je last van je enkel of voet? Neem contact op met Performance Fysiotherapie Twente. Meestal kun je binnen 48 uur terecht.",
     "button": "Maak een afspraak"
   }
 }

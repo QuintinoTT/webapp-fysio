@@ -45,6 +45,8 @@ function collectPages(routes) {
 
     const paths = Object.values(found).flat().map((p) => p.path)
     const texts = [
+        'nl/netwerken',
+        'en/netwerken',
         ...posts.map(({ slug }) => `nl/blog/${slug}`),
         ...treatments.flatMap(({ slug }) => ['nl', 'en'].map((lang) => `${lang}/behandelingen/${slug}`)),
         ...klachten.flatMap(({ slug }) => ['nl', 'en'].map((lang) => `${lang}/klachten/${slug}`))

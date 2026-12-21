@@ -3,7 +3,6 @@ import { computed, ref } from 'vue'
 import { consent } from '@/consent.js'
 import { useI18n } from 'vue-i18n'
 import site from '@/data/site.json'
-import wijken from '@/data/wijken.json'
 const { t } = useI18n()
 
 const { street, postalCode, city } = site.address
@@ -24,14 +23,21 @@ const mapLoaded = computed(() => consent.media || mapClicked.value)
 
       <div class="row g-4">
         <div class="col-lg-7">
-          <div class="row g-4">
-            <div v-for="group in wijken" :key="group.area" class="col-sm-6">
-              <div class="area-card h-100">
-                <h3 class="area-title">{{ t(`home.bereikbaarheid.areas.${group.area}`) }}</h3>
-                <ul class="list-unstyled mb-0">
-                  <li v-for="wijk in group.wijken" :key="wijk">{{ wijk }}</li>
-                </ul>
-              </div>
+          <div class="d-flex flex-column gap-4 h-100">
+            <div class="area-card">
+              <h3 class="area-title"><i class="bi bi-geo-alt" aria-hidden="true"></i>{{ t('home.bereikbaarheid.address.title') }}</h3>
+              <p class="mb-3">{{ street }}<br>{{ postalCode }} {{ city }}</p>
+              <a :href="site.route" target="_blank" rel="noopener" class="area-link">
+                {{ t('home.bereikbaarheid.route') }} <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+            <div class="area-card">
+              <h3 class="area-title"><i class="bi bi-p-circle" aria-hidden="true"></i>{{ t('home.bereikbaarheid.parking.title') }}</h3>
+              <p class="mb-0">{{ t('home.bereikbaarheid.parking.text') }}</p>
+            </div>
+            <div class="area-card">
+              <h3 class="area-title"><i class="bi bi-bus-front" aria-hidden="true"></i>{{ t('home.bereikbaarheid.transport.title') }}</h3>
+              <p class="mb-0">{{ t('home.bereikbaarheid.transport.text') }}</p>
             </div>
           </div>
         </div>
@@ -117,8 +123,19 @@ const mapLoaded = computed(() => consent.media || mapClicked.value)
   font-size: 0.85rem;
   color: #94a3b8;
 }
-.area-card li {
-  padding: 0.2rem 0;
+.area-card p {
   color: #cbd5e1;
+}
+.area-title i {
+  color: var(--main-ink);
+  margin-right: 0.5rem;
+}
+.area-link {
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+.area-link:hover {
+  color: var(--main-ink);
 }
 </style>

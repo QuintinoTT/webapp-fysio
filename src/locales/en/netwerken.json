@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Networks",
-    "description": "Performance Fysiotherapie Twente is a member of AdviesBijKlachten and Chronisch ZorgNet. Read what these networks mean for you as a patient.",
+    "description": "Performance Fysiotherapie Twente is a member of AdviesBijKlachten and Chronisch ZorgNet and works with Fysiotherapie Weinreder for ultrasound imaging. Read what that means for you as a patient.",
     "nav": "Networks"
   },
   "title": "Networks",
   "subtitle": "Working with other healthcare providers, so you get the right care in the right place.",
-  "intro": "Through networks we share knowledge with other healthcare providers, and you as a patient know where to go. Performance Fysiotherapie Twente is a member of these networks.",
+  "intro": "Through networks and partnerships we share knowledge with other healthcare providers, and you as a patient know where to go. Performance Fysiotherapie Twente is a member of these networks and works with this practice.",
   "networks": {
     "adviesbijklachten": {
       "title": "AdviesBijKlachten",
@@ -23,6 +23,14 @@
         "Member therapists offer supervised exercise therapy and lifestyle coaching, as close to home as possible and in consultation with your GP or specialist. At Performance Fysiotherapie Twente you can come to us for respiratory physiotherapy, for example with COPD."
       ],
       "link": "Go to ChronischZorgNet.nl"
+    },
+    "weinreder": {
+      "title": "Fysiotherapie Weinreder: ultrasound in Almelo",
+      "paragraphs": [
+        "We work closely with Fysiotherapie Weinreder in Almelo. There you can have a [musculoskeletal ultrasound](/behandelingen/echografie): sound waves show muscles, tendons, bursae and ligaments, both at rest and during movement. The examination is non-invasive and uses no X-rays. It helps with, for example, shoulder complaints, Achilles and patellar tendon problems and hamstring injuries.",
+        "If our examination shows that an ultrasound would add value, we refer you there. With your consent the findings come back to us and become part of your treatment, without you having to switch therapists. The other way round, Fysiotherapie Weinreder refers athletes to us for sport-specific rehabilitation at TrainingsstudioNL in Enschede."
+      ],
+      "link": "Ultrasound at Fysiotherapie Weinreder"
     }
   },
   "imageAlt": "Logo of {name}",

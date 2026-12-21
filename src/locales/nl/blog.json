@@ -1,13 +1,13 @@
 {
   "meta": {
-    "title": "Blog over fysiotherapie in Enschede",
-    "description": "Lees onze artikelen over manuele therapie, dry needling, revalidatie en meer bij Performance Fysiotherapie Twente in Enschede.",
+    "title": "Blog over fysiotherapie",
+    "description": "Lees onze artikelen over manuele therapie, dry needling, revalidatie en meer bij Performance Fysiotherapie Twente.",
     "nav": "Blog"
   },
   "name": "Blog",
   "title": "Blog",
   "navbar": "Overzicht",
-  "subtitle": "Artikelen over fysiotherapie en behandelingen bij Performance Fysiotherapie Twente in Enschede.",
+  "subtitle": "Artikelen over fysiotherapie en behandelingen bij Performance Fysiotherapie Twente.",
   "readMore": "Lees artikel",
   "published": "Gepubliceerd op",
   "relatedTreatment": "Meer over deze behandeling",

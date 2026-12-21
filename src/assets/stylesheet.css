@@ -43,7 +43,6 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--brand-dark);
 }
 
-/* phones: very long Dutch compounds (zorgverzekeraars, privacyverklaring) are wider than the screen */
 @media (max-width: 575.98px) {
     h1, h2, h3 {
         overflow-wrap: break-word;

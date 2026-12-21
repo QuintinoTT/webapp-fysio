@@ -1,23 +1,23 @@
 {
   "meta": {
-    "title": "Physiotherapy for Children in Enschede",
-    "description": "Physiotherapy for children and teenagers in Enschede: help with sports injuries, growth-related pain and back, neck or joint pain. Covered by basic insurance."
+    "title": "Physiotherapy for Children",
+    "description": "Physiotherapy for children and teenagers: help with sports injuries, growth-related pain and back, neck or joint pain. Covered by basic insurance."
   },
   "card": {
     "title": "Children's Physiotherapy",
     "description": "Physiotherapy for children and teenagers with sports injuries, growth-related pain or back, neck or joint pain, so they can move and play sport without complaints again."
   },
   "image": {
-    "alt": "Physiotherapist doing an exercise with a child at the practice in Enschede"
+    "alt": "Physiotherapist playing ball with a child at the practice"
   },
   "hero": {
-    "title": "Physiotherapy for Children in Enschede",
+    "title": "Physiotherapy for Children",
     "subtitle": "So your child can play, do sport and move without complaints again"
   },
   "intro": {
-    "title": "What Is Physiotherapy for Children in Enschede?",
+    "title": "What Is Physiotherapy for Children?",
     "paragraphs": [
-      "Does your child have knee pain after football, a sore heel after PE, or is your teenager complaining about back or neck pain? At Performance Fysiotherapie Twente in Enschede, we guide children and teenagers with muscle and joint complaints, so they can play, do sport and move without pain again.",
+      "Does your child have knee pain after football, a sore heel after PE, or is your teenager complaining about back or neck pain? At Performance Fysiotherapie Twente, we guide children and teenagers with muscle and joint complaints, so they can play, do sport and move without pain again.",
       "A child is not a small adult. Bones, tendons and muscles are still growing, and during a growth spurt the body's capacity changes quickly. That is why we look not only at the painful spot, but also at the stage of growth, the amount of sport and the rest of the week.",
       "During the intake, we discuss with your child what they would like to be able to do again, such as joining training, PE or playing outside. Parents are welcome during treatment, and with young children that is the intention."
     ]
@@ -36,11 +36,11 @@
     ]
   },
   "approach": {
-    "text": "At our practice at Rigtersbleek-Aalten in Enschede, we adapt the treatment to your child's age. We mainly use exercises that are challenging and fun to do, and keep the home exercises short and simple. Together with you and your child, we agree on sport and load, so that recovery continues outside the practice too. Where needed, we coordinate with the GP, the coach or the PE teacher. Children under 18 have a number of treatments per year covered by basic insurance, without a deductible; you can read more about this on the [reimbursement](/vergoedingen) page."
+    "text": "At our practice we adapt the treatment to your child's age. We mainly use exercises that are challenging and fun to do, and keep the home exercises short and simple. Together with you and your child, we agree on sport and load, so that recovery continues outside the practice too. Where needed, we coordinate with the GP, the coach or the PE teacher. Children under 18 have a number of treatments per year covered by basic insurance, without a deductible; you can read more about this on the [reimbursement](/vergoedingen) page."
   },
   "cta": {
-    "title": "Physiotherapy for Your Child in Enschede",
-    "text": "Do you live in Enschede or elsewhere in Twente and does your child have an injury or pain when moving? Contact Performance Fysiotherapie Twente in Enschede, at Rigtersbleek-Aalten 35. During the intake, we discuss the complaints and goals together with your child.",
+    "title": "Physiotherapy for Your Child",
+    "text": "Do you live in Enschede or elsewhere in Twente and does your child have an injury or pain when moving? Contact Performance Fysiotherapie Twente. During the intake, we discuss the complaints and goals together with your child.",
     "button": "Book an Appointment"
   },
   "sections": [

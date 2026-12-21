@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Echografie",
+    "description": "Musculoskeletale echografie via onze samenwerking met Fysiotherapie Weinreder in Almelo: spieren en pezen in beeld, meegenomen in je behandeling in Enschede."
+  },
+  "card": {
+    "title": "Echografie",
+    "description": "Spieren, pezen en slijmbeurzen in beeld met musculoskeletale echografie, via onze samenwerking met Fysiotherapie Weinreder in Almelo."
+  },
+  "image": {
+    "alt": "Echografisch onderzoek van de schouder"
+  },
+  "hero": {
+    "title": "Echografie",
+    "subtitle": "Aanvullend onderzoek via onze samenwerking met Fysiotherapie Weinreder in Almelo"
+  },
+  "intro": {
+    "title": "Wat is echografie?",
+    "paragraphs": [
+      "Musculoskeletale echografie, ook wel MSU-echografie genoemd, is beeldvormend onderzoek van het bewegingsapparaat. Met hoogfrequente geluidsgolven worden onder andere spieren, pezen, slijmbeurzen en bepaalde gewrichtsbanden in beeld gebracht.",
+      "Een groot voordeel van echografie is dat deze structuren zowel in rust als tijdens beweging kunnen worden onderzocht. Zo kan ook worden gekeken hoe weefsels zich gedragen als je beweegt. Het onderzoek is niet-invasief en maakt geen gebruik van röntgenstraling.",
+      "Performance Fysiotherapie Twente werkt hiervoor nauw samen met [Fysiotherapie Weinreder in Almelo](https://www.fysioweinreder.nl/). Daar zijn de specialistische kennis en apparatuur voor musculoskeletale echografie aanwezig."
+    ]
+  },
+  "indications": {
+    "title": "Wat kan met echografie in beeld worden gebracht?",
+    "items": [
+      "Spierscheuren en andere spierbeschadigingen",
+      "Gedeeltelijke of volledige peesscheuren",
+      "Structurele veranderingen bij langdurige peesklachten",
+      "Verkalkingen in pezen, bijvoorbeeld rondom de schouder",
+      "Veranderingen aan slijmbeurzen",
+      "Vochtophopingen en bloeduitstortingen",
+      "Letsel aan bepaalde gewrichtsbanden",
+      "Veranderingen in de doorbloeding van weefsels",
+      "Het bewegingsgedrag van spieren en pezen tijdens dynamisch onderzoek"
+    ]
+  },
+  "approach": {
+    "text": "Niet iedere afwijking die zichtbaar is op een echo veroorzaakt ook klachten. Daarom worden de bevindingen altijd beoordeeld samen met je klachten, het lichamelijk onderzoek en je dagelijkse of sportieve belasting. Met jouw toestemming komen ze bij ons terug en nemen we ze mee in je verdere behandeling, bijvoorbeeld in je [sportfysiotherapie](/behandelingen/sportfysiotherapie) of [revalidatie op de trainingsvloer](/behandelingen/medische-fitness)."
+  },
+  "cta": {
+    "title": "Klachten die je verder wilt laten onderzoeken?",
+    "text": "Neem contact op voor een intake. We onderzoeken je klachten en bespreken samen of een echo van meerwaarde is.",
+    "button": "Maak een afspraak"
+  },
+  "sections": [
+    {
+      "title": "Wanneer is echografie van meerwaarde?",
+      "paragraphs": [
+        "Echografie kan aanvullende informatie geven bij verschillende lichamelijke klachten. Denk aan [schouderklachten](/klachten/schouder), achillespeesklachten, kniepeesklachten, hamstringblessures en andere sportgerelateerde spier- en peesblessures."
+      ]
+    },
+    {
+      "title": "Echografie bij onze samenwerkingspartner in Almelo",
+      "paragraphs": [
+        "Blijkt tijdens het fysiotherapeutisch onderzoek dat aanvullende beeldvorming van meerwaarde kan zijn, dan verwijzen we je gericht door naar [Fysiotherapie Weinreder](https://www.fysioweinreder.nl/), aan de Vissedijk 1 in Almelo.",
+        "Zo combineren we aanvullende diagnostiek met een persoonlijk behandel- en revalidatieprogramma, zonder dat je onnodig van behandelaar hoeft te wisselen.",
+        "De samenwerking werkt in beide richtingen. Fysiotherapie Weinreder biedt de echografie; wij bieden de faciliteiten voor sportspecifieke revalidatie bij TrainingsstudioNL in Enschede, met ruimte voor zware krachttraining, olympisch gewichtheffen, functionele training en explosiviteit. Zo begeleiden we je van het onderzoeken van je klachten tot het hervatten van je werk, sport of dagelijkse activiteiten."
+      ]
+    }
+  ]
+}

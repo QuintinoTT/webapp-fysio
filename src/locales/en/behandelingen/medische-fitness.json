@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Exercise Therapy/Medical Fitness in Enschede",
-    "description": "Exercise therapy/medical fitness in Enschede: goal-oriented training supervised by a physiotherapist and tailored to your complaints. Book your intake today."
+    "title": "Exercise Therapy/Medical Fitness",
+    "description": "Exercise therapy/medical fitness: goal-oriented training supervised by a physiotherapist and tailored to your complaints. Book your intake today."
   },
   "card": {
     "title": "Exercise Therapy/Medical Fitness",
     "description": "Personalized training programs focused on recovery, building strength, and improving mobility and physical capacity."
   },
   "image": {
-    "alt": "Physiotherapist guiding a patient during exercise therapy/medical fitness in Enschede"
+    "alt": "Physiotherapist guiding a patient during exercise therapy/medical fitness"
   },
   "hero": {
-    "title": "Exercise Therapy/Medical Fitness in Enschede",
+    "title": "Exercise Therapy/Medical Fitness",
     "subtitle": "Goal-oriented training supervised by a physiotherapist"
   },
   "intro": {
-    "title": "What Is Exercise Therapy/Medical Fitness in Enschede?",
+    "title": "What Is Exercise Therapy/Medical Fitness?",
     "paragraphs": [
-      "Exercise therapy/medical fitness in Enschede is targeted training supervised by a physiotherapist. At Performance Fysiotherapie Twente in Enschede, we tailor the training to your symptoms, physical capacity, and personal goals. The focus may be on strength, fitness, mobility, stability, and movement control.",
-      "Are you looking for supervised training in Enschede because you want to find it easier to climb stairs, gradually return to work, or [get back to your sport](/behandelingen/sportfysiotherapie)? We discuss what you want to achieve and which exercises and training intensity are suitable for your goals.",
+      "Exercise therapy/medical fitness is targeted training supervised by a physiotherapist. At Performance Fysiotherapie Twente, we tailor the training to your symptoms, physical capacity, and personal goals. The focus may be on strength, fitness, mobility, stability, and movement control.",
+      "Are you looking for supervised training because you want to find it easier to climb stairs, gradually return to work, or [get back to your sport](/behandelingen/sportfysiotherapie)? We discuss what you want to achieve and which exercises and training intensity are suitable for your goals.",
       "Exercise therapy/medical fitness can be part of your treatment programme. It can also be a follow-up option if you want to continue working on your recovery and physical capacity after completing [your regular physiotherapy](/behandelingen/algemene-fysiotherapie)."
     ]
   },
@@ -36,11 +36,11 @@
     ]
   },
   "approach": {
-    "text": "During exercise therapy/medical fitness at Rigtersbleek-Aalten in Enschede, you learn how to perform movements correctly and gradually increase physical demands. We monitor how your body responds and adjust the exercises when necessary. This allows you to work specifically on the activities that are important to you. Our guidance helps you gain the knowledge and confidence to continue exercising independently."
+    "text": "During exercise therapy/medical fitness you learn how to perform movements correctly and gradually increase physical demands. We monitor how your body responds and adjust the exercises when necessary. This allows you to work specifically on the activities that are important to you. Our guidance helps you gain the knowledge and confidence to continue exercising independently."
   },
   "cta": {
-    "title": "Supervised Training in Enschede",
-    "text": "Would you like to exercise under the supervision of a physiotherapist in Twente? Contact Performance Fysiotherapie Twente in Enschede, at Rigtersbleek-Aalten 35. During an initial consultation, we will discuss whether exercise therapy/medical fitness is suitable for your needs and goals.",
+    "title": "Supervised Training",
+    "text": "Would you like to exercise under the supervision of a physiotherapist in Twente? Contact Performance Fysiotherapie Twente. During an initial consultation, we will discuss whether exercise therapy/medical fitness is suitable for your needs and goals.",
     "button": "Book an Appointment"
   }
 }

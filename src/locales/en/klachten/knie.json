@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Knee Complaints in Enschede",
-    "description": "Knee pain on stairs, during sport or after an injury or surgery? Physiotherapy in Enschede. Usually seen within 48 hours."
+    "title": "Knee Complaints",
+    "description": "Knee pain on stairs, during sport or after an injury or surgery? Usually seen within 48 hours."
   },
   "card": {
     "title": "Knee Complaints",
     "description": "Pain on stairs, when squatting or during sport, an unstable knee or recovery after a knee injury or surgery."
   },
   "image": {
-    "alt": "Physiotherapist examining a patient's knee in Enschede"
+    "alt": "Physiotherapist examining a patient's knee"
   },
   "hero": {
-    "title": "Knee Complaints in Enschede",
+    "title": "Knee Complaints",
     "subtitle": "Physiotherapy for knee pain and injuries"
   },
   "intro": {
-    "title": "Physiotherapy for knee complaints in Enschede",
+    "title": "Physiotherapy for knee complaints",
     "paragraphs": [
       "Climbing stairs, squatting in the garden or going for a run: your knee carries your body weight with almost every step. Knee complaints can develop gradually through overload or suddenly through a sports injury.",
-      "At Performance Fysiotherapie Twente in Enschede we examine your knee, but also how your hip and ankle move and how you walk, jump and land. Then we make a plan together that fits your daily life or your sport.",
+      "At Performance Fysiotherapie Twente we examine your knee, but also how your hip and ankle move and how you walk, jump and land. Then we make a plan together that fits your daily life or your sport.",
       "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
     ]
   },
@@ -58,8 +58,8 @@
     ]
   },
   "cta": {
-    "title": "An Appointment for Your Knee in Enschede",
-    "text": "Is your knee bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "title": "An Appointment for Your Knee",
+    "text": "Is your knee bothering you? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
     "button": "Book an Appointment"
   }
 }

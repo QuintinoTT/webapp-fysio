@@ -90,12 +90,12 @@ The sitemap and llms.txt are generated on every build; new pages, treatments, kl
 2. Add `{ "slug", "datePublished", "treatmentSlug" }` at the top of `data/blog.json`. The order in this file is the order on the site, newest first. `treatmentSlug` is a slug from `data/behandelingen.json` or `null`.
 3. Add `assets/img/blog/<slug>.<ext>`.
 
-Body text, and the paragraphs and `approach.text` of treatments and the paragraphs and cause texts of klachten, support only `**bold**` and `[text](/internal-path)` (see `RichText.vue`). Links must point to an existing page.
+Body text, and the paragraphs and `approach.text` of treatments and the paragraphs and cause texts of klachten, support only `**bold**`, `[text](/internal-path)` and `[text](https://external-url)` (see `RichText.vue`); so do the network paragraphs in `netwerken.json`. Internal links must point to an existing page.
 
 ## Things that are easy to get wrong
 
 ### Data and text
-- `src/data/` holds what is not translated: `site.json` (name, address, phone, e-mail, socials, opening hours, networks (each with an `id`; its text is in `netwerken.json` and its optional logo or photo is `assets/img/netwerken/<id>.<ext>`), BIG number, `mapEmbed` (optional: the `src` of Google Maps' "Embed a map" code for the practice listing, used by the map on the home page), the links of the credential cards on the about page), `tarieven.json` (rates), `wijken.json` (the Enschede wijken per stadsdeel on the home page), `zorgverzekeraars.json` (insurer table), `behandelingen.json`, `klachten.json` and `blog.json` (which treatments, klachten and posts exist, in display order) and `llms.md` (the intro of the generated llms.txt).
+- `src/data/` holds what is not translated: `site.json` (name, address, phone, e-mail, socials, opening hours, networks (each with an `id`; its text is in `netwerken.json` and its optional logo or photo is `assets/img/netwerken/<id>.<ext>`), BIG number, `mapEmbed` (optional: the `src` of Google Maps' "Embed a map" code for the practice listing, used by the map on the home page), the links of the credential cards on the about page), `tarieven.json` (rates), `zorgverzekeraars.json` (insurer table), `behandelingen.json`, `klachten.json` and `blog.json` (which treatments, klachten and posts exist, in display order) and `llms.md` (the intro of the generated llms.txt).
 - Never write the phone number, e-mail or address in a component. Use `import site from '@/data/site.json'`: `site.phone` is the visible number (`06 27500183`), `site.phoneIntl` goes in `tel:` links.
 - Row labels in `tarieven.json` and notes in `zorgverzekeraars.json` carry their own `{ nl, en }` text.
 

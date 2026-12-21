@@ -1,24 +1,24 @@
 {
   "meta": {
-    "title": "Ankle and Foot Complaints in Enschede",
-    "description": "A sprained ankle, heel pain or Achilles tendon problems? Physiotherapy in Enschede. Usually seen within 48 hours."
+    "title": "Ankle and Foot Complaints",
+    "description": "A sprained ankle, heel pain or Achilles tendon problems? Usually seen within 48 hours."
   },
   "card": {
     "title": "Ankle and Foot Complaints",
     "description": "A sprained or unstable ankle, pain under your heel or Achilles tendon problems when walking and exercising."
   },
   "image": {
-    "alt": "Physiotherapist examining a patient's ankle in Enschede"
+    "alt": "Physiotherapist examining a patient's ankle"
   },
   "hero": {
-    "title": "Ankle and Foot Complaints in Enschede",
+    "title": "Ankle and Foot Complaints",
     "subtitle": "Physiotherapy for ankle injuries, heel pain and tendon problems"
   },
   "intro": {
-    "title": "Physiotherapy for ankle and foot complaints in Enschede",
+    "title": "Physiotherapy for ankle and foot complaints",
     "paragraphs": [
       "Missing a kerb, landing badly after a jump or pain under your heel after a walk: your ankles and feet absorb your weight with every step. You notice complaints there with almost everything you do.",
-      "At Performance Fysiotherapie Twente in Enschede we examine your ankle and foot, your balance and how you walk and land. Then we build up the load towards what you want to do again, from walking to sport.",
+      "At Performance Fysiotherapie Twente we examine your ankle and foot, your balance and how you walk and land. Then we build up the load towards what you want to do again, from walking to sport.",
       "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
     ]
   },
@@ -58,8 +58,8 @@
     ]
   },
   "cta": {
-    "title": "An Appointment for Your Ankle or Foot in Enschede",
-    "text": "Is your ankle or foot bothering you? Contact Performance Fysiotherapie Twente at Rigtersbleek-Aalten 35 in Enschede. You can usually be seen within 48 hours.",
+    "title": "An Appointment for Your Ankle or Foot",
+    "text": "Is your ankle or foot bothering you? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
     "button": "Book an Appointment"
   }
 }
