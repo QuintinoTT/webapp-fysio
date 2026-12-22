@@ -53,14 +53,24 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
           <p class="fs-5">
             <RichText :text="t(`netwerken.networks.${network.id}.paragraphs.0`)" />
           </p>
-          <div class="d-flex flex-wrap gap-3">
-            <RouterLink :to="{ name: 'netwerk', params: { slug: network.id } }" class="btn btn-brand">
-              {{ t('netwerken.more', { name: network.name }) }}
-              <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+          <div class="network-actions">
+            <RouterLink
+                :to="{ name: 'netwerk', params: { slug: network.id } }"
+                class="btn btn-brand"
+                :aria-label="t('netwerken.moreLabel', { name: network.name })"
+            >
+              {{ t('netwerken.more') }}
+              <i class="bi bi-arrow-right" aria-hidden="true"></i>
             </RouterLink>
-            <a :href="network.url" class="btn btn-outline-brand" target="_blank" rel="noopener noreferrer">
+            <a
+                :href="network.url"
+                class="btn btn-outline-brand"
+                target="_blank"
+                rel="noopener noreferrer"
+                :aria-label="t('netwerken.toSiteLabel', { name: network.name })"
+            >
               {{ t('netwerken.toSite') }}
-              <i class="bi bi-box-arrow-up-right ms-2" aria-hidden="true"></i>
+              <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
             </a>
           </div>
         </div>
@@ -119,6 +129,31 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
 
 .section-title {
   font-size: 2rem;
+}
+
+.network-actions {
+  display: flex;
+  gap: 1rem;
+}
+.network-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 575.98px) {
+  .network-actions {
+    gap: 0.5rem;
+  }
+  .network-actions .btn {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0.7rem 0.5rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+  }
 }
 
 .network-image {

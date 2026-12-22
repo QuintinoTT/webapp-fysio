@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Networks",
-    "description": "Performance Fysiotherapie Twente is a member of AdviesBijKlachten and Chronisch ZorgNet and works with Fysiotherapie Weinreder for ultrasound imaging. Read what that means for you as a patient.",
+    "description": "Performance Fysiotherapie Twente is a member of the Twentse Fysiotherapeuten Organisatie, AdviesBijKlachten and Chronisch ZorgNet and works with Fysiotherapie Weinreder for ultrasound imaging.",
     "nav": "Networks"
   },
   "title": "Networks",
@@ -90,7 +90,7 @@
         "If our examination shows that an ultrasound would add value, we refer you there. With your consent the findings come back to us and become part of your treatment, without you having to switch therapists. The other way round, Fysiotherapie Weinreder refers athletes to us for sport-specific rehabilitation at TrainingsstudioNL in Enschede.",
         "Read how [ultrasound](/behandelingen/echografie) fits into your treatment with us."
       ],
-      "link": "Ultrasound at Fysiotherapie Weinreder",
+      "link": "Go to Fysiotherapie Weinreder",
       "sections": [
         {
           "title": "When is an ultrasound useful?",
@@ -112,6 +112,42 @@
           ]
         }
       ]
+    },
+    "tfo": {
+      "meta": {
+        "title": "Twentse Fysiotherapeuten Organisatie (TFO) | Performance Fysiotherapie Twente",
+        "description": "Performance Fysiotherapie Twente is a member of the Twentse Fysiotherapeuten Organisatie (TFO), the regional network of physiotherapists in Twente.",
+        "nav": "Twentse Fysiotherapeuten Organisatie"
+      },
+      "title": "Twentse Fysiotherapeuten Organisatie (TFO)",
+      "paragraphs": [
+        "The Twentse Fysiotherapeuten Organisatie (TFO) is the point of contact for physiotherapy in Twente. It is an organisation for and by physiotherapists: almost all physiotherapy practices in Twente are members, spread across all 14 municipalities in Twente.",
+        "Performance Fysiotherapie Twente is a member of TFO. Together with other practices and care partners in Twente we work on care that is accessible and future-proof, for everyone living in Twente."
+      ],
+      "link": "Go to the TFO website",
+      "sections": [
+        {
+          "title": "What does TFO do?",
+          "paragraphs": [
+            "TFO was founded in 2022 by physiotherapists in Twente. It speaks for the physiotherapists in the region and makes agreements with regional partners on their behalf, so that physiotherapy connects well with the rest of healthcare. TFO also monitors the quality of care and makes it visible.",
+            "TFO works with partners including Menzis, the ZGT and MST hospitals, GP organisations, the Twentse Apothekers Organisatie, municipalities and Saxion. It also connects the physiotherapy networks in Twente, such as those for the back, shoulder, heart-vascular-lung, oncology, geriatrics and ultrasound."
+          ]
+        },
+        {
+          "title": "Programmes in the region",
+          "paragraphs": [
+            "Through TFO you can find practices in Twente that offer a Combined Lifestyle Intervention (GLI), such as COOL, SLIMMER, de Beweegkuur and SSiB, for a healthy weight, more energy and healthier ageing. There are also fall prevention programmes, such as Vallen Verleden Tijd, In Balans and Otago."
+          ]
+        },
+        {
+          "title": "What does this mean for you?",
+          "paragraphs": [
+            "With complex or long-term complaints we can quickly coordinate with other healthcare providers in the region, and we work with shared agreements and knowledge.",
+            "Your treatment starts and stays with us in Enschede, and we remain your point of contact. Being a member of TFO keeps your care well connected with the rest of the region, without losing the personal attention.",
+            "Want to know what we can do for you? Look at our [treatments](/behandelingen) or [get in touch](/contact)."
+          ]
+        }
+      ]
     }
   },
   "imageAlt": "Logo of {name}",
@@ -120,7 +156,9 @@
     "text": "Get in touch. We discuss your complaint and look together at which care suits you. You can usually get an appointment within 48 hours.",
     "button": "Book an Appointment"
   },
-  "more": "More about {name}",
+  "more": "More info",
+  "moreLabel": "More about {name}",
   "back": "All networks",
-  "toSite": "Visit website"
+  "toSite": "Website",
+  "toSiteLabel": "Website of {name}"
 }
