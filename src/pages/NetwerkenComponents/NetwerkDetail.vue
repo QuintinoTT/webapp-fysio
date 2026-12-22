@@ -69,6 +69,17 @@ const key = computed(() => `netwerken.networks.${network.value?.id}`)
       </div>
     </section>
 
+    <section v-for="(section, i) in tm(`${key}.sections`)" :key="i" class="pb-5">
+      <div class="container">
+        <div class="network-section">
+          <h2 class="section-title mb-4">{{ t(`${key}.sections.${i}.title`) }}</h2>
+          <p class="fs-5" v-for="(paragraph, j) in tm(`${key}.sections.${i}.paragraphs`)" :key="j">
+            <RichText :text="t(`${key}.sections.${i}.paragraphs.${j}`)" />
+          </p>
+        </div>
+      </div>
+    </section>
+
     <section class="py-5 text-center">
       <div class="container">
         <h2>{{ t('netwerken.cta.title') }}</h2>
@@ -118,6 +129,16 @@ const key = computed(() => `netwerken.networks.${network.value?.id}`)
 }
 .page-hero .breadcrumb-item.active {
   color: var(--main-ink);
+}
+
+.section-title {
+  font-size: 2rem;
+}
+
+.network-section {
+  max-width: 800px;
+  padding-top: 2rem;
+  border-top: 1px solid #e2e8f0;
 }
 
 .network-image {

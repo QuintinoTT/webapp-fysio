@@ -505,14 +505,6 @@ onBeforeUnmount(() => {
       transform 0.15s ease-out,
       display 0.15s allow-discrete;
 }
-.nav-dropdown-menu::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 100%;
-  height: calc(0.5rem + 3px);
-}
 .nav-dropdown-menu.show {
   display: block;
   opacity: 1;
@@ -537,6 +529,17 @@ onBeforeUnmount(() => {
 }
 .nav-dropdown-item:active {
   background-color: var(--main-tint);
+}
+
+@media (min-width: 992px) {
+  .nav-dropdown-menu::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 100%;
+    height: calc(0.5rem + 3px);
+  }
 }
 
 @media (max-width: 991.98px) {

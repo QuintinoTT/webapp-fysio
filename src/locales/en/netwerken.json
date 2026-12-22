@@ -19,7 +19,29 @@
         "AdviesBijKlachten.nl offers clear information about physical complaints, from low back pain to wrist and hand problems. The Klachtencheck helps you choose step by step between self-care, physiotherapy or contacting your GP. It also has self-tests, for example for tennis elbow or an ankle injury.",
         "The BehandelaarWijzer helps you find a physiotherapy practice in your region that suits your complaint. The website does not give a diagnosis and does not replace a GP or physiotherapist."
       ],
-      "link": "Go to AdviesBijKlachten.nl"
+      "link": "Go to AdviesBijKlachten.nl",
+      "sections": [
+        {
+          "title": "What can you find on AdviesBijKlachten.nl?",
+          "paragraphs": [
+            "For each part of the body, from the lower back and neck to the knee, ankle and foot, you can read what a complaint may mean, what you can do yourself and how to build up again safely.",
+            "There are also self-tests, for example for an ankle or knee injury, a herniated disc in the back or neck, tennis or golfer’s elbow and carpal tunnel syndrome. There are also checks for your working posture and your injury risk."
+          ]
+        },
+        {
+          "title": "The Klachtencheck",
+          "paragraphs": [
+            "With the free Klachtencheck you answer questions about your complaint in a few minutes. You then get advice on a first step: self-care with practical tips, physiotherapy when guidance suits you, or contacting your GP if there are warning signs or your complaint clearly gets worse. In a life-threatening situation, always call 112."
+          ]
+        },
+        {
+          "title": "What does this mean for you?",
+          "paragraphs": [
+            "Performance Fysiotherapie Twente is listed in the BehandelaarWijzer of AdviesBijKlachten. If the Klachtencheck points towards physiotherapy and you live in or around Enschede, it can lead you to us. You don’t need a GP referral to come to us.",
+            "Not sure whether physiotherapy suits your complaint? Look at the [complaints we treat](/klachten) or [get in touch](/contact) and we will think along with you."
+          ]
+        }
+      ]
     },
     "chronischzorgnet": {
       "meta": {
@@ -32,7 +54,29 @@
         "Chronisch ZorgNet is a national network of healthcare providers specialised in treating people with a chronic condition, such as cardiovascular disease, lung conditions and osteoporosis. The network started more than ten years ago as ClaudicatioNet, for people with intermittent claudication.",
         "Member therapists offer supervised exercise therapy and lifestyle coaching, as close to home as possible and in consultation with your GP or specialist. At Performance Fysiotherapie Twente you can come to us for respiratory physiotherapy, for example with COPD."
       ],
-      "link": "Go to ChronischZorgNet.nl"
+      "link": "Go to ChronischZorgNet.nl",
+      "sections": [
+        {
+          "title": "Who is Chronisch ZorgNet for?",
+          "paragraphs": [
+            "The network is for people with a non-communicable chronic condition, such as COPD or another lung condition, cardiovascular disease, osteoporosis or intermittent claudication. With such a condition, well-supervised exercise helps you improve your fitness, reduce symptoms and stay independent."
+          ]
+        },
+        {
+          "title": "How does the network work?",
+          "paragraphs": [
+            "Chronisch ZorgNet is a national quality network. Member providers are trained in treating people with a chronic condition and work together with your GP, practice nurse or specialist.",
+            "Through the Zorgzoeker on the Chronisch ZorgNet website, patients and referrers can find a member provider nearby."
+          ]
+        },
+        {
+          "title": "Respiratory physiotherapy with us",
+          "paragraphs": [
+            "At Performance Fysiotherapie Twente we guide you with [respiratory physiotherapy](/behandelingen/longfysiotherapie), for example with COPD or asthma. We work on your fitness, strength and breathing, so you can do more in daily life.",
+            "How your treatment is reimbursed depends on your condition and your insurance. You can read more on the [reimbursements](/vergoedingen) page."
+          ]
+        }
+      ]
     },
     "weinreder": {
       "meta": {
@@ -46,7 +90,28 @@
         "If our examination shows that an ultrasound would add value, we refer you there. With your consent the findings come back to us and become part of your treatment, without you having to switch therapists. The other way round, Fysiotherapie Weinreder refers athletes to us for sport-specific rehabilitation at TrainingsstudioNL in Enschede.",
         "Read how [ultrasound](/behandelingen/echografie) fits into your treatment with us."
       ],
-      "link": "Ultrasound at Fysiotherapie Weinreder"
+      "link": "Ultrasound at Fysiotherapie Weinreder",
+      "sections": [
+        {
+          "title": "When is an ultrasound useful?",
+          "paragraphs": [
+            "An ultrasound is made when a specific question remains after the physical examination. For example with persistent tendon problems, such as a painful Achilles tendon or pain under the heel, a suspected calcification in a tendon, certain injuries of muscles or other soft tissues, or to follow the course of a problem that was found earlier."
+          ]
+        },
+        {
+          "title": "How does the examination work?",
+          "paragraphs": [
+            "First your complaints are discussed and a physical examination follows. You then hear which question the ultrasound should answer. Using gel and a probe, the area is examined, sometimes while you make a movement. Afterwards you hear what can and cannot be seen and what that means for your treatment.",
+            "The examination is usually not painful, although the pressure of the probe can be uncomfortable on a sensitive spot. The ultrasound is made by Sebastiaan Weinreder, physiotherapist, manual therapist and MSU sonographer, at Vissedijk 1 in Almelo."
+          ]
+        },
+        {
+          "title": "What an ultrasound cannot do",
+          "paragraphs": [
+            "An ultrasound has its limits. Not every diagnosis can be made with it, and an abnormality on the image is not necessarily the cause of your pain. An ultrasound is also not a replacement for an MRI: they are different examinations. Sometimes other tests are needed, and often an ultrasound does not change the treatment. The result does help us assess your complaint better and choose the right treatment."
+          ]
+        }
+      ]
     }
   },
   "imageAlt": "Logo of {name}",
@@ -56,5 +121,6 @@
     "button": "Book an Appointment"
   },
   "more": "More about {name}",
-  "back": "All networks"
+  "back": "All networks",
+  "toSite": "Visit website"
 }

@@ -53,10 +53,16 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
           <p class="fs-5">
             <RichText :text="t(`netwerken.networks.${network.id}.paragraphs.0`)" />
           </p>
-          <RouterLink :to="{ name: 'netwerk', params: { slug: network.id } }" class="btn btn-outline-brand">
-            {{ t('netwerken.more', { name: network.name }) }}
-            <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
-          </RouterLink>
+          <div class="d-flex flex-wrap gap-3">
+            <RouterLink :to="{ name: 'netwerk', params: { slug: network.id } }" class="btn btn-brand">
+              {{ t('netwerken.more', { name: network.name }) }}
+              <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+            </RouterLink>
+            <a :href="network.url" class="btn btn-outline-brand" target="_blank" rel="noopener noreferrer">
+              {{ t('netwerken.toSite') }}
+              <i class="bi bi-box-arrow-up-right ms-2" aria-hidden="true"></i>
+            </a>
+          </div>
         </div>
       </div>
     </div>

@@ -19,7 +19,29 @@
         "AdviesBijKlachten.nl geeft begrijpelijke informatie over lichamelijke klachten, van lage rugpijn tot pols- en handklachten. Met de Klachtencheck kies je stap voor stap tussen zelfzorg, fysiotherapie of contact met je huisarts. Er staan ook zelftests op, bijvoorbeeld voor een tennisarm of een enkelblessure.",
         "Via de BehandelaarWijzer vind je een fysiotherapiepraktijk in je regio die past bij je klacht. De website stelt geen diagnose en vervangt geen huisarts of fysiotherapeut."
       ],
-      "link": "Naar AdviesBijKlachten.nl"
+      "link": "Naar AdviesBijKlachten.nl",
+      "sections": [
+        {
+          "title": "Wat vind je op AdviesBijKlachten.nl?",
+          "paragraphs": [
+            "Per lichaamsdeel, van lage rug en nek tot knie, enkel en voet, lees je wat een klacht kan betekenen, wat je zelf kunt doen en hoe je verantwoord weer opbouwt.",
+            "Daarnaast staan er zelftests op, bijvoorbeeld voor een enkel- of knieblessure, een rug- of nekhernia, een tennis- of golfarm en het carpaletunnelsyndroom. Ook zijn er checks voor je werkhouding en je blessurerisico."
+          ]
+        },
+        {
+          "title": "De Klachtencheck",
+          "paragraphs": [
+            "Met de gratis Klachtencheck beantwoord je in een paar minuten vragen over je klacht. Daarna krijg je een advies voor een eerste stap: zelfzorg met praktische tips, fysiotherapie als begeleiding past, of contact met je huisarts bij alarmsignalen of als je klacht duidelijk verslechtert. Bij levensgevaar bel je altijd 112."
+          ]
+        },
+        {
+          "title": "Wat betekent dit voor jou?",
+          "paragraphs": [
+            "Performance Fysiotherapie Twente staat in de BehandelaarWijzer van AdviesBijKlachten. Wijst de Klachtencheck richting fysiotherapie en woon je in of rond Enschede, dan kun je zo bij ons uitkomen. Je hebt geen verwijzing van de huisarts nodig om bij ons langs te komen.",
+            "Twijfel je of fysiotherapie bij je klacht past? Bekijk de [klachten die we behandelen](/klachten) of [neem contact op](/contact), dan denken we met je mee."
+          ]
+        }
+      ]
     },
     "chronischzorgnet": {
       "meta": {
@@ -32,7 +54,29 @@
         "Chronisch ZorgNet is een landelijk netwerk van zorgverleners die gespecialiseerd zijn in de behandeling van mensen met een chronische aandoening, zoals hart- en vaatziekten, longaandoeningen en osteoporose. Het netwerk begon ruim tien jaar geleden als ClaudicatioNet, voor mensen met etalagebenen.",
         "Aangesloten therapeuten bieden begeleide beweegtherapie en leefstijlbegeleiding, zo dicht mogelijk bij huis en in overleg met je huisarts of specialist. Bij Performance Fysiotherapie Twente kun je hiervoor terecht met longfysiotherapie, bijvoorbeeld bij COPD."
       ],
-      "link": "Naar ChronischZorgNet.nl"
+      "link": "Naar ChronischZorgNet.nl",
+      "sections": [
+        {
+          "title": "Voor wie is Chronisch ZorgNet?",
+          "paragraphs": [
+            "Het netwerk is er voor mensen met een niet-overdraagbare chronische aandoening, zoals COPD of een andere longaandoening, hart- en vaatziekten, osteoporose of etalagebenen. Bij zo’n aandoening helpt goed begeleid bewegen om je conditie te verbeteren, klachten te verminderen en zelfstandig te blijven."
+          ]
+        },
+        {
+          "title": "Hoe werkt het netwerk?",
+          "paragraphs": [
+            "Chronisch ZorgNet is een landelijk kwaliteitsnetwerk. Aangesloten zorgverleners zijn geschoold in de behandeling van mensen met een chronische aandoening en werken samen met je huisarts, praktijkondersteuner of specialist.",
+            "Via de Zorgzoeker op de website van Chronisch ZorgNet vinden patiënten en verwijzers een aangesloten zorgverlener in de buurt."
+          ]
+        },
+        {
+          "title": "Longfysiotherapie bij ons",
+          "paragraphs": [
+            "Bij Performance Fysiotherapie Twente begeleiden we je met [longfysiotherapie](/behandelingen/longfysiotherapie), bijvoorbeeld bij COPD of astma. We werken aan je conditie, kracht en ademhaling, zodat je in het dagelijks leven meer aankunt.",
+            "Hoe de behandeling wordt vergoed, hangt af van je aandoening en je verzekering. Je leest er meer over op de pagina [vergoedingen](/vergoedingen)."
+          ]
+        }
+      ]
     },
     "weinreder": {
       "meta": {
@@ -46,7 +90,28 @@
         "Blijkt tijdens het onderzoek dat een echo van meerwaarde is, dan verwijzen we je gericht door. Met jouw toestemming komen de bevindingen bij ons terug en nemen we ze mee in je behandeling, zonder dat je van behandelaar hoeft te wisselen. Andersom verwijst Fysiotherapie Weinreder sporters naar ons voor sportspecifieke revalidatie bij TrainingsstudioNL in Enschede.",
         "Lees ook hoe [echografie](/behandelingen/echografie) past in je behandeling bij ons."
       ],
-      "link": "Echografie bij Fysiotherapie Weinreder"
+      "link": "Echografie bij Fysiotherapie Weinreder",
+      "sections": [
+        {
+          "title": "Wanneer is een echo zinvol?",
+          "paragraphs": [
+            "Een echo wordt gemaakt als er na het lichamelijk onderzoek een gerichte vraag overblijft. Bijvoorbeeld bij peesklachten die aanhouden, zoals een pijnlijke achillespees of pijn onder de hiel, bij een vermoeden van kalk in een pees, bij bepaalde blessures van spieren of andere weke delen, of om het verloop van een eerder vastgesteld probleem te volgen."
+          ]
+        },
+        {
+          "title": "Hoe verloopt het onderzoek?",
+          "paragraphs": [
+            "Eerst worden je klachten besproken en volgt een lichamelijk onderzoek. Daarna hoor je welke vraag de echo moet beantwoorden. Met gel en een echokop wordt de plek bekeken, soms terwijl je een beweging maakt. Na afloop hoor je wat er wel en niet te zien is en wat dat betekent voor je behandeling.",
+            "Het onderzoek is meestal niet pijnlijk; op een gevoelige plek kan de druk van de echokop wel onprettig zijn. De echo wordt gemaakt door Sebastiaan Weinreder, fysiotherapeut, manueel therapeut en MSU-echografist, aan de Vissedijk 1 in Almelo."
+          ]
+        },
+        {
+          "title": "Wat een echo niet kan",
+          "paragraphs": [
+            "Een echo heeft grenzen. Niet elke diagnose is ermee te stellen, en een afwijking op het beeld hoeft niet de oorzaak van je pijn te zijn. Een echo is ook geen vervanging van een MRI: het zijn verschillende onderzoeken. Soms is ander onderzoek nodig, en vaak verandert de behandeling door een echo niet. De uitslag helpt ons wel om je klacht beter te beoordelen en de juiste behandeling te kiezen."
+          ]
+        }
+      ]
     }
   },
   "imageAlt": "Logo van {name}",
@@ -56,5 +121,6 @@
     "button": "Maak een afspraak"
   },
   "more": "Meer over {name}",
-  "back": "Alle netwerken"
+  "back": "Alle netwerken",
+  "toSite": "Naar de website"
 }
