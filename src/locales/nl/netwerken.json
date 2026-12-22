@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Netwerken",
-    "description": "Performance Fysiotherapie Twente is aangesloten bij AdviesBijKlachten en Chronisch ZorgNet en werkt samen met Fysiotherapie Weinreder voor echografie. Lees wat dat voor jou als patiënt betekent.",
+    "description": "Performance Fysiotherapie Twente is aangesloten bij de Twentse Fysiotherapeuten Organisatie, AdviesBijKlachten en Chronisch ZorgNet en werkt samen met Fysiotherapie Weinreder voor echografie.",
     "nav": "Netwerken"
   },
   "title": "Netwerken",
@@ -109,6 +109,42 @@
           "title": "Wat een echo niet kan",
           "paragraphs": [
             "Een echo heeft grenzen. Niet elke diagnose is ermee te stellen, en een afwijking op het beeld hoeft niet de oorzaak van je pijn te zijn. Een echo is ook geen vervanging van een MRI: het zijn verschillende onderzoeken. Soms is ander onderzoek nodig, en vaak verandert de behandeling door een echo niet. De uitslag helpt ons wel om je klacht beter te beoordelen en de juiste behandeling te kiezen."
+          ]
+        }
+      ]
+    },
+    "tfo": {
+      "meta": {
+        "title": "Twentse Fysiotherapeuten Organisatie (TFO) | Performance Fysiotherapie Twente",
+        "description": "Performance Fysiotherapie Twente is aangesloten bij de Twentse Fysiotherapeuten Organisatie (TFO), het regionale netwerk van fysiotherapeuten in Twente.",
+        "nav": "Twentse Fysiotherapeuten Organisatie"
+      },
+      "title": "Twentse Fysiotherapeuten Organisatie (TFO)",
+      "paragraphs": [
+        "De Twentse Fysiotherapeuten Organisatie (TFO) is het aanspreekpunt voor fysiotherapie in Twente. Het is een organisatie voor en door fysiotherapeuten: bijna alle fysiotherapiepraktijken in Twente zijn lid, verspreid over alle 14 Twentse gemeenten.",
+        "Performance Fysiotherapie Twente is aangesloten bij TFO. Zo werken we samen met andere Twentse praktijken en zorgpartners aan zorg die toegankelijk en toekomstbestendig is, voor alle inwoners van Twente."
+      ],
+      "link": "Naar de website van TFO",
+      "sections": [
+        {
+          "title": "Wat doet TFO?",
+          "paragraphs": [
+            "TFO is in 2022 opgericht door Twentse fysiotherapeuten. De organisatie is de spreekbuis van de fysiotherapeuten in de regio en maakt namens hen afspraken met regionale partners, zodat fysiotherapie goed aansluit op de rest van de zorg. Daarbij bewaakt TFO de kwaliteit van de zorg en maakt die zichtbaar.",
+            "TFO werkt samen met onder meer Menzis, de ziekenhuizen ZGT en MST, huisartsenorganisaties, de Twentse Apothekers Organisatie, gemeenten en Saxion. Ook verbindt TFO de fysiotherapeutische netwerken in Twente, zoals die voor rug, schouder, hart-vaat-long, oncologie, geriatrie en echografie."
+          ]
+        },
+        {
+          "title": "Programma’s in de regio",
+          "paragraphs": [
+            "Via TFO vind je in Twente praktijken die een Gecombineerde Leefstijl Interventie (GLI) aanbieden, zoals COOL, SLIMMER, de Beweegkuur en SSiB, voor een gezond gewicht, meer energie en gezonder ouder worden. Ook zijn er valpreventieprogramma’s, zoals Vallen Verleden Tijd, In Balans en Otago."
+          ]
+        },
+        {
+          "title": "Wat betekent dit voor jou?",
+          "paragraphs": [
+            "Bij complexe of langdurige klachten kunnen we snel schakelen met andere zorgverleners in de regio, en we werken met gezamenlijke afspraken en gedeelde kennis.",
+            "Je behandeling start en blijft bij ons in Enschede, en wij blijven je vaste aanspreekpunt. De aansluiting bij TFO zorgt ervoor dat je zorg goed verbonden is met de rest van de regio, zonder dat de persoonlijke aandacht verloren gaat.",
+            "Wil je weten wat we voor je kunnen doen? Bekijk onze [behandelingen](/behandelingen) of [neem contact op](/contact)."
           ]
         }
       ]
