@@ -37,6 +37,13 @@ function collectPages(routes) {
             const { card } = json(`./src/locales/nl/klachten/${slug}.json`)
             return { path: path('klacht', slug), ...card }
         }),
+        networks: site.networks.map(({ id }) => {
+            const { meta } = json('./src/locales/nl/netwerken.json').networks[id] ?? {}
+            if (!meta?.title || !meta.description) {
+                throw new Error(`src/locales/nl/netwerken.json needs networks.${id}.meta.title and meta.description`)
+            }
+            return { path: path('netwerk', id), title: meta.nav, description: meta.description }
+        }),
         posts: posts.map(({ slug }) => {
             const post = json(`./src/locales/nl/blog/${slug}.json`)
             return { path: path('blogpost', slug), title: post.title, description: post.meta.description }
@@ -93,6 +100,10 @@ function writeSeoFiles() {
         '## Klachten',
         '',
         ...pages.klachten.map(link),
+        '',
+        '## Netwerken',
+        '',
+        ...pages.networks.map(link),
         '',
         '## Blog',
         '',

@@ -26,7 +26,9 @@ export function useRouteSeo() {
         const treatment = route.name === 'behandeling' ? getTreatment(route.params.slug, locale.value) : null
         const page = te(`${route.name}.meta.title`) ? pageMeta(`${route.name}.meta`) : null
         const klacht = route.name === 'klacht' ? getKlacht(route.params.slug, locale.value) : null
-        const meta = post?.meta ?? treatment?.meta ?? klacht?.meta ?? page
+        const network = route.name === 'netwerk' ? site.networks.find((n) => n.id === route.params.slug) : null
+        const networkPage = network ? pageMeta(`netwerken.networks.${network.id}.meta`) : null
+        const meta = post?.meta ?? treatment?.meta ?? klacht?.meta ?? networkPage ?? page
         const indexable = Boolean(meta)
 
         const path = route.path === '/' ? '/' : route.path.replace(/\/+$/, '')
@@ -41,7 +43,7 @@ export function useRouteSeo() {
             published: post?.datePublished ?? null,
             url,
             indexable,
-            schema: indexable ? buildSchema({ t, tm, rt, href, route, locale: locale.value, url, post, treatment, klacht }) : null
+            schema: indexable ? buildSchema({ t, tm, rt, href, route, locale: locale.value, url, post, treatment, klacht, network }) : null
         }
     })
 
@@ -78,7 +80,7 @@ export function useRouteSeo() {
     })
 }
 
-function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment, klacht }) {
+function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment, klacht, network }) {
     const str = (v) => (typeof v === 'string' ? v : rt(v))
     const crumbs = (...items) => ({
         '@type': 'BreadcrumbList',
@@ -208,6 +210,10 @@ function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment, kla
     if (klacht) {
         graph.push(authoredPage(klacht.meta))
         graph.push(crumbs(home, [t('klachten.title'), href('klachten')], [klacht.hero.title, url]))
+    }
+
+    if (network) {
+        graph.push(crumbs(home, [t('netwerken.title'), href('netwerken')], [network.name, url]))
     }
 
     if (post) {

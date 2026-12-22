@@ -10,6 +10,7 @@ export const routes = [
     { path: '/klachten', name: 'klachten', component: () => import('@/pages/KlachtenComponents/KlachtenOverzicht.vue'), meta: { footer: true } },
     { path: '/klachten/:slug', name: 'klacht', component: () => import('@/pages/KlachtenComponents/KlachtDetail.vue') },
     { path: '/netwerken', name: 'netwerken', component: () => import('@/pages/NetwerkenComponents/Netwerken.vue'), meta: { footer: true } },
+    { path: '/netwerken/:slug', name: 'netwerk', component: () => import('@/pages/NetwerkenComponents/NetwerkDetail.vue') },
     { path: '/informatie', name: 'informatie', component: () => import('@/pages/InformatieComponents/Informatie.vue'), meta: { footer: true } },
     { path: '/overmij', name: 'overmij', component: OverMij, meta: { footer: true } },
     { path: '/blog', name: 'blog', component: () => import('@/pages/BlogComponents/BlogIndex.vue'), meta: { footer: true } },
