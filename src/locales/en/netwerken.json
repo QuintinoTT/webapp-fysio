@@ -9,6 +9,11 @@
   "intro": "Through networks and partnerships we share knowledge with other healthcare providers, and you as a patient know where to go. Performance Fysiotherapie Twente is a member of these networks and works with this practice.",
   "networks": {
     "adviesbijklachten": {
+      "meta": {
+        "title": "AdviesBijKlachten | Performance Fysiotherapie Twente",
+        "description": "Performance Fysiotherapie Twente is a member of AdviesBijKlachten.nl: reliable information about complaints, the Klachtencheck and the BehandelaarWijzer.",
+        "nav": "AdviesBijKlachten"
+      },
       "title": "AdviesBijKlachten",
       "paragraphs": [
         "AdviesBijKlachten.nl offers clear information about physical complaints, from low back pain to wrist and hand problems. The Klachtencheck helps you choose step by step between self-care, physiotherapy or contacting your GP. It also has self-tests, for example for tennis elbow or an ankle injury.",
@@ -17,6 +22,11 @@
       "link": "Go to AdviesBijKlachten.nl"
     },
     "chronischzorgnet": {
+      "meta": {
+        "title": "Chronisch ZorgNet | Performance Fysiotherapie Twente",
+        "description": "Performance Fysiotherapie Twente is a member of Chronisch ZorgNet: exercise therapy and lifestyle coaching for chronic conditions, close to home in Enschede.",
+        "nav": "Chronisch ZorgNet"
+      },
       "title": "Chronisch ZorgNet",
       "paragraphs": [
         "Chronisch ZorgNet is a national network of healthcare providers specialised in treating people with a chronic condition, such as cardiovascular disease, lung conditions and osteoporosis. The network started more than ten years ago as ClaudicatioNet, for people with intermittent claudication.",
@@ -25,10 +35,16 @@
       "link": "Go to ChronischZorgNet.nl"
     },
     "weinreder": {
+      "meta": {
+        "title": "Ultrasound via Fysiotherapie Weinreder | Performance Fysiotherapie Twente",
+        "description": "Performance Fysiotherapie Twente works with Fysiotherapie Weinreder in Almelo for musculoskeletal ultrasound, so the findings become part of your treatment.",
+        "nav": "Fysiotherapie Weinreder"
+      },
       "title": "Fysiotherapie Weinreder: ultrasound in Almelo",
       "paragraphs": [
-        "We work closely with Fysiotherapie Weinreder in Almelo. There you can have a [musculoskeletal ultrasound](/behandelingen/echografie): sound waves show muscles, tendons, bursae and ligaments, both at rest and during movement. The examination is non-invasive and uses no X-rays. It helps with, for example, shoulder complaints, Achilles and patellar tendon problems and hamstring injuries.",
-        "If our examination shows that an ultrasound would add value, we refer you there. With your consent the findings come back to us and become part of your treatment, without you having to switch therapists. The other way round, Fysiotherapie Weinreder refers athletes to us for sport-specific rehabilitation at TrainingsstudioNL in Enschede."
+        "We work closely with Fysiotherapie Weinreder in Almelo. There you can have a [musculoskeletal ultrasound](https://www.fysioweinreder.nl/specialisaties/echografie.html): sound waves show muscles, tendons, bursae and ligaments, both at rest and during movement. The examination is non-invasive and uses no X-rays. It helps with, for example, shoulder complaints, Achilles and patellar tendon problems and hamstring injuries.",
+        "If our examination shows that an ultrasound would add value, we refer you there. With your consent the findings come back to us and become part of your treatment, without you having to switch therapists. The other way round, Fysiotherapie Weinreder refers athletes to us for sport-specific rehabilitation at TrainingsstudioNL in Enschede.",
+        "Read how [ultrasound](/behandelingen/echografie) fits into your treatment with us."
       ],
       "link": "Ultrasound at Fysiotherapie Weinreder"
     }
@@ -38,5 +54,7 @@
     "title": "Questions about your treatment?",
     "text": "Get in touch. We discuss your complaint and look together at which care suits you. You can usually get an appointment within 48 hours.",
     "button": "Book an Appointment"
-  }
+  },
+  "more": "More about {name}",
+  "back": "All networks"
 }

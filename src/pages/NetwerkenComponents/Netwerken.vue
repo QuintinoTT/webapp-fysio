@@ -3,7 +3,7 @@ import { useI18n } from 'vue-i18n'
 import site from '@/data/site.json'
 import RichText from '@/pages/BlogComponents/RichText.vue'
 
-const { t, tm } = useI18n()
+const { t } = useI18n()
 
 const images = import.meta.glob('../../assets/img/netwerken/*.{webp,jpg,jpeg,png,svg}', { eager: true, import: 'default' })
 const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/').pop().split('.')[0] === id)?.[1] ?? null
@@ -50,17 +50,13 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
         </div>
         <div class="col-lg-7">
           <h2 class="section-title mb-4">{{ t(`netwerken.networks.${network.id}.title`) }}</h2>
-          <p
-              class="fs-5"
-              v-for="(paragraph, j) in tm(`netwerken.networks.${network.id}.paragraphs`)"
-              :key="j"
-          >
-            <RichText :text="t(`netwerken.networks.${network.id}.paragraphs.${j}`)" />
+          <p class="fs-5">
+            <RichText :text="t(`netwerken.networks.${network.id}.paragraphs.0`)" />
           </p>
-          <a :href="network.url" class="btn btn-outline-brand" target="_blank" rel="noopener noreferrer">
-            {{ t(`netwerken.networks.${network.id}.link`) }}
-            <i class="bi bi-box-arrow-up-right ms-2" aria-hidden="true"></i>
-          </a>
+          <RouterLink :to="{ name: 'netwerk', params: { slug: network.id } }" class="btn btn-outline-brand">
+            {{ t('netwerken.more', { name: network.name }) }}
+            <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+          </RouterLink>
         </div>
       </div>
     </div>

@@ -9,6 +9,11 @@
   "intro": "Via netwerken en samenwerkingen delen we kennis met andere zorgverleners en weet je als patiënt waar je terechtkunt. Performance Fysiotherapie Twente is aangesloten bij deze netwerken en praktijken.",
   "networks": {
     "adviesbijklachten": {
+      "meta": {
+        "title": "AdviesBijKlachten | Performance Fysiotherapie Twente",
+        "description": "Performance Fysiotherapie Twente is aangesloten bij AdviesBijKlachten.nl: betrouwbare informatie over klachten, de Klachtencheck en de BehandelaarWijzer.",
+        "nav": "AdviesBijKlachten"
+      },
       "title": "AdviesBijKlachten",
       "paragraphs": [
         "AdviesBijKlachten.nl geeft begrijpelijke informatie over lichamelijke klachten, van lage rugpijn tot pols- en handklachten. Met de Klachtencheck kies je stap voor stap tussen zelfzorg, fysiotherapie of contact met je huisarts. Er staan ook zelftests op, bijvoorbeeld voor een tennisarm of een enkelblessure.",
@@ -17,6 +22,11 @@
       "link": "Naar AdviesBijKlachten.nl"
     },
     "chronischzorgnet": {
+      "meta": {
+        "title": "Chronisch ZorgNet | Performance Fysiotherapie Twente",
+        "description": "Performance Fysiotherapie Twente is aangesloten bij Chronisch ZorgNet: beweegtherapie en leefstijlbegeleiding bij een chronische aandoening, dicht bij huis in Enschede.",
+        "nav": "Chronisch ZorgNet"
+      },
       "title": "Chronisch ZorgNet",
       "paragraphs": [
         "Chronisch ZorgNet is een landelijk netwerk van zorgverleners die gespecialiseerd zijn in de behandeling van mensen met een chronische aandoening, zoals hart- en vaatziekten, longaandoeningen en osteoporose. Het netwerk begon ruim tien jaar geleden als ClaudicatioNet, voor mensen met etalagebenen.",
@@ -25,10 +35,16 @@
       "link": "Naar ChronischZorgNet.nl"
     },
     "weinreder": {
+      "meta": {
+        "title": "Echografie via Fysiotherapie Weinreder | Performance Fysiotherapie Twente",
+        "description": "Performance Fysiotherapie Twente werkt samen met Fysiotherapie Weinreder in Almelo voor musculoskeletale echografie. Zo nemen we de bevindingen mee in je behandeling.",
+        "nav": "Fysiotherapie Weinreder"
+      },
       "title": "Fysiotherapie Weinreder: echografie in Almelo",
       "paragraphs": [
-        "We werken nauw samen met Fysiotherapie Weinreder in Almelo. Daar kun je terecht voor [musculoskeletale echografie](/behandelingen/echografie): met geluidsgolven worden spieren, pezen, slijmbeurzen en gewrichtsbanden in beeld gebracht, in rust en tijdens beweging. Het onderzoek is niet-invasief en gebruikt geen röntgenstraling. Het helpt bijvoorbeeld bij schouderklachten, achillespees- en kniepeesklachten en hamstringblessures.",
-        "Blijkt tijdens het onderzoek dat een echo van meerwaarde is, dan verwijzen we je gericht door. Met jouw toestemming komen de bevindingen bij ons terug en nemen we ze mee in je behandeling, zonder dat je van behandelaar hoeft te wisselen. Andersom verwijst Fysiotherapie Weinreder sporters naar ons voor sportspecifieke revalidatie bij TrainingsstudioNL in Enschede."
+        "We werken nauw samen met Fysiotherapie Weinreder in Almelo. Daar kun je terecht voor [musculoskeletale echografie](https://www.fysioweinreder.nl/specialisaties/echografie.html): met geluidsgolven worden spieren, pezen, slijmbeurzen en gewrichtsbanden in beeld gebracht, in rust en tijdens beweging. Het onderzoek is niet-invasief en gebruikt geen röntgenstraling. Het helpt bijvoorbeeld bij schouderklachten, achillespees- en kniepeesklachten en hamstringblessures.",
+        "Blijkt tijdens het onderzoek dat een echo van meerwaarde is, dan verwijzen we je gericht door. Met jouw toestemming komen de bevindingen bij ons terug en nemen we ze mee in je behandeling, zonder dat je van behandelaar hoeft te wisselen. Andersom verwijst Fysiotherapie Weinreder sporters naar ons voor sportspecifieke revalidatie bij TrainingsstudioNL in Enschede.",
+        "Lees ook hoe [echografie](/behandelingen/echografie) past in je behandeling bij ons."
       ],
       "link": "Echografie bij Fysiotherapie Weinreder"
     }
@@ -38,5 +54,7 @@
     "title": "Vragen over je behandeling?",
     "text": "Neem contact op. We bespreken je klacht en kijken samen welke zorg bij je past. Meestal heb je binnen 48 uur een afspraak.",
     "button": "Maak een afspraak"
-  }
+  },
+  "more": "Meer over {name}",
+  "back": "Alle netwerken"
 }

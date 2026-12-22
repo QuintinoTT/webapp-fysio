@@ -47,9 +47,23 @@ function onScroll() {
 }
 const activeDropdown = ref(null)
 
-function toggleDropdown(name) {
+const canHover = () => window.matchMedia('(hover: hover) and (min-width: 992px)').matches
+
+function toggleDropdown(name, e) {
+  if (e?.detail && canHover()) {
+    activeDropdown.value = name
+    return
+  }
   activeDropdown.value =
       activeDropdown.value === name ? null : name
+}
+
+function onDropdownEnter(name) {
+  if (canHover()) activeDropdown.value = name
+}
+
+function onDropdownLeave(name) {
+  if (canHover() && activeDropdown.value === name) closeDropdowns()
 }
 
 function closeDropdowns() {
@@ -133,14 +147,20 @@ onBeforeUnmount(() => {
           <li class="nav-item">
             <RouterLink class="nav-link" to="/">{{ t('home.meta.nav') }}</RouterLink>
           </li>
-          <li v-for="dropdown in dropdowns" :key="dropdown.name" class="nav-item nav-dropdown">
+          <li
+              v-for="dropdown in dropdowns"
+              :key="dropdown.name"
+              class="nav-item nav-dropdown"
+              @mouseenter="onDropdownEnter(dropdown.name)"
+              @mouseleave="onDropdownLeave(dropdown.name)"
+          >
             <button
                 type="button"
                 class="nav-link nav-dropdown-toggle"
                 aria-haspopup="true"
                 :aria-controls="`${dropdown.name}-dropdown`"
                 :aria-expanded="activeDropdown === dropdown.name"
-                @click="toggleDropdown(dropdown.name)"
+                @click="toggleDropdown(dropdown.name, $event)"
             >
               {{ dropdown.label }}
 
@@ -166,14 +186,14 @@ onBeforeUnmount(() => {
           <li class="nav-item">
             <RouterLink class="nav-link" :to="{ name: 'vergoedingen', hash: '#tarieven' }">{{ t('vergoedingen.tarieven.nav') }}</RouterLink>
           </li>
-          <li class="nav-item nav-dropdown">
+          <li class="nav-item nav-dropdown" @mouseenter="onDropdownEnter('blog')" @mouseleave="onDropdownLeave('blog')">
             <button
                 type="button"
                 class="nav-link nav-dropdown-toggle"
                 aria-haspopup="true"
                 aria-controls="blog-dropdown"
                 :aria-expanded="activeDropdown === 'blog'"
-                @click="toggleDropdown('blog')"
+                @click="toggleDropdown('blog', $event)"
             >
               {{ t('blog.name') }}
 
@@ -193,8 +213,32 @@ onBeforeUnmount(() => {
               </li>
             </ul>
           </li>
-          <li class="nav-item">
-            <RouterLink class="nav-link" :to="{ name: 'netwerken' }">{{ t('netwerken.meta.nav') }}</RouterLink>
+          <li class="nav-item nav-dropdown" @mouseenter="onDropdownEnter('netwerken')" @mouseleave="onDropdownLeave('netwerken')">
+            <button
+                type="button"
+                class="nav-link nav-dropdown-toggle"
+                aria-haspopup="true"
+                aria-controls="netwerken-dropdown"
+                :aria-expanded="activeDropdown === 'netwerken'"
+                @click="toggleDropdown('netwerken', $event)"
+            >
+              {{ t('netwerken.meta.nav') }}
+
+              <i class="bi bi-chevron-down nav-chevron" :class="{ open: activeDropdown === 'netwerken' }"></i>
+            </button>
+
+            <ul id="netwerken-dropdown" class="nav-dropdown-menu" :class="{ show: activeDropdown === 'netwerken' }">
+              <li>
+                <RouterLink class="nav-dropdown-item" :to="{ name: 'netwerken' }">
+                  {{ t('netwerken.back') }}
+                </RouterLink>
+              </li>
+              <li v-for="network in site.networks" :key="network.id">
+                <RouterLink class="nav-dropdown-item" :to="{ name: 'netwerk', params: { slug: network.id } }">
+                  {{ network.name }}
+                </RouterLink>
+              </li>
+            </ul>
           </li>
           <li class="nav-item">
             <RouterLink class="nav-link" :to="{ name: 'overmij' }">{{ t('overmij.meta.nav') }}</RouterLink>
@@ -460,6 +504,14 @@ onBeforeUnmount(() => {
       opacity 0.15s ease-out,
       transform 0.15s ease-out,
       display 0.15s allow-discrete;
+}
+.nav-dropdown-menu::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: calc(0.5rem + 3px);
 }
 .nav-dropdown-menu.show {
   display: block;

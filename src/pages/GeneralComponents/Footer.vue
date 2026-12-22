@@ -29,7 +29,7 @@ const pages = useRouter().options.routes.filter((route) => route.meta?.footer)
               v-for="netwerk in site.networks"
               :key="netwerk.id"
               class="footer-link"
-              :to="{ name: 'netwerken', hash: `#${netwerk.id}` }"
+              :to="{ name: 'netwerk', params: { slug: netwerk.id } }"
           >
             {{ netwerk.name }}
           </RouterLink>
