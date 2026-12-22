@@ -60,9 +60,6 @@ const key = computed(() => `netwerken.networks.${network.value?.id}`)
                 {{ t(`${key}.link`) }}
                 <i class="bi bi-box-arrow-up-right ms-2" aria-hidden="true"></i>
               </a>
-              <RouterLink :to="{ name: 'netwerken' }" class="btn btn-outline-brand">
-                {{ t('netwerken.back') }}
-              </RouterLink>
             </div>
           </div>
         </div>
