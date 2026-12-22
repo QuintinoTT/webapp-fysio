@@ -90,7 +90,7 @@
         "If our examination shows that an ultrasound would add value, we refer you there. With your consent the findings come back to us and become part of your treatment, without you having to switch therapists. The other way round, Fysiotherapie Weinreder refers athletes to us for sport-specific rehabilitation at TrainingsstudioNL in Enschede.",
         "Read how [ultrasound](/behandelingen/echografie) fits into your treatment with us."
       ],
-      "link": "Ultrasound at Fysiotherapie Weinreder",
+      "link": "Go to Fysiotherapie Weinreder",
       "sections": [
         {
           "title": "When is an ultrasound useful?",
@@ -156,7 +156,9 @@
     "text": "Get in touch. We discuss your complaint and look together at which care suits you. You can usually get an appointment within 48 hours.",
     "button": "Book an Appointment"
   },
-  "more": "More about {name}",
+  "more": "More info",
+  "moreLabel": "More about {name}",
   "back": "All networks",
-  "toSite": "Visit website"
+  "toSite": "Website",
+  "toSiteLabel": "Website of {name}"
 }

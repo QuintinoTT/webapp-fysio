@@ -90,7 +90,7 @@
         "Blijkt tijdens het onderzoek dat een echo van meerwaarde is, dan verwijzen we je gericht door. Met jouw toestemming komen de bevindingen bij ons terug en nemen we ze mee in je behandeling, zonder dat je van behandelaar hoeft te wisselen. Andersom verwijst Fysiotherapie Weinreder sporters naar ons voor sportspecifieke revalidatie bij TrainingsstudioNL in Enschede.",
         "Lees ook hoe [echografie](/behandelingen/echografie) past in je behandeling bij ons."
       ],
-      "link": "Echografie bij Fysiotherapie Weinreder",
+      "link": "Naar Fysiotherapie Weinreder",
       "sections": [
         {
           "title": "Wanneer is een echo zinvol?",
@@ -156,7 +156,9 @@
     "text": "Neem contact op. We bespreken je klacht en kijken samen welke zorg bij je past. Meestal heb je binnen 48 uur een afspraak.",
     "button": "Maak een afspraak"
   },
-  "more": "Meer over {name}",
+  "more": "Meer info",
+  "moreLabel": "Meer over {name}",
   "back": "Alle netwerken",
-  "toSite": "Naar de website"
+  "toSite": "Website",
+  "toSiteLabel": "Website van {name}"
 }
