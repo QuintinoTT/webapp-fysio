@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Psychosomatic Complaints",
+    "description": "Physical complaints from stress, tension or fatigue? Physiotherapy with attention to body and mind in Enschede."
+  },
+  "card": {
+    "title": "Psychosomatic Complaints",
+    "description": "Physical complaints linked to stress or tension, such as fatigue, hyperventilation or pain without a clear cause."
+  },
+  "image": {
+    "alt": "Physiotherapist talking with a patient about stress-related complaints"
+  },
+  "hero": {
+    "title": "Psychosomatic Complaints",
+    "subtitle": "Physiotherapy for complaints caused by stress and tension"
+  },
+  "intro": {
+    "title": "Physiotherapy for Psychosomatic Complaints",
+    "paragraphs": [
+      "Your body and mind work closely together. Long-term stress, tension or worries can cause physical complaints, such as fatigue, tense muscles, headaches or a feeling of breathlessness. Conversely, long-lasting complaints can in turn cause worry and tension.",
+      "At Performance Fysiotherapie Twente we take your complaints seriously and look at the whole picture: your body, your daily rhythm, your sleep and what is going on in your life. Together we work on relaxation, breathing and building movement back up. If needed, we consult your GP or practice nurse.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise Psychosomatic Complaints?",
+    "text": "Psychosomatic complaints are real and can have a big impact on your day. Often no single clear physical cause can be found.",
+    "items": [
+      "Fatigue that does not go away with rest",
+      "Tense muscles in your neck, shoulders or jaw",
+      "Feeling short of breath, breathing fast or hyperventilating",
+      "Headaches, back pain or pain in changing places",
+      "Poor sleep and difficulty relaxing",
+      "Complaints that increase during busy or stressful periods"
+    ],
+    "note": "Psychosomatic complaints are not imaginary. That is why we start with a thorough conversation and a physical examination."
+  },
+  "causes": {
+    "title": "How Do Psychosomatic Complaints Develop?",
+    "text": "Under stress your body braces itself: your muscles tense, your breathing speeds up and your heart beats faster. If that tension lasts a long time without enough recovery, your body can start producing complaints.",
+    "items": [
+      {
+        "title": "Long-term stress",
+        "text": "Work pressure, worries or major life events keep your body switched on. We help you recognise tension earlier and work towards a better balance between load and recovery."
+      },
+      {
+        "title": "Hyperventilation",
+        "text": "Breathing fast or high in your chest can cause dizziness, tingling, breathlessness or palpitations. Breathing exercises give you more control over your breathing again."
+      },
+      {
+        "title": "Muscle tension",
+        "text": "Persistent tension causes pain in your neck, shoulders, jaw or back, often together with [headaches](/klachten/hoofdpijn). We combine relaxation with movement and exercise."
+      },
+      {
+        "title": "Fatigue and burnout",
+        "text": "After a period of overload, everything costs energy. With [exercise therapy/medical fitness](/behandelingen/medische-fitness) we rebuild your fitness and confidence in your body step by step."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Psychosomatic Complaints",
+    "text": "Suffering from complaints caused by stress or tension? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

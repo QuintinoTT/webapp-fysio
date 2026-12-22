@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Duizeligheid",
+    "description": "Duizelig bij omdraaien in bed of samen met nekpijn? Fysiotherapie bij duizeligheid en evenwichtsklachten in Enschede."
+  },
+  "card": {
+    "title": "Duizeligheid",
+    "description": "Duizelig bij omdraaien of omhoogkijken, duizeligheid samen met nekklachten of een onzeker gevoel bij lopen."
+  },
+  "image": {
+    "alt": "Fysiotherapeut onderzoekt een patiënt met duizeligheid"
+  },
+  "hero": {
+    "title": "Duizeligheid",
+    "subtitle": "Fysiotherapie bij duizeligheid en evenwichtsklachten"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij duizeligheid",
+    "paragraphs": [
+      "Je draait je om in bed en de kamer begint te draaien, of je voelt je onzeker op je benen als je je hoofd snel beweegt. Duizeligheid is vervelend en kan je bang maken om te bewegen, terwijl bewegen vaak juist bijdraagt aan herstel.",
+      "Duizeligheid kan veel oorzaken hebben. Bij Performance Fysiotherapie Twente vragen we daarom eerst uitgebreid naar je klachten en onderzoeken we je evenwicht, je nek en welke bewegingen de duizeligheid uitlokken. Past het niet bij fysiotherapie, dan verwijzen we je naar je huisarts.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je duizeligheid?",
+    "text": "Duizeligheid voelt niet voor iedereen hetzelfde. De ene keer draait alles, de andere keer voel je je licht in je hoofd of onzeker bij lopen.",
+    "items": [
+      "Korte draaiduizeligheid bij omdraaien in bed, gaan liggen of opstaan",
+      "Duizelig bij omhoogkijken of vooroverbuigen",
+      "Duizeligheid samen met nekpijn of een stijve nek",
+      "Een onzeker gevoel bij lopen, vooral in het donker of op oneffen ondergrond",
+      "Misselijkheid tijdens de duizeligheid",
+      "Bewegingen vermijden uit angst om duizelig te worden"
+    ],
+    "note": "Word je plotseling duizelig met dubbelzien, moeilijk praten, minder kracht in een arm of been of niet goed kunnen lopen? Bel dan direct 112."
+  },
+  "causes": {
+    "title": "Hoe ontstaat duizeligheid?",
+    "text": "Je evenwicht komt van je evenwichtsorgaan, je ogen en de signalen uit je spieren en gewrichten, ook die in je nek. Als een van die bronnen niet goed werkt, kun je duizelig worden. Ook ziekten en medicijnen kunnen duizeligheid geven; dan is de huisarts de eerste stap.",
+    "items": [
+      {
+        "title": "Positieduizeligheid (BPPD)",
+        "text": "Kleine kristalletjes in je evenwichtsorgaan raken op de verkeerde plek. Bij bepaalde hoofdbewegingen draait dan alles even. Met positietesten onderzoeken we of het hierbij past. Lees meer in onze blog over [BPPD en BPPV](/blog/bppd-bppv-positieduizeligheid-enschede)."
+      },
+      {
+        "title": "Duizeligheid vanuit de nek",
+        "text": "Bij nekklachten, bijvoorbeeld na een whiplash, kun je je duizelig of onzeker voelen bij het draaien van je hoofd. We behandelen je nek en trainen het samenspel tussen je ogen, nek en evenwicht. Lees meer over [nekklachten](/klachten/nek)."
+      },
+      {
+        "title": "Minder goed evenwicht",
+        "text": "Na een ziekte, een val of door minder bewegen kan je evenwicht achteruitgaan. Met gerichte balans- en krachtoefeningen word je weer zekerder, ook bij [fysiotherapie voor ouderen](/behandelingen/geriatrie-fysiotherapie)."
+      },
+      {
+        "title": "Bewegingen vermijden",
+        "text": "Wie bang is om duizelig te worden, gaat bepaalde bewegingen uit de weg. Je evenwichtssysteem raakt daardoor minder gewend aan die bewegingen. We bouwen ze stap voor stap weer op."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je duizeligheid",
+    "text": "Heb je last van duizeligheid? Neem contact op met Performance Fysiotherapie Twente. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

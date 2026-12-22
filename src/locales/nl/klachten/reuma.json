@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Reuma",
+    "description": "Reumatoïde artritis, fibromyalgie of een andere reumatische aandoening? Fysiotherapie om in beweging te blijven in Enschede."
+  },
+  "card": {
+    "title": "Reuma",
+    "description": "Pijnlijke, stijve of gezwollen gewrichten door een reumatische aandoening, en fit en in beweging blijven ondanks je klachten."
+  },
+  "image": {
+    "alt": "Fysiotherapeut begeleidt een patiënt met reuma bij bewegen"
+  },
+  "hero": {
+    "title": "Reuma",
+    "subtitle": "Fysiotherapie om in beweging te blijven met reuma"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij reuma",
+    "paragraphs": [
+      "Reuma is een verzamelnaam voor meer dan honderd aandoeningen aan gewrichten, spieren en pezen, zoals reumatoïde artritis, de ziekte van Bechterew (axiale spondyloartritis), artritis psoriatica en fibromyalgie. Wat ze gemeen hebben: pijn, stijfheid en vermoeidheid die je dagelijks leven beïnvloeden.",
+      "De diagnose en medicatie lopen via je huisarts of reumatoloog. Bij Performance Fysiotherapie Twente helpen we je om sterk en beweeglijk te blijven, je belasting af te stemmen op hoe je je voelt en om te gaan met periodes waarin het minder gaat.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je reumatische klachten?",
+    "text": "Reumatische klachten verschillen per aandoening en per persoon. Vaak wisselen rustige periodes af met periodes met meer klachten.",
+    "items": [
+      "Pijnlijke, warme of gezwollen gewrichten, vaak aan beide kanten van je lichaam",
+      "Ochtendstijfheid die langer dan een half uur duurt",
+      "Lage rugpijn die 's nachts of in rust erger is en bij bewegen afneemt",
+      "Pijn verspreid over je hele lichaam",
+      "Vermoeidheid die niet overgaat met rust",
+      "Moeite met grijpen, traplopen of lang staan"
+    ],
+    "note": "Heb je nieuwe gezwollen gewrichten of langdurige ochtendstijfheid zonder dat er een diagnose is? Ga dan eerst naar je huisarts. Vroeg behandelen maakt bij ontstekingsreuma veel verschil."
+  },
+  "causes": {
+    "title": "Hoe ontstaan reumatische klachten?",
+    "text": "Bij ontstekingsreuma valt je afweersysteem je eigen gewrichten of pezen aan. Bij andere vormen, zoals fibromyalgie, is het zenuwstelsel gevoeliger voor pijn. Bij al deze aandoeningen is regelmatig bewegen een belangrijk onderdeel van de behandeling.",
+    "items": [
+      {
+        "title": "Reumatoïde artritis",
+        "text": "Ontstekingen maken je gewrichten pijnlijk en stijf, vaak in je handen en voeten. Met oefeningen houd je je gewrichten soepel en je spieren sterk, afgestemd op hoe actief de ziekte is."
+      },
+      {
+        "title": "Ziekte van Bechterew",
+        "text": "Bij axiale spondyloartritis zijn vooral je rug en bekken ontstoken. Je onderrug voelt 's ochtends stijf en wordt beter als je beweegt. Oefeningen voor beweeglijkheid, houding en conditie staan centraal."
+      },
+      {
+        "title": "Fibromyalgie",
+        "text": "Je hebt pijn op veel plekken in je lichaam en bent snel moe. We zoeken samen naar een basisniveau dat je elke dag aankunt en bouwen dat langzaam op, zonder over je grenzen te gaan."
+      },
+      {
+        "title": "Kracht en conditie",
+        "text": "Reuma kan je spieren en conditie verzwakken. Met [oefentherapie/medische fitness](/behandelingen/medische-fitness) werk je in een rustige omgeving aan kracht en uithoudingsvermogen. Ben je wat ouder, dan kan [fysiotherapie voor ouderen](/behandelingen/geriatrie-fysiotherapie) passen."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak bij reuma",
+    "text": "Heb je last van reumatische klachten? Neem contact op met Performance Fysiotherapie Twente. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Hernia",
+    "description": "Rugpijn met uitstraling naar je been door een hernia? Fysiotherapie en manuele therapie in Enschede. Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Hernia",
+    "description": "Rug- of nekpijn met uitstraling, tintelingen of een doof gevoel in je been of arm door een geprikkelde zenuw."
+  },
+  "image": {
+    "alt": "Fysiotherapeut onderzoekt de onderrug van een patiënt met een hernia"
+  },
+  "hero": {
+    "title": "Hernia",
+    "subtitle": "Fysiotherapie bij een hernia en uitstralende pijn"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij een hernia",
+    "paragraphs": [
+      "Pijn die vanuit je onderrug naar je bil en been schiet, tintelingen in je voet of moeite met zitten en bukken: bij een hernia drukt een deel van een tussenwervelschijf op een zenuw. Een hernia kan ook in je nek zitten, met uitstraling naar je arm.",
+      "Het goede nieuws: bij de meeste mensen nemen de klachten in enkele weken tot maanden vanzelf af. Bij Performance Fysiotherapie Twente onderzoeken we je rug, kracht, gevoel en reflexen, leggen we uit wat je wel en beter niet kunt doen en bouwen we je activiteiten weer op. Wouter is [manueel therapeut](/behandelingen/manuele-therapie), gespecialiseerd in klachten van de wervelkolom.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je een hernia?",
+    "text": "Bij een hernia is de pijn in je been of arm vaak erger dan de pijn in je rug of nek.",
+    "items": [
+      "Pijn die vanuit je onderrug of bil naar je been uitstraalt, soms tot in je voet",
+      "Tintelingen of een doof gevoel in je been of voet",
+      "Pijn die erger wordt bij hoesten, niezen of persen",
+      "Moeite met lang zitten, bukken of tillen",
+      "Minder kracht in je been of voet, bijvoorbeeld bij op je hakken lopen",
+      "Pijn met tintelingen in je arm bij een hernia in je nek"
+    ],
+    "note": "Heb je moeite met plassen of ontlasting, een doof gevoel rond je anus of geslachtsdelen, of word je been snel zwakker? Neem dan direct contact op met je huisarts of de huisartsenpost."
+  },
+  "causes": {
+    "title": "Hoe ontstaat een hernia?",
+    "text": "Tussen je wervels liggen tussenwervelschijven. Bij een hernia puilt de kern van zo'n schijf uit en prikkelt die een zenuwwortel. Vaak is er geen duidelijke aanleiding, soms begint het na tillen of bukken.",
+    "items": [
+      {
+        "title": "Uitstraling naar het been",
+        "text": "Bij een lumbale hernia in je onderrug wordt een zenuw naar je been geprikkeld, ook wel ischias genoemd. We kijken welke houdingen en bewegingen de pijn verminderen en bouwen van daaruit op. Lees ook over [lage rugklachten](/klachten/rug)."
+      },
+      {
+        "title": "Hernia in de nek",
+        "text": "Een cervicale hernia geeft pijn, tintelingen of krachtverlies in je arm. We onderzoeken kracht, gevoel en reflexen en overleggen met je huisarts als dat nodig is. Lees ook over [nekklachten](/klachten/nek)."
+      },
+      {
+        "title": "Blijven bewegen",
+        "text": "Langdurige bedrust helpt niet. Rustig blijven bewegen binnen wat de pijn toelaat, en dat stap voor stap uitbreiden, geeft meestal het beste herstel. Met [oefentherapie/medische fitness](/behandelingen/medische-fitness) bouw je kracht en vertrouwen op."
+      },
+      {
+        "title": "Na een operatie",
+        "text": "Soms is een operatie nodig, bijvoorbeeld bij toenemend krachtverlies. Daarna begeleiden we je bij [revalidatie na een operatie](/behandelingen/post-op-revalidatie) volgens de afspraken met het ziekenhuis."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je hernia",
+    "text": "Heb je last van een hernia of uitstralende pijn? Neem contact op met Performance Fysiotherapie Twente. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

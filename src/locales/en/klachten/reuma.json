@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Rheumatic Conditions",
+    "description": "Rheumatoid arthritis, fibromyalgia or another rheumatic condition? Physiotherapy to stay active, in Enschede."
+  },
+  "card": {
+    "title": "Rheumatic Conditions",
+    "description": "Painful, stiff or swollen joints from a rheumatic condition, and staying fit and active despite your complaints."
+  },
+  "image": {
+    "alt": "Physiotherapist guiding a patient with a rheumatic condition during exercise"
+  },
+  "hero": {
+    "title": "Rheumatic Conditions",
+    "subtitle": "Physiotherapy to stay active with a rheumatic condition"
+  },
+  "intro": {
+    "title": "Physiotherapy for Rheumatic Conditions",
+    "paragraphs": [
+      "Rheumatism is an umbrella term for more than a hundred conditions of the joints, muscles and tendons, such as rheumatoid arthritis, ankylosing spondylitis (axial spondyloarthritis), psoriatic arthritis and fibromyalgia. What they have in common: pain, stiffness and fatigue that affect your daily life.",
+      "Diagnosis and medication are handled by your GP or rheumatologist. At Performance Fysiotherapie Twente we help you stay strong and mobile, match your activity to how you feel and deal with periods when things are not going so well.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise Rheumatic Complaints?",
+    "text": "Rheumatic complaints differ per condition and per person. Quiet periods often alternate with periods of more complaints.",
+    "items": [
+      "Painful, warm or swollen joints, often on both sides of your body",
+      "Morning stiffness lasting more than half an hour",
+      "Lower back pain that is worse at night or at rest and eases with movement",
+      "Pain spread across your whole body",
+      "Fatigue that does not go away with rest",
+      "Difficulty gripping, climbing stairs or standing for long"
+    ],
+    "note": "Do you have new swollen joints or prolonged morning stiffness without a diagnosis? See your GP first. With inflammatory arthritis, early treatment makes a big difference."
+  },
+  "causes": {
+    "title": "How Do Rheumatic Complaints Develop?",
+    "text": "With inflammatory rheumatism your immune system attacks your own joints or tendons. With other forms, such as fibromyalgia, the nervous system is more sensitive to pain. With all of these conditions, regular movement is an important part of treatment.",
+    "items": [
+      {
+        "title": "Rheumatoid arthritis",
+        "text": "Inflammation makes your joints painful and stiff, often in your hands and feet. Exercises keep your joints supple and your muscles strong, adjusted to how active the disease is."
+      },
+      {
+        "title": "Ankylosing spondylitis",
+        "text": "With axial spondyloarthritis mainly your spine and pelvis are inflamed. Your lower back feels stiff in the morning and improves as you move. Exercises for mobility, posture and fitness are central."
+      },
+      {
+        "title": "Fibromyalgia",
+        "text": "You have pain in many places in your body and tire quickly. Together we look for a baseline you can manage every day and build it up slowly, without going beyond your limits."
+      },
+      {
+        "title": "Strength and fitness",
+        "text": "Rheumatic conditions can weaken your muscles and fitness. With [exercise therapy/medical fitness](/behandelingen/medische-fitness) you work on strength and endurance in a calm setting. If you are a bit older, [physiotherapy for older adults](/behandelingen/geriatrie-fysiotherapie) may suit you."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Rheumatic Complaints",
+    "text": "Suffering from rheumatic complaints? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

@@ -15,6 +15,33 @@
     ]
   },
   {
+    "slug": "hoofdpijn",
+    "icon": "bi-lightning-charge",
+    "treatments": [
+      "manuele-therapie",
+      "algemene-fysiotherapie",
+      "dry-needling",
+      "medische-fitness"
+    ],
+    "posts": [
+      "nekklachten-fysiotherapeut-enschede",
+      "manuele-therapie-uitleg-enschede"
+    ]
+  },
+  {
+    "slug": "duizeligheid",
+    "icon": "bi-tornado",
+    "treatments": [
+      "algemene-fysiotherapie",
+      "manuele-therapie",
+      "geriatrie-fysiotherapie"
+    ],
+    "posts": [
+      "bppd-bppv-positieduizeligheid-enschede",
+      "nekklachten-fysiotherapeut-enschede"
+    ]
+  },
+  {
     "slug": "schouder",
     "icon": "bi-person-raised-hand",
     "treatments": [
@@ -53,6 +80,20 @@
       "lage-rugpijn-fysiotherapeut-enschede",
       "manuele-therapie-uitleg-enschede",
       "bijwerkingen-manipulatie-manuele-therapie-enschede"
+    ]
+  },
+  {
+    "slug": "hernia",
+    "icon": "bi-lightning",
+    "treatments": [
+      "manuele-therapie",
+      "algemene-fysiotherapie",
+      "medische-fitness",
+      "post-op-revalidatie"
+    ],
+    "posts": [
+      "lage-rugpijn-fysiotherapeut-enschede",
+      "manuele-therapie-uitleg-enschede"
     ]
   },
   {
@@ -99,5 +140,39 @@
       "hardloopblessure-fysiotherapeut-enschede",
       "fysiotherapie-enkeltrauma-enschede"
     ]
+  },
+  {
+    "slug": "artrose",
+    "icon": "bi-person-walking",
+    "treatments": [
+      "algemene-fysiotherapie",
+      "medische-fitness",
+      "geriatrie-fysiotherapie",
+      "post-op-revalidatie"
+    ],
+    "posts": [
+      "fysiotherapie-knieprothese-enschede",
+      "fysiotherapie-heupprothese-enschede"
+    ]
+  },
+  {
+    "slug": "reuma",
+    "icon": "bi-thermometer-half",
+    "treatments": [
+      "algemene-fysiotherapie",
+      "medische-fitness",
+      "geriatrie-fysiotherapie"
+    ],
+    "posts": []
+  },
+  {
+    "slug": "psychosomatische-klachten",
+    "icon": "bi-heart-pulse",
+    "treatments": [
+      "algemene-fysiotherapie",
+      "medische-fitness",
+      "manuele-therapie"
+    ],
+    "posts": []
   }
 ]
