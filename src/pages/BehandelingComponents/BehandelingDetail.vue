@@ -36,7 +36,7 @@ watch(() => route.params.slug, () => { imageError.value = false })
             </li>
           </ol>
         </nav>
-        <h1>{{ treatment.hero.title }}</h1>
+        <h1>{{ t('behandelingen.detailText.heading', { title: treatment.hero.title }) }}</h1>
         <p class="lead" style="max-width: 640px;">{{ treatment.hero.subtitle }}</p>
       </div>
     </section>

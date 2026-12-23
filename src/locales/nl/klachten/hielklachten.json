@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Hielklachten",
+    "description": "Pijn onder of achter je hiel, bijvoorbeeld door hielspoor of je achillespees? Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Hielklachten",
+    "description": "Pijn onder of achter je hiel, zoals bij hielspoor, achillespeesklachten of de ziekte van Sever bij kinderen."
+  },
+  "image": {
+    "alt": "Fysiotherapeut onderzoekt de hiel van een patiënt"
+  },
+  "hero": {
+    "title": "Hielklachten",
+    "subtitle": "Fysiotherapie bij hielspoor en andere pijn aan je hiel"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij hielklachten",
+    "paragraphs": [
+      "Je stapt uit bed en de eerste passen doen pijn onder je hiel. Of je hiel speelt juist op na een lange werkdag op je voeten of na een rondje hardlopen. Omdat je hiel bij elke stap belast wordt, kan zo'n klacht lang blijven hangen.",
+      "Bij Performance Fysiotherapie Twente onderzoeken we waar de pijn precies zit, hoe je voet en enkel bewegen en hoe sterk je kuit is. We bespreken ook hoeveel je loopt, staat en sport. Daarna maken we samen een plan om de belasting stap voor stap op te bouwen.",
+      "Voor fysiotherapie heb je geen verwijzing van de huisarts nodig. Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Hoe herken je hielklachten?",
+    "text": "De plek van de pijn en het moment waarop je die voelt, zeggen veel over wat er aan de hand kan zijn.",
+    "items": [
+      "Pijn onder je hiel bij de eerste stappen in de ochtend",
+      "Pijn die terugkomt als je opstaat na lang zitten",
+      "Een zeurende hiel na lang staan, wandelen of hardlopen",
+      "Pijn of stijfheid aan de achterkant van je hiel",
+      "Een gevoelige plek als je op je hiel drukt",
+      "Een kind dat tijdens of na het sporten last heeft van de hiel"
+    ],
+    "note": "Kun je na een val of sprong niet op je hiel staan, of voelde je ineens een knap achter je enkel? Neem dan dezelfde dag contact op met je huisarts."
+  },
+  "causes": {
+    "title": "Hoe ontstaan hielklachten?",
+    "text": "Hielklachten ontstaan vaak doordat je voet meer te verduren krijgt dan hij gewend is, bijvoorbeeld door meer te lopen, te staan of te sporten.",
+    "items": [
+      {
+        "title": "Hielspoor (fasciitis plantaris)",
+        "text": "Bij hielspoor is de peesplaat onder je voet geïrriteerd waar die aan je hiel vastzit. We beginnen met uitleg, oefeningen en het aanpassen van de belasting. Bij aanhoudende klachten kan [shockwave therapie](/behandelingen/shockwave-therapie) een aanvulling zijn. Lees ook onze blog over [shockwave bij hielspoor](/blog/shockwave-hielspoor-enschede)."
+      },
+      {
+        "title": "Achillespeesklachten",
+        "text": "Zit de pijn aan de achterkant van je hiel, dan kan de aanhechting van je achillespees overbelast zijn. Met krachtoefeningen voor je kuit bouwen we op wat de pees aankan. Lees meer over [achillespeesklachten bij hardlopen](/blog/achillespeesklachten-hardlopen-enschede)."
+      },
+      {
+        "title": "Geïrriteerde slijmbeurs",
+        "text": "Tussen je achillespees en hielbeen zit een slijmbeurs. Die kan geïrriteerd raken door overbelasting of door druk van een harde schoenrand. We kijken naar je schoenen en passen de belasting tijdelijk aan."
+      },
+      {
+        "title": "Ziekte van Sever bij kinderen",
+        "text": "Bij kinderen in de groei kan de groeischijf in de hiel geïrriteerd raken door veel rennen en springen. De klacht gaat vanzelf over als de groeischijf sluit. Met [fysiotherapie voor kinderen](/behandelingen/kinderfysiotherapie) zoeken we uit hoeveel sporten wel kan."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je hiel",
+    "text": "Heb je last van je hiel? Neem contact op met Performance Fysiotherapie Twente. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

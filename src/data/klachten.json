@@ -142,6 +142,21 @@
     ]
   },
   {
+    "slug": "hielklachten",
+    "icon": "bi-bullseye",
+    "treatments": [
+      "algemene-fysiotherapie",
+      "shockwave-therapie",
+      "medische-fitness",
+      "kinderfysiotherapie"
+    ],
+    "posts": [
+      "shockwave-hielspoor-enschede",
+      "achillespeesklachten-hardlopen-enschede",
+      "hardloopblessure-fysiotherapeut-enschede"
+    ]
+  },
+  {
     "slug": "artrose",
     "icon": "bi-person-walking",
     "treatments": [

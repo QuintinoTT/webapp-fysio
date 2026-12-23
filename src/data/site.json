@@ -53,14 +53,14 @@
   ],
   "networks": [
     {
-      "id": "adviesbijklachten",
-      "name": "AdviesBijKlachten",
-      "url": "https://www.adviesbijklachten.nl/"
-    },
-    {
       "id": "chronischzorgnet",
       "name": "ChronischZorgNet",
       "url": "https://www.chronischzorgnet.nl/"
+    },
+    {
+      "id": "tfo",
+      "name": "Twentse Fysiotherapeuten Organisatie",
+      "url": "https://www.tfo-ua.nl/"
     },
     {
       "id": "weinreder",
@@ -68,9 +68,9 @@
       "url": "https://www.fysioweinreder.nl/"
     },
     {
-      "id": "tfo",
-      "name": "Twentse Fysiotherapeuten Organisatie",
-      "url": "https://www.tfo-ua.nl/"
+      "id": "adviesbijklachten",
+      "name": "AdviesBijKlachten",
+      "url": "https://www.adviesbijklachten.nl/"
     }
   ],
   "big": "79933326304",

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Heel Complaints",
+    "description": "Pain under or behind your heel, for example from a heel spur or your Achilles tendon? Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "Heel Complaints",
+    "description": "Pain under or behind your heel, such as a heel spur, Achilles tendon problems or Sever's disease in children."
+  },
+  "image": {
+    "alt": "Physiotherapist examining a patient's heel"
+  },
+  "hero": {
+    "title": "Heel Complaints",
+    "subtitle": "Physiotherapy for heel spurs and other heel pain"
+  },
+  "intro": {
+    "title": "Physiotherapy for heel complaints",
+    "paragraphs": [
+      "You get out of bed and the first steps hurt under your heel. Or your heel plays up after a long working day on your feet or after a run. Because your heel takes load with every step, a complaint like this can linger.",
+      "At Performance Fysiotherapie Twente we examine exactly where the pain is, how your foot and ankle move and how strong your calf is. We also discuss how much you walk, stand and exercise. Then we make a plan together to build up the load step by step.",
+      "You don't need a GP referral for physiotherapy. You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "How Do You Recognise Heel Complaints?",
+    "text": "Where the pain is and when you feel it say a lot about what may be going on.",
+    "items": [
+      "Pain under your heel with your first steps in the morning",
+      "Pain that returns when you stand up after sitting for a long time",
+      "A nagging heel after long standing, walking or running",
+      "Pain or stiffness at the back of your heel",
+      "A tender spot when you press on your heel",
+      "A child whose heel hurts during or after sport"
+    ],
+    "note": "Are you unable to stand on your heel after a fall or jump, or did you suddenly feel a snap behind your ankle? Contact your GP the same day."
+  },
+  "causes": {
+    "title": "How Do Heel Complaints Develop?",
+    "text": "Heel complaints often develop because your foot has to handle more than it is used to, for example through more walking, standing or sport.",
+    "items": [
+      {
+        "title": "Heel spur (plantar fasciitis)",
+        "text": "With a heel spur the tendon plate under your foot is irritated where it attaches to your heel. We start with explanation, exercises and adjusting the load. For persistent complaints [shockwave therapy](/behandelingen/shockwave-therapie) can be added. Also read our blog post on [shockwave for a heel spur](/blog/shockwave-hielspoor-enschede) (in Dutch)."
+      },
+      {
+        "title": "Achilles tendon problems",
+        "text": "If the pain is at the back of your heel, the attachment of your Achilles tendon may be overloaded. With strengthening exercises for your calf we build up what the tendon can handle. Read more about [Achilles tendon problems in runners](/blog/achillespeesklachten-hardlopen-enschede) (in Dutch)."
+      },
+      {
+        "title": "Irritated bursa",
+        "text": "There is a bursa between your Achilles tendon and heel bone. It can become irritated through overload or pressure from a hard shoe edge. We look at your shoes and adjust the load for a while."
+      },
+      {
+        "title": "Sever's disease in children",
+        "text": "In growing children the growth plate in the heel can become irritated by a lot of running and jumping. The complaint goes away by itself once the growth plate closes. With [physiotherapy for children](/behandelingen/kinderfysiotherapie) we work out how much sport is possible."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your Heel",
+    "text": "Is your heel bothering you? Contact Performance Fysiotherapie Twente. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}
