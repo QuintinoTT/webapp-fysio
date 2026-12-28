@@ -119,6 +119,7 @@ function onBackdrop(event) {
   cursor: pointer;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.6rem;
   height: 55px;
   padding: 0 1.1rem 0 0.9rem;

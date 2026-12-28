@@ -42,6 +42,14 @@ import ZorgkaartWidget from '@/Widgets/ZorgkaartWidget.vue'
   right: 24px;
 }
 
+@media (min-width: 992px) {
+  .floating-dock--center {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+  }
+}
+
 @media (max-width: 576px) {
   .floating-dock {
     bottom: calc(16px + env(safe-area-inset-bottom, 0px));
