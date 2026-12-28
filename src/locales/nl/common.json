@@ -50,15 +50,10 @@
   },
   "reviews": {
     "label": "Google reviews",
-    "ariaLabel": "Bekijk onze Google reviews",
+    "title": "Reviews",
+    "ariaLabel": "Bekijk onze reviews",
+    "zorgkaartLink": "Bekijk de waarderingen op ZorgkaartNederland",
     "close": "Sluiten"
-  },
-  "zorgkaart": {
-    "label": "Waarderingen",
-    "count": "{count} waarderingen",
-    "ariaLabel": "Bekijk onze waarderingen op ZorgkaartNederland",
-    "blocked": "Om de waarderingen te tonen laden we inhoud van ZorgkaartNederland. Daarvoor is uw toestemming voor externe media nodig.",
-    "link": "Bekijk de waarderingen op ZorgkaartNederland"
   },
   "language": {
     "label": "Taal",
@@ -97,7 +92,7 @@
       "title": "Externe media",
       "text": "Google Maps-kaart, Google reviews (Trustindex) en waarderingen van ZorgkaartNederland. Deze diensten ontvangen uw IP-adres."
     },
-    "mediaBlocked": "Om de reviews te tonen laden we inhoud van Trustindex. Daarvoor is uw toestemming voor externe media nodig.",
+    "mediaBlocked": "Om de reviews te tonen laden we inhoud van Trustindex en ZorgkaartNederland. Daarvoor is uw toestemming voor externe media nodig.",
     "mediaAllow": "Externe media toestaan",
     "marketing": {
       "title": "Marketing",

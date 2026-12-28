@@ -50,15 +50,10 @@
   },
   "reviews": {
     "label": "Google reviews",
-    "ariaLabel": "See our Google reviews",
+    "title": "Reviews",
+    "ariaLabel": "See our reviews",
+    "zorgkaartLink": "View the ratings on ZorgkaartNederland",
     "close": "Close"
-  },
-  "zorgkaart": {
-    "label": "Ratings",
-    "count": "{count} ratings",
-    "ariaLabel": "See our ratings on ZorgkaartNederland",
-    "blocked": "To show the ratings we load content from ZorgkaartNederland. This requires your consent for external media.",
-    "link": "View the ratings on ZorgkaartNederland"
   },
   "language": {
     "label": "Language",
@@ -97,7 +92,7 @@
       "title": "External media",
       "text": "Google Maps map, Google reviews (Trustindex) and ratings from ZorgkaartNederland. These services receive your IP address."
     },
-    "mediaBlocked": "To show the reviews we load content from Trustindex. This requires your consent for external media.",
+    "mediaBlocked": "To show the reviews we load content from Trustindex and ZorgkaartNederland. This requires your consent for external media.",
     "mediaAllow": "Allow external media",
     "marketing": {
       "title": "Marketing",

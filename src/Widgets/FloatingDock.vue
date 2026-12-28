@@ -1,8 +1,7 @@
 <script setup>
 import SocialsWidget from '@/Widgets/SocialsWidget.vue'
 import LanguageSwitcher from '@/Widgets/LanguageSwitcher.vue'
-import GoogleReviewsWidget from '@/Widgets/GoogleReviewsWidget.vue'
-import ZorgkaartWidget from '@/Widgets/ZorgkaartWidget.vue'
+import ReviewsWidget from '@/Widgets/ReviewsWidget.vue'
 </script>
 
 <template>
@@ -10,8 +9,7 @@ import ZorgkaartWidget from '@/Widgets/ZorgkaartWidget.vue'
     <SocialsWidget />
   </div>
   <div class="floating-dock floating-dock--center">
-    <GoogleReviewsWidget />
-    <ZorgkaartWidget />
+    <ReviewsWidget />
   </div>
   <div class="floating-dock floating-dock--right">
     <LanguageSwitcher />
@@ -33,21 +31,12 @@ import ZorgkaartWidget from '@/Widgets/ZorgkaartWidget.vue'
 
 .floating-dock--center {
   left: 50%;
-  gap: 12px;
   width: max-content;
   transform: translateX(-50%);
 }
 
 .floating-dock--right {
   right: 24px;
-}
-
-@media (min-width: 992px) {
-  .floating-dock--center {
-    display: grid;
-    grid-auto-flow: column;
-    grid-auto-columns: 1fr;
-  }
 }
 
 @media (max-width: 576px) {

@@ -2,16 +2,21 @@
 import { nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { consent, saveConsent } from '@/consent.js'
 import { useI18n } from 'vue-i18n'
+import site from '@/data/site.json'
+import zorgkaartLogo from '@/assets/img/zorgkaart.svg'
 
 const { t } = useI18n()
 
 const TRUSTINDEX_SRC = 'https://cdn.trustindex.io/loader.js?3c9dfec86645929b9756bf02ba7'
 const TRUSTINDEX_PILL_SRC = 'https://cdn.trustindex.io/loader.js?5f66e5b86c77929f043639d0343'
+const ZORGKAART_SRC = `https://www.zorgkaartnederland.nl/zkn/widget/score/t/3/v/2/organisatie/${site.zorgkaart.id}`
 
 const dialog = ref(null)
 const slot = ref(null)
 const pill = ref(null)
 const live = ref(false)
+const zorgkaart = ref(null)
+const score = ref('')
 let loaded = false
 let observer = null
 
@@ -21,6 +26,7 @@ function loadScript(src, target) {
   script.defer = true
   script.async = true
   target?.appendChild(script)
+  return script
 }
 
 let pillLoaded = false
@@ -38,14 +44,32 @@ function loadPill() {
   loadScript(TRUSTINDEX_PILL_SRC, pill.value)
 }
 
+let zorgkaartLoaded = false
+let desktop = null
+
+function loadZorgkaart() {
+  if (!zorgkaart.value || !consent.media || !desktop?.matches || zorgkaartLoaded) return
+  zorgkaartLoaded = true
+  loadScript(ZORGKAART_SRC, zorgkaart.value).onload = () => {
+    score.value = zorgkaart.value?.querySelector('.zkn-widget__rating-score')?.textContent.trim() ?? ''
+  }
+}
+
+function loadPillContent() {
+  loadPill()
+  loadZorgkaart()
+}
+
 onMounted(() => {
-  if ('requestIdleCallback' in window) window.requestIdleCallback(loadPill, { timeout: 3000 })
-  else setTimeout(loadPill, 1500)
+  desktop = window.matchMedia('(min-width: 992px)')
+  desktop.addEventListener('change', loadZorgkaart)
+  if ('requestIdleCallback' in window) window.requestIdleCallback(loadPillContent, { timeout: 3000 })
+  else setTimeout(loadPillContent, 1500)
 })
 
 watch(() => consent.media, async (allowed) => {
   if (!allowed) return
-  loadPill()
+  loadPillContent()
   if (dialog.value?.open) await loadReviews()
 })
 
@@ -61,6 +85,7 @@ function allowMedia() {
 }
 
 onBeforeUnmount(() => {
+  desktop?.removeEventListener('change', loadZorgkaart)
   observer?.disconnect()
 })
 
@@ -94,8 +119,12 @@ function onBackdrop(event) {
       <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
     </svg>
     <span v-if="!live" class="reviews-label">{{ t('common.reviews.label') }}</span>
+    <span class="reviews-zorgkaart">
+      <img :src="zorgkaartLogo" width="108" height="34" alt="">
+      <span v-if="consent.media && score" class="reviews-score">{{ score }}</span>
+    </span>
   </button>
-  <dialog ref="dialog" class="reviews-dialog" :aria-label="t('common.reviews.label')" @click="onBackdrop">
+  <dialog ref="dialog" class="reviews-dialog" :aria-label="t('common.reviews.title')" @click="onBackdrop">
     <div class="reviews-dialog-body">
       <button type="button" class="reviews-dialog-close" :aria-label="t('common.reviews.close')" @click="close">
         <i class="bi bi-x-lg" aria-hidden="true"></i>
@@ -103,6 +132,10 @@ function onBackdrop(event) {
       <div v-if="!consent.media" class="reviews-consent">
         <p>{{ t('common.cookies.mediaBlocked') }}</p>
         <button type="button" class="btn btn-brand" @click="allowMedia">{{ t('common.cookies.mediaAllow') }}</button>
+        <p class="reviews-zorgkaart-link"><a :href="site.zorgkaart.url" target="_blank" rel="noopener">{{ t('common.reviews.zorgkaartLink') }}</a></p>
+      </div>
+      <div v-show="consent.media" ref="zorgkaart" class="reviews-dialog-zorgkaart">
+        <div :id="`zkn-score-widget-${site.zorgkaart.id}`"></div>
       </div>
       <div v-show="consent.media" ref="slot" class="reviews-dialog-content"></div>
     </div>
@@ -149,6 +182,41 @@ function onBackdrop(event) {
 
 .reviews-live :deep(.ti-widget) {
   margin: 0 !important;
+}
+
+.reviews-zorgkaart {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding-left: 0.9rem;
+  border-left: 1px solid #cbd5e1;
+}
+
+.reviews-zorgkaart img {
+  width: 108px;
+  height: 34px;
+}
+
+.reviews-score {
+  font-size: 1rem;
+}
+
+.reviews-dialog-zorgkaart {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.reviews-zorgkaart-link {
+  margin: 1rem 0 0;
+}
+
+@media (max-width: 991.98px) {
+  .reviews-zorgkaart,
+  .reviews-zorgkaart-link,
+  .reviews-dialog-zorgkaart {
+    display: none;
+  }
 }
 
 .reviews-widget:active {

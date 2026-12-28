@@ -45,7 +45,7 @@ src/
   assets/                bootstrap.scss, stylesheet.css, images
   data/                  everything that is the same in every language
   locales/{nl,en}/       all text, one JSON file per page
-  Widgets/               FloatingDock (socials, reviews popup, ZorgkaartNederland ratings, language switcher)
+  Widgets/               FloatingDock (socials, reviews popup, language switcher)
   pages/<Name>Components/  one folder per page
 ```
 
@@ -95,7 +95,7 @@ Body text, and the paragraphs and `approach.text` of treatments and the paragrap
 ## Things that are easy to get wrong
 
 ### Data and text
-- `src/data/` holds what is not translated: `site.json` (name, address, phone, e-mail, socials, opening hours, networks (each with an `id`; its text is in `netwerken.json` and its optional logo or photo is `assets/img/netwerken/<id>.<ext>`), BIG number, `mapEmbed` (optional: the `src` of Google Maps' "Embed a map" code for the practice listing, used by the map on the home page), `zorgkaart` (the `id` and `url` of the practice on ZorgkaartNederland, used by the ratings button in the floating dock), the links of the credential cards on the about page), `tarieven.json` (rates), `zorgverzekeraars.json` (insurer table), `behandelingen.json`, `klachten.json` and `blog.json` (which treatments, klachten and posts exist, in display order) and `llms.md` (the intro of the generated llms.txt).
+- `src/data/` holds what is not translated: `site.json` (name, address, phone, e-mail, socials, opening hours, networks (each with an `id`; its text is in `netwerken.json` and its optional logo or photo is `assets/img/netwerken/<id>.<ext>`), BIG number, `mapEmbed` (optional: the `src` of Google Maps' "Embed a map" code for the practice listing, used by the map on the home page), `zorgkaart` (the `id` and `url` of the practice on ZorgkaartNederland, used by the reviews pill in the floating dock), the links of the credential cards on the about page), `tarieven.json` (rates), `zorgverzekeraars.json` (insurer table), `behandelingen.json`, `klachten.json` and `blog.json` (which treatments, klachten and posts exist, in display order) and `llms.md` (the intro of the generated llms.txt).
 - Never write the phone number, e-mail or address in a component. Use `import site from '@/data/site.json'`: `site.phone` is the visible number (`06 27500183`), `site.phoneIntl` goes in `tel:` links.
 - Row labels in `tarieven.json` and notes in `zorgverzekeraars.json` carry their own `{ nl, en }` text.
 
@@ -127,11 +127,11 @@ Components run in Node during the build. Never touch `window`, `document` or `lo
 - The rates table (`#tarieven`) is on the `vergoedingen` page, not on the home page.
 
 ### Reviews
-`GoogleReviewsWidget.vue` uses two Trustindex widgets, both configured in the Trustindex dashboard:
+`ReviewsWidget.vue` uses two Trustindex widgets, both configured in the Trustindex dashboard:
 - The pill in the floating dock first shows a static Google logo and label. Once the browser is idle it loads a small rating widget into the pill and swaps the logo for it; clicks pass through it to the pill.
 - Clicking the pill opens a dialog and loads the full reviews widget into it on first open.
 
-`ZorgkaartWidget.vue` is the ratings pill next to the Google one, shown from 992px up. After consent for external media it loads the ZorgkaartNederland widget into its dialog and shows the score and number of ratings from it on the pill.
+From 992px up the same pill and dialog also show ZorgkaartNederland: its logo and score on the pill, its widget above the Google reviews in the dialog. It loads only after consent for external media.
 
 Keep the pill at the same height as the other dock buttons: 55px, and 48px below 576px.
 
