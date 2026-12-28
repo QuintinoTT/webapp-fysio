@@ -2,6 +2,7 @@
 import SocialsWidget from '@/Widgets/SocialsWidget.vue'
 import LanguageSwitcher from '@/Widgets/LanguageSwitcher.vue'
 import GoogleReviewsWidget from '@/Widgets/GoogleReviewsWidget.vue'
+import ZorgkaartWidget from '@/Widgets/ZorgkaartWidget.vue'
 </script>
 
 <template>
@@ -12,6 +13,7 @@ import GoogleReviewsWidget from '@/Widgets/GoogleReviewsWidget.vue'
     <GoogleReviewsWidget />
   </div>
   <div class="floating-dock floating-dock--right">
+    <ZorgkaartWidget />
     <LanguageSwitcher />
   </div>
 </template>
@@ -36,6 +38,7 @@ import GoogleReviewsWidget from '@/Widgets/GoogleReviewsWidget.vue'
 
 .floating-dock--right {
   right: 24px;
+  gap: 12px;
 }
 
 @media (max-width: 576px) {
@@ -47,6 +50,8 @@ import GoogleReviewsWidget from '@/Widgets/GoogleReviewsWidget.vue'
   }
   .floating-dock--right {
     right: 16px;
+    flex-direction: column;
+    align-items: flex-end;
   }
 }
 @media (prefers-reduced-motion: reduce) {
