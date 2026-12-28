@@ -33,6 +33,11 @@
     "imageAlt": "Fysiotherapeut van Performance fysio Twente",
     "hours": "Open {hours}"
   },
+  "zorgkaart": {
+    "title": "Wat patiënten zeggen",
+    "text": "Op ZorgkaartNederland, een website van Patiëntenfederatie Nederland, lees je hoe patiënten hun behandeling bij mij hebben ervaren.",
+    "link": "Bekijk de waarderingen"
+  },
   "zorgverzekeraars": {
     "label": "zorgverzekeraars",
     "title": "Contracten met alle Nederlandse zorgverzekeraars",

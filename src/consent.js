@@ -2,7 +2,7 @@ import { reactive } from 'vue'
 import site from '@/data/site.json'
 
 const KEY = 'consent'
-const VERSION = 2
+const VERSION = 3
 
 export const consent = reactive({
   decided: false,

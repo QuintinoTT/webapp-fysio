@@ -33,6 +33,11 @@
     "imageAlt": "Physiotherapist at Performance Fysio Twente",
     "hours": "Open {hours}"
   },
+  "zorgkaart": {
+    "title": "What patients say",
+    "text": "On ZorgkaartNederland, a website of the Dutch patient federation, you can read how patients experienced their treatment with me (in Dutch).",
+    "link": "View the ratings"
+  },
   "zorgverzekeraars": {
     "label": "health insurers",
     "title": "Contracts with all Dutch health insurers",
