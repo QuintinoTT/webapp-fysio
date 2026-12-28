@@ -131,7 +131,7 @@ Components run in Node during the build. Never touch `window`, `document` or `lo
 - The pill in the floating dock first shows a static Google logo and label. Once the browser is idle it loads a small rating widget into the pill and swaps the logo for it; clicks pass through it to the pill.
 - Clicking the pill opens a dialog and loads the full reviews widget into it on first open.
 
-`ZorgkaartWidget.vue` is the ratings button next to the language switcher. After consent for external media it loads the ZorgkaartNederland widget into its dialog and shows the score from it on the button.
+`ZorgkaartWidget.vue` is the ratings pill next to the Google one, shown from 992px up. After consent for external media it loads the ZorgkaartNederland widget into its dialog and shows the score and number of ratings from it on the pill.
 
 Keep the pill at the same height as the other dock buttons: 55px, and 48px below 576px.
 

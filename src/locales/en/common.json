@@ -54,6 +54,8 @@
     "close": "Close"
   },
   "zorgkaart": {
+    "label": "Ratings",
+    "count": "{count} ratings",
     "ariaLabel": "See our ratings on ZorgkaartNederland",
     "blocked": "To show the ratings we load content from ZorgkaartNederland. This requires your consent for external media.",
     "link": "View the ratings on ZorgkaartNederland"

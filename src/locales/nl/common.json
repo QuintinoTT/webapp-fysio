@@ -54,6 +54,8 @@
     "close": "Sluiten"
   },
   "zorgkaart": {
+    "label": "Waarderingen",
+    "count": "{count} waarderingen",
     "ariaLabel": "Bekijk onze waarderingen op ZorgkaartNederland",
     "blocked": "Om de waarderingen te tonen laden we inhoud van ZorgkaartNederland. Daarvoor is uw toestemming voor externe media nodig.",
     "link": "Bekijk de waarderingen op ZorgkaartNederland"

@@ -1,33 +1,40 @@
 <script setup>
-import { onMounted, ref, watch } from 'vue'
+import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { consent, saveConsent } from '@/consent.js'
 import site from '@/data/site.json'
+import logo from '@/assets/img/zorgkaart.svg'
 
 const { t } = useI18n()
 const { id, url } = site.zorgkaart
 const dialog = ref(null)
 const slot = ref(null)
 const score = ref('')
+const count = ref('')
 let requested = false
+let desktop = null
 
 function loadWidget() {
-  if (requested || !consent.media || !slot.value) return
+  if (requested || !consent.media || !slot.value || !desktop?.matches) return
   requested = true
   const script = document.createElement('script')
   script.src = `https://www.zorgkaartnederland.nl/zkn/widget/score/t/3/v/2/organisatie/${id}`
   script.async = true
   script.onload = () => {
     score.value = slot.value?.querySelector('.zkn-widget__rating-score')?.textContent.trim() ?? ''
+    count.value = slot.value?.querySelector('.zkn-widget__content')?.textContent.match(/(\d+) keer/)?.[1] ?? ''
   }
   slot.value.appendChild(script)
 }
 
 onMounted(() => {
+  desktop = window.matchMedia('(min-width: 992px)')
+  desktop.addEventListener('change', loadWidget)
   if ('requestIdleCallback' in window) window.requestIdleCallback(loadWidget, { timeout: 3000 })
   else setTimeout(loadWidget, 1500)
 })
 watch(() => consent.media, loadWidget)
+onBeforeUnmount(() => desktop?.removeEventListener('change', loadWidget))
 
 function allowMedia() {
   saveConsent({ analytics: consent.analytics, marketing: consent.marketing, media: true })
@@ -46,9 +53,9 @@ function onBackdrop(event) {
       :aria-label="t('common.zorgkaart.ariaLabel')"
       @click="dialog?.showModal()"
   >
-    <span v-if="consent.media && score" class="zorgkaart-score">{{ score }}</span>
-    <i v-else class="bi bi-star-fill" aria-hidden="true"></i>
-    <span class="zorgkaart-label">ZorgkaartNederland</span>
+    <img :src="logo" width="108" height="34" alt="" class="zorgkaart-logo">
+    <span v-if="consent.media && score">{{ score }}<template v-if="count"><span class="zorgkaart-divider">|</span>{{ t('common.zorgkaart.count', { count }) }}</template></span>
+    <span v-else>{{ t('common.zorgkaart.label') }}</span>
   </button>
   <dialog ref="dialog" class="zorgkaart-dialog" aria-label="ZorgkaartNederland" @click="onBackdrop">
     <div class="zorgkaart-dialog-body">
@@ -87,13 +94,15 @@ function onBackdrop(event) {
   -webkit-tap-highlight-color: transparent;
 }
 
-.zorgkaart-widget i {
-  font-size: 1.3rem;
-  color: var(--main-ink);
+.zorgkaart-logo {
+  width: auto;
+  height: 34px;
+  flex-shrink: 0;
 }
 
-.zorgkaart-score {
-  font-size: 1.15rem;
+.zorgkaart-divider {
+  margin: 0 0.4rem;
+  font-weight: 400;
 }
 
 .zorgkaart-widget:active {
@@ -148,26 +157,9 @@ function onBackdrop(event) {
   color: var(--brand-dark);
 }
 
-@media (max-width: 1199.98px) {
+@media (max-width: 991.98px) {
   .zorgkaart-widget {
-    width: 55px;
-    padding: 0;
-  }
-  .zorgkaart-label {
     display: none;
-  }
-}
-
-@media (max-width: 576px) {
-  .zorgkaart-dialog-body {
-    padding: 3.75rem 0.75rem 1.25rem;
-  }
-  .zorgkaart-widget {
-    width: 48px;
-    height: 48px;
-  }
-  .zorgkaart-score {
-    font-size: 1rem;
   }
 }
 
