@@ -11,7 +11,11 @@ import '@fontsource/montserrat/latin-700.css'
 import '@fontsource/montserrat/latin-900.css'
 import '@fontsource/roboto/latin-400.css'
 
-export const createApp = ViteSSG(App, { routes, scrollBehavior }, ({ app }) => {
+export const createApp = ViteSSG(App, { routes, scrollBehavior }, ({ app, router }) => {
     app.config.throwUnhandledErrorInProduction = import.meta.env.SSR
-    app.use(createAppI18n())
+    const i18n = createAppI18n()
+    app.use(i18n)
+    router.beforeResolve((to) => {
+        i18n.global.locale.value = to.params.locale
+    })
 })

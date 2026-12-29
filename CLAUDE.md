@@ -23,9 +23,9 @@ npm run preview
 
 Cloudflare builds the site with `npm run build` and serves the static files in `dist/`; nothing runs server-side.
 
-- `/contact` is served from `dist/contact.html`; Cloudflare handles the clean URLs itself.
-- Unknown URLs get `dist/404.html`.
-- Redirects go in `public/_redirects`, one per line: `/old-path /new-path 301`. The file is copied into `dist/` on build.
+- `/nl/contact` is served from `dist/nl/contact.html`; Cloudflare handles the clean URLs itself.
+- Unknown URLs get the nearest `404.html`: `dist/nl/404.html`, `dist/en/404.html` or `dist/404.html` (Dutch).
+- Redirects go in `public/_redirects`, one per line: `/nl/old-path /nl/new-path 301`, and the same for `/en`. Rules with a `*` go last. The file is copied into `dist/` on build. The rules without a language prefix send the URLs from before the prefix to `/nl`; keep them, and do not add one for a new page.
 - The `VITE_EMAILJS_*` variables are read at build time, so they must be set as build environment variables in the Cloudflare project as well as in your local `.env`.
 - The build needs Node `^20.19.0 || >=22.12.0` (`engines` in `package.json`).
 
@@ -49,7 +49,9 @@ src/
   pages/<Name>Components/  one folder per page
 ```
 
-A URL, its text and its image share one name:
+Every URL starts with its language: `/nl/contact` and `/en/contact`, with `/nl` and `/en` as home pages. The URL decides the language; nothing is stored in the browser. The path after the prefix is the same in both languages. `locales` in `site.json` lists the languages, the default first.
+
+Without that prefix, a URL, its text and its image share one name:
 
 | URL | Text | Image |
 |---|---|---|
@@ -67,9 +69,9 @@ Page components live in `src/pages/<Name>Components/` (`HomeComponents`, `Behand
 ### A page
 1. Create the component in `src/pages/<Name>Components/`.
 2. Create `locales/{nl,en}/<name>.json` with `meta.title`, `meta.description` and `meta.nav` (the short label used in links).
-3. Add one line to `router.js`: `{ path: '/<url>', name: '<name>', component: ..., meta: { footer: true } }`. `name` must equal the locale file name. `footer: true` puts the link in the footer; the navbar is edited by hand in `NavBar.vue`.
+3. Add one line to `router.js`: `{ path: `${LOCALE}/<url>`, name: '<name>', component: ..., meta: { footer: true } }`. `name` must equal the locale file name. `footer: true` puts the link in the footer; the navbar is edited by hand in `NavBar.vue`.
 
-Head tags, the sitemap and llms.txt follow from that line. To change a URL, change only `path` in `router.js`, and add a redirect to `public/_redirects` if the old URL was live.
+Head tags, the sitemap and llms.txt follow from that line. To change a URL, change only `path` in `router.js`, and add a redirect per language to `public/_redirects` if the old URL was live.
 
 ### A treatment
 1. Copy an existing file to `locales/{nl,en}/behandelingen/<slug>.json`. `card` is the tile on the overview pages; the rest is the detail page.
@@ -90,7 +92,7 @@ The sitemap and llms.txt are generated on every build; new pages, treatments, kl
 2. Add `{ "slug", "datePublished", "treatmentSlug" }` at the top of `data/blog.json`. The order in this file is the order on the site, newest first. `treatmentSlug` is a slug from `data/behandelingen.json` or `null`.
 3. Add `assets/img/blog/<slug>.<ext>`.
 
-Body text, and the paragraphs and `approach.text` of treatments and the paragraphs and cause texts of klachten, support only `**bold**`, `[text](/internal-path)` and `[text](https://external-url)` (see `RichText.vue`); so do the network paragraphs in `netwerken.json`. Internal links must point to an existing page.
+Body text, and the paragraphs and `approach.text` of treatments and the paragraphs and cause texts of klachten, support only `**bold**`, `[text](/internal-path)` and `[text](https://external-url)` (see `RichText.vue`); so do the network paragraphs in `netwerken.json`. Write internal links without the language prefix (`/contact`, not `/nl/contact`); `RichText.vue` adds it. They must point to an existing page.
 
 ## Things that are easy to get wrong
 
@@ -100,13 +102,14 @@ Body text, and the paragraphs and `approach.text` of treatments and the paragrap
 - Row labels in `tarieven.json` and notes in `zorgverzekeraars.json` carry their own `{ nl, en }` text.
 
 ### Links
-- Link by route name, never by path (only the home link uses `to="/"`): `:to="{ name: 'contact' }"`, `{ name: 'behandeling', params: { slug } }`, `{ name: 'blogpost', params: { slug } }`, `{ name: 'vergoedingen', hash: '#tarieven' }`. A name that does not exist fails the build.
+- Link by route name, never by path: `:to="{ name: 'home' }"`, `{ name: 'contact' }`, `{ name: 'behandeling', params: { slug } }`, `{ name: 'blogpost', params: { slug } }`, `{ name: 'vergoedingen', hash: '#tarieven' }`. A name that does not exist fails the build. The current language is kept automatically; add `params: { locale }` only to link to the other language.
 
 ### Server rendering
-Components run in Node during the build. Never touch `window`, `document` or `localStorage` outside `onMounted` or a `typeof` guard. The saved language is applied in `App.vue` after mount for this reason.
+Components run in Node during the build. Never touch `window`, `document` or `localStorage` outside `onMounted` or a `typeof` guard.
 
 ### Translations
-- Dutch (`nl`) is the default and fallback; English (`en`) is the second language. The two folders must have identical key structure. Blog posts (`nl/blog/`) are Dutch only.
+- Dutch (`nl`) is the default and fallback; English (`en`) is the second language. The two folders must have identical key structure. Blog posts (`nl/blog/`) are Dutch only: `/en/blog/<slug>` shows the Dutch post in the English site, has the `/nl` URL as canonical and is not in the sitemap.
+- `main.js` sets the vue-i18n locale from the URL on every navigation. `seo.js` adds the canonical and the `hreflang` links.
 - A file `locales/nl/foo.json` becomes the namespace `foo.*`. `common.json` holds the text shared by all pages (footer, widgets, 404).
 - Treatments, klachten and blog posts are not vue-i18n messages. Read them through `content.js` (`getTreatments(locale)`, `getTreatment(slug, locale)`, `getKlachten(locale)`, `getKlacht(slug, locale)`, `posts`, `getPost(slug)`) as plain objects: `treatment.hero.title`, `klacht.causes.items`, `post.title`. The special characters below need no escaping in those files.
 - In vue-i18n messages the characters `@ { } |` are special. Write `{'@'}` for a literal `@`. Strings containing `|` (page titles) must be read with `tm()`, not `t()`; see `raw()` in `seo.js`.

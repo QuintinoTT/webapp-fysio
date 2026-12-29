@@ -118,7 +118,7 @@ onBeforeUnmount(() => {
 <header class="site-header sticky-top" :class="{ scrolled }">
   <div class="top-bar">
     <div class="container d-flex justify-content-between align-items-center">
-      <RouterLink to="/" class="topbar-logo">
+      <RouterLink :to="{ name: 'home' }" class="topbar-logo">
         <img src="../../assets/img/logo_vector.svg" width="240" height="72" alt="Logo Performance Fysio Twente">
       </RouterLink>
       <div class="d-none d-lg-flex gap-4">
@@ -145,7 +145,7 @@ onBeforeUnmount(() => {
       <div id="main-nav" class="nav-menu" :class="{ open: menuOpen }" @click="onNavClick">
         <ul class="navbar-nav mb-2 mb-lg-0">
           <li class="nav-item">
-            <RouterLink class="nav-link" to="/">{{ t('home.meta.nav') }}</RouterLink>
+            <RouterLink class="nav-link" :to="{ name: 'home' }">{{ t('home.meta.nav') }}</RouterLink>
           </li>
           <li
               v-for="dropdown in dropdowns"
@@ -414,7 +414,7 @@ onBeforeUnmount(() => {
     margin: 0 0.3rem;
   }
   .nav-actions .btn {
-    padding: 0.7rem 1.1rem;
+    padding: 0.7rem 1rem;
     font-size: 0.85rem;
   }
 }

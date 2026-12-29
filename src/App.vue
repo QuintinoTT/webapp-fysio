@@ -6,7 +6,6 @@ import FloatingDock from "@/Widgets/FloatingDock.vue";
 import CookieBanner from "@/pages/GeneralComponents/CookieBanner.vue";
 import { initConsent } from "@/consent.js";
 import { useRouteSeo } from "@/seo.js";
-import { useI18n } from "vue-i18n";
 
 export default defineComponent({
   components: {
@@ -14,12 +13,7 @@ export default defineComponent({
   },
   setup() {
     useRouteSeo()
-    const { locale } = useI18n()
     onMounted(() => {
-      try {
-        const saved = localStorage.getItem('locale')
-        if (saved === 'nl' || saved === 'en') locale.value = saved
-      } catch {}
       initConsent()
     })
   }

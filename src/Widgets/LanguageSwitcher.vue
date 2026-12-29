@@ -1,31 +1,25 @@
 <script setup>
 import { computed } from 'vue'
+import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 
+const route = useRoute()
 const { locale, t } = useI18n()
 
 const target = computed(() => (locale.value === 'nl' ? 'en' : 'nl'))
-
-function toggleLocale() {
-  const next = target.value
-  locale.value = next
-  try {
-    localStorage.setItem('locale', next)
-  } catch {}
-}
 </script>
 
 <template>
-  <button
-      type="button"
+  <RouterLink
+      :to="{ name: route.name, params: { ...route.params, locale: target } }"
       class="lang-btn"
+      :hreflang="target"
       :aria-label="t('common.language.switchTo')"
       :title="t('common.language.switchTo')"
-      @click="toggleLocale"
   >
     <span :class="['fi', target === 'nl' ? 'fi-nl' : 'fi-gb']" aria-hidden="true"></span>
     <span class="lang-code" :lang="target">{{ target.toUpperCase() }}</span>
-  </button>
+  </RouterLink>
 </template>
 
 <style scoped>
@@ -40,6 +34,7 @@ function toggleLocale() {
   border: 1px solid rgba(255, 255, 255, 0.5);
   background: rgba(255, 255, 255, 0.92);
   color: var(--brand-dark);
+  text-decoration: none;
   font-family: 'Montserrat', sans-serif;
   font-weight: 700;
   font-size: 0.85rem;

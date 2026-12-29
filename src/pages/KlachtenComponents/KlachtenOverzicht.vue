@@ -14,7 +14,7 @@ const klachten = computed(() => getKlachten(locale.value))
       <nav aria-label="breadcrumb">
         <ol class="breadcrumb">
           <li class="breadcrumb-item">
-            <RouterLink to="/">Home</RouterLink>
+            <RouterLink :to="{ name: 'home' }">Home</RouterLink>
           </li>
           <li class="breadcrumb-item active" aria-current="page">
             {{ t('klachten.title') }}

@@ -19,7 +19,7 @@ export function useRouteSeo() {
         return typeof m === 'string' ? m : rt(m)
     }
     const pageMeta = (key) => ({ title: raw(`${key}.title`), description: raw(`${key}.description`) })
-    const href = (name) => `${site.origin}${router.resolve({ name }).path}`
+    const href = (name, params) => `${site.origin}${router.resolve({ name, params }).path}`
 
     const seo = computed(() => {
         const post = route.name === 'blogpost' ? getPost(route.params.slug) : null
@@ -31,8 +31,8 @@ export function useRouteSeo() {
         const meta = post?.meta ?? treatment?.meta ?? klacht?.meta ?? networkPage ?? page
         const indexable = Boolean(meta)
 
-        const path = route.path === '/' ? '/' : route.path.replace(/\/+$/, '')
-        const url = `${site.origin}${path}`
+        const inLocale = (locale) => href(route.name, { ...route.params, locale })
+        const url = inLocale(post ? site.locales[0] : locale.value)
 
         return {
             ...(meta ?? pageMeta('common.notFound.meta')),
@@ -42,6 +42,9 @@ export function useRouteSeo() {
             ogType: post ? 'article' : 'website',
             published: post?.datePublished ?? null,
             url,
+            alternates: indexable && !post
+                ? [...site.locales.map((l) => ({ hreflang: l, href: inLocale(l) })), { hreflang: 'x-default', href: inLocale(site.locales[0]) }]
+                : [],
             indexable,
             schema: indexable ? buildSchema({ t, tm, rt, href, route, locale: locale.value, url, post, treatment, klacht, network }) : null
         }
@@ -59,6 +62,7 @@ export function useRouteSeo() {
                 { property: 'og:description', content: s.description },
                 { property: 'og:url', content: s.url },
                 { property: 'og:locale', content: OG_LOCALES[locale.value] ?? 'nl_NL' },
+                ...(s.alternates.length ? site.locales.filter((l) => l !== locale.value).map((l) => ({ property: 'og:locale:alternate', content: OG_LOCALES[l] })) : []),
                 { property: 'og:type', content: s.ogType },
                 { property: 'og:site_name', content: site.name },
                 { property: 'og:image', content: s.image },
@@ -72,7 +76,10 @@ export function useRouteSeo() {
                 { name: 'twitter:image:alt', content: s.imageAlt },
                 ...(s.published ? [{ property: 'article:published_time', content: s.published }] : [])
             ],
-            link: s.indexable ? [{ rel: 'canonical', href: s.url }] : [],
+            link: [
+                ...(s.indexable ? [{ rel: 'canonical', href: s.url }] : []),
+                ...s.alternates.map((a) => ({ rel: 'alternate', ...a }))
+            ],
             script: s.schema
                 ? [{ id: 'ld-json', type: 'application/ld+json', innerHTML: JSON.stringify(s.schema) }]
                 : []
@@ -88,8 +95,8 @@ function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment, kla
     })
 
     const practiceId = `${site.origin}/#practice`
-    const personId = `${site.origin}/overmij#person`
-    const home = ['Home', `${site.origin}/`]
+    const personId = `${site.origin}/#person`
+    const home = ['Home', href('home')]
 
     const byHours = new Map()
     for (const { day, opens, closes } of site.openingHours) {
@@ -171,7 +178,7 @@ function buildSchema({ t, tm, rt, href, route, locale, url, post, treatment, kla
             '@id': `${site.origin}/#website`,
             url: `${site.origin}/`,
             name: site.name,
-            inLanguage: locale,
+            inLanguage: site.locales,
             publisher: { '@id': practiceId }
         })
 

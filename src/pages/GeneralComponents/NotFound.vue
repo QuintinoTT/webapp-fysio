@@ -17,7 +17,7 @@ const behandelingen = computed(() => getTreatments(locale.value))
       <p class="mx-auto mb-4 fs-5" style="max-width: 560px;">{{ t('common.notFound.text') }}</p>
 
       <div class="d-flex flex-wrap justify-content-center gap-3 mb-5">
-        <RouterLink to="/" class="btn btn-brand">{{ t('common.notFound.home') }}</RouterLink>
+        <RouterLink :to="{ name: 'home' }" class="btn btn-brand">{{ t('common.notFound.home') }}</RouterLink>
         <RouterLink :to="{ name: 'contact' }" class="btn btn-outline-brand">{{ t('common.notFound.contact') }}</RouterLink>
       </div>
 

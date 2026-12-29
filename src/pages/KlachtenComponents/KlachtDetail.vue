@@ -26,7 +26,7 @@ watch(() => route.params.slug, () => { imageError.value = false })
         <nav aria-label="breadcrumb">
           <ol class="breadcrumb">
             <li class="breadcrumb-item">
-              <RouterLink to="/">Home</RouterLink>
+              <RouterLink :to="{ name: 'home' }">Home</RouterLink>
             </li>
             <li class="breadcrumb-item">
               <RouterLink :to="{ name: 'klachten' }">{{ t('klachten.title') }}</RouterLink>
