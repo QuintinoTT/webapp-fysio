@@ -134,10 +134,12 @@ function onBackdrop(event) {
         <button type="button" class="btn btn-brand" @click="allowMedia">{{ t('common.cookies.mediaAllow') }}</button>
         <p class="reviews-zorgkaart-link"><a :href="site.zorgkaart.url" target="_blank" rel="noopener">{{ t('common.reviews.zorgkaartLink') }}</a></p>
       </div>
-      <div v-show="consent.media" ref="zorgkaart" class="reviews-dialog-zorgkaart">
-        <div :id="`zkn-score-widget-${site.zorgkaart.id}`"></div>
+      <div v-show="consent.media" class="reviews-dialog-widgets">
+        <div ref="zorgkaart" class="reviews-dialog-zorgkaart">
+          <div :id="`zkn-score-widget-${site.zorgkaart.id}`" class="reviews-zorgkaart-slot"></div>
+        </div>
+        <div ref="slot" class="reviews-dialog-content"></div>
       </div>
-      <div v-show="consent.media" ref="slot" class="reviews-dialog-content"></div>
     </div>
   </dialog>
 </template>
@@ -201,12 +203,6 @@ function onBackdrop(event) {
   font-size: 1rem;
 }
 
-.reviews-dialog-zorgkaart {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 1.5rem;
-}
-
 .reviews-zorgkaart-link {
   margin: 1rem 0 0;
 }
@@ -216,6 +212,56 @@ function onBackdrop(event) {
   .reviews-zorgkaart-link,
   .reviews-dialog-zorgkaart {
     display: none;
+  }
+}
+
+@media (min-width: 992px) {
+  .reviews-dialog {
+    max-width: none;
+  }
+  .reviews-dialog-widgets {
+    position: relative;
+  }
+  .reviews-dialog-content {
+    min-height: 314px;
+  }
+  .reviews-dialog-content :deep(.ti-reviews-container) {
+    margin-left: calc((100% - 16px) / 3) !important;
+  }
+  .reviews-dialog-content :deep(.ti-review-item) {
+    flex: 0 0 50% !important;
+    max-width: 50% !important;
+  }
+  .reviews-dialog-zorgkaart {
+    position: absolute;
+    top: 79px;
+    bottom: 1px;
+    left: 16px;
+    width: calc((100% - 64px) / 3);
+  }
+  .reviews-zorgkaart-slot,
+  .reviews-zorgkaart-slot :deep(.zkn-widget-holder) {
+    height: 100%;
+  }
+  .reviews-zorgkaart-slot :deep(.zkn-widget) {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    max-width: none !important;
+    height: 100%;
+  }
+  .reviews-zorgkaart-slot :deep(.zkn-widget__rating-score) {
+    display: flex !important;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1023.98px) {
+  .reviews-dialog-content :deep(.ti-reviews-container) {
+    margin-left: calc((100% + 16px) / 3) !important;
+  }
+  .reviews-dialog-zorgkaart {
+    left: 0;
+    width: calc((100% - 32px) / 3);
   }
 }
 

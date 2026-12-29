@@ -131,7 +131,7 @@ Components run in Node during the build. Never touch `window`, `document` or `lo
 - The pill in the floating dock first shows a static Google logo and label. Once the browser is idle it loads a small rating widget into the pill and swaps the logo for it; clicks pass through it to the pill.
 - Clicking the pill opens a dialog and loads the full reviews widget into it on first open.
 
-From 992px up the same pill and dialog also show ZorgkaartNederland: its logo and score on the pill, its widget above the Google reviews in the dialog. It loads only after consent for external media.
+From 992px up the same pill and dialog also show ZorgkaartNederland: its logo and score on the pill, its widget beside the Google reviews in the dialog. The Trustindex header spans both; the offsets in the 992px media query follow the size of that header and the review cards. It loads only after consent for external media.
 
 Keep the pill at the same height as the other dock buttons: 55px, and 48px below 576px.
 
