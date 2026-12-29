@@ -75,6 +75,11 @@
       "id": "adviesbijklachten",
       "name": "AdviesBijKlachten",
       "url": "https://www.adviesbijklachten.nl/"
+    },
+    {
+      "id": "kngf",
+      "name": "KNGF",
+      "url": "https://www.kngf.nl/"
     }
   ],
   "big": "79933326304",

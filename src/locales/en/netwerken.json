@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Networks",
-    "description": "Performance Fysiotherapie Twente is a member of the Twentse Fysiotherapeuten Organisatie, AdviesBijKlachten and Chronisch ZorgNet and works with Fysiotherapie Weinreder for ultrasound imaging.",
+    "description": "Performance Fysiotherapie Twente is a member of the Twentse Fysiotherapeuten Organisatie, AdviesBijKlachten, Chronisch ZorgNet and the KNGF and works with Fysiotherapie Weinreder for ultrasound imaging.",
     "nav": "Networks"
   },
   "title": "Networks",
@@ -145,6 +145,35 @@
             "With complex or long-term complaints we can quickly coordinate with other healthcare providers in the region, and we work with shared agreements and knowledge.",
             "Your treatment starts and stays with us in Enschede, and we remain your point of contact. Being a member of TFO keeps your care well connected with the rest of the region, without losing the personal attention.",
             "Want to know what we can do for you? Look at our [treatments](/behandelingen) or [get in touch](/contact)."
+          ]
+        }
+      ]
+    },
+    "kngf": {
+      "meta": {
+        "title": "KNGF | Performance Fysiotherapie Twente",
+        "description": "Wouter Smoors of Performance Fysiotherapie Twente is a member of the KNGF, the professional association of physiotherapists in the Netherlands. Read what that means for you.",
+        "nav": "KNGF"
+      },
+      "title": "Royal Dutch Society for Physical Therapy (KNGF)",
+      "paragraphs": [
+        "The Royal Dutch Society for Physical Therapy (KNGF) is the national professional association of physiotherapists and dates back to 1889. The KNGF works on the quality of the profession and represents the interests of physiotherapists.",
+        "Wouter Smoors, physiotherapist and manual therapist at Performance Fysiotherapie Twente, is a member of the KNGF and works according to the guidelines and quality standards of the profession."
+      ],
+      "link": "Go to KNGF.nl",
+      "sections": [
+        {
+          "title": "What does the KNGF do?",
+          "paragraphs": [
+            "The KNGF develops guidelines for physiotherapists, for example for treating osteoarthritis of the hip and knee. They are based on scientific research, supplemented by the experience of therapists and patients.",
+            "In its professional profile the KNGF also describes what you may expect from a physiotherapist. Physiotherapy programmes use that profile as the basis for their teaching."
+          ]
+        },
+        {
+          "title": "What does this mean for you?",
+          "paragraphs": [
+            "Your treatment follows what works well according to the guidelines, and we adapt it to your complaint and goals. Look at the [complaints we treat](/klachten) or read more [about Wouter](/overmij).",
+            "Not satisfied, and we cannot work it out together? Then you can use the KNGF's complaints and disputes procedure. You can read how that works under [information](/informatie)."
           ]
         }
       ]

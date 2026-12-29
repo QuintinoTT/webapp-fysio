@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Netwerken",
-    "description": "Performance Fysiotherapie Twente is aangesloten bij de Twentse Fysiotherapeuten Organisatie, AdviesBijKlachten en Chronisch ZorgNet en werkt samen met Fysiotherapie Weinreder voor echografie.",
+    "description": "Performance Fysiotherapie Twente is aangesloten bij de Twentse Fysiotherapeuten Organisatie, AdviesBijKlachten, Chronisch ZorgNet en het KNGF en werkt samen met Fysiotherapie Weinreder voor echografie.",
     "nav": "Netwerken"
   },
   "title": "Netwerken",
@@ -145,6 +145,35 @@
             "Bij complexe of langdurige klachten kunnen we snel schakelen met andere zorgverleners in de regio, en we werken met gezamenlijke afspraken en gedeelde kennis.",
             "Je behandeling start en blijft bij ons in Enschede, en wij blijven je vaste aanspreekpunt. De aansluiting bij TFO zorgt ervoor dat je zorg goed verbonden is met de rest van de regio, zonder dat de persoonlijke aandacht verloren gaat.",
             "Wil je weten wat we voor je kunnen doen? Bekijk onze [behandelingen](/behandelingen) of [neem contact op](/contact)."
+          ]
+        }
+      ]
+    },
+    "kngf": {
+      "meta": {
+        "title": "KNGF | Performance Fysiotherapie Twente",
+        "description": "Wouter Smoors van Performance Fysiotherapie Twente is lid van het KNGF, de beroepsvereniging van fysiotherapeuten in Nederland. Lees wat dat voor jou betekent.",
+        "nav": "KNGF"
+      },
+      "title": "Koninklijk Nederlands Genootschap voor Fysiotherapie (KNGF)",
+      "paragraphs": [
+        "Het Koninklijk Nederlands Genootschap voor Fysiotherapie (KNGF) is de landelijke beroepsvereniging van fysiotherapeuten en bestaat sinds 1889. Het KNGF werkt aan de kwaliteit van het vak en behartigt de belangen van fysiotherapeuten.",
+        "Wouter Smoors, fysiotherapeut en manueel therapeut bij Performance Fysiotherapie Twente, is lid van het KNGF en werkt volgens de richtlijnen en kwaliteitseisen van de beroepsgroep."
+      ],
+      "link": "Naar KNGF.nl",
+      "sections": [
+        {
+          "title": "Wat doet het KNGF?",
+          "paragraphs": [
+            "Het KNGF ontwikkelt richtlijnen voor fysiotherapeuten, bijvoorbeeld voor de behandeling van artrose in heup en knie. Die zijn gebaseerd op wetenschappelijk onderzoek, aangevuld met ervaringen van therapeuten en patiënten.",
+            "Ook beschrijft het KNGF in het beroepsprofiel wat je van een fysiotherapeut mag verwachten. Opleidingen gebruiken dat profiel als basis voor hun onderwijs."
+          ]
+        },
+        {
+          "title": "Wat betekent dit voor jou?",
+          "paragraphs": [
+            "Je behandeling sluit aan bij wat volgens de richtlijnen goed werkt, en we stemmen die af op jouw klacht en doelen. Bekijk de [klachten die we behandelen](/klachten) of lees meer [over Wouter](/overmij).",
+            "Ben je niet tevreden en komen we er samen niet uit? Dan kun je gebruikmaken van de klachten- en geschillenregeling van het KNGF. Hoe dat werkt, lees je bij [informatie](/informatie)."
           ]
         }
       ]
