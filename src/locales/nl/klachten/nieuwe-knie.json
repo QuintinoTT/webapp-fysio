@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "Nieuwe knie: totale knieprothese",
+    "description": "Krijg je een nieuwe knie of ben je net geopereerd? Fysiotherapie voor en na een totale knieprothese in Enschede. Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Nieuwe knie (knieprothese)",
+    "description": "Begeleiding voor en na een totale knieprothese: je knie weer buigen en strekken, sterker worden en vertrouwd lopen."
+  },
+  "image": {
+    "alt": "Model van een kniegewricht met een totale knieprothese"
+  },
+  "hero": {
+    "title": "Nieuwe knie (totale knieprothese)",
+    "subtitle": "Fysiotherapie voor en na je knieoperatie"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij een nieuwe knie",
+    "paragraphs": [
+      "Bij een totale knieprothese vervangt de orthopedisch chirurg de beschadigde oppervlakken van je kniegewricht door kunstmatige onderdelen. Dat gebeurt meestal vanwege ernstige [artrose](/klachten/artrose). Je krijgt een nieuw gewrichtsoppervlak, maar je kracht, beweeglijkheid en vertrouwen bouw je daarna zelf weer op.",
+      "Bij Performance Fysiotherapie Twente begeleiden we je voor en na de operatie. We volgen de instructies van je ziekenhuis en kijken steeds hoe je knie op de training reageert.",
+      "Is je operatie al gepland of ben je net thuis uit het ziekenhuis? Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Wanneer kan een nieuwe knie een optie zijn?",
+    "text": "Of een operatie bij je past, beslis je samen met je orthopedisch chirurg. Vaak speelt een aantal van deze klachten mee.",
+    "items": [
+      "Kniepijn die je dagelijks beperkt, ook in rust of 's nachts",
+      "Steeds minder ver kunnen lopen",
+      "Moeite met traplopen en opstaan uit een stoel",
+      "Een knie die niet meer goed buigt of strekt",
+      "Oefentherapie en pijnstilling die onvoldoende helpen"
+    ],
+    "note": "Twijfel je nog? Vaak is het zinvol om eerst gericht te oefenen."
+  },
+  "causes": {
+    "title": "Hoe verloopt je herstel?",
+    "text": "Herstellen van een nieuwe knie duurt meestal maanden, en je knie kan tot ongeveer een jaar na de operatie blijven verbeteren. De instructies van je eigen ziekenhuis zijn altijd leidend.",
+    "items": [
+      {
+        "title": "Voor de operatie",
+        "text": "Met [pre-op revalidatie](/behandelingen/pre-op-revalidatie) werk je aan je kracht en conditie. Ook oefenen we alvast met krukken, opstaan en traplopen, zodat je weet wat je na de operatie te wachten staat."
+      },
+      {
+        "title": "De eerste weken",
+        "text": "Je knie is dan vaak nog dik en pijnlijk. We werken aan buigen en vooral ook strekken, het aanspannen van je bovenbeenspieren en veilig lopen met krukken. Oefenen en rust wisselen we af, want meer is niet altijd beter."
+      },
+      {
+        "title": "Kracht en conditie opbouwen",
+        "text": "Bij [revalidatie na een operatie](/behandelingen/post-op-revalidatie) train je steeds zwaarder: opstaan, traplopen en langere stukken wandelen. Daarna werken we toe naar fietsen, werk, hobby's of sport."
+      },
+      {
+        "title": "Wanneer bel je het ziekenhuis?",
+        "text": "Bel je ziekenhuis bij koorts, een steeds rodere of lekkende wond, een pijnlijk en gezwollen onderbeen of als je knie plotseling duidelijk slechter wordt. Bel 112 bij plotselinge ernstige benauwdheid of pijn op de borst."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je nieuwe knie",
+    "text": "Staat je operatie gepland of ben je net geopereerd? Neem contact op met Performance Fysiotherapie Twente en neem de informatie van je ziekenhuis mee. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

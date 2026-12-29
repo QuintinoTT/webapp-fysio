@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "New Knee: Total Knee Replacement",
+    "description": "Getting a new knee or just had surgery? Physiotherapy before and after a total knee replacement in Enschede. Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "New Knee (Knee Replacement)",
+    "description": "Guidance before and after a total knee replacement: bending and straightening your knee, getting stronger and walking with confidence."
+  },
+  "image": {
+    "alt": "Model of a knee joint with a total knee replacement"
+  },
+  "hero": {
+    "title": "New Knee (Total Knee Replacement)",
+    "subtitle": "Physiotherapy before and after your knee surgery"
+  },
+  "intro": {
+    "title": "Physiotherapy for a new knee",
+    "paragraphs": [
+      "In a total knee replacement the orthopaedic surgeon replaces the damaged surfaces of your knee joint with artificial parts. This is usually done because of severe [osteoarthritis](/klachten/artrose). You get a new joint surface, but you rebuild your strength, mobility and confidence yourself afterwards.",
+      "At Performance Fysiotherapie Twente we guide you before and after the operation. We follow your hospital's instructions and keep checking how your knee responds to the training.",
+      "Is your operation already planned, or have you just come home from hospital? You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "When Can a New Knee Be an Option?",
+    "text": "You decide together with your orthopaedic surgeon whether surgery suits you. Often several of these complaints play a part.",
+    "items": [
+      "Knee pain that limits you every day, also at rest or at night",
+      "Being able to walk less and less far",
+      "Difficulty climbing stairs and getting up from a chair",
+      "A knee that no longer bends or straightens properly",
+      "Exercise therapy and pain relief that do not help enough"
+    ],
+    "note": "Still in doubt? It often makes sense to try targeted exercise first."
+  },
+  "causes": {
+    "title": "What Does Your Recovery Look Like?",
+    "text": "Recovering from a knee replacement usually takes months, and your knee can keep improving until about a year after the operation. Your own hospital's instructions always come first.",
+    "items": [
+      {
+        "title": "Before the operation",
+        "text": "With [pre-op rehabilitation](/behandelingen/pre-op-revalidatie) you work on your strength and fitness. We also practise with crutches, getting up and climbing stairs, so you know what to expect after the operation."
+      },
+      {
+        "title": "The first weeks",
+        "text": "Your knee is often still swollen and painful. We work on bending and especially straightening, activating your thigh muscles and walking safely with crutches. We alternate exercise and rest, because more is not always better."
+      },
+      {
+        "title": "Building strength and fitness",
+        "text": "During [rehabilitation after surgery](/behandelingen/post-op-revalidatie) your training gradually gets heavier: getting up, climbing stairs and walking further. After that we work towards cycling, work, hobbies or sport."
+      },
+      {
+        "title": "When should you call the hospital?",
+        "text": "Call your hospital if you have a fever, an increasingly red or leaking wound, a painful and swollen lower leg or if your knee suddenly gets clearly worse. Call 112 for sudden severe shortness of breath or chest pain."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your New Knee",
+    "text": "Is your operation planned or have you just had surgery? Contact Performance Fysiotherapie Twente and bring the information from your hospital. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

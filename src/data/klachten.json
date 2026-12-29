@@ -110,6 +110,20 @@
     ]
   },
   {
+    "slug": "nieuwe-heup",
+    "icon": "bi-hospital",
+    "treatments": [
+      "pre-op-revalidatie",
+      "post-op-revalidatie",
+      "medische-fitness",
+      "geriatrie-fysiotherapie"
+    ],
+    "posts": [
+      "fysiotherapie-heupprothese-enschede",
+      "prehabilitatie-enschede-fysiotherapie-voor-operatie"
+    ]
+  },
+  {
     "slug": "knie",
     "icon": "bi-activity",
     "treatments": [
@@ -123,6 +137,20 @@
       "hardloopblessure-fysiotherapeut-enschede",
       "fysiotherapie-knieprothese-enschede",
       "fysiotherapie-meniscectomie-enschede"
+    ]
+  },
+  {
+    "slug": "nieuwe-knie",
+    "icon": "bi-bandaid",
+    "treatments": [
+      "pre-op-revalidatie",
+      "post-op-revalidatie",
+      "medische-fitness",
+      "geriatrie-fysiotherapie"
+    ],
+    "posts": [
+      "fysiotherapie-knieprothese-enschede",
+      "prehabilitatie-enschede-fysiotherapie-voor-operatie"
     ]
   },
   {

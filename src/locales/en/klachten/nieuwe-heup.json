@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "New Hip: Total Hip Replacement",
+    "description": "Getting a new hip or just had surgery? Physiotherapy before and after a total hip replacement in Enschede. Usually seen within 48 hours."
+  },
+  "card": {
+    "title": "New Hip (Hip Replacement)",
+    "description": "Guidance before and after a total hip replacement: walking safely, getting stronger and returning to your daily activities."
+  },
+  "image": {
+    "alt": "Model of a hip joint with a total hip replacement"
+  },
+  "hero": {
+    "title": "New Hip (Total Hip Replacement)",
+    "subtitle": "Physiotherapy before and after your hip surgery"
+  },
+  "intro": {
+    "title": "Physiotherapy for a new hip",
+    "paragraphs": [
+      "In a total hip replacement the orthopaedic surgeon replaces the ball and socket of your hip with artificial parts. This is usually done because of severe [osteoarthritis](/klachten/artrose). The operation renews the joint, but you have to rebuild your muscles and fitness yourself afterwards.",
+      "At Performance Fysiotherapie Twente we help you with that, both in the run-up to your operation and during your recovery. We match your plan to your hospital's instructions and to what you want to be able to do again.",
+      "Is your operation already planned, or have you just come home from hospital? You can [book an appointment](/contact) directly."
+    ]
+  },
+  "recognize": {
+    "title": "When Can a New Hip Be an Option?",
+    "text": "You decide together with your orthopaedic surgeon whether surgery suits you. Often several of these complaints play a part.",
+    "items": [
+      "Pain in your groin, buttock or thigh that limits you every day",
+      "Pain that keeps you awake at night",
+      "Being able to walk less and less far",
+      "A stiff hip that makes it hard to put on shoes and socks",
+      "Exercise therapy and pain relief that do not help enough"
+    ],
+    "note": "Still in doubt? It often makes sense to try targeted exercise first."
+  },
+  "causes": {
+    "title": "What Does Your Recovery Look Like?",
+    "text": "Recovering from a hip replacement usually takes several months and is different for everyone. Your own hospital's instructions always come first.",
+    "items": [
+      {
+        "title": "Before the operation",
+        "text": "With [pre-op rehabilitation](/behandelingen/pre-op-revalidatie) you work on your strength and fitness. We also practise with crutches, getting up and climbing stairs, so you know what to expect after the operation."
+      },
+      {
+        "title": "The first weeks",
+        "text": "You first walk with crutches or another walking aid. We practise walking safely, getting up and climbing stairs. Which movements you need to avoid for a while depends on your operation; your hospital will tell you."
+      },
+      {
+        "title": "Building strength and balance",
+        "text": "During [rehabilitation after surgery](/behandelingen/post-op-revalidatie) we strengthen your hip and leg muscles and work on your balance and walking pattern. After that we extend to longer walks, cycling, work or sport."
+      },
+      {
+        "title": "When should you call the hospital?",
+        "text": "Call your hospital if you have a fever, a red or leaking wound, a painful and swollen lower leg, sudden severe hip pain or if you can no longer stand on your leg. Call 112 for sudden severe shortness of breath or chest pain."
+      }
+    ]
+  },
+  "cta": {
+    "title": "An Appointment for Your New Hip",
+    "text": "Is your operation planned or have you just had surgery? Contact Performance Fysiotherapie Twente and bring the information from your hospital. You can usually be seen within 48 hours.",
+    "button": "Book an Appointment"
+  }
+}

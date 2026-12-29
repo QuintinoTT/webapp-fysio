@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "Nieuwe heup: totale heupprothese",
+    "description": "Krijg je een nieuwe heup of ben je net geopereerd? Fysiotherapie voor en na een totale heupprothese in Enschede. Meestal binnen 48 uur terecht."
+  },
+  "card": {
+    "title": "Nieuwe heup (heupprothese)",
+    "description": "Begeleiding voor en na een totale heupprothese: veilig lopen, sterker worden en je dagelijkse activiteiten weer oppakken."
+  },
+  "image": {
+    "alt": "Model van een heupgewricht met een totale heupprothese"
+  },
+  "hero": {
+    "title": "Nieuwe heup (totale heupprothese)",
+    "subtitle": "Fysiotherapie voor en na je heupoperatie"
+  },
+  "intro": {
+    "title": "Fysiotherapie bij een nieuwe heup",
+    "paragraphs": [
+      "Bij een totale heupprothese vervangt de orthopedisch chirurg je heupkop en heupkom door kunstmatige onderdelen. Dat gebeurt meestal vanwege ernstige [artrose](/klachten/artrose). De operatie vernieuwt het gewricht, maar je spieren en conditie moet je daarna zelf weer opbouwen.",
+      "Bij Performance Fysiotherapie Twente helpen we je daarbij, zowel in de aanloop naar je operatie als tijdens je herstel. We stemmen je plan af op de instructies van je ziekenhuis en op wat jij weer wilt kunnen.",
+      "Is je operatie al gepland of ben je net thuis uit het ziekenhuis? Je kunt direct [een afspraak maken](/contact)."
+    ]
+  },
+  "recognize": {
+    "title": "Wanneer kan een nieuwe heup een optie zijn?",
+    "text": "Of een operatie bij je past, beslis je samen met je orthopedisch chirurg. Vaak speelt een aantal van deze klachten mee.",
+    "items": [
+      "Pijn in je lies, bil of bovenbeen die je dagelijks beperkt",
+      "Pijn die je 's nachts wakker houdt",
+      "Steeds minder ver kunnen lopen",
+      "Een stijve heup, waardoor schoenen en sokken aantrekken moeilijk gaat",
+      "Oefentherapie en pijnstilling die onvoldoende helpen"
+    ],
+    "note": "Twijfel je nog? Vaak is het zinvol om eerst gericht te oefenen."
+  },
+  "causes": {
+    "title": "Hoe verloopt je herstel?",
+    "text": "Herstellen van een nieuwe heup duurt meestal meerdere maanden en gaat bij iedereen anders. De instructies van je eigen ziekenhuis zijn altijd leidend.",
+    "items": [
+      {
+        "title": "Voor de operatie",
+        "text": "Met [pre-op revalidatie](/behandelingen/pre-op-revalidatie) werk je aan je kracht en conditie. Ook oefenen we alvast met krukken, opstaan en traplopen, zodat je weet wat je na de operatie te wachten staat."
+      },
+      {
+        "title": "De eerste weken",
+        "text": "Je loopt eerst met krukken of een ander hulpmiddel. We oefenen veilig lopen, opstaan en traplopen. Welke bewegingen je tijdelijk moet vermijden, hangt af van je operatie en hoor je van je ziekenhuis."
+      },
+      {
+        "title": "Kracht en balans opbouwen",
+        "text": "Bij [revalidatie na een operatie](/behandelingen/post-op-revalidatie) maken we je heup- en beenspieren sterker en werken we aan je balans en looppatroon. Daarna breiden we uit naar langer wandelen, fietsen, werk of sport."
+      },
+      {
+        "title": "Wanneer bel je het ziekenhuis?",
+        "text": "Bel je ziekenhuis bij koorts, een rode of lekkende wond, een pijnlijk en gezwollen onderbeen, plotselinge hevige heuppijn of als je niet meer op je been kunt staan. Bel 112 bij plotselinge ernstige benauwdheid of pijn op de borst."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Een afspraak voor je nieuwe heup",
+    "text": "Staat je operatie gepland of ben je net geopereerd? Neem contact op met Performance Fysiotherapie Twente en neem de informatie van je ziekenhuis mee. Meestal kun je binnen 48 uur terecht.",
+    "button": "Maak een afspraak"
+  }
+}

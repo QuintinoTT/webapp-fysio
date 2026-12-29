@@ -540,6 +540,14 @@ onBeforeUnmount(() => {
     bottom: 100%;
     height: calc(0.5rem + 3px);
   }
+  .nav-dropdown-menu:has(> :nth-child(13)) {
+    width: 540px;
+    columns: 2;
+    column-gap: 0;
+  }
+  .nav-dropdown-menu > li {
+    break-inside: avoid;
+  }
 }
 
 @media (max-width: 991.98px) {
