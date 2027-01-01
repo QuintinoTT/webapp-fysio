@@ -78,6 +78,20 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
     </div>
   </section>
 
+  <section class="pb-5">
+    <div class="container">
+      <h2 class="section-title mb-4">{{ t('netwerken.links') }}</h2>
+      <ul class="partner-links">
+        <li v-for="link in site.partnerLinks" :key="link.url">
+          <a :href="link.url" class="btn btn-outline-brand" target="_blank" rel="noopener noreferrer">
+            {{ link.name }}
+            <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <section class="py-5 text-center">
     <div class="container">
       <h2>{{ t('netwerken.cta.title') }}</h2>
@@ -96,17 +110,6 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
           {{ site.phone }}
         </a>
       </div>
-    </div>
-  </section>
-
-  <section class="pb-5 text-center">
-    <div class="container">
-      <h2 class="fs-5">{{ t('netwerken.links') }}</h2>
-      <ul class="partner-links">
-        <li v-for="link in site.partnerLinks" :key="link.url">
-          <a :href="link.url" target="_blank" rel="noopener noreferrer">{{ link.name }}</a>
-        </li>
-      </ul>
     </div>
   </section>
 </template>
@@ -155,18 +158,24 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
 }
 
 .partner-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.5rem 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.partner-links a {
-  display: inline-block;
-  padding: 0.25rem 0;
-  color: var(--main-ink);
+.partner-links .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+@media (max-width: 991.98px) {
+  .partner-links {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 575.98px) {
