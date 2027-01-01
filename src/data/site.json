@@ -83,6 +83,20 @@
       "url": "https://www.kngf.nl/"
     }
   ],
+  "partnerLinks": [
+    {
+      "name": "startjenu.nl",
+      "url": "https://startjenu.nl"
+    },
+    {
+      "name": "rtronics.nl",
+      "url": "https://rtronics.nl"
+    },
+    {
+      "name": "bestelinks.nl",
+      "url": "https://bestelinks.nl"
+    }
+  ],
   "big": "79933326304",
   "credentialLinks": [
     "https://zoeken.bigregister.nl/zoeken/bignummer",

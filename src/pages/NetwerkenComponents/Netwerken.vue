@@ -98,6 +98,17 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
       </div>
     </div>
   </section>
+
+  <section class="pb-5 text-center">
+    <div class="container">
+      <h2 class="fs-5">{{ t('netwerken.links') }}</h2>
+      <ul class="partner-links">
+        <li v-for="link in site.partnerLinks" :key="link.url">
+          <a :href="link.url" target="_blank" rel="noopener noreferrer">{{ link.name }}</a>
+        </li>
+      </ul>
+    </div>
+  </section>
 </template>
 
 <style scoped>
@@ -141,6 +152,21 @@ const imageFor = (id) => Object.entries(images).find(([path]) => path.split('/')
   justify-content: center;
   gap: 0.5rem;
   white-space: nowrap;
+}
+
+.partner-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.partner-links a {
+  display: inline-block;
+  padding: 0.25rem 0;
+  color: var(--main-ink);
 }
 
 @media (max-width: 575.98px) {
