@@ -58,6 +58,7 @@ Without that prefix, a URL, its text and its image share one name:
 | `/contact` (route name `contact`) | `locales/<lang>/contact.json` | |
 | `/behandelingen/<slug>` | `locales/<lang>/behandelingen/<slug>.json` | `assets/img/behandelingen/<slug>.webp` |
 | `/klachten/<slug>` | `locales/<lang>/klachten/<slug>.json` | `assets/img/klachten/<slug>.webp` |
+| `/netwerken/<id>` | `networks.<id>` in `locales/<lang>/netwerken.json` | `assets/img/netwerken/<id>.<ext>` |
 | `/blog/<slug>` | `locales/nl/blog/<slug>.json` | `assets/img/blog/<slug>.<ext>` |
 
 Page components live in `src/pages/<Name>Components/` (`HomeComponents`, `BehandelingComponents`, `KlachtenComponents`, `BlogComponents`, `VergoedingComponents`, …). Shared ones (NavBar, Footer, NotFound) are in `GeneralComponents`. Put new components in the folder of the page they belong to. Import with the `@/` alias.
@@ -85,7 +86,14 @@ Head tags, the sitemap and llms.txt follow from that line. To change a URL, chan
 
 A klacht page has a hero, an intro, `recognize` ("Hoe herken je …": text, items, note) and `causes` ("Hoe ontstaan …": text and cards of `title` + `text`), followed by the treatment cards, related posts and CTA.
 
-The sitemap and llms.txt are generated on every build; new pages, treatments, klachten and posts appear in them automatically.
+### A network
+1. Add `{ "id", "name", "url" }` to `networks` in `data/site.json` at the position where it should appear. `id` is also the last part of the URL (`/netwerken/<id>`), `name` is the label in the navbar and footer, `url` is the network's own website.
+2. Add the text under `networks.<id>` in `locales/{nl,en}/netwerken.json`, by copying an existing network: `meta` (`title`, `description`, `nav`), `title`, `paragraphs`, `link` (the text of the button to their website) and `sections` (each a `title` and `paragraphs`). The first paragraph is also the text on the overview page. These are vue-i18n messages, so the special characters below do need escaping.
+3. Optionally add a logo or photo as `assets/img/netwerken/<id>.<ext>` (webp, jpg, jpeg, png or svg); without one a placeholder is shown.
+
+The overview page, detail page, navbar and footer follow from `data/site.json`. The build checks only `meta.title`, `meta.description` and the internal links, so look at both languages in a browser for other missing text.
+
+The sitemap and llms.txt are generated on every build; new pages, treatments, klachten, networks and posts appear in them automatically.
 
 ### A blog post
 1. Copy an existing file to `locales/nl/blog/<slug>.json`.

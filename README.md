@@ -61,27 +61,31 @@ There are no tests and no linter. Check changes with `npm run build` and by look
 
 ```
 vite.config.js             build config; pre-render list, PurgeCSS, sitemap.xml + llms.txt
-public/                    copied into dist/ as is: robots.txt, og-image.jpg, favicons (and _redirects, once added)
+public/                    copied into dist/ as is: robots.txt, _redirects, og-image.jpg, favicons
 src/
   main.js                  ViteSSG entry
   App.vue                  shell: NavBar, RouterView, FloatingDock, Footer
   router.js                all routes + scroll behaviour
-  content.js               i18n setup, treatments and blog posts loaders, build-time checks
+  content.js               i18n setup, treatments, klachten and blog posts loaders, build-time checks
   seo.js                   head tags + JSON-LD per route
   animations.js            fly-in animation composable
   assets/                  bootstrap.scss, stylesheet.css, images
-  data/                    language-independent data (site.json, rates, insurers, treatments, blog index)
+  data/                    language-independent data (site.json, rates, insurers, treatments, klachten, blog index)
   locales/{nl,en}/         all text, one JSON file per page
   Widgets/                 FloatingDock (socials, reviews, language switcher)
   pages/<Name>Components/  components, one folder per page
 ```
 
-A URL, its text and its image share one name:
+Every URL starts with its language: `/nl/contact` and `/en/contact`, with `/nl` and `/en` as home pages. The URL decides the language, and the path after the prefix is the same in both.
+
+Without that prefix, a URL, its text and its image share one name:
 
 | URL | Text | Image |
 |---|---|---|
 | `/contact` | `src/locales/<lang>/contact.json` | — |
 | `/behandelingen/<slug>` | `src/locales/<lang>/behandelingen/<slug>.json` | `src/assets/img/behandelingen/<slug>.webp` |
+| `/klachten/<slug>` | `src/locales/<lang>/klachten/<slug>.json` | `src/assets/img/klachten/<slug>.webp` |
+| `/netwerken/<id>` | `networks.<id>` in `src/locales/<lang>/netwerken.json` | `src/assets/img/netwerken/<id>.<ext>` |
 | `/blog/<slug>` | `src/locales/nl/blog/<slug>.json` (Dutch only) | `src/assets/img/blog/<slug>.<ext>` |
 
 ## Editing content
@@ -92,6 +96,8 @@ Most content changes are JSON edits — no component changes needed.
 - **Rates / insurers:** `src/data/tarieven.json`, `src/data/zorgverzekeraars.json`.
 - **Page text:** `src/locales/nl/<page>.json` and `src/locales/en/<page>.json` (keep the key structure identical).
 - **New treatment:** add `locales/{nl,en}/behandelingen/<slug>.json` and an entry in `src/data/behandelingen.json`.
+- **New klacht (body region):** add `locales/{nl,en}/klachten/<slug>.json` and an entry in `src/data/klachten.json`.
+- **New network:** add an entry to `networks` in `src/data/site.json` and its text to `locales/{nl,en}/netwerken.json`.
 - **New blog post:** add `locales/nl/blog/<slug>.json`, an entry at the top of `src/data/blog.json`, and an image.
 - **New page:** a component, two locale files with `meta.title` / `meta.description` / `meta.nav`, and one line in `router.js`.
 
@@ -101,7 +107,7 @@ The build fails with a message naming the file if a step is missing (unlisted sl
 
 Generated automatically from the route list and content files:
 
-- `<title>`, description, canonical, Open Graph and Twitter tags per page
+- `<title>`, description, canonical, `hreflang`, Open Graph and Twitter tags per page
 - JSON-LD: practice (`Physiotherapy`), website, FAQ, breadcrumbs, blog posts
 - `dist/sitemap.xml` and `dist/llms.txt` (intro text in `src/data/llms.md`)
 
@@ -111,9 +117,9 @@ Cloudflare builds the site from this repository:
 
 - Build command: `npm run build`
 - Output directory: `dist`
-- Clean URLs: `/contact` is served from `dist/contact.html`
-- Unknown URLs get `dist/404.html`
-- Redirects: add to `public/_redirects`, one per line — `/old-path /new-path 301`. If you change a live URL in `router.js`, add a redirect.
+- Clean URLs: `/nl/contact` is served from `dist/nl/contact.html`
+- Unknown URLs get the nearest `404.html`: `dist/nl/404.html`, `dist/en/404.html` or `dist/404.html` (Dutch)
+- Redirects: add to `public/_redirects`, one per line — `/nl/old-path /nl/new-path 301`, and the same for `/en`. Rules with a `*` go last. If you change a live URL in `router.js`, add a redirect per language. Keep the rules without a language prefix: they send the old URLs to `/nl`.
 - Build variables: the four `VITE_EMAILJS_*` values, plus a Node version that meets `engines`.
 
 ## Contributing
